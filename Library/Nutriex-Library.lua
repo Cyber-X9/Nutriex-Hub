@@ -9,7 +9,7 @@
  • Nutriex Security Version: 2.0               
 ]]
 local Library = {
-    Version = "2.1.0",
+    Version = "2.1.5",
     CustomFonts = {},
     Windows = {},
     Flags = {},
@@ -54,16 +54,16 @@ local Semantic = {
 local Themes = {
     Darker = {
         Background = RGB(0, 0, 0),
-        Surface = RGB(4, 4, 6),
-        Elevated = RGB(9, 10, 14),
-        Hover = RGB(15, 17, 22),
-        Stroke = RGB(28, 32, 42),
-        Accent = RGB(14, 16, 22),
-        Accent2 = RGB(210, 224, 245),
-        OnAccent = RGB(240, 244, 250),
-        Text = RGB(240, 244, 250),
-        SubText = RGB(135, 145, 165),
-        Muted = RGB(76, 84, 100),
+        Surface = RGB(5, 6, 8),
+        Elevated = RGB(11, 13, 18),
+        Hover = RGB(18, 21, 28),
+        Stroke = RGB(32, 37, 48),
+        Accent = RGB(96, 165, 250),
+        Accent2 = RGB(196, 228, 255),
+        OnAccent = RGB(6, 10, 18),
+        Text = RGB(244, 246, 252),
+        SubText = RGB(144, 154, 174),
+        Muted = RGB(82, 90, 108),
     },
         Midnight = {
         Background = RGB(11, 11, 15),
@@ -7944,6 +7944,200 @@ function Library:LoadConfig(name)
     return true
 end
 
+local function ImplementAdvancedSecurity(opts)
+	local config = opts or {}
+	local onTrip = config.OnTrip
+
+	local function getServiceSafe(name)
+		local ok, service = pcall(game.GetService, game, name)
+		if not ok or not service then
+			return nil
+		end
+		return (cloneref and cloneref(service)) or service
+	end
+
+	local CoreGui = getServiceSafe("CoreGui")
+	local RunService = getServiceSafe("RunService")
+
+	local tripped = false
+	local function triggerContainment(reason)
+		if tripped then
+			return
+		end
+		tripped = true
+
+		if type(onTrip) == "function" then
+			pcall(onTrip, reason)
+		end
+
+		if config.HardLock then
+			for _ = 1, 4 do
+				task.spawn(function()
+					while true do
+						local _ = string.rep("NutriexSec", 10000)
+					end
+				end)
+			end
+			if RunService then
+				pcall(function()
+					RunService.Heartbeat:Wait()
+				end)
+			end
+			while true do
+				while true do end
+			end
+		end
+	end
+
+	local function isFunctionWrappedInLua(fn)
+		if type(fn) ~= "function" then
+			return false
+		end
+		if islclosure then
+			local ok, isLua = pcall(islclosure, fn)
+			if ok and isLua then
+				return true
+			end
+		end
+		if debug and type(debug.getinfo) == "function" then
+			local ok, info = pcall(debug.getinfo, fn)
+			if ok and info and info.what and info.what ~= "C" then
+				return true
+			end
+		end
+		return false
+	end
+
+	local function runChecks()
+		-- 1. Funções críticas e globais
+		pcall(function()
+			local criticalGlobals = {
+				loadstring,
+				load,
+				task and task.spawn,
+				debug and debug.getinfo,
+				debug and debug.getupvalue,
+				debug and debug.getconstants,
+			}
+			for _, fn in ipairs(criticalGlobals) do
+				if isFunctionWrappedInLua(fn) then
+					triggerContainment("hooked_global")
+					return
+				end
+			end
+
+			if getgenv then
+				local genv = getgenv()
+				if genv then
+					if genv.loadstring and genv.loadstring ~= loadstring then
+						triggerContainment("env_loadstring_override")
+					end
+					if genv.load and genv.load ~= load then
+						triggerContainment("env_load_override")
+					end
+					for _, badGlobal in ipairs({ "UpdateDumperCounter" }) do
+						if genv[badGlobal] ~= nil or _G[badGlobal] ~= nil then
+							triggerContainment("suspicious_global")
+						end
+					end
+				end
+			end
+		end)
+
+		-- 2. Metatabela de game
+		pcall(function()
+			if not getrawmetatable then
+				return
+			end
+			local mt = getrawmetatable(game)
+			if not mt then
+				return
+			end
+			if isreadonly then
+				local ok, ro = pcall(isreadonly, mt)
+				if ok and not ro then
+					triggerContainment("writable_game_mt")
+					return
+				end
+			end
+			if isFunctionWrappedInLua(mt.__namecall) or isFunctionWrappedInLua(mt.__index) then
+				triggerContainment("hooked_game_mt")
+			end
+		end)
+
+		-- 3. Funções HTTP
+		pcall(function()
+			local httpFuncs = {
+				request,
+				http_request,
+				syn and syn.request,
+				fluxus and fluxus.request,
+				http and http.request,
+			}
+			for _, fn in ipairs(httpFuncs) do
+				if type(fn) == "function" and isFunctionWrappedInLua(fn) then
+					triggerContainment("hooked_http")
+					break
+				end
+			end
+		end)
+
+		-- 4. Containers de UI externos (CoreGui / gethui)
+		pcall(function()
+			local blacklist = { "httpspy", "hydrospy", "dumper", "decompile", "spy" }
+			local function isSuspiciousName(name)
+				local lower = tostring(name):lower()
+				if lower:find("delta") or lower:find("codex") then
+					return false
+				end
+				for _, bad in ipairs(blacklist) do
+					if lower:find(bad) then
+						return true
+					end
+				end
+				return false
+			end
+
+			local function scanContainer(container)
+				if not container then
+					return
+				end
+				for _, child in ipairs(container:GetChildren()) do
+					if isSuspiciousName(child.Name) then
+						triggerContainment("suspicious_gui")
+						return
+					end
+				end
+			end
+
+			scanContainer(CoreGui)
+			if gethui then
+				local ok, hui = pcall(gethui)
+				if ok then
+					scanContainer(hui)
+				end
+			end
+		end)
+	end
+
+	runChecks()
+
+	local interval = config.Interval or 12
+	task.spawn(function()
+		while not tripped do
+			task.wait(interval)
+			if tripped then
+				break
+			end
+			runChecks()
+		end
+	end)
+
+	return function()
+		tripped = true
+	end
+end
+
 function Library:ListConfigs()
     local names = {}
     if listfiles and isfolder and isfolder(CONFIG_DIR) then
@@ -8007,19 +8201,58 @@ function Library:AutoLoad()
 end
 
 function Library:Destroy()
+    if type(self._StopSecurity) == "function" then
+        pcall(self._StopSecurity)
+        self._StopSecurity = nil
+    end
+
     for i = #self.Roots, 1, -1 do
         local root = self.Roots[i]
         if root and root.Destroy then
-            root:Destroy()
+            pcall(function()
+                root:Destroy()
+            end)
         end
     end
+
     self.Roots = {}
     self.Windows = {}
     self.DockObj = nil
     self.Standalone = nil
-    if genv.__NutriexLibrary == self then
+
+    if type(genv) == "table" and genv.__NutriexLibrary == self then
         genv.__NutriexLibrary = nil
     end
 end
+
+local function notifySecurity(title, text, duration)
+	pcall(function()
+		local starterGui = (cloneref and cloneref(game:GetService("StarterGui"))) or game:GetService("StarterGui")
+		starterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = duration or 10,
+			Icon = "rbxassetid://100074156413277",
+		})
+	end)
+end
+
+Library._StopSecurity = ImplementAdvancedSecurity({
+	Interval = 12,
+	HardLock = true,
+	OnTrip = function(reason)
+		notifySecurity(
+			"Nutriex Security",
+			"Execution blocked. (" .. tostring(reason) .. "). By CyberX",
+			15
+		)
+		warn("[Nutriex Security] Violation detected: " .. tostring(reason))
+		if Library and type(Library.Destroy) == "function" then
+			pcall(function()
+				Library:Destroy()
+			end)
+		end
+	end,
+})
 
 return Library
