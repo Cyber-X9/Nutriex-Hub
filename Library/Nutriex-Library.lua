@@ -8,4 +8,8107 @@
  • Version: 2.1.5
  • Nutriex Security Version: 2.0               
 ]]
-([[This file was Protected with Nutriex Obfuscator by CyberX]]):gsub('.+', (function(_0xT8647) _0xV0177 = _0xT8647; end));return(function(...) local _0xj3e85 = false; local _G_ENV = (getfenv and getfenv() or _ENV) or _G; local _G_BYTE = _G_ENV.string and _G_ENV.string.byte or string.byte; local _G_CHAR = _G_ENV.string and _G_ENV.string.char or string.char; local _G_CONCAT = _G_ENV.table and _G_ENV.table.concat or table.concat; local _G_INSERT = _G_ENV.table and _G_ENV.table.insert or table.insert; local _G_FLOOR = _G_ENV.math and _G_ENV.math.floor or math.floor; local _G_XOR = (_G_ENV.bit32 and _G_ENV.bit32.bxor) or (_G_ENV.bit and _G_ENV.bit.bxor) or function(a, b) local r, p = 0, 1; while a > 0 or b > 0 do local aa, bb = a % 2, b % 2; if aa ~= bb then r = r + p end; a, b, p = (a - aa) / 2, (b - bb) / 2, p * 2; end; return r; end; do local _0xAc = 0; repeat _0xAc = _0xAc + 1; if _0xAc >= 1 then break end until _0xAc > 10 end; do local _0xP7 = {0x2B, 0b1001_0001, 98}; local _0xMf, _0xKd = _0xP7[1], _0xP7[3]; local _0xt0a = (bit32 and bit32.band(_0xMf, 0x8C)) or (_0xMf % 326); if _0xt0a == _0xKd then local _0xGa = _0xKd + 1 end end; do local _0xXbb, _0xZe, _0xG6 = {}, {}, 1; local _0xYa = (bit32 and bit32.bnot(169)) or (255 - 169); if (_0xYa % 2 == 0) then _0xXbb[_0xZe[_0xG6] or 1] = _0xYa / 2 else _0xXbb[_0xZe[_0xG6] or 1] = _0xYa * 3 end end; do local _0xE2 = 38; local function _0xS3(_0xM5) return (_0xM5 + _0xE2) % 255 end; local _0xP97 = _0xS3(64); if _0xP97 < 0 then local _0xHe = _0xP97 * -1 end end; do local _0xY9 = {}; for _0xV1 = 1, 2 do _0xY9[_0xV1] = _0xV1 * 23 end; local _0xg9 = table.concat({tostring(_0xY9[1] or 0), tostring(_0xY9[2] or 0)}, ":") end; do local _0xef = 0x82; if type(_0xef) == "number" then local _0xB8c = math.abs(_0xef - 0x5E); local _0xZ6 = math.floor(_0xB8c / 2) end end; do local _0xpc = math.sin(295)^2 + math.cos(295)^2; if math.abs(_0xpc - 1) < 0.0001 then local _0xZ0 = 0xB4 else local _0xZ0 = 0b1000_1001 end end; do local _0xY0 = 0x50; if type(_0xY0) == "number" then local _0xo8 = math.abs(_0xY0 - 0x58); local _0xLd4 = math.floor(_0xo8 / 2) end end; do local _0xO7, _0xac2, _0xE8 = 0xFC, 460, 127; local _0xxd0 = (bit32 and bit32.bxor(_0xO7, _0xac2)) or (_0xO7 + _0xac2); local _0xLd = (bit32 and bit32.rshift(_0xxd0, 2)) or math.floor(_0xxd0 / 4); if _0xLd > 0b1100_0011 then local _0xC49 = _0xLd * 95 else local _0xC49 = _0xLd + 0x19 end end; do local _0xNe9 = math.sin(42)^2 + math.cos(42)^2; if math.abs(_0xNe9 - 1) < 0.0001 then local _0xI4 = 0xDD else local _0xI4 = 0b1101_0011 end end; do local _0xye = 302; local _0xT0 = _0xye * (_0xye + 1); if (_0xT0 % 2 == 0) then local _0xe9a = 0x6C else local _0xv17 = -1 end end; do local _0xwed = 0xB0; if type(_0xwed) == "number" then local _0xU15 = math.abs(_0xwed - 0xA5); local _0xNf = math.floor(_0xU15 / 2) end end; do local _0xL2 = {0x9, 0b1011_1110, 68}; local _0xpea, _0xe49 = _0xL2[1], _0xL2[3]; local _0xt5 = (bit32 and bit32.band(_0xpea, 0x19)) or (_0xpea % 220); if _0xt5 == _0xe49 then local _0xid = _0xe49 + 1 end end; do local _0xkc = 0x12; if type(_0xkc) == "number" then local _0xb3 = math.abs(_0xkc - 0x8E); local _0xR58 = math.floor(_0xb3 / 2) end end; do local _0xKf = {0xF6, 0b1_0111, 25}; local _0xkd, _0xbf = _0xKf[1], _0xKf[3]; local _0xN50 = (bit32 and bit32.band(_0xkd, 0xDE)) or (_0xkd % 194); if _0xN50 == _0xbf then local _0xi4 = _0xbf + 1 end end; do local _0xc2a = math.ldexp and math.ldexp(93, 2) or (93 * 4); local _0xob1 = math.clamp and math.clamp(_0xc2a, 0, 1000) or _0xc2a; end; do local _0xJa = 0x8A; if type(_0xJa) == "number" then local _0xk2b = math.abs(_0xJa - 0xE7); local _0xBfd = math.floor(_0xk2b / 2) end end; do local _0xXd8 = 344; local _0xg6 = _0xXd8 * (_0xXd8 + 1); if (_0xg6 % 2 == 0) then local _0xX22 = 0xB1 else local _0xn97 = -1 end end; do local _0xhe = {0x51, 0b11_0100, 64}; local _0xUb9, _0xT6 = _0xhe[1], _0xhe[3]; local _0xza = (bit32 and bit32.band(_0xUb9, 0xB4)) or (_0xUb9 % 283); if _0xza == _0xT6 then local _0xyb = _0xT6 + 1 end end; do local _0xJec = 28; local function _0xE1(_0xwc) return (_0xwc + _0xJec) % 255 end; local _0xr50 = _0xE1(75); if _0xr50 < 0 then local _0xRe6 = _0xr50 * -1 end end; do local _0xRd = {}; for _0xl7 = 1, 2 do _0xRd[_0xl7] = _0xl7 * 47 end; local _0xLa1 = table.concat({tostring(_0xRd[1] or 0), tostring(_0xRd[2] or 0)}, ":") end; do local _0xI8b = setmetatable({}, {__index = function(_, _0xn9a) return _0xn9a * 85 end}); local _0xW3 = _0xI8b[9]; if _0xW3 > 0x5A then local _0xaea = _0xW3 - 0x39 end end; do local _0xk5 = setmetatable({}, {__index = function(_, _0xx46) return _0xx46 * 73 end}); local _0xra = _0xk5[81]; if _0xra > 0x81 then local _0xMa = _0xra - 0x66 end end; do local _0xA0e = {}; for _0xDd = 1, 2 do _0xA0e[_0xDd] = _0xDd * 166 end; local _0xP00 = table.concat({tostring(_0xA0e[1] or 0), tostring(_0xA0e[2] or 0)}, ":") end; do local _0xgcd = {}; for _0xP8 = 1, 2 do _0xgcd[_0xP8] = _0xP8 * 39 end; local _0xB49 = table.concat({tostring(_0xgcd[1] or 0), tostring(_0xgcd[2] or 0)}, ":") end; do local _0xt44 = {0xDC, 0b1011_1000, 51}; local _0xo17, _0xm90 = _0xt44[1], _0xt44[3]; local _0xnd9 = (bit32 and bit32.band(_0xo17, 0x15)) or (_0xo17 % 226); if _0xnd9 == _0xm90 then local _0xue = _0xm90 + 1 end end; do local _0xOd6 = math.sin(160)^2 + math.cos(160)^2; if math.abs(_0xOd6 - 1) < 0.0001 then local _0xk4 = 0x86 else local _0xk4 = 0b11_1000 end end; do local _0xi9c = setmetatable({}, {__index = function(_, _0xDc) return _0xDc * 91 end}); local _0xtf3 = _0xi9c[84]; if _0xtf3 > 0xEC then local _0xIf = _0xtf3 - 0xA4 end end; do local _0xSbb = 150; if _0xSbb >= 0 then local _0xueb = (bit32 and bit32.lshift(14, 1)) or (14 * 2); if _0xueb < 0 then local _0xK0 = _0xueb end end end; do local _0xBa6 = 35; local function _0xU95(_0xze) return (_0xze + _0xBa6) % 255 end; local _0xn6 = _0xU95(60); if _0xn6 < 0 then local _0xRa3 = _0xn6 * -1 end end; do local _0xc9e = string.format("0x%X_%d", 126, 41); local _0xjc6 = string.match(_0xc9e, "0x(%w+)"); if _0xjc6 then local _0xd7b = tonumber(_0xjc6, 16) or 58 end end; do local _0xi09 = {}; for _0xtea = 1, 2 do _0xi09[_0xtea] = _0xtea * 199 end; local _0xy3 = table.concat({tostring(_0xi09[1] or 0), tostring(_0xi09[2] or 0)}, ":") end; do local _0xWc0 = 148; local _0xm83 = _0xWc0 * (_0xWc0 + 1); if (_0xm83 % 2 == 0) then local _0xxb1 = 0xE6 else local _0xg4 = -1 end end; do local _0xP8c, _0xTd = pcall(function() return string.byte("0x1B", 1) end); if _0xP8c and _0xTd then local _0xb63 = string.char((_0xTd % 25) + 65) .. string.rep("x", 46 % 3) else local _0xb63 = "0b1000_1001" end end; do local _0xX6 = setmetatable({}, {__index = function(_, _0xs33) return _0xs33 * 47 end}); local _0xSc5 = _0xX6[153]; if _0xSc5 > 0x4B then local _0xC7 = _0xSc5 - 0x21 end end; do local _0xwa9 = setmetatable({}, {__index = function(_, _0xNb9) return _0xNb9 * 15 end}); local _0xE9c = _0xwa9[191]; if _0xE9c > 0xEF then local _0xW1 = _0xE9c - 0x42 end end; do local _0xc89 = 393; local _0xb62 = _0xc89 * (_0xc89 + 1); if (_0xb62 % 2 == 0) then local _0xyae = 0x55 else local _0xbac = -1 end end; do local _0xN71 = 458; local _0xL6 = _0xN71 * (_0xN71 + 1); if (_0xL6 % 2 == 0) then local _0xKb = 0x66 else local _0xG3 = -1 end end; do local _0xEe, _0xsef, _0xlb4 = 0x21, 235, 26; local _0xCde = (bit32 and bit32.bxor(_0xEe, _0xsef)) or (_0xEe + _0xsef); local _0xBe = (bit32 and bit32.rshift(_0xCde, 2)) or math.floor(_0xCde / 4); if _0xBe > 0b1110_1110 then local _0xz5c = _0xBe * 59 else local _0xz5c = _0xBe + 0x2D end end; do local _0xF02 = math.ldexp and math.ldexp(21, 2) or (21 * 4); local _0xR0 = math.clamp and math.clamp(_0xF02, 0, 1000) or _0xF02; end; do local _0xja8 = math.sin(413)^2 + math.cos(413)^2; if math.abs(_0xja8 - 1) < 0.0001 then local _0xHc4b = 0x87 else local _0xHc4b = 0b1100_1000 end end; do local _0xW13 = math.ldexp and math.ldexp(68, 2) or (68 * 4); local _0xOfb = math.clamp and math.clamp(_0xW13, 0, 1000) or _0xW13; end; do local _0xl5e = 0; repeat _0xl5e = _0xl5e + 1; if _0xl5e >= 1 then break end until _0xl5e > 10 end; do local _0xxba = math.ldexp and math.ldexp(40, 2) or (40 * 4); local _0xa37 = math.clamp and math.clamp(_0xxba, 0, 1000) or _0xxba; end; do local _0xEc7 = 0; repeat _0xEc7 = _0xEc7 + 1; if _0xEc7 >= 1 then break end until _0xEc7 > 10 end; do local _0xe47 = string.format("0x%X_%d", 323, 145); local _0xU8 = string.match(_0xe47, "0x(%w+)"); if _0xU8 then local _0xl7d0 = tonumber(_0xU8, 16) or 27 end end; do local _0xJfa = 60; local function _0xq9(_0xua) return (_0xua + _0xJfa) % 255 end; local _0xZ87 = _0xq9(17); if _0xZ87 < 0 then local _0xk1e = _0xZ87 * -1 end end; do local _0xPfa = math.sin(250)^2 + math.cos(250)^2; if math.abs(_0xPfa - 1) < 0.0001 then local _0xn76 = 0x30 else local _0xn76 = 0b11_0101 end end; do local _0xKa4 = 0; repeat _0xKa4 = _0xKa4 + 1; if _0xKa4 >= 1 then break end until _0xKa4 > 10 end; do local _0xDb, _0xe2c, _0xSe = {}, {}, 1; local _0xV22 = (bit32 and bit32.bnot(19)) or (255 - 19); if (_0xV22 % 2 == 0) then _0xDb[_0xe2c[_0xSe] or 1] = _0xV22 / 2 else _0xDb[_0xe2c[_0xSe] or 1] = _0xV22 * 3 end end; do for _0xU02 = 69, 69 + 1 do if _0xU02 == 69 then local _0xCb = _0xU02 * 2; continue else break end end end; do local _0xq7d, _0xk3f = pcall(function() return string.byte("0x87", 1) end); if _0xq7d and _0xk3f then local _0xl7e = string.char((_0xk3f % 25) + 65) .. string.rep("x", 28 % 3) else local _0xl7e = "0b11_1101" end end; do local _0xN68 = 0x46; if type(_0xN68) == "number" then local _0xD2e = math.abs(_0xN68 - 0xC9); local _0xM3e = math.floor(_0xD2e / 2) end end; do local _0xR829 = math.ldexp and math.ldexp(36, 2) or (36 * 4); local _0xhfc = math.clamp and math.clamp(_0xR829, 0, 1000) or _0xR829; end; do local _0xB55 = 88; local function _0xE9e(_0xh6d6) return (_0xh6d6 + _0xB55) % 255 end; local _0xva4 = _0xE9e(58); if _0xva4 < 0 then local _0xsb5 = _0xva4 * -1 end end; do local _0xFb4 = 11; local function _0xX9(_0xhf9) return (_0xhf9 + _0xFb4) % 255 end; local _0xk69 = _0xX9(95); if _0xk69 < 0 then local _0xD6a = _0xk69 * -1 end end; do local _0xJ8, _0xj58, _0xee6 = {}, {}, 1; local _0xR1 = (bit32 and bit32.bnot(152)) or (255 - 152); if (_0xR1 % 2 == 0) then _0xJ8[_0xj58[_0xee6] or 1] = _0xR1 / 2 else _0xJ8[_0xj58[_0xee6] or 1] = _0xR1 * 3 end end; do local _0xdc3 = {0x3D, 0b1101_1010, 50}; local _0xAdd, _0xx5e = _0xdc3[1], _0xdc3[3]; local _0xOb = (bit32 and bit32.band(_0xAdd, 0x9E)) or (_0xAdd % 268); if _0xOb == _0xx5e then local _0xda5 = _0xx5e + 1 end end; do local _0xTa, _0xqa, _0xE4b = 0xD4, 32, 169; local _0xea0 = (bit32 and bit32.bxor(_0xTa, _0xqa)) or (_0xTa + _0xqa); local _0xnd5 = (bit32 and bit32.rshift(_0xea0, 2)) or math.floor(_0xea0 / 4); if _0xnd5 > 0b1011_1100 then local _0xd9 = _0xnd5 * 25 else local _0xd9 = _0xnd5 + 0x21 end end; do for _0xP13 = 82, 82 + 1 do if _0xP13 == 82 then local _0xx26 = _0xP13 * 2; continue else break end end end; do local _0xzed, _0xD2c, _0xq6c = 0xA2, 13, 28; local _0xkbc1 = (bit32 and bit32.bxor(_0xzed, _0xD2c)) or (_0xzed + _0xD2c); local _0xRe7 = (bit32 and bit32.rshift(_0xkbc1, 2)) or math.floor(_0xkbc1 / 4); if _0xRe7 > 0b0_1010 then local _0xX7 = _0xRe7 * 41 else local _0xX7 = _0xRe7 + 0x4F end end; do local _0xDf = 0x4; if type(_0xDf) == "number" then local _0xve6 = math.abs(_0xDf - 0xA3); local _0xM55 = math.floor(_0xve6 / 2) end end; do local _0xh59 = 94; local function _0xY7a(_0xJ0d) return (_0xJ0d + _0xh59) % 255 end; local _0xRe1 = _0xY7a(29); if _0xRe1 < 0 then local _0xH8 = _0xRe1 * -1 end end; do local _0xR904 = 20; local function _0xe4d(_0xf29) return (_0xf29 + _0xR904) % 255 end; local _0xudf = _0xe4d(69); if _0xudf < 0 then local _0xg4d4 = _0xudf * -1 end end; do local _0xR635 = 101; if _0xR635 >= 0 then local _0xK65 = (bit32 and bit32.lshift(33, 1)) or (33 * 2); if _0xK65 < 0 then local _0xI6e = _0xK65 end end end; do local _0xe1d, _0xWb8, _0xV17 = {}, {}, 1; local _0xV80 = (bit32 and bit32.bnot(165)) or (255 - 165); if (_0xV80 % 2 == 0) then _0xe1d[_0xWb8[_0xV17] or 1] = _0xV80 / 2 else _0xe1d[_0xWb8[_0xV17] or 1] = _0xV80 * 3 end end; do local _0xvd9, _0xN94 = pcall(function() return string.byte("0x6D", 1) end); if _0xvd9 and _0xN94 then local _0xyff = string.char((_0xN94 % 25) + 65) .. string.rep("x", 50 % 3) else local _0xyff = "0b1010_1100" end end; do local _0xv4a = math.ldexp and math.ldexp(99, 2) or (99 * 4); local _0xO78 = math.clamp and math.clamp(_0xv4a, 0, 1000) or _0xv4a; end; do local _0xn9b, _0xc1f, _0xnc2 = {}, {}, 1; local _0xF3b9 = (bit32 and bit32.bnot(151)) or (255 - 151); if (_0xF3b9 % 2 == 0) then _0xn9b[_0xc1f[_0xnc2] or 1] = _0xF3b9 / 2 else _0xn9b[_0xc1f[_0xnc2] or 1] = _0xF3b9 * 3 end end; do local _0xM7d = 41; local function _0xe29(_0xs86) return (_0xs86 + _0xM7d) % 255 end; local _0xY18 = _0xe29(58); if _0xY18 < 0 then local _0xo66 = _0xY18 * -1 end end; do local _0xU8d = 173; local _0xQ82 = function() _0xU8d = (_0xU8d + 97) % 512; return _0xU8d end; local _0xKf8 = _0xQ82(); if _0xKf8 == -999 then local _0xH3e = _0xKf8 end end; do local _0xo46 = 420; local _0xU91 = _0xo46 * (_0xo46 + 1); if (_0xU91 % 2 == 0) then local _0xs7d = 0x41 else local _0xa1 = -1 end end; do local _0xJ45 = 0x82; if type(_0xJ45) == "number" then local _0xB5c = math.abs(_0xJ45 - 0x8); local _0xM96 = math.floor(_0xB5c / 2) end end; do for _0xS03 = 13, 13 + 1 do if _0xS03 == 13 then local _0xy19 = _0xS03 * 2; continue else break end end end; do local _0xr6c0 = setmetatable({}, {__index = function(_, _0xo1) return _0xo1 * 47 end}); local _0xL3b = _0xr6c0[37]; if _0xL3b > 0x65 then local _0xDb9 = _0xL3b - 0xE end end; do local _0xA88 = 232; local _0xA3 = _0xA88 * (_0xA88 + 1); if (_0xA3 % 2 == 0) then local _0xW0 = 0x2A else local _0xFbc = -1 end end; do local _0xn77 = math.ldexp and math.ldexp(94, 2) or (94 * 4); local _0xJde = math.clamp and math.clamp(_0xn77, 0, 1000) or _0xn77; end; do local _0xi42 = math.sin(21)^2 + math.cos(21)^2; if math.abs(_0xi42 - 1) < 0.0001 then local _0xHb7 = 0x7F else local _0xHb7 = 0b1001_1001 end end; do local _0xS52, _0xyda, _0xub4 = 0xDB, 109, 4; local _0xv6 = (bit32 and bit32.bxor(_0xS52, _0xyda)) or (_0xS52 + _0xyda); local _0xI425 = (bit32 and bit32.rshift(_0xv6, 2)) or math.floor(_0xv6 / 4); if _0xI425 > 0b11_1011 then local _0xhda = _0xI425 * 87 else local _0xhda = _0xI425 + 0xC4 end end; do local _0xZe8 = string.format("0x%X_%d", 4, 103); local _0xw2f = string.match(_0xZe8, "0x(%w+)"); if _0xw2f then local _0xx8 = tonumber(_0xw2f, 16) or 26 end end; do local _0xLf1 = 0xD5; if type(_0xLf1) == "number" then local _0xmc6 = math.abs(_0xLf1 - 0x3C); local _0xw915 = math.floor(_0xmc6 / 2) end end; do local _0xha8, _0xQc4 = pcall(function() return string.byte("0xD7", 1) end); if _0xha8 and _0xQc4 then local _0xG7a = string.char((_0xQc4 % 25) + 65) .. string.rep("x", 80 % 3) else local _0xG7a = "0b1110_0101" end end; do local _0xD3a = 125; local _0xK467 = _0xD3a * (_0xD3a + 1); if (_0xK467 % 2 == 0) then local _0xo0c = 0x4B else local _0xK139 = -1 end end; do local _0xr2d = {0x4F, 0b1000_0010, 5}; local _0xXa0, _0xF74 = _0xr2d[1], _0xr2d[3]; local _0xS46 = (bit32 and bit32.band(_0xXa0, 0x7F)) or (_0xXa0 % 82); if _0xS46 == _0xF74 then local _0xzb2 = _0xF74 + 1 end end; do local _0xQ61 = setmetatable({}, {__index = function(_, _0xp3d) return _0xp3d * 3 end}); local _0xV14 = _0xQ61[107]; if _0xV14 > 0x54 then local _0xc95 = _0xV14 - 0x6E end end; do local _0xTa5 = {}; for _0xEfa = 1, 2 do _0xTa5[_0xEfa] = _0xEfa * 35 end; local _0xF95 = table.concat({tostring(_0xTa5[1] or 0), tostring(_0xTa5[2] or 0)}, ":") end; do local _0xM72 = {}; for _0xnf1 = 1, 2 do _0xM72[_0xnf1] = _0xnf1 * 185 end; local _0xNe6 = table.concat({tostring(_0xM72[1] or 0), tostring(_0xM72[2] or 0)}, ":") end; do local _0xdf4 = {}; for _0xeec = 1, 2 do _0xdf4[_0xeec] = _0xeec * 104 end; local _0xId4 = table.concat({tostring(_0xdf4[1] or 0), tostring(_0xdf4[2] or 0)}, ":") end; do local _0xK9e = 0; repeat _0xK9e = _0xK9e + 1; if _0xK9e >= 1 then break end until _0xK9e > 10 end; do local _0xv70 = {0x78, 0b1011_0011, 81}; local _0xn9f, _0xM622 = _0xv70[1], _0xv70[3]; local _0xb8e = (bit32 and bit32.band(_0xn9f, 0xEC)) or (_0xn9f % 376); if _0xb8e == _0xM622 then local _0xkdb = _0xM622 + 1 end end; do local _0xYe5 = 0; repeat _0xYe5 = _0xYe5 + 1; if _0xYe5 >= 1 then break end until _0xYe5 > 10 end; do local _0xkec = 0x53; if type(_0xkec) == "number" then local _0xp70 = math.abs(_0xkec - 0x82); local _0xM1e = math.floor(_0xp70 / 2) end end; do for _0xucc = 380, 380 + 1 do if _0xucc == 380 then local _0xf4b = _0xucc * 2; continue else break end end end; do local _0xJ78 = string.format("0x%X_%d", 59, 169); local _0xafd = string.match(_0xJ78, "0x(%w+)"); if _0xafd then local _0xK71 = tonumber(_0xafd, 16) or 58 end end; do local _0xg86, _0xo76 = pcall(function() return string.byte("0xF5", 1) end); if _0xg86 and _0xo76 then local _0xfbe = string.char((_0xo76 % 25) + 65) .. string.rep("x", 88 % 3) else local _0xfbe = "0b1001_1000" end end; do local _0xYeb = 0x82; if type(_0xYeb) == "number" then local _0xM4b = math.abs(_0xYeb - 0x4C); local _0xP6a = math.floor(_0xM4b / 2) end end; do local _0xB50 = 109; if _0xB50 >= 0 then local _0xd3e = (bit32 and bit32.lshift(46, 1)) or (46 * 2); if _0xd3e < 0 then local _0xD37 = _0xd3e end end end; do local _0xKc1 = 105; local function _0xUed(_0xx27) return (_0xx27 + _0xKc1) % 255 end; local _0xb443 = _0xUed(64); if _0xb443 < 0 then local _0xye72 = _0xb443 * -1 end end; do local _0xIe4, _0xXfc, _0xI01 = 0x28, 74, 131; local _0xLbe = (bit32 and bit32.bxor(_0xIe4, _0xXfc)) or (_0xIe4 + _0xXfc); local _0xP1b = (bit32 and bit32.rshift(_0xLbe, 2)) or math.floor(_0xLbe / 4); if _0xP1b > 0b110_0000 then local _0xPe = _0xP1b * 12 else local _0xPe = _0xP1b + 0x27 end end; do local _0xYf = 0; repeat _0xYf = _0xYf + 1; if _0xYf >= 1 then break end until _0xYf > 10 end; do local _0xWcc = 29; local function _0xb0db(_0xzac) return (_0xzac + _0xWcc) % 255 end; local _0xk0 = _0xb0db(53); if _0xk0 < 0 then local _0xf9b = _0xk0 * -1 end end; do local _0xa59, _0xje69 = pcall(function() return string.byte("0x1A", 1) end); if _0xa59 and _0xje69 then local _0xDe5 = string.char((_0xje69 % 25) + 65) .. string.rep("x", 36 % 3) else local _0xDe5 = "0b1010_0110" end end; do local _0xY9a = 146; local _0xWc90 = function() _0xY9a = (_0xY9a + 25) % 512; return _0xY9a end; local _0xi1cd = _0xWc90(); if _0xi1cd == -999 then local _0xq9b3 = _0xi1cd end end; do local _0xa77 = 178; if _0xa77 >= 0 then local _0xze1 = (bit32 and bit32.lshift(3, 1)) or (3 * 2); if _0xze1 < 0 then local _0xS9d = _0xze1 end end end; do for _0xH77 = 151, 151 + 1 do if _0xH77 == 151 then local _0xzbc = _0xH77 * 2; continue else break end end end; do local _0xA4f = 162; local _0xw11 = function() _0xA4f = (_0xA4f + 85) % 512; return _0xA4f end; local _0xi31 = _0xw11(); if _0xi31 == -999 then local _0xFad = _0xi31 end end; do local _0xU21, _0xzad, _0xi48b = {}, {}, 1; local _0xcdd = (bit32 and bit32.bnot(189)) or (255 - 189); if (_0xcdd % 2 == 0) then _0xU21[_0xzad[_0xi48b] or 1] = _0xcdd / 2 else _0xU21[_0xzad[_0xi48b] or 1] = _0xcdd * 3 end end; do local _0xE3b, _0xFceb = pcall(function() return string.byte("0x5F", 1) end); if _0xE3b and _0xFceb then local _0xa4 = string.char((_0xFceb % 25) + 65) .. string.rep("x", 44 % 3) else local _0xa4 = "0b1010_1001" end end; do local _0xU1b = 18; local function _0xHdc(_0xSdd) return (_0xSdd + _0xU1b) % 255 end; local _0xhc5 = _0xHdc(98); if _0xhc5 < 0 then local _0xZ16 = _0xhc5 * -1 end end; do local _0xc3f = math.ldexp and math.ldexp(12, 2) or (12 * 4); local _0xn82a = math.clamp and math.clamp(_0xc3f, 0, 1000) or _0xc3f; end; do local _0xKcf = 0; repeat _0xKcf = _0xKcf + 1; if _0xKcf >= 1 then break end until _0xKcf > 10 end; do local _0xgd6 = math.ldexp and math.ldexp(56, 2) or (56 * 4); local _0xy08 = math.clamp and math.clamp(_0xgd6, 0, 1000) or _0xgd6; end; do local _0xw9d = 27; if _0xw9d >= 0 then local _0xNfc = (bit32 and bit32.lshift(50, 1)) or (50 * 2); if _0xNfc < 0 then local _0xN1f = _0xNfc end end end; do local _0xid7 = {}; for _0xnd8 = 1, 2 do _0xid7[_0xnd8] = _0xnd8 * 110 end; local _0xSa8 = table.concat({tostring(_0xid7[1] or 0), tostring(_0xid7[2] or 0)}, ":") end; do local _0xZ48 = string.format("0x%X_%d", 417, 159); local _0xj71 = string.match(_0xZ48, "0x(%w+)"); if _0xj71 then local _0xpca = tonumber(_0xj71, 16) or 44 end end; do local _0xp80 = 332; local _0xRae7 = _0xp80 * (_0xp80 + 1); if (_0xRae7 % 2 == 0) then local _0xb9b = 0x62 else local _0xS6b = -1 end end; do local _0xF7 = 0; repeat _0xF7 = _0xF7 + 1; if _0xF7 >= 1 then break end until _0xF7 > 10 end; do local _0xi8b = 167; local _0xh445 = function() _0xi8b = (_0xi8b + 77) % 512; return _0xi8b end; local _0xAbb = _0xh445(); if _0xAbb == -999 then local _0xr9 = _0xAbb end end; do local _0xy27, _0xYb = pcall(function() return string.byte("0x7A", 1) end); if _0xy27 and _0xYb then local _0xye2 = string.char((_0xYb % 25) + 65) .. string.rep("x", 82 % 3) else local _0xye2 = "0b11_1110" end end; do local _0xM14 = math.ldexp and math.ldexp(68, 2) or (68 * 4); local _0xh44a = math.clamp and math.clamp(_0xM14, 0, 1000) or _0xM14; end; do local _0xidb = {}; for _0xe43 = 1, 2 do _0xidb[_0xe43] = _0xe43 * 74 end; local _0xGd0 = table.concat({tostring(_0xidb[1] or 0), tostring(_0xidb[2] or 0)}, ":") end; do local _0xsacd = 0; repeat _0xsacd = _0xsacd + 1; if _0xsacd >= 1 then break end until _0xsacd > 10 end; do local _0xa3f = 129; local _0xn45 = function() _0xa3f = (_0xa3f + 80) % 512; return _0xa3f end; local _0xX2b = _0xn45(); if _0xX2b == -999 then local _0xoa3a = _0xX2b end end; do local _0xG36 = 0; repeat _0xG36 = _0xG36 + 1; if _0xG36 >= 1 then break end until _0xG36 > 10 end; do local _0xZ4fd, _0xof68, _0xP3c = {}, {}, 1; local _0xi24 = (bit32 and bit32.bnot(22)) or (255 - 22); if (_0xi24 % 2 == 0) then _0xZ4fd[_0xof68[_0xP3c] or 1] = _0xi24 / 2 else _0xZ4fd[_0xof68[_0xP3c] or 1] = _0xi24 * 3 end end; do local _0xx32 = {0xB9, 0b0_0110, 34}; local _0xX78, _0xSaf = _0xx32[1], _0xx32[3]; local _0xSd8 = (bit32 and bit32.band(_0xX78, 0xF8)) or (_0xX78 % 281); if _0xSd8 == _0xSaf then local _0xob0 = _0xSaf + 1 end end; do local _0xV7d = math.ldexp and math.ldexp(52, 2) or (52 * 4); local _0xld7 = math.clamp and math.clamp(_0xV7d, 0, 1000) or _0xV7d; end; do local _0xid3 = 99; if _0xid3 >= 0 then local _0xwf6 = (bit32 and bit32.lshift(81, 1)) or (81 * 2); if _0xwf6 < 0 then local _0xIdb7 = _0xwf6 end end end; do local _0xi9f = math.sin(169)^2 + math.cos(169)^2; if math.abs(_0xi9f - 1) < 0.0001 then local _0xsc7 = 0xBE else local _0xsc7 = 0b0_0101 end end; do local _0xD47 = 0x62; if type(_0xD47) == "number" then local _0xqbe = math.abs(_0xD47 - 0x6E); local _0xIfe = math.floor(_0xqbe / 2) end end; do local _0xPe38 = 73; local function _0xac6(_0xj0d) return (_0xj0d + _0xPe38) % 255 end; local _0xF5a = _0xac6(51); if _0xF5a < 0 then local _0xb26 = _0xF5a * -1 end end; do local _0xc1d = math.sin(56)^2 + math.cos(56)^2; if math.abs(_0xc1d - 1) < 0.0001 then local _0xe6e = 0x5D else local _0xe6e = 0b1101_1000 end end; do local _0xrf5 = setmetatable({}, {__index = function(_, _0xg6d) return _0xg6d * 39 end}); local _0xJc1 = _0xrf5[176]; if _0xJc1 > 0x9A then local _0xP64 = _0xJc1 - 0x51 end end; do local _0xga7 = math.sin(332)^2 + math.cos(332)^2; if math.abs(_0xga7 - 1) < 0.0001 then local _0xy54 = 0x33 else local _0xy54 = 0b1100_1101 end end; do local _0xd52 = 33; if _0xd52 >= 0 then local _0xk75 = (bit32 and bit32.lshift(35, 1)) or (35 * 2); if _0xk75 < 0 then local _0xfb34 = _0xk75 end end end; do local _0xW2a = 1; if _0xW2a >= 0 then local _0xC02 = (bit32 and bit32.lshift(43, 1)) or (43 * 2); if _0xC02 < 0 then local _0xd85 = _0xC02 end end end; do local _0xDd38 = math.sin(241)^2 + math.cos(241)^2; if math.abs(_0xDd38 - 1) < 0.0001 then local _0xAb0 = 0x4E else local _0xAb0 = 0b1001_1000 end end; do local _0xcb3 = 347; local _0xN23d = _0xcb3 * (_0xcb3 + 1); if (_0xN23d % 2 == 0) then local _0xJ49 = 0x41 else local _0xv9f4 = -1 end end; do local _0xs80 = 0xBA; if type(_0xs80) == "number" then local _0xMa7d = math.abs(_0xs80 - 0xF3); local _0xZc5 = math.floor(_0xMa7d / 2) end end; do local _0xS97 = {0x26, 0b1000_1000, 88}; local _0xWde, _0xD2b = _0xS97[1], _0xS97[3]; local _0xl0c = (bit32 and bit32.band(_0xWde, 0x1A)) or (_0xWde % 451); if _0xl0c == _0xD2b then local _0xF2c = _0xD2b + 1 end end; do for _0xS67 = 196, 196 + 1 do if _0xS67 == 196 then local _0xF34 = _0xS67 * 2; continue else break end end end; do local _0xv65 = math.sin(380)^2 + math.cos(380)^2; if math.abs(_0xv65 - 1) < 0.0001 then local _0xy560 = 0x56 else local _0xy560 = 0b100_0000 end end; do local _0xVeb = 91; local function _0xa30(_0xga0) return (_0xga0 + _0xVeb) % 255 end; local _0xw1b = _0xa30(26); if _0xw1b < 0 then local _0xS9b = _0xw1b * -1 end end; do local _0xW9f = math.sin(366)^2 + math.cos(366)^2; if math.abs(_0xW9f - 1) < 0.0001 then local _0xheb = 0xB else local _0xheb = 0b1110_0100 end end; do local _0xi63 = 0; repeat _0xi63 = _0xi63 + 1; if _0xi63 >= 1 then break end until _0xi63 > 10 end; do local _0xH4b = 278; local _0xC6e = _0xH4b * (_0xH4b + 1); if (_0xC6e % 2 == 0) then local _0xod1 = 0x4B else local _0xt52 = -1 end end; do local _0xWac = math.sin(454)^2 + math.cos(454)^2; if math.abs(_0xWac - 1) < 0.0001 then local _0xc297 = 0x63 else local _0xc297 = 0b1000_1000 end end; do local _0xJd62 = math.ldexp and math.ldexp(95, 2) or (95 * 4); local _0xA1d = math.clamp and math.clamp(_0xJd62, 0, 1000) or _0xJd62; end; do local _0xAd0 = 84; local function _0xga9(_0xM5a) return (_0xM5a + _0xAd0) % 255 end; local _0xM00 = _0xga9(16); if _0xM00 < 0 then local _0xY69 = _0xM00 * -1 end end; do local _0xhf2 = math.sin(423)^2 + math.cos(423)^2; if math.abs(_0xhf2 - 1) < 0.0001 then local _0xb7c = 0x24 else local _0xb7c = 0b1001_0011 end end; do local _0xb4c = 97; local function _0xb4f(_0xE5c) return (_0xE5c + _0xb4c) % 255 end; local _0xMd57 = _0xb4f(75); if _0xMd57 < 0 then local _0xsca9 = _0xMd57 * -1 end end; do local _0xC33, _0xJe6 = pcall(function() return string.byte("0x6A", 1) end); if _0xC33 and _0xJe6 then local _0xz4b = string.char((_0xJe6 % 25) + 65) .. string.rep("x", 95 % 3) else local _0xz4b = "0b100_0111" end end; do local _0xd7d = 414; local _0xUdf = _0xd7d * (_0xd7d + 1); if (_0xUdf % 2 == 0) then local _0xt0f = 0x2F else local _0xM38b = -1 end end; do local _0xz84 = math.sin(124)^2 + math.cos(124)^2; if math.abs(_0xz84 - 1) < 0.0001 then local _0xY37 = 0xF1 else local _0xY37 = 0b1000_0100 end end; do local _0xI45 = 19; if _0xI45 >= 0 then local _0xR62 = (bit32 and bit32.lshift(2, 1)) or (2 * 2); if _0xR62 < 0 then local _0xP9 = _0xR62 end end end; do local _0xzf4, _0xb8c, _0xT34 = {}, {}, 1; local _0xt4b = (bit32 and bit32.bnot(164)) or (255 - 164); if (_0xt4b % 2 == 0) then _0xzf4[_0xb8c[_0xT34] or 1] = _0xt4b / 2 else _0xzf4[_0xb8c[_0xT34] or 1] = _0xt4b * 3 end end; do local _0xs01, _0xg95, _0xMe7 = 0x46, 18, 77; local _0xS8c = (bit32 and bit32.bxor(_0xs01, _0xg95)) or (_0xs01 + _0xg95); local _0xDca = (bit32 and bit32.rshift(_0xS8c, 2)) or math.floor(_0xS8c / 4); if _0xDca > 0b10_1011 then local _0xTe47 = _0xDca * 78 else local _0xTe47 = _0xDca + 0xF end end; do local _0xt2e = {0xAB, 0b101_0110, 78}; local _0xD7, _0xbf9 = _0xt2e[1], _0xt2e[3]; local _0xma3 = (bit32 and bit32.band(_0xD7, 0x86)) or (_0xD7 % 320); if _0xma3 == _0xbf9 then local _0xEe8 = _0xbf9 + 1 end end; do local _0xF73 = 73; if _0xF73 >= 0 then local _0xdf1 = (bit32 and bit32.lshift(60, 1)) or (60 * 2); if _0xdf1 < 0 then local _0xod7 = _0xdf1 end end end; do local _0xB36 = 0; repeat _0xB36 = _0xB36 + 1; if _0xB36 >= 1 then break end until _0xB36 > 10 end; do local _0xRdb = 147; local _0xVa9 = function() _0xRdb = (_0xRdb + 12) % 512; return _0xRdb end; local _0xn2e = _0xVa9(); if _0xn2e == -999 then local _0xE09 = _0xn2e end end; do local _0xz8d = 93; local _0xga1 = _0xz8d * (_0xz8d + 1); if (_0xga1 % 2 == 0) then local _0xDb5 = 0xF9 else local _0xD65 = -1 end end; do local _0xj34 = math.sin(409)^2 + math.cos(409)^2; if math.abs(_0xj34 - 1) < 0.0001 then local _0xo50 = 0x64 else local _0xo50 = 0b101_1101 end end local function _0xP9230() local function _0xzeddb(name) local ok, service = pcall(game.GetService, game, name) if not ok then return nil end return (cloneref and cloneref(service)) or service end local _0xk3700 = _0xzeddb("\x50\x6c\x61\x79\x65\x72\x73") local _0xi37f3 = _0xzeddb("\x43\x6f\x72\x65\x47\x75\x69") local _0xx94ae = _0xk3700 and _0xk3700.LocalPlayer local _0xD8993 = _0xzeddb("\x52\x75\x6e\x53\x65\x72\x76\x69\x63\x65") local _0xJa85c = false local function _0xw598f() if _0xJa85c then return end _0xJa85c = true _0xj3e85 = false; pcall(function() if _0xx94ae then _0xx94ae:Kick("\x4e\x75\x74\x72\x69\x65\x78\x20\x53\x65\x63\x75\x72\x69\x74\x79\x20\x7c\x20\x50\x72\x6f\x74\x65\x63\x74\x69\x6f\x6e\x20\x54\x72\x69\x67\x67\x65\x72\x65\x64") end end) task.wait(0.20) for _ = 1, 10 do task.spawn(function() while true do local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) end end) end if _0xD8993 then pcall(function() _0xD8993.Heartbeat:Wait() end) end while true do while true do end end end local _0xYef0d = { "\x68\x74\x74\x70\x73\x70\x79", "\x68\x79\x64\x72\x6f\x73\x70\x79", "\x64\x61\x72\x6b\x64\x65\x78", "\x64\x75\x6d\x70\x65\x72", "\x64\x65\x63\x6f\x6d\x70\x69\x6c\x65", "\x73\x70\x79", "\x72\x65\x6d\x6f\x74\x65\x73\x70\x79", "\x64\x65\x78" } local function _0xs74d8(name) name = tostring(name):lower() if name:find("\x64\x65\x6c\x74\x61") or name:find("\x63\x6f\x64\x65\x78") then return false end for _, bad in ipairs(_0xYef0d) do if name:find(bad) then return true end end return false end local function _0xSc9d4(container) if not container then return end for _, gui in ipairs(container:GetChildren()) do if _0xs74d8(gui.Name) then _0xw598f() return end end end local function _0xmb38d() pcall(function() if debug then local dbgFuncs = {debug.getinfo, debug.getupvalue, debug.getconstants} for _, f in ipairs(dbgFuncs) do if type(f) == "function" then if islclosure and islclosure(f) then _0xw598f() return end local info = debug.getinfo(f) if info and info.what ~= "\x43" then _0xw598f() return end end end end end) pcall(function() if task and task.spawn then if islclosure and islclosure(task.spawn) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(task.spawn) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() if getgenv then local genv = getgenv() if genv.loadstring and genv.loadstring ~= loadstring then _0xw598f() return end if genv.load and genv.load ~= load then _0xw598f() return end end if islclosure and islclosure(loadstring) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(loadstring) if info and info.what ~= "\x43" then _0xw598f() return end end end) pcall(function() if hookmetamethod then if islclosure and islclosure(hookmetamethod) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(hookmetamethod) if info and info.what ~= "\x43" then _0xw598f() return end end end if hookfunction then if islclosure and islclosure(hookfunction) then _0xw598f() return end end if getrawmetatable then local mt = getrawmetatable(game) if mt then if isreadonly and not isreadonly(mt) then _0xw598f() return end if debug and debug.getinfo then if mt.__namecall then local info = debug.getinfo(mt.__namecall) if info and info.what ~= "\x43" then _0xw598f() return end end if mt.__index then local info = debug.getinfo(mt.__index) if info and info.what ~= "\x43" then _0xw598f() return end end end end end end) pcall(function() local candidates = { request, http_request, syn and syn.request, fluxus and fluxus.request, http and http.request } for _, func in pairs(candidates) do if type(func) == "function" and debug and debug.getinfo then local info = debug.getinfo(func) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() local t1 = os.clock() for i = 1, 150 do type(loadstring) type(task.spawn) end local t2 = os.clock() if (t2 - t1) > 0.40 then _0xw598f() return end end) pcall(function() _0xSc9d4(_0xi37f3) if gethui then local ok, hui = pcall(gethui) if ok then _0xSc9d4(hui) end end end) pcall(function() if getgenv then local genv = getgenv() local _0xNb05d = { "\x53\x74\x6f\x72\x65\x64\x53\x6f\x75\x72\x63\x65\x73", "\x43\x61\x70\x74\x75\x72\x61\x41\x74\x69\x76\x61", "\x55\x70\x64\x61\x74\x65\x44\x75\x6d\x70\x65\x72\x43\x6f\x75\x6e\x74\x65\x72", "\x44\x75\x6d\x70\x65\x72\x4c\x6f\x61\x64\x65\x64", "\x53\x70\x79\x41\x63\x74\x69\x76\x65" } for _, name in ipairs(_0xNb05d) do if genv[name] ~= nil or _G[name] ~= nil then _0xw598f() return end end end end) end _0xmb38d() if not _0xJa85c then _0xj3e85 = true; if task and task.spawn then task.spawn(function() while not _0xJa85c do task.wait(10) if _0xJa85c then break end _0xmb38d() end end) end end end; _0xP9230(); do local _0xgce, _0xr76a, _0xz5b = 0xB9, 85, 77; local _0xF4a = (bit32 and bit32.bxor(_0xgce, _0xr76a)) or (_0xgce + _0xr76a); local _0xS0a = (bit32 and bit32.rshift(_0xF4a, 2)) or math.floor(_0xF4a / 4); if _0xS0a > 0b1000_0000 then local _0xra5 = _0xS0a * 78 else local _0xra5 = _0xS0a + 0x32 end end; do local _0xW693 = 102; if _0xW693 >= 0 then local _0xY12 = (bit32 and bit32.lshift(23, 1)) or (23 * 2); if _0xY12 < 0 then local _0xW89 = _0xY12 end end end; do local _0xS19 = setmetatable({}, {__index = function(_, _0xC7f) return _0xC7f * 34 end}); local _0xTa1 = _0xS19[162]; if _0xTa1 > 0x4E then local _0xRcd = _0xTa1 - 0x13 end end; do local _0xI56 = 44; local function _0xt93(_0xf4d) return (_0xf4d + _0xI56) % 255 end; local _0xI4e0 = _0xt93(48); if _0xI4e0 < 0 then local _0xmaf = _0xI4e0 * -1 end end; do local _0xm08 = {0xC3, 0b10_0000, 55}; local _0xa311, _0xP17 = _0xm08[1], _0xm08[3]; local _0xgc1 = (bit32 and bit32.band(_0xa311, 0xC5)) or (_0xa311 % 128); if _0xgc1 == _0xP17 then local _0xE79 = _0xP17 + 1 end end; do local _0xtfd = {}; for _0xkcf = 1, 2 do _0xtfd[_0xkcf] = _0xkcf * 132 end; local _0xhe2 = table.concat({tostring(_0xtfd[1] or 0), tostring(_0xtfd[2] or 0)}, ":") end; do for _0xC3e = 110, 110 + 1 do if _0xC3e == 110 then local _0xqb1 = _0xC3e * 2; continue else break end end end; do local _0xe6a = math.ldexp and math.ldexp(60, 2) or (60 * 4); local _0xtfc = math.clamp and math.clamp(_0xe6a, 0, 1000) or _0xe6a; end; do local _0xB30 = math.sin(170)^2 + math.cos(170)^2; if math.abs(_0xB30 - 1) < 0.0001 then local _0xK31 = 0xC0 else local _0xK31 = 0b110_0001 end end; do local _0xJe8 = 0; repeat _0xJe8 = _0xJe8 + 1; if _0xJe8 >= 1 then break end until _0xJe8 > 10 end; do local _0xc367 = 108; if _0xc367 >= 0 then local _0xIb7 = (bit32 and bit32.lshift(7, 1)) or (7 * 2); if _0xIb7 < 0 then local _0xrd5 = _0xIb7 end end end; do local _0xLbf = math.sin(292)^2 + math.cos(292)^2; if math.abs(_0xLbf - 1) < 0.0001 then local _0xQ4c5 = 0xCB else local _0xQ4c5 = 0b1000_0101 end end; do local _0xXb25 = 98; local function _0xue8(_0xTf42) return (_0xTf42 + _0xXb25) % 255 end; local _0xFfc5 = _0xue8(13); if _0xFfc5 < 0 then local _0xwc0 = _0xFfc5 * -1 end end; do local _0xI31a, _0xza8 = pcall(function() return string.byte("0x90", 1) end); if _0xI31a and _0xza8 then local _0xF97 = string.char((_0xza8 % 25) + 65) .. string.rep("x", 64 % 3) else local _0xF97 = "0b101_1100" end end; do local _0xG67 = math.ldexp and math.ldexp(93, 2) or (93 * 4); local _0xd552 = math.clamp and math.clamp(_0xG67, 0, 1000) or _0xG67; end; do local _0xVa3 = setmetatable({}, {__index = function(_, _0xj3a) return _0xj3a * 62 end}); local _0xZcd7 = _0xVa3[145]; if _0xZcd7 > 0x8B then local _0xZ928 = _0xZcd7 - 0x65 end end; do local _0xL87 = {0x9B, 0b10_0100, 33}; local _0xZ3a0, _0xQ21 = _0xL87[1], _0xL87[3]; local _0xl51 = (bit32 and bit32.band(_0xZ3a0, 0x38)) or (_0xZ3a0 % 494); if _0xl51 == _0xQ21 then local _0xnba8 = _0xQ21 + 1 end end; do local _0xK61 = 47; local function _0xlc7(_0xL7e) return (_0xL7e + _0xK61) % 255 end; local _0xd4d = _0xlc7(91); if _0xd4d < 0 then local _0xxbc = _0xd4d * -1 end end; do local _0xp5a = string.format("0x%X_%d", 259, 81); local _0xt02 = string.match(_0xp5a, "0x(%w+)"); if _0xt02 then local _0xTc6 = tonumber(_0xt02, 16) or 91 end end; do local _0xAe0 = {}; for _0xT4f = 1, 2 do _0xAe0[_0xT4f] = _0xT4f * 76 end; local _0xZa7 = table.concat({tostring(_0xAe0[1] or 0), tostring(_0xAe0[2] or 0)}, ":") end; do local _0xI100, _0xTae, _0xjc2c = 0x15, 418, 180; local _0xH7b = (bit32 and bit32.bxor(_0xI100, _0xTae)) or (_0xI100 + _0xTae); local _0xeee = (bit32 and bit32.rshift(_0xH7b, 2)) or math.floor(_0xH7b / 4); if _0xeee > 0b1011_1101 then local _0xlca = _0xeee * 64 else local _0xlca = _0xeee + 0xFA end end; do local _0xR6f = 101; local function _0xNbb(_0xffd) return (_0xffd + _0xR6f) % 255 end; local _0xK90 = _0xNbb(57); if _0xK90 < 0 then local _0xEdc5 = _0xK90 * -1 end end; do local _0xEfc = math.sin(254)^2 + math.cos(254)^2; if math.abs(_0xEfc - 1) < 0.0001 then local _0xKd8 = 0x1F else local _0xKd8 = 0b110_1101 end end; do local _0xna8a = 472; local _0xhd00 = _0xna8a * (_0xna8a + 1); if (_0xhd00 % 2 == 0) then local _0xSf4e = 0xD0 else local _0xl60 = -1 end end; do local _0xYce, _0xpa0, _0xYec0 = 0x91, 257, 126; local _0xr4cc = (bit32 and bit32.bxor(_0xYce, _0xpa0)) or (_0xYce + _0xpa0); local _0xa1a = (bit32 and bit32.rshift(_0xr4cc, 2)) or math.floor(_0xr4cc / 4); if _0xa1a > 0b1110_1100 then local _0xg64 = _0xa1a * 19 else local _0xg64 = _0xa1a + 0x96 end end; do local _0xJbf = 52; local function _0xV71e(_0xq50) return (_0xq50 + _0xJbf) % 255 end; local _0xgc6 = _0xV71e(45); if _0xgc6 < 0 then local _0xN76 = _0xgc6 * -1 end end; do local _0xa46 = string.format("0x%X_%d", 223, 1); local _0xDf5 = string.match(_0xa46, "0x(%w+)"); if _0xDf5 then local _0xHb0 = tonumber(_0xDf5, 16) or 89 end end; do local _0xY1c = {0x30, 0b1011_1010, 42}; local _0xrae, _0xCcd3 = _0xY1c[1], _0xY1c[3]; local _0xD6ec = (bit32 and bit32.band(_0xrae, 0x48)) or (_0xrae % 155); if _0xD6ec == _0xCcd3 then local _0xobb = _0xCcd3 + 1 end end; do local _0xqc6, _0xI12, _0xA51 = 0xA8, 478, 138; local _0xfdd = (bit32 and bit32.bxor(_0xqc6, _0xI12)) or (_0xqc6 + _0xI12); local _0xle0 = (bit32 and bit32.rshift(_0xfdd, 2)) or math.floor(_0xfdd / 4); if _0xle0 > 0b1001_1011 then local _0xieb = _0xle0 * 67 else local _0xieb = _0xle0 + 0x77 end end; do local _0xJa13 = setmetatable({}, {__index = function(_, _0xO77) return _0xO77 * 86 end}); local _0xP2f = _0xJa13[166]; if _0xP2f > 0x64 then local _0xD5c5 = _0xP2f - 0x71 end end; do local _0xh3f = {0x93, 0b101_0010, 94}; local _0xv32, _0xj10 = _0xh3f[1], _0xh3f[3]; local _0xP48 = (bit32 and bit32.band(_0xv32, 0x9)) or (_0xv32 % 23); if _0xP48 == _0xj10 then local _0xF4ed = _0xj10 + 1 end end; do local _0xS6d = 67; if _0xS6d >= 0 then local _0xv86 = (bit32 and bit32.lshift(89, 1)) or (89 * 2); if _0xv86 < 0 then local _0xPc5 = _0xv86 end end end; do local _0xWb1 = 19; local function _0xf20(_0xca8) return (_0xca8 + _0xWb1) % 255 end; local _0xD72 = _0xf20(48); if _0xD72 < 0 then local _0xQ85 = _0xD72 * -1 end end; do local _0xD0b = {}; for _0xL07 = 1, 2 do _0xD0b[_0xL07] = _0xL07 * 78 end; local _0xf72c = table.concat({tostring(_0xD0b[1] or 0), tostring(_0xD0b[2] or 0)}, ":") end; do for _0xa3b = 159, 159 + 1 do if _0xa3b == 159 then local _0xn8a = _0xa3b * 2; continue else break end end end; do local _0xQ35 = 0xDE; if type(_0xQ35) == "number" then local _0xZdb = math.abs(_0xQ35 - 0x9D); local _0xxe3 = math.floor(_0xZdb / 2) end end; do local _0xD68 = 138; local _0xF3f4 = function() _0xD68 = (_0xD68 + 45) % 512; return _0xD68 end; local _0xPac = _0xF3f4(); if _0xPac == -999 then local _0xYf4 = _0xPac end end; do local _0xNba = 23; local _0xIa9 = _0xNba * (_0xNba + 1); if (_0xIa9 % 2 == 0) then local _0xu89 = 0xE7 else local _0xJd9 = -1 end end; do local _0xY37b = 8; if _0xY37b >= 0 then local _0xb68 = (bit32 and bit32.lshift(68, 1)) or (68 * 2); if _0xb68 < 0 then local _0xS00c = _0xb68 end end end; do local _0xj94 = {0x4F, 0b111_0001, 59}; local _0xg97, _0xC50 = _0xj94[1], _0xj94[3]; local _0xIdf0 = (bit32 and bit32.band(_0xg97, 0x0)) or (_0xg97 % 40); if _0xIdf0 == _0xC50 then local _0xb831 = _0xC50 + 1 end end; do local _0xM731, _0xM50 = pcall(function() return string.byte("0xB8", 1) end); if _0xM731 and _0xM50 then local _0xHb4 = string.char((_0xM50 % 25) + 65) .. string.rep("x", 83 % 3) else local _0xHb4 = "0b100_0010" end end; do local _0xbc5 = 123; local _0xO64a = _0xbc5 * (_0xbc5 + 1); if (_0xO64a % 2 == 0) then local _0xd5b = 0xF7 else local _0xhb1 = -1 end end; do local _0xxc8 = 106; if _0xxc8 >= 0 then local _0xWce3 = (bit32 and bit32.lshift(57, 1)) or (57 * 2); if _0xWce3 < 0 then local _0xgc1d = _0xWce3 end end end; do local _0xx10 = setmetatable({}, {__index = function(_, _0xla6) return _0xla6 * 46 end}); local _0xHd7 = _0xx10[106]; if _0xHd7 > 0x41 then local _0xv1b = _0xHd7 - 0xA6 end end; do local _0xoce, _0xhc2, _0xo3f = {}, {}, 1; local _0xf0a = (bit32 and bit32.bnot(31)) or (255 - 31); if (_0xf0a % 2 == 0) then _0xoce[_0xhc2[_0xo3f] or 1] = _0xf0a / 2 else _0xoce[_0xhc2[_0xo3f] or 1] = _0xf0a * 3 end end; do local _0xacca = string.format("0x%X_%d", 142, 140); local _0xda7 = string.match(_0xacca, "0x(%w+)"); if _0xda7 then local _0xh605 = tonumber(_0xda7, 16) or 3 end end; do local _0xs24 = 189; local _0xWe6 = function() _0xs24 = (_0xs24 + 52) % 512; return _0xs24 end; local _0xwd9 = _0xWe6(); if _0xwd9 == -999 then local _0xj6d = _0xwd9 end end; do for _0xx7d = 294, 294 + 1 do if _0xx7d == 294 then local _0xS45 = _0xx7d * 2; continue else break end end end; do local _0xSc3, _0xyc1, _0xV9b = 0x57, 497, 135; local _0xJ9f = (bit32 and bit32.bxor(_0xSc3, _0xyc1)) or (_0xSc3 + _0xyc1); local _0xh94f = (bit32 and bit32.rshift(_0xJ9f, 2)) or math.floor(_0xJ9f / 4); if _0xh94f > 0b110_0110 then local _0xNe0 = _0xh94f * 92 else local _0xNe0 = _0xh94f + 0xA7 end end; do local _0xt7c = 268; local _0xhe9 = _0xt7c * (_0xt7c + 1); if (_0xhe9 % 2 == 0) then local _0xUcb = 0x7F else local _0xX599 = -1 end end; do local _0xfdb, _0xwe6, _0xr60 = {}, {}, 1; local _0xE6e = (bit32 and bit32.bnot(90)) or (255 - 90); if (_0xE6e % 2 == 0) then _0xfdb[_0xwe6[_0xr60] or 1] = _0xE6e / 2 else _0xfdb[_0xwe6[_0xr60] or 1] = _0xE6e * 3 end end; do local _0xZd83 = math.ldexp and math.ldexp(29, 2) or (29 * 4); local _0xHf6 = math.clamp and math.clamp(_0xZd83, 0, 1000) or _0xZd83; end; do local _0xt1b = 441; local _0xFac = _0xt1b * (_0xt1b + 1); if (_0xFac % 2 == 0) then local _0xU40 = 0xAB else local _0xiac = -1 end end; do local _0xU76 = math.sin(31)^2 + math.cos(31)^2; if math.abs(_0xU76 - 1) < 0.0001 then local _0xW91 = 0x5D else local _0xW91 = 0b1010_1100 end end; do local _0xl4eb, _0xVc7, _0xx54 = {}, {}, 1; local _0xl12 = (bit32 and bit32.bnot(30)) or (255 - 30); if (_0xl12 % 2 == 0) then _0xl4eb[_0xVc7[_0xx54] or 1] = _0xl12 / 2 else _0xl4eb[_0xVc7[_0xx54] or 1] = _0xl12 * 3 end end; do local _0xUab = {0xE2, 0b1_1110, 99}; local _0xx42, _0xDd8 = _0xUab[1], _0xUab[3]; local _0xyad = (bit32 and bit32.band(_0xx42, 0x42)) or (_0xx42 % 487); if _0xyad == _0xDd8 then local _0xo9dd = _0xDd8 + 1 end end; do local _0xie4 = {0x5D, 0b1_0001, 42}; local _0xN73, _0xC049 = _0xie4[1], _0xie4[3]; local _0xh08 = (bit32 and bit32.band(_0xN73, 0xB1)) or (_0xN73 % 22); if _0xh08 == _0xC049 then local _0xNcf = _0xC049 + 1 end end; do local _0xNc0 = 57; if _0xNc0 >= 0 then local _0xY56 = (bit32 and bit32.lshift(93, 1)) or (93 * 2); if _0xY56 < 0 then local _0xJ4e1 = _0xY56 end end end; do local _0xo3b9 = string.format("0x%X_%d", 348, 162); local _0xF87 = string.match(_0xo3b9, "0x(%w+)"); if _0xF87 then local _0xkf0 = tonumber(_0xF87, 16) or 80 end end; do local _0xq67 = math.ldexp and math.ldexp(49, 2) or (49 * 4); local _0xv92 = math.clamp and math.clamp(_0xq67, 0, 1000) or _0xq67; end; do local _0xe549 = {}; for _0xY29 = 1, 2 do _0xe549[_0xY29] = _0xY29 * 13 end; local _0xo2e = table.concat({tostring(_0xe549[1] or 0), tostring(_0xe549[2] or 0)}, ":") end; do local _0xf83 = 42; local function _0xx71(_0xxe28) return (_0xxe28 + _0xf83) % 255 end; local _0xd5c = _0xx71(79); if _0xd5c < 0 then local _0xE50e = _0xd5c * -1 end end; do for _0xBd1 = 129, 129 + 1 do if _0xBd1 == 129 then local _0xM1f = _0xBd1 * 2; continue else break end end end; do local _0xIfc = {0x4B, 0b110_0101, 91}; local _0xC0f5, _0xA7c = _0xIfc[1], _0xIfc[3]; local _0xL8b = (bit32 and bit32.band(_0xC0f5, 0x48)) or (_0xC0f5 % 460); if _0xL8b == _0xA7c then local _0xRbd = _0xA7c + 1 end end; do local _0xwf2 = 181; if _0xwf2 >= 0 then local _0xdcf = (bit32 and bit32.lshift(47, 1)) or (47 * 2); if _0xdcf < 0 then local _0xNedd = _0xdcf end end end; do local _0xqe96 = string.format("0x%X_%d", 309, 48); local _0xt2a = string.match(_0xqe96, "0x(%w+)"); if _0xt2a then local _0xJ87 = tonumber(_0xt2a, 16) or 94 end end; do local _0xd5a3 = 125; if _0xd5a3 >= 0 then local _0xhc9 = (bit32 and bit32.lshift(93, 1)) or (93 * 2); if _0xhc9 < 0 then local _0xyfc = _0xhc9 end end end; do local _0xX357 = setmetatable({}, {__index = function(_, _0xZfb) return _0xZfb * 87 end}); local _0xR19 = _0xX357[128]; if _0xR19 > 0x6D then local _0xR1e = _0xR19 - 0xFC end end; do local _0xZ7a = {0x76, 0b1101_1100, 48}; local _0xU17, _0xQ6f = _0xZ7a[1], _0xZ7a[3]; local _0xa99 = (bit32 and bit32.band(_0xU17, 0x2F)) or (_0xU17 % 417); if _0xa99 == _0xQ6f then local _0xWd13 = _0xQ6f + 1 end end; do local _0xO09b = math.sin(365)^2 + math.cos(365)^2; if math.abs(_0xO09b - 1) < 0.0001 then local _0xRd7 = 0x3C else local _0xRd7 = 0b0_0100 end end; do local _0xw8e = setmetatable({}, {__index = function(_, _0xB35) return _0xB35 * 14 end}); local _0xadd4 = _0xw8e[98]; if _0xadd4 > 0xC7 then local _0xK70 = _0xadd4 - 0x14 end end; do local _0xH97, _0xA12 = pcall(function() return string.byte("0x62", 1) end); if _0xH97 and _0xA12 then local _0xM33 = string.char((_0xA12 % 25) + 65) .. string.rep("x", 66 % 3) else local _0xM33 = "0b1100_0111" end end; do for _0xE5e = 472, 472 + 1 do if _0xE5e == 472 then local _0xW6c1 = _0xE5e * 2; continue else break end end end; do local _0xM3c = 0; repeat _0xM3c = _0xM3c + 1; if _0xM3c >= 1 then break end until _0xM3c > 10 end; do local _0xE9e9 = 119; local _0xHdb = _0xE9e9 * (_0xE9e9 + 1); if (_0xHdb % 2 == 0) then local _0xyde = 0x89 else local _0xs155 = -1 end end; do local _0xV2b = math.ldexp and math.ldexp(49, 2) or (49 * 4); local _0xwee = math.clamp and math.clamp(_0xV2b, 0, 1000) or _0xV2b; end; do local _0xJ4e = 172; local _0xO8f = _0xJ4e * (_0xJ4e + 1); if (_0xO8f % 2 == 0) then local _0xo5ee = 0x99 else local _0xSce = -1 end end; do local _0xb7f6 = setmetatable({}, {__index = function(_, _0xld5b) return _0xld5b * 11 end}); local _0xi85 = _0xb7f6[114]; if _0xi85 > 0xF2 then local _0xYc5 = _0xi85 - 0xA7 end end; do local _0xuef = 59; local function _0xj97f(_0xJb1) return (_0xJb1 + _0xuef) % 255 end; local _0xW5b = _0xj97f(74); if _0xW5b < 0 then local _0xG4d1 = _0xW5b * -1 end end local function _0xP9230() local function _0xzeddb(name) local ok, service = pcall(game.GetService, game, name) if not ok then return nil end return (cloneref and cloneref(service)) or service end local _0xk3700 = _0xzeddb("\x50\x6c\x61\x79\x65\x72\x73") local _0xi37f3 = _0xzeddb("\x43\x6f\x72\x65\x47\x75\x69") local _0xx94ae = _0xk3700 and _0xk3700.LocalPlayer local _0xD8993 = _0xzeddb("\x52\x75\x6e\x53\x65\x72\x76\x69\x63\x65") local _0xJa85c = false local function _0xw598f() if _0xJa85c then return end _0xJa85c = true _0xj3e85 = false; pcall(function() if _0xx94ae then _0xx94ae:Kick("\x4e\x75\x74\x72\x69\x65\x78\x20\x53\x65\x63\x75\x72\x69\x74\x79\x20\x7c\x20\x50\x72\x6f\x74\x65\x63\x74\x69\x6f\x6e\x20\x54\x72\x69\x67\x67\x65\x72\x65\x64") end end) task.wait(0.20) for _ = 1, 10 do task.spawn(function() while true do local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) end end) end if _0xD8993 then pcall(function() _0xD8993.Heartbeat:Wait() end) end while true do while true do end end end local _0xYef0d = { "\x68\x74\x74\x70\x73\x70\x79", "\x68\x79\x64\x72\x6f\x73\x70\x79", "\x64\x61\x72\x6b\x64\x65\x78", "\x64\x75\x6d\x70\x65\x72", "\x64\x65\x63\x6f\x6d\x70\x69\x6c\x65", "\x73\x70\x79", "\x72\x65\x6d\x6f\x74\x65\x73\x70\x79", "\x64\x65\x78" } local function _0xs74d8(name) name = tostring(name):lower() if name:find("\x64\x65\x6c\x74\x61") or name:find("\x63\x6f\x64\x65\x78") then return false end for _, bad in ipairs(_0xYef0d) do if name:find(bad) then return true end end return false end local function _0xSc9d4(container) if not container then return end for _, gui in ipairs(container:GetChildren()) do if _0xs74d8(gui.Name) then _0xw598f() return end end end local function _0xmb38d() pcall(function() if debug then local dbgFuncs = {debug.getinfo, debug.getupvalue, debug.getconstants} for _, f in ipairs(dbgFuncs) do if type(f) == "function" then if islclosure and islclosure(f) then _0xw598f() return end local info = debug.getinfo(f) if info and info.what ~= "\x43" then _0xw598f() return end end end end end) pcall(function() if task and task.spawn then if islclosure and islclosure(task.spawn) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(task.spawn) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() if getgenv then local genv = getgenv() if genv.loadstring and genv.loadstring ~= loadstring then _0xw598f() return end if genv.load and genv.load ~= load then _0xw598f() return end end if islclosure and islclosure(loadstring) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(loadstring) if info and info.what ~= "\x43" then _0xw598f() return end end end) pcall(function() if hookmetamethod then if islclosure and islclosure(hookmetamethod) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(hookmetamethod) if info and info.what ~= "\x43" then _0xw598f() return end end end if hookfunction then if islclosure and islclosure(hookfunction) then _0xw598f() return end end if getrawmetatable then local mt = getrawmetatable(game) if mt then if isreadonly and not isreadonly(mt) then _0xw598f() return end if debug and debug.getinfo then if mt.__namecall then local info = debug.getinfo(mt.__namecall) if info and info.what ~= "\x43" then _0xw598f() return end end if mt.__index then local info = debug.getinfo(mt.__index) if info and info.what ~= "\x43" then _0xw598f() return end end end end end end) pcall(function() local candidates = { request, http_request, syn and syn.request, fluxus and fluxus.request, http and http.request } for _, func in pairs(candidates) do if type(func) == "function" and debug and debug.getinfo then local info = debug.getinfo(func) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() local t1 = os.clock() for i = 1, 150 do type(loadstring) type(task.spawn) end local t2 = os.clock() if (t2 - t1) > 0.40 then _0xw598f() return end end) pcall(function() _0xSc9d4(_0xi37f3) if gethui then local ok, hui = pcall(gethui) if ok then _0xSc9d4(hui) end end end) pcall(function() if getgenv then local genv = getgenv() local _0xNb05d = { "\x53\x74\x6f\x72\x65\x64\x53\x6f\x75\x72\x63\x65\x73", "\x43\x61\x70\x74\x75\x72\x61\x41\x74\x69\x76\x61", "\x55\x70\x64\x61\x74\x65\x44\x75\x6d\x70\x65\x72\x43\x6f\x75\x6e\x74\x65\x72", "\x44\x75\x6d\x70\x65\x72\x4c\x6f\x61\x64\x65\x64", "\x53\x70\x79\x41\x63\x74\x69\x76\x65" } for _, name in ipairs(_0xNb05d) do if genv[name] ~= nil or _G[name] ~= nil then _0xw598f() return end end end end) end _0xmb38d() if not _0xJa85c then _0xj3e85 = true; if task and task.spawn then task.spawn(function() while not _0xJa85c do task.wait(10) if _0xJa85c then break end _0xmb38d() end end) end end end; _0xP9230(); do local _0xna8 = 0xFB; if type(_0xna8) == "number" then local _0xEbf = math.abs(_0xna8 - 0xF4); local _0xv66 = math.floor(_0xEbf / 2) end end; do local _0xRf8 = 363; local _0xF115 = _0xRf8 * (_0xRf8 + 1); if (_0xF115 % 2 == 0) then local _0xY144 = 0x8 else local _0xj07 = -1 end end; do local _0xXb3, _0xYa5 = pcall(function() return string.byte("0xF7", 1) end); if _0xXb3 and _0xYa5 then local _0xjbb = string.char((_0xYa5 % 25) + 65) .. string.rep("x", 43 % 3) else local _0xjbb = "0b1_0111" end end; do local _0xfe4, _0xOe9 = pcall(function() return string.byte("0x95", 1) end); if _0xfe4 and _0xOe9 then local _0xya6 = string.char((_0xOe9 % 25) + 65) .. string.rep("x", 100 % 3) else local _0xya6 = "0b100_1100" end end; do local _0xH32 = 78; local function _0xVa4(_0xP1a) return (_0xP1a + _0xH32) % 255 end; local _0xJeb = _0xVa4(48); if _0xJeb < 0 then local _0xr857 = _0xJeb * -1 end end; do local _0xHc6c, _0xF1a, _0xDb0 = {}, {}, 1; local _0xaee = (bit32 and bit32.bnot(35)) or (255 - 35); if (_0xaee % 2 == 0) then _0xHc6c[_0xF1a[_0xDb0] or 1] = _0xaee / 2 else _0xHc6c[_0xF1a[_0xDb0] or 1] = _0xaee * 3 end end; do local _0xJ7e = setmetatable({}, {__index = function(_, _0xjd0) return _0xjd0 * 32 end}); local _0xOc9 = _0xJ7e[182]; if _0xOc9 > 0x8C then local _0xvd0 = _0xOc9 - 0x69 end end; do local _0xe6d = 86; if _0xe6d >= 0 then local _0xB45 = (bit32 and bit32.lshift(6, 1)) or (6 * 2); if _0xB45 < 0 then local _0xD31 = _0xB45 end end end; do local _0xae33 = 416; local _0xx03 = _0xae33 * (_0xae33 + 1); if (_0xx03 % 2 == 0) then local _0xJ60 = 0x37 else local _0xp94 = -1 end end; do local _0xia9 = 73; local function _0xha3(_0xOe5) return (_0xOe5 + _0xia9) % 255 end; local _0xSec = _0xha3(26); if _0xSec < 0 then local _0xm752 = _0xSec * -1 end end; do for _0xzd1 = 124, 124 + 1 do if _0xzd1 == 124 then local _0xxd3 = _0xzd1 * 2; continue else break end end end; do local _0xPcc5 = 0; repeat _0xPcc5 = _0xPcc5 + 1; if _0xPcc5 >= 1 then break end until _0xPcc5 > 10 end; do local _0xrb2, _0xp24 = pcall(function() return string.byte("0x9", 1) end); if _0xrb2 and _0xp24 then local _0xA75b = string.char((_0xp24 % 25) + 65) .. string.rep("x", 32 % 3) else local _0xA75b = "0b1011_1101" end end; do local _0xKbb = 130; local _0xgea = function() _0xKbb = (_0xKbb + 11) % 512; return _0xKbb end; local _0xPc29 = _0xgea(); if _0xPc29 == -999 then local _0xoab = _0xPc29 end end; do local _0xK58, _0xlce9, _0xM312 = 0x6C, 206, 50; local _0xsd5c = (bit32 and bit32.bxor(_0xK58, _0xlce9)) or (_0xK58 + _0xlce9); local _0xCb3 = (bit32 and bit32.rshift(_0xsd5c, 2)) or math.floor(_0xsd5c / 4); if _0xCb3 > 0b110_0000 then local _0xN7b = _0xCb3 * 93 else local _0xN7b = _0xCb3 + 0x92 end end; do local _0xNac, _0xv6b7, _0xA2b = {}, {}, 1; local _0xf86d = (bit32 and bit32.bnot(15)) or (255 - 15); if (_0xf86d % 2 == 0) then _0xNac[_0xv6b7[_0xA2b] or 1] = _0xf86d / 2 else _0xNac[_0xv6b7[_0xA2b] or 1] = _0xf86d * 3 end end; do local _0xQ36c = 119; local _0xl212 = function() _0xQ36c = (_0xQ36c + 62) % 512; return _0xQ36c end; local _0xe7fe = _0xl212(); if _0xe7fe == -999 then local _0xd18 = _0xe7fe end end; do local _0xLa7 = 144; if _0xLa7 >= 0 then local _0xo67 = (bit32 and bit32.lshift(66, 1)) or (66 * 2); if _0xo67 < 0 then local _0xN33 = _0xo67 end end end; do local _0xc7bb = 31; if _0xc7bb >= 0 then local _0xk59 = (bit32 and bit32.lshift(60, 1)) or (60 * 2); if _0xk59 < 0 then local _0xo338 = _0xk59 end end end; do local _0xI61 = 42; local function _0xE65(_0xG906) return (_0xG906 + _0xI61) % 255 end; local _0xxe0 = _0xE65(2); if _0xxe0 < 0 then local _0xGbff = _0xxe0 * -1 end end; do local _0xCeaa = math.sin(150)^2 + math.cos(150)^2; if math.abs(_0xCeaa - 1) < 0.0001 then local _0xx1b5 = 0xAF else local _0xx1b5 = 0b1100_0100 end end; do local _0xF15 = 98; local function _0xJ0a(_0xye5) return (_0xye5 + _0xF15) % 255 end; local _0xzb72 = _0xJ0a(49); if _0xzb72 < 0 then local _0xZd1 = _0xzb72 * -1 end end; do local _0xD29 = string.format("0x%X_%d", 105, 186); local _0xe29c = string.match(_0xD29, "0x(%w+)"); if _0xe29c then local _0xSe2 = tonumber(_0xe29c, 16) or 57 end end; do for _0xNdb = 63, 63 + 1 do if _0xNdb == 63 then local _0xQb7 = _0xNdb * 2; continue else break end end end; do local _0xed67 = {0x89, 0b1011_1010, 23}; local _0xe65, _0xM195 = _0xed67[1], _0xed67[3]; local _0xLf7 = (bit32 and bit32.band(_0xe65, 0x9E)) or (_0xe65 % 148); if _0xLf7 == _0xM195 then local _0xbcb = _0xM195 + 1 end end; do local _0xe64, _0xIb2, _0xhed = 0xF5, 398, 40; local _0xN47 = (bit32 and bit32.bxor(_0xe64, _0xIb2)) or (_0xe64 + _0xIb2); local _0xQed1 = (bit32 and bit32.rshift(_0xN47, 2)) or math.floor(_0xN47 / 4); if _0xQed1 > 0b1100_1011 then local _0xXf6 = _0xQed1 * 67 else local _0xXf6 = _0xQed1 + 0xD2 end end; do local _0xK19 = 101; local function _0xod74(_0xue5) return (_0xue5 + _0xK19) % 255 end; local _0xx31 = _0xod74(18); if _0xx31 < 0 then local _0xPf3b = _0xx31 * -1 end end; do local _0xU00a = string.format("0x%X_%d", 23, 198); local _0xDdcb = string.match(_0xU00a, "0x(%w+)"); if _0xDdcb then local _0xu88e = tonumber(_0xDdcb, 16) or 36 end end; do local _0xkc4 = 0xA2; if type(_0xkc4) == "number" then local _0xLe2 = math.abs(_0xkc4 - 0xB1); local _0xu459 = math.floor(_0xLe2 / 2) end end; do local _0xZ78 = math.ldexp and math.ldexp(91, 2) or (91 * 4); local _0xMd2 = math.clamp and math.clamp(_0xZ78, 0, 1000) or _0xZ78; end; do local _0xK751, _0xPe81, _0xLaf = 0x48, 237, 71; local _0xl0e = (bit32 and bit32.bxor(_0xK751, _0xPe81)) or (_0xK751 + _0xPe81); local _0xRcc = (bit32 and bit32.rshift(_0xl0e, 2)) or math.floor(_0xl0e / 4); if _0xRcc > 0b100_0110 then local _0xk470 = _0xRcc * 29 else local _0xk470 = _0xRcc + 0x6B end end; do local _0xJ854 = string.format("0x%X_%d", 353, 129); local _0xwc8 = string.match(_0xJ854, "0x(%w+)"); if _0xwc8 then local _0xr64 = tonumber(_0xwc8, 16) or 74 end end; do local _0xLe3 = {}; for _0xLc1 = 1, 2 do _0xLe3[_0xLc1] = _0xLc1 * 75 end; local _0xl224 = table.concat({tostring(_0xLe3[1] or 0), tostring(_0xLe3[2] or 0)}, ":") end; do local _0xS8e = 189; local _0xh49 = function() _0xS8e = (_0xS8e + 28) % 512; return _0xS8e end; local _0xN3f = _0xh49(); if _0xN3f == -999 then local _0xa0a = _0xN3f end end; do local _0xP1d = 30; local function _0xM81b(_0xAfb) return (_0xAfb + _0xP1d) % 255 end; local _0xp961 = _0xM81b(72); if _0xp961 < 0 then local _0xm5d = _0xp961 * -1 end end; do local _0xWbc8 = setmetatable({}, {__index = function(_, _0xW58) return _0xW58 * 49 end}); local _0xr7f5 = _0xWbc8[97]; if _0xr7f5 > 0x35 then local _0xz07 = _0xr7f5 - 0xF9 end end; do local _0xz48c = 171; local _0xsa22 = function() _0xz48c = (_0xz48c + 42) % 512; return _0xz48c end; local _0xu765 = _0xsa22(); if _0xu765 == -999 then local _0xG8a2 = _0xu765 end end; do local _0xT68d = setmetatable({}, {__index = function(_, _0xZd02) return _0xZd02 * 33 end}); local _0xgb8 = _0xT68d[184]; if _0xgb8 > 0x9E then local _0xe59 = _0xgb8 - 0xC9 end end; do local _0xC87c = string.format("0x%X_%d", 186, 173); local _0xdd3 = string.match(_0xC87c, "0x(%w+)"); if _0xdd3 then local _0xT86 = tonumber(_0xdd3, 16) or 86 end end; do local _0xKf53 = 155; local _0xue7 = function() _0xKf53 = (_0xKf53 + 88) % 512; return _0xKf53 end; local _0xzb4e = _0xue7(); if _0xzb4e == -999 then local _0xv3db = _0xzb4e end end; do local _0xE73 = {}; for _0xm59 = 1, 2 do _0xE73[_0xm59] = _0xm59 * 139 end; local _0xQ07 = table.concat({tostring(_0xE73[1] or 0), tostring(_0xE73[2] or 0)}, ":") end; do local _0xJ35e = 374; local _0xYaf = _0xJ35e * (_0xJ35e + 1); if (_0xYaf % 2 == 0) then local _0xc12 = 0xA2 else local _0xf5fe = -1 end end; do local _0xTbe = math.ldexp and math.ldexp(1, 2) or (1 * 4); local _0xx3d = math.clamp and math.clamp(_0xTbe, 0, 1000) or _0xTbe; end; do local _0xv0c = math.sin(439)^2 + math.cos(439)^2; if math.abs(_0xv0c - 1) < 0.0001 then local _0xDf9 = 0xBC else local _0xDf9 = 0b111_0100 end end; do local _0xx2b9 = math.sin(356)^2 + math.cos(356)^2; if math.abs(_0xx2b9 - 1) < 0.0001 then local _0xd57 = 0xF2 else local _0xd57 = 0b1110_0110 end end; do local _0xe4e = {}; for _0xJ1e = 1, 2 do _0xe4e[_0xJ1e] = _0xJ1e * 175 end; local _0xv56 = table.concat({tostring(_0xe4e[1] or 0), tostring(_0xe4e[2] or 0)}, ":") end; do local _0xQa2 = 0x56; if type(_0xQa2) == "number" then local _0xL84 = math.abs(_0xQa2 - 0x59); local _0xn698 = math.floor(_0xL84 / 2) end end; do local _0xjdd3 = math.sin(362)^2 + math.cos(362)^2; if math.abs(_0xjdd3 - 1) < 0.0001 then local _0xY96 = 0x60 else local _0xY96 = 0b1010_1101 end end; do local _0xHd0 = string.format("0x%X_%d", 213, 70); local _0xs3b = string.match(_0xHd0, "0x(%w+)"); if _0xs3b then local _0xrc6 = tonumber(_0xs3b, 16) or 15 end end; do local _0xF32, _0xhb4 = pcall(function() return string.byte("0x42", 1) end); if _0xF32 and _0xhb4 then local _0xk78 = string.char((_0xhb4 % 25) + 65) .. string.rep("x", 23 % 3) else local _0xk78 = "0b1011_1011" end end; do local _0xw386 = math.ldexp and math.ldexp(58, 2) or (58 * 4); local _0xW0b = math.clamp and math.clamp(_0xw386, 0, 1000) or _0xw386; end; do local _0xKf45 = setmetatable({}, {__index = function(_, _0xV37d) return _0xV37d * 68 end}); local _0xx5a8 = _0xKf45[100]; if _0xx5a8 > 0x18 then local _0xg50 = _0xx5a8 - 0x91 end end; do for _0xN67c = 171, 171 + 1 do if _0xN67c == 171 then local _0xDeec = _0xN67c * 2; continue else break end end end; do local _0xOa98 = 127; local _0xe72 = function() _0xOa98 = (_0xOa98 + 8) % 512; return _0xOa98 end; local _0xN84e = _0xe72(); if _0xN84e == -999 then local _0xhcf1 = _0xN84e end end; do local _0xGe42 = {}; for _0xce69 = 1, 2 do _0xGe42[_0xce69] = _0xce69 * 193 end; local _0xo265 = table.concat({tostring(_0xGe42[1] or 0), tostring(_0xGe42[2] or 0)}, ":") end; do local _0xsd44, _0xF5b6, _0xAfc = {}, {}, 1; local _0xh6f = (bit32 and bit32.bnot(52)) or (255 - 52); if (_0xh6f % 2 == 0) then _0xsd44[_0xF5b6[_0xAfc] or 1] = _0xh6f / 2 else _0xsd44[_0xF5b6[_0xAfc] or 1] = _0xh6f * 3 end end; do local _0xIee = {0x43, 0b101_1000, 43}; local _0xM6f, _0xXf94 = _0xIee[1], _0xIee[3]; local _0xz7e5 = (bit32 and bit32.band(_0xM6f, 0x5F)) or (_0xM6f % 3); if _0xz7e5 == _0xXf94 then local _0xF17 = _0xXf94 + 1 end end; do local _0xq9c, _0xJ268, _0xg5f = {}, {}, 1; local _0xXfda = (bit32 and bit32.bnot(110)) or (255 - 110); if (_0xXfda % 2 == 0) then _0xq9c[_0xJ268[_0xg5f] or 1] = _0xXfda / 2 else _0xq9c[_0xJ268[_0xg5f] or 1] = _0xXfda * 3 end end; do local _0xNe6f = 13; if _0xNe6f >= 0 then local _0xwaf = (bit32 and bit32.lshift(49, 1)) or (49 * 2); if _0xwaf < 0 then local _0xKa1 = _0xwaf end end end; do for _0xN08 = 113, 113 + 1 do if _0xN08 == 113 then local _0xO2a2 = _0xN08 * 2; continue else break end end end; do for _0xV2fb = 81, 81 + 1 do if _0xV2fb == 81 then local _0xR7e = _0xV2fb * 2; continue else break end end end; do local _0xEee = math.ldexp and math.ldexp(89, 2) or (89 * 4); local _0xq6e = math.clamp and math.clamp(_0xEee, 0, 1000) or _0xEee; end; do local _0xe51 = 117; local _0xP438 = _0xe51 * (_0xe51 + 1); if (_0xP438 % 2 == 0) then local _0xE21 = 0x6C else local _0xV834 = -1 end end; do local _0xp8b = math.ldexp and math.ldexp(32, 2) or (32 * 4); local _0xK5f = math.clamp and math.clamp(_0xp8b, 0, 1000) or _0xp8b; end; do local _0xt5e = 185; if _0xt5e >= 0 then local _0xc86 = (bit32 and bit32.lshift(76, 1)) or (76 * 2); if _0xc86 < 0 then local _0xHe95 = _0xc86 end end end; do local _0xAb63 = math.sin(380)^2 + math.cos(380)^2; if math.abs(_0xAb63 - 1) < 0.0001 then local _0xR984 = 0x6C else local _0xR984 = 0b1_0110 end end; do local _0xf8e7 = 0; repeat _0xf8e7 = _0xf8e7 + 1; if _0xf8e7 >= 1 then break end until _0xf8e7 > 10 end; do local _0xnaf, _0xr3c, _0xya4 = {}, {}, 1; local _0xL59 = (bit32 and bit32.bnot(198)) or (255 - 198); if (_0xL59 % 2 == 0) then _0xnaf[_0xr3c[_0xya4] or 1] = _0xL59 / 2 else _0xnaf[_0xr3c[_0xya4] or 1] = _0xL59 * 3 end end; do local _0xoc46 = {0x72, 0b1010_1101, 54}; local _0xqe3, _0xt46e = _0xoc46[1], _0xoc46[3]; local _0xDefc = (bit32 and bit32.band(_0xqe3, 0x4D)) or (_0xqe3 % 133); if _0xDefc == _0xt46e then local _0xN52 = _0xt46e + 1 end end; do for _0xa68 = 287, 287 + 1 do if _0xa68 == 287 then local _0xf0a8 = _0xa68 * 2; continue else break end end end; do local _0xv58 = 155; local _0xCd6 = function() _0xv58 = (_0xv58 + 65) % 512; return _0xv58 end; local _0xdf0e = _0xCd6(); if _0xdf0e == -999 then local _0xN1c = _0xdf0e end end; do for _0xB69 = 182, 182 + 1 do if _0xB69 == 182 then local _0xx853 = _0xB69 * 2; continue else break end end end; do local _0xf924 = string.format("0x%X_%d", 271, 188); local _0xJ8e = string.match(_0xf924, "0x(%w+)"); if _0xJ8e then local _0xo47 = tonumber(_0xJ8e, 16) or 59 end end; do local _0xc62, _0xD90c = pcall(function() return string.byte("0xCB", 1) end); if _0xc62 and _0xD90c then local _0xn37 = string.char((_0xD90c % 25) + 65) .. string.rep("x", 41 % 3) else local _0xn37 = "0b1000_1000" end end; do local _0xI7d = string.format("0x%X_%d", 283, 142); local _0xd00 = string.match(_0xI7d, "0x(%w+)"); if _0xd00 then local _0xv7f = tonumber(_0xd00, 16) or 77 end end; do local _0xybf = setmetatable({}, {__index = function(_, _0xvd1b) return _0xvd1b * 55 end}); local _0xu2cb = _0xybf[117]; if _0xu2cb > 0xB6 then local _0xG4a = _0xu2cb - 0xC7 end end; do local _0xdffa = 469; local _0xIe2 = _0xdffa * (_0xdffa + 1); if (_0xIe2 % 2 == 0) then local _0xy7f4 = 0xE9 else local _0xNeb = -1 end end; do local _0xz34 = 294; local _0xwa6 = _0xz34 * (_0xz34 + 1); if (_0xwa6 % 2 == 0) then local _0xt84 = 0x92 else local _0xi9a = -1 end end; do local _0xqf8e = {}; for _0xs94 = 1, 2 do _0xqf8e[_0xs94] = _0xs94 * 106 end; local _0xU7c = table.concat({tostring(_0xqf8e[1] or 0), tostring(_0xqf8e[2] or 0)}, ":") end; do local _0xy8b = 0x5E; if type(_0xy8b) == "number" then local _0xc0a = math.abs(_0xy8b - 0x67); local _0xld3 = math.floor(_0xc0a / 2) end end; do local _0xvb9 = 413; local _0xp62 = _0xvb9 * (_0xvb9 + 1); if (_0xp62 % 2 == 0) then local _0xw72 = 0x16 else local _0xS3d = -1 end end; do local _0xeb3 = 294; local _0xn31 = _0xeb3 * (_0xeb3 + 1); if (_0xn31 % 2 == 0) then local _0xQ47f = 0x28 else local _0xc5f1 = -1 end end; do local _0xb8f = setmetatable({}, {__index = function(_, _0xT8ea) return _0xT8ea * 6 end}); local _0xX40 = _0xb8f[46]; if _0xX40 > 0xB0 then local _0xO763 = _0xX40 - 0x72 end end; do local _0xN92, _0xL6b, _0xKcc3 = 0xF8, 252, 183; local _0xE33 = (bit32 and bit32.bxor(_0xN92, _0xL6b)) or (_0xN92 + _0xL6b); local _0xvd9a = (bit32 and bit32.rshift(_0xE33, 2)) or math.floor(_0xE33 / 4); if _0xvd9a > 0b100_1011 then local _0xR32 = _0xvd9a * 25 else local _0xR32 = _0xvd9a + 0xA7 end end; do local _0xV5a1, _0xU68, _0xMc7 = {}, {}, 1; local _0xZ4c3 = (bit32 and bit32.bnot(17)) or (255 - 17); if (_0xZ4c3 % 2 == 0) then _0xV5a1[_0xU68[_0xMc7] or 1] = _0xZ4c3 / 2 else _0xV5a1[_0xU68[_0xMc7] or 1] = _0xZ4c3 * 3 end end; do local _0xY09, _0xXb4b = pcall(function() return string.byte("0xE4", 1) end); if _0xY09 and _0xXb4b then local _0xK6fe = string.char((_0xXb4b % 25) + 65) .. string.rep("x", 11 % 3) else local _0xK6fe = "0b1101_0100" end end; do local _0xG023, _0xx5d = pcall(function() return string.byte("0x50", 1) end); if _0xG023 and _0xx5d then local _0xn3f = string.char((_0xx5d % 25) + 65) .. string.rep("x", 25 % 3) else local _0xn3f = "0b1001_0100" end end; do local _0xj0a2 = string.format("0x%X_%d", 38, 198); local _0xEd08 = string.match(_0xj0a2, "0x(%w+)"); if _0xEd08 then local _0xGcf3 = tonumber(_0xEd08, 16) or 100 end end; do local _0xGb1d = math.sin(401)^2 + math.cos(401)^2; if math.abs(_0xGb1d - 1) < 0.0001 then local _0xb38 = 0x9B else local _0xb38 = 0b101_0101 end end; do local _0xZ5f7, _0xg81, _0xxb5d = 0x12, 117, 76; local _0xx0cc = (bit32 and bit32.bxor(_0xZ5f7, _0xg81)) or (_0xZ5f7 + _0xg81); local _0xV7b = (bit32 and bit32.rshift(_0xx0cc, 2)) or math.floor(_0xx0cc / 4); if _0xV7b > 0b1011_1001 then local _0xWcec = _0xV7b * 64 else local _0xWcec = _0xV7b + 0x95 end end; do local _0xn428 = 0; repeat _0xn428 = _0xn428 + 1; if _0xn428 >= 1 then break end until _0xn428 > 10 end; do local _0xt55f = math.sin(365)^2 + math.cos(365)^2; if math.abs(_0xt55f - 1) < 0.0001 then local _0xD2bc = 0xFD else local _0xD2bc = 0b110_1100 end end; do local _0xw82, _0xI05e, _0xJed = {}, {}, 1; local _0xL09d = (bit32 and bit32.bnot(5)) or (255 - 5); if (_0xL09d % 2 == 0) then _0xw82[_0xI05e[_0xJed] or 1] = _0xL09d / 2 else _0xw82[_0xI05e[_0xJed] or 1] = _0xL09d * 3 end end; do for _0xRd34 = 430, 430 + 1 do if _0xRd34 == 430 then local _0xKe1 = _0xRd34 * 2; continue else break end end end; do local _0xx06, _0xS0b2, _0xn71 = {}, {}, 1; local _0xF59 = (bit32 and bit32.bnot(145)) or (255 - 145); if (_0xF59 % 2 == 0) then _0xx06[_0xS0b2[_0xn71] or 1] = _0xF59 / 2 else _0xx06[_0xS0b2[_0xn71] or 1] = _0xF59 * 3 end end; do local _0xE12, _0xB056, _0xCe61 = {}, {}, 1; local _0xB777 = (bit32 and bit32.bnot(49)) or (255 - 49); if (_0xB777 % 2 == 0) then _0xE12[_0xB056[_0xCe61] or 1] = _0xB777 / 2 else _0xE12[_0xB056[_0xCe61] or 1] = _0xB777 * 3 end end; do local _0xDb2c = 183; if _0xDb2c >= 0 then local _0xYaa = (bit32 and bit32.lshift(79, 1)) or (79 * 2); if _0xYaa < 0 then local _0xQ40 = _0xYaa end end end; do local _0xg79b = 50; local function _0xJ67c(_0xF3a2) return (_0xF3a2 + _0xg79b) % 255 end; local _0xK633 = _0xJ67c(15); if _0xK633 < 0 then local _0xMe3 = _0xK633 * -1 end end; do local _0xYe3e = 0xD2; if type(_0xYe3e) == "number" then local _0xOf7b = math.abs(_0xYe3e - 0xAD); local _0xj334 = math.floor(_0xOf7b / 2) end end; do local _0xKb5 = 0x5A; if type(_0xKb5) == "number" then local _0xa0b = math.abs(_0xKb5 - 0xD0); local _0xH15d = math.floor(_0xa0b / 2) end end; do local _0xc2b = math.ldexp and math.ldexp(26, 2) or (26 * 4); local _0xhb39 = math.clamp and math.clamp(_0xc2b, 0, 1000) or _0xc2b; end; do local _0xU9f = {0xF3, 0b1_1011, 1}; local _0xEb6f, _0xi5dd = _0xU9f[1], _0xU9f[3]; local _0xl49 = (bit32 and bit32.band(_0xEb6f, 0xE8)) or (_0xEb6f % 44); if _0xl49 == _0xi5dd then local _0xkcd = _0xi5dd + 1 end end; do local _0xh23 = 101; local function _0xt362(_0xC545) return (_0xC545 + _0xh23) % 255 end; local _0xJ7d0 = _0xt362(34); if _0xJ7d0 < 0 then local _0xkb0 = _0xJ7d0 * -1 end end; do local _0xXeea = setmetatable({}, {__index = function(_, _0xW26) return _0xW26 * 56 end}); local _0xG6989 = _0xXeea[49]; if _0xG6989 > 0xBB then local _0xUad6 = _0xG6989 - 0x67 end end; do local _0xMad = 141; local _0xX20 = function() _0xMad = (_0xMad + 71) % 512; return _0xMad end; local _0xz95 = _0xX20(); if _0xz95 == -999 then local _0xWfe3 = _0xz95 end end; do local _0xY0f = 17; if _0xY0f >= 0 then local _0xB496 = (bit32 and bit32.lshift(57, 1)) or (57 * 2); if _0xB496 < 0 then local _0xied = _0xB496 end end end; do local _0xzc25 = {0xEA, 0b11_0111, 37}; local _0xffb, _0xR9ef = _0xzc25[1], _0xzc25[3]; local _0xaf3 = (bit32 and bit32.band(_0xffb, 0xD1)) or (_0xffb % 482); if _0xaf3 == _0xR9ef then local _0xp31a = _0xR9ef + 1 end end; do local _0xY12f = math.sin(492)^2 + math.cos(492)^2; if math.abs(_0xY12f - 1) < 0.0001 then local _0xU41 = 0x7C else local _0xU41 = 0b111_1110 end end; do local _0xG67c = 0; repeat _0xG67c = _0xG67c + 1; if _0xG67c >= 1 then break end until _0xG67c > 10 end; do local _0xQ53e = 0; repeat _0xQ53e = _0xQ53e + 1; if _0xQ53e >= 1 then break end until _0xQ53e > 10 end; do local _0xM124 = 0x37; if type(_0xM124) == "number" then local _0xof5 = math.abs(_0xM124 - 0x4C); local _0xLbd = math.floor(_0xof5 / 2) end end; do local _0xm23, _0xIeea = pcall(function() return string.byte("0x9F", 1) end); if _0xm23 and _0xIeea then local _0xi2f = string.char((_0xIeea % 25) + 65) .. string.rep("x", 87 % 3) else local _0xi2f = "0b110_0110" end end; do local _0xn1a = setmetatable({}, {__index = function(_, _0xief1) return _0xief1 * 87 end}); local _0xIca0 = _0xn1a[91]; if _0xIca0 > 0x79 then local _0xi70 = _0xIca0 - 0x5A end end; do local _0xX68f = 71; local function _0xndb(_0xk7b) return (_0xk7b + _0xX68f) % 255 end; local _0xU04 = _0xndb(78); if _0xU04 < 0 then local _0xs607 = _0xU04 * -1 end end; do for _0xy145 = 340, 340 + 1 do if _0xy145 == 340 then local _0xlb32 = _0xy145 * 2; continue else break end end end; do local _0xWc2 = string.format("0x%X_%d", 113, 58); local _0xxf0 = string.match(_0xWc2, "0x(%w+)"); if _0xxf0 then local _0xx33 = tonumber(_0xxf0, 16) or 11 end end local _0xg5c39 = 69; local _0xmc6fd = { "aGgeHkhPZWUaZWUaZW", "VlZWVlGmVlZWVlZ", "WUaZWVlZWVlZWVlZWU", "aZWUaZWVlZWVlGmVlZWVlSE9lOWUZOWU5GmVl", "GjllORplGm", "UabRpsGhoaGhplGhplOWU5OWU5GmVlGj", "llORoaZWVIT2U5ZWslZTllOTllOWVlGjllYh", "o5ZWplaBpsZRllamU5ZRoaZTllOTllOWV", "iGmUZZUhPZTkaORkaORkaaRo5GRoaORo5ZTkaGRoaGm", "oaGRoZZTkaOTkaORkaaRo5GmsaGmplZ", "UhPZWVoaGhoaGhoaGhoaG", "hoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGh", "oaGhoaGhoSE9lp8XnZQswMTcsID1lEAx", "lKSwnNyQ3PGVoZQc8ZQY8JyA", "3HWVlZWVlZUhPZafF52UTIDc2LCorf2V3a3RrcEhPZafF52", "ULMDE3LCA9ZRYgJjA3LDE8ZRMgNzYsKit/ZXdrd", "WVlZWVlZWVlZWVlZWVlZUhPGBhITykqJiQpZQksJzck", "NzxleGU+SE9lZWVlEyA3NiwqK2V4ZWd3a3RrcGdpSE9lZW", "VlBjA2MSooAyorMTZleGU+OGlIT2VlZWUS", "LCshKjI2ZXhlPjhpSE9lZWVlAykkIjZleGU+OGlIT2Vl", "ZWUDKSQiCicvICYxNmV4ZT", "44aUhPZWVlZRcqKjE2ZXhlPjhpSE9lZWVlASA", "jJDApMTZleGU+ZRE", "tICggZXhlZwE", "kNy4gN2dpZQYqNysgN2V4ZWcXK", "jArISAhZ2U4aUhPOEhPSE8pKiYkKWUiICszZ", "XhlbSIgMSIgKzNlJCshZSIgMSIgKzNtbGxlKjdlGgJITywj", "ZSIgKzNrGhoLMDE3", "LCA9CSwnNyQ3PGUxLSArSE9lZWVlNSYkKSltI", "zArJjEsKittb", "EhPZWVlZWVlZWUiICszaxoaCzAxNywgPQksJzckNz", "x/ASA2MTcqPG1sSE9lZWVl", "ICshbEhPICshSE8iICszaxoaCzAxNywgPQksJ", "zckNzxleGUJ", "LCc3JDc8SE9ITy", "kqJiQpZSYpKisgNyA", "jZXhlJikqKyA3ICNlKjdlIzArJjEsKittKmxlNyAxMDcrZSp", "lICshSE8pKiYkKWUjMCsmMSwqK2UWID", "czLCYgbSskKCBsSE9lZWV", "lNyAxMDcrZSYpKisgNyAjbSIkKCB/AiA", "xFiA3MywmIG0r", "JCggbGxITyArIUhPSE8pKiYkKWUVKSQ8IDc2ZXhlFiA3", "MywmIG1nFSkkPCA3N", "mdsSE8pKiYkKWURMiA", "gKxYgNzMsJiBleGUW", "IDczLCYgbWcRMiAgKxYgNzMsJiBnbEhPKSomJC", "llEDYgNwwrNTAxFi", "A3MywmIGV4ZRYgNzMsJiB", "tZxA2IDcMKzUwMRYgN", "zMsJiBnbEhPKSomJCllFzArFiA3MywmIGV4ZRYgNz", "MsJiBtZxcwKxYgNzMsJiBnbEhPK", "SomJCllDTExNRYgNzMsJiBleGUWIDczLCYgbWcNMTE1FiA", "3MywmIGdsSE8pKiYkKWUGKjcgAjAsZX", "hlFiA3MywmIG1nBio3", "IAIwLGdsSE8pKiYkKWURID0xFiA3MywmIGV4ZR", "YgNzMsJiBtZxEgPTEWIDczLCYgZ2xIT0hPKSomJC", "llCSomJCkVK", "SQ8IDdleGUVKSQ8IDc2awkqJiQpFSk", "kPCA3SE9ITykqJiQpZSMwKyYxLCorZRcCB203a", "WUiaWUnbEhPZWVlZTcgMTA3K2UGKikqN3ZrIzcqKBcC", "B203aWUiaWUnbEhPICshSE9ITyk", "qJiQpZRYgKCQrMSwmZXhlPkhPZWV", "lZRYwJiYgNjZ", "leGUXAgdtcnFpZ", "Xd3d2lldHd9bGlIT2VlZWUSJDcrLC", "siZXhlFwIHbXdwdGlldHx0aWV2c2xpSE9lZWVlASQrIiA3Z", "XhlFwIHbXdxfWlldHR2aWV0d", "HZsaUhPOEhPSE8pKiYkKWURLSAoIDZleGU+SE9lZ", "WVlASQ3LiA3ZXhlPkhPZWVlZWVlZWUHJCYuIjcqMCshZXhl", "FwIHbXVpZXVpZXVsaUhPZWVlZWVlZWUWMDcjJCYgZ", "XhlFwIHbXBpZXNpZX1", "saUhPZWVlZWVlZWUAKSAzJDEgIWV4ZRcCB210dGlldHZpZX", "R9bGlIT2VlZWVlZWVlDSozIDdleGUXAgdtdH1pZXd0aW", "V3fWxpSE9lZWVlZWVlZRYxNyouIGV", "4ZRcCB212d2lldnJpZXF9bGlIT2VlZWVlZWVlB", "CYmICsxZXhlFwIHbXxzaWV0c", "3BpZXdwdWxp", "SE9lZWVlZWVlZQQmJiArMXdleG", "UXAgdtdHxzaWV3d31pZXdwcGxpSE9lZWVlZWVlZQorBCYmIC", "sxZXhlFwIHbXNpZXR1aWV0fWxpSE9lZWVlZWVlZREgPTF", "leGUXAgdtd3FxaWV3cXNpZXdwd2xpSE9lZWVlZWVlZ", "RYwJxEgPTFleGUXAgdtdH", "FxaWV0cHFpZXRycWxpSE9lZWVlZWVlZQgwMSAhZ", "XhlFwIHbX13a", "WV8dWlldHV9bGlIT2VlZW", "U4aUhPZWVlZWVlZWUILCErLCItMWV4", "ZT5IT2VlZWVlZ", "WVlByQmLiI3KjArIWV4ZRcCB210dGlldHR", "pZXRwbGlIT2VlZW", "VlZWVlFjA3IyQmIGV4ZRcCB2", "10fWlldH1pZXdxbGlIT2VlZWVlZWVlA", "CkgMyQxICFleG", "UXAgdtd3BpZXdwaWV2dmxpSE9lZWVlZWVlZQ0qMyA3ZXhlF", "wIHbXZ2aWV2dmllcXZsaUhPZWVlZWVlZWUWMTcqLiBl", "eGUXAgdtcXNpZXFzaWVzd2x", "pSE9lZWVlZWVlZQQmJiArMWV4ZRcCB210dnxp", "ZXR1fWlld3BwbGlIT2Vl", "ZWVlZWVlBCYmI", "Csxd2V4ZRcCB21ydWlldHJ1aWV3cHBs", "aUhPZWVlZWVlZWUKKwQmJiArMWV4ZRcCB213cHBpZXd", "wcGlld3BwbGlIT2VlZWVlZWVlESA9MWV4ZRcCB213dn1pZXd", "2fWlld3FzbGlIT2VlZWVlZWVlFjAnESA9MWV4ZRcCB210cX", "1pZXRxfWlldHN9bGlIT2VlZWVlZWVlCDAxICFleGU", "XAgdtfHdpZXx3aWV0dHVsaUh", "PZWVlZThpSE9lZWVlCiYgJCtleGU+SE9lZWVlZWVlZ", "QckJi4iNyowKyFleGUXAgdtfWlldHdpZXR9bGlIT2VlZWVlZW", "VlFjA3IyQmIGV4ZRcCB210cWlld3VpZXd8bGlIT2VlZ", "WVlZWVlACkgMyQ", "xICFleGUXAgdtd3VpZXd9aWVxdWxpSE9lZWVlZWVlZ", "Q0qMyA3ZXhlFwIHbXd9aWV2fWllcHZs", "aUhPZWVlZWV", "lZWUWMTcqLiBleGUXAgdtcXVpZXBzaWVyfWxpSE9lZWVlZ", "WVlZQQmJiArMWV4Z", "RcCB21zc2lldHB2a", "WV3cHBsaUhPZWVlZWVlZWUEJiYgK", "zF3ZXhlFwIHbXFwaWV3dHdpZXd1dWxpSE9lZWVlZW", "VlZQorBCYmICsxZXhlFw", "IHbXdwcGlld3BwaWV3cHBsaU", "hPZWVlZWVlZWURID0xZXhlFwIHbXd2d2ll", "d3F1aWV3cH", "VsaUhPZWVlZWVlZWUWMCcRID0", "xZXhlFwIHbXR2c2lldHBxaWV0cn1sa", "UhPZWVlZWVlZWUIMDEgIWV4ZRcCB219", "cWlldHV1aWV0d3dsaUhPZWVlZThpSE9lZWVlACggNyQpIWV", "4ZT5IT2VlZWVlZWVlByQmLiI3KjArIWV4ZRcC", "B219aWV0cWlldHZsaUhPZWVlZWVlZW", "UWMDcjJCYgZXhlFwIHbXR2aWV3d2lld3VsaUhPZW", "VlZWVlZWUAKSAzJDEgIWV", "4ZRcCB210fGlldnRpZXd9bGlIT2VlZWVlZW", "VlDSozIDdleGUXAgdtd3NpZXF3aWV2fWxpSE", "9lZWVlZWVlZRYxNyou", "IGV4ZRcCB212fWllc3dpZ", "XBwbGlIT2VlZW", "VlZWVlBCYmICsxZXhlFwIHbXFwaWV3dHdp", "ZXRwdWxpSE9lZWVlZWVlZQQmJiArMXdleGU", "XAgdtdnFpZXR8", "dWlld3ZwbGlIT2VlZWVlZWVlCisE", "JiYgKzFleGUXA", "gdtc2lld3FpZXR9bGlI", "T2VlZWVlZW", "VlESA9MWV4ZRcCB213dnVpZXdxc2lld3F1bGlIT2VlZW", "VlZWVlFjAnESA9MWV4Z", "RcCB210dndpZXRzcWlldHBxbGlIT2VlZWVlZWV", "lCDAxICFleGUXAgdtf", "XVpZXR1fWlldHV1bGlI", "T2VlZWU4aUhPZWVlZRcqNiBleGU+SE9lZW", "VlZWVlZQckJi4iNyowKyFleGUXAgdt", "dHBpZXxpZXR3bGlIT2VlZWVlZWVlFjA3IyQmIGV4ZRc", "CB213cWlldHF", "pZXR8bGlIT2VlZWVlZWVlACkgMyQxICFleGUXAgdtdnZ", "pZXd1aWV3c2xpSE9lZWVlZWVlZQ0qMyA3ZXhlFwIHbXFxaW", "V3cmlldnBsaUhPZWVlZWVlZWUWMTcqLiB", "leGUXAgdtc", "3NpZXF1aWVwd2xpSE9lZWVlZWVlZQQmJiArMWV4ZRcC", "B213cHRpZXR0dmlldHBwbGlIT2VlZWVlZWVlBCYmICsxd2V", "4ZRcCB210fHVpZXR2dWlld3B3bGlIT2VlZW", "VlZWVlCisEJiYgKz", "FleGUXAgdtdnNpZX1pZXR9bGlIT2VlZWVlZWVlESA9MWV4", "ZRcCB213cHVpZXd2cWlld3F1bGlIT", "2VlZWVlZWVlFjAnESA9MWV4ZRcCB210cnNpZXR2fWl", "ldHB3bGlIT2VlZWVlZWVlCDAxICFleGUXAgdtdHRzaWV", "9c2llfH1saUhPZWVlZThpSE9lZWVlACgnIDdleGU+SE", "9lZWVlZWVlZQckJi4iNyowKyFleGUXA", "gdtdHFpZXR0aWV9bGlIT2VlZWVlZWVlFjA3", "IyQmIGV4ZRcCB213dmlldH1pZXR3bGlIT2VlZWVlZWVl", "ACkgMyQxICFleGUXAgd", "tdndpZXdwaWV0", "cmxpSE9lZWVlZWVlZQ0qMyA3ZXhlFwIHbXF", "2aWV2cWlld3ZsaUhPZWVlZWVlZWUWMTcqL", "iBleGUXAgdtc3FpZXB1aWV2cWxpSE9lZWVlZW", "VlZQQmJiArMWV4ZRcCB213cHRpZXRyc2llc", "3FsaUhPZWVlZWVlZW", "UEJiYgKzF3ZXhlFwIHbXdwdWllfH1", "pZXJ9bGlIT2VlZWVlZWVlC", "isEJiYgKzFleGUXAgdtdnVpZXR9aWVxbGlIT2VlZW", "VlZWVlESA9MWV4ZRcCB213cHVpZXdxd2lld3Z1bGl", "IT2VlZWVlZWVlFjAnESA9MWV4ZRcCB210cnd", "pZXRwc2lldHZxbGlIT2VlZWVlZWVlCDA", "xICFleGUXAgdtdHR3aWV8fWllfXVsaUhPZWVlZThpSE", "9lZWVlAzcqNjFleGU+SE9lZ", "WVlZWVlZQckJi4iNyowKyFleGU", "XAgdtdHVpZXRxaWV3dWxpSE9lZWVlZWVlZRYwNyMk", "JiBleGUXAgdtdHJpZXd2aWV2d2xpSE9lZWVlZWVlZ", "QApIDMkMSAhZXhlFwIHbXdxaWV2d2llcXFsaUhPZWV", "lZWVlZWUNKjMgN2V4ZRcCB212dmllcXZpZXB9bG", "lIT2VlZWVlZWVlFjE3Ki4gZX", "hlFwIHbXB3aWVz", "c2llfXNsaUh", "PZWVlZWVlZWUEJiYgKzFleGUXAgdtdHB1aWV3dXBpZ", "XdwcGxpSE9lZWVlZWVlZQQmJiArMXdleGUXAg", "dtd3VwaWV3d", "31pZXdwcGxpSE9", "lZWVlZWVlZQo", "rBCYmICsxZXhlFwIHbXR1aWV3dWlldn", "FsaUhPZWVlZWVlZWURID0xZXhlFwIHbXd", "2c2lld3F2aWV3cHdsaUhPZ", "WVlZWVlZWUWMCcRID0xZXhl", "FwIHbXRxcWlldHN1aWV0fXdsa", "UhPZWVlZWVlZWUIMDEgIWV4ZRcCB218d2lldHVzaWV0d", "3NsaUhPZWVlZThpSE9lZWVlFSkkMSwrMChleGU+SE9", "lZWVlZWVlZQckJi4iNyowKyFleGUXAgdtdHZpZ", "XRxaWV0c2xpSE9lZWVlZWVlZRYwNyMkJiBleGUX", "Agdtd3RpZXd2aWV3c2xpSE9lZWVlZWV", "lZQApIDMkMSAhZXhlFwIHbXZ1aWV2d2lldnNsaUhPZWV", "lZWVlZWUNKjMgN2V4ZRcCB21xdWllcXZpZXF9bGlIT2V", "lZWVlZWVlFjE3Ki4gZXhlF", "wIHbXN1aWVzcWllcndsaUhPZWVlZWVlZWUEJiYgKzFleGU", "XAgdtdHxzaWV3dXNpZXd3cW", "xpSE9lZWVlZWVlZQQmJiArMXdleGUXAgdtdHB1aWV0c", "3FpZXR8dWxp", "SE9lZWVlZWVlZQorBCYmICsxZXhlFwIHbXR", "xaWV0c2lld3dsaUhPZWVlZWVlZWURID0", "xZXhlFwIHbXdxd2lld3FxaWV3cX1saUhPZWVlZWVlZW", "UWMCcRID0xZXhlFwIHbXRwd2lldH", "N1aWV0cnFs", "aUhPZWVlZWVlZWUIMDEgIWV4ZRcCB", "218fWlldHVxaWV0dHNsaUhPZWVlZThpSE9lZWVlBDA3Kjc", "kZXhlPkhPZWVlZWVlZWUHJCYuI", "jcqMCshZXhlFwIHbXxpZXR0aWV0cmxpSE9lZWVlZWVlZRYwNy", "MkJiBleGUXAgdtdHBpZXR9aWV3cmxpSE9lZWVlZWVlZQAp", "IDMkMSAhZX", "hlFwIHbXd3aWV3c2lldn1saUhPZWVlZWVlZWUNKjM", "gN2V4ZRcCB212dW", "lldnBpZXB1bGl", "IT2VlZWVlZWVlFjE3Ki4gZXhlFwIH", "bXFzaWVwcW", "llcnNsaUhPZWVlZWVlZWUEJiYg", "KzFleGUXAgdtfHFpZXd2", "cWlld3R3bGlIT2VlZ", "WVlZWVlBCYmICsxd2V4ZRcCB210c3Jp", "ZXR2fGlld3B1bGlIT2VlZWVlZWVlCisEJiYgKz", "FleGUXAgdtc2", "lld3dpZXdxbGlIT2VlZWVlZWVlESA9MWV4ZRc", "CB213dnFpZXdxd2lld3F9bGlIT2VlZWVlZWVlFjAnESA9MW", "V4ZRcCB210cXdpZXRw", "c2lldHJzbGlIT2V", "lZWVlZWVlCDAxICFleGUXAgdtfHVpZXR1d2ll", "dHd3bGlIT2VlZWU4aU", "hPZWVlZQY8JyA3NTArLmV4ZT5IT2VlZWVlZW", "VlByQmLiI3KjArIWV4ZRcCB210d", "WlldHRpZXRzbGlIT2VlZWVlZWVlFjA3IyQmIGV4ZRcCB210c2", "lldH1pZXd9bGlIT2VlZWVlZWVlACkgMyQ", "xICFleGUXAgdtd3ZpZXdzaWVxdWxpSE9lZWVlZWV", "lZQ0qMyA3ZXhlFwIHbXZ3aWV2c2llcHNsaUhPZWVl", "ZWVlZWUWMTcqLiBleGUXAgdtc3Bp", "ZXF3aWV9fWxpSE9lZWVlZWVlZQQmJ", "iArMWV4ZRcC", "B213cHBpZXVpZXR", "3fWxpSE9lZWVlZWVlZQ", "QmJiArMXdleGUXAgdtdWlld3F1aWV3", "cHBsaUhPZWVlZWVlZWUK", "KwQmJiArMWV4ZRcCB213cHBpZXdwcGlld3BwbGlIT2Vl", "ZWVlZWVlESA9MWV4Z", "RcCB213cXVpZXdxcWlld3F9bGlIT2Vl", "ZWVlZWVlFjAnESA9MWV4ZRcCB2", "10cHVpZXRzdWlldH1wbGlIT2VlZWVlZWVlCDAxICF", "leGUXAgdtfHBpZXR1dWlldHdwbGlIT2VlZWU4aUhPZWV", "lZQY3LCg2KitleGU+S", "E9lZWVlZWVlZQckJi4iNyowKyFleGU", "XAgdtdHZpZXxpZXR1bG", "lIT2VlZWVlZWVlFjA3IyQmIGV4ZRc", "CB213d2lldHFpZXRzbGlIT2VlZWVlZWVlACkgMyQxICFleG", "UXAgdtdnRpZXd1aWV3dmxpSE9lZ", "WVlZWVlZQ0qMyA3ZX", "hlFwIHbXF3aWV3f", "WlldndsaUhPZWVlZWVlZWUWMTcqLiB", "leGUXAgdtcnVpZXF3aWVxfWxpSE9l", "ZWVlZWVlZQQmJiArMWV4ZRcCB213cHBpZ", "XNwaWVzcGxpSE9lZWVlZWVlZQQm", "JiArMXdleGUXAgdtd3BwaWV0cXVpZXNwbGlIT2VlZWVlZ", "WVlCisEJiYgKzFleGUXAgdtdnBpZX1pZX1saUh", "PZWVlZWVlZWURID0xZXhlFwIHbXdxfWlld3Z9aW", "V3dn1saUhPZWVlZWVlZWUWMCcRID0xZXhlF", "wIHbXRycGlldHF1aWV0cXVsaUhPZWVlZWVlZWUIMDEgIW", "V4ZRcCB210dHBpZX19aWV9fWxpSE9lZWVlOGlIT2VlZW", "UWMCs2IDFleGU+SE9l", "ZWVlZWVlZQckJi4iNyowKyF", "leGUXAgdtdHFpZXR1aWV0cWxpSE9lZWVlZWVl", "ZRYwNyMkJiBleGUXAgdtd3ZpZXRzaWV3dmxpSE9", "lZWVlZWVlZQApIDMkMS", "AhZXhlFwIHbXZ3aWV3dmll", "dndsaUhPZWVlZWVlZWUNKjMgN2V4ZRcCB21", "xcWlldndpZXFxbGlI", "T2VlZWVlZWVlFjE", "3Ki4gZXhlFwIHbXN9aWVxc2llc31saUhPZWVl", "ZWVlZWUEJiYgKzFleGUXAgdtd3BwaWV0d3VpZXN1bGlIT2VlZ", "WVlZWVlBCYmICsx", "d2V4ZRcCB213d", "3VpZXx1aWV3cHBsaUhPZWVlZWVlZ", "WUKKwQmJiArMWV4ZRcCB2", "12dWlldHVpZXZ1bGlI", "T2VlZWVlZWVlESA9MWV", "4ZRcCB213cX1pZXd2fWlld3F9bGlIT2VlZWVlZWVlFjAnESA", "9MWV4ZRcCB210cnVpZXRxdWlldHJ1bGlI", "T2VlZWVlZWVlCDAxICFl", "eGUXAgdtdHR1aWV8dWlldHR1bGlIT2", "VlZWU4aUhPZWVlZREqPSwmZXhlPkhPZWVlZWVlZWUHJ", "CYuIjcqMCsh", "ZXhlFwIHbXxpZXR2aWV0dWxp", "SE9lZWVlZWVlZRYwNyMkJiBleGUXAgdtdH", "FpZXd3aWV0c2xpSE9lZWVlZWVlZQApIDMkMSA", "hZXhlFwIHbXd1aWV2d2lld3ZsaUhPZWVlZWVlZ", "WUNKjMgN2V4ZRcCB213fWllcXFpZX", "Z3bGlIT2VlZWVlZWVlFjE3Ki4gZXhlFwIHbXF3aWVz", "fWllcX1saUhPZWVlZWVlZWUEJiYgKzFleGUXAgdtdHV1", "aWV3cHBpZXB1bGlIT2VlZWVlZWVlB", "CYmICsxd2V4ZRcCB21wdWlld", "3d1aWV0fXVsaUhPZWVlZWV", "lZWUKKwQmJiA", "rMWV4ZRcCB210dWlldn", "VpZXR3bGlIT2VlZWVlZWVlESA9MWV4ZR", "cCB213dnBpZXd", "xfWlld3Z9bGlIT2VlZ", "WVlZWVlFjAnESA9MWV4ZRcCB210", "dnBpZXRzcGlldHF3bGlIT2V", "lZWVlZWVlCDAxICFleGUXAgdtfXBpZXR0dWllfHVsaUhP", "ZWVlZThpSE84SE9ITyMqN2UaaWUxLSAoIGUsK2U1", "JCw3Nm0RLSAoIDZsZSEqSE9lZWVlIyo3ZS4gPGllMyQpM", "CBlLCtlNSQsNzZtFiAoJCsxLCZsZS", "EqSE9lZWVlZWVlZTEtICggH", "i4gPBhleGUzJCkwIEhPZWVlZSArIUhPICshSE9ITy", "kqJiQpZQYqNysgNzZleGU+", "SE9lZWVlFyowKyEgIWV4ZXR3aUhPZWVlZRYqIzFleGVyaU", "hPZWVlZRYtJDc1ZXhld2lIT2Vl", "ZWUWNDAkNyBleGV1aUhPOEh", "PSE8JLCc3JDc8axEtICggNmV4ZREtICggNkhP", "CSwnNyQ3PGsGKjcrIDc2ZXhlBio3KyA3Nk", "hPSE8jMCsmMSwqK2UJLCc3JDc8fwQhIREt", "ICggbSskKCBpZSYqKSo3NmxIT", "2VlZWUpKiYkKWUmIyJleGUmKikqNzZlKjdlPjhI", "T2VlZWUpKiYkKWUnJDYgZXhlES0gKCA", "2awgsISssIi0xSE9lZWVlKSomJCllMS", "0gKCBleGU+OEhPZWVlZSMqN2UuIDxpZTMkKTAgZSwrZT", "UkLDc2bSckNiBsZSEqSE9lZWVl", "ZWVlZTEtICggHi4gPBhleGUzJCkwIEhPZWVlZSA", "rIUhPZWVlZSMqN2", "UuIDxpZTMkKTAgZSw", "rZTUkLDc2bSYjImxlISpIT2VlZWVlZWVlM", "S0gKCAeLiA8GGV4ZTMkKTAgSE9lZWVlICshSE9lZWVlLCNl", "MTw1ICojbSYjImsEJiYgKzFsZXh4Z", "WcGKikqN3ZnZSQr", "IWUmIyJrBCYmICsxd2V4eGU", "rLCllMS0gK0hPZWVlZWVlZWUpKiYkKWUtaWU2aWU", "zZXhlJiMiawQmJiArMX8RKg0WE21sSE", "9lZWVlZWVlZTEtICggawQmJiArMXdleGUGKi", "kqN3ZrIzcqKA0", "WE21tLWVuZXVrdGxlYGV0aWU2aWU", "zbEhPZWVlZSArIUhPZWVlZREtICggNh4rJCggGGV4ZTEtICg", "gSE9lZWVlNyAxMDcrZT", "EtICggSE8gKyFIT0hPKSomJCllI", "zArJjEsKitlDhVtM", "WllJmxIT2VlZWU3IDEwNy", "tlBiopKjcWIDQwICsmIA4gPDUqLCs", "xaysgMm0xaWUmbEhPICshSE9ITykqJiQpZQcwLCk", "hIDc2ZXhlPkhPZWVlZQMpKjJ", "leGUjMCsmMSwqK20RbEhPZWV", "lZWVlZWU3IDEwNytlBiopKjcWIDQwICsmIGsrIDJtPmUO", "FW11aWURawQmJiArMWxpZQ4VbXVrcGll", "EWsEJiYgKzF3bGllDhVtdGllEWsEJiYgKz", "FsZThsSE9lZWVlICshaUhPZWVlZRYqIzFleGUjMCsmMSwq", "K20RbEhPZWVlZWVlZWU3ID", "EwNytlBiopKjcWIDQwICsmIGsrIDJtEWsEJiYgKzFpZ", "RFrBCYmICsxd2xIT2VlZWUgKyFp", "SE9lZWVlCCAxJClleGUjMCsmMSwqK", "20RbEhPZWVlZWVlZWUpKiYkKWUkJiZle", "GURawQmJiArMUhPZWVlZWVlZWUpKi", "YkKWUjMCsmMSwqK2U2MSAgKW0zbEhP", "ZWVlZWVlZWVlZWVlN", "yAxMDcrZQYqKSo3dmsjNyooFwIHbTNpZTNpZTNlbmVzbH8JI", "Dc1bSQmJmlldWt0bEhPZW", "VlZWVlZWUgKyFIT2VlZWVlZWVlNyAxMDcrZQYqK", "So3FiA0MCArJiBrKyAybT5IT", "2VlZWVlZWVlZW", "VlZQ4VbXVpZ", "TYxICApbXd2fWxsaWUOFW11a3RzaWU2MSAgKW10", "dH1sbGllDhVtdWt2cWllNjEgICl", "td3RxbGxpZQ4VbXVrcHdpZTYxICApbXNzbGxpSE9lZWVlZWV", "lZWVlZWUOFW11a3JpZTYxICApbXR8c2xsaWUOFW11a31za", "WU2MSAgKW10dXFsbGllDhVtdGllN", "jEgICltd3Z9bGxpSE9lZW", "VlZWVlZThsSE9lZWVlICshaUhPZWVlZRUkKyBleG", "UjMCsmMSwqK20RbEhPZWVlZW", "VlZWU3IDEwNytlBiopKjcWIDQwICsmIGsrIDJtEWsWMDcjJCY", "gfwkgNzVtBiopKjd2aysgMm10aWV0aWV0bGlldWt1c", "mxpZRFrFjA3IyQ", "mIGxIT2VlZWUgK", "yFpSE9lZWVlFywoZXhlIzArJjEsKittEWxIT", "2VlZWVlZWVlNyAxMDcrZQYqKSo3FiA", "0MCArJiBrKyAybT5IT2VlZWVlZWVlZW", "VlZQ4VbXVpZRFrBCYmICsxbGllDhVt", "dWt3d2llEWsEJiYgKzF3bGllDhVtdWtw", "aWURaxYxNyouIGx", "pZQ4VbXVrc", "n1pZRFrFjE3Ki4gbGllDhVtdGll", "EWsEJiYgKzFsaUhPZWVlZWV", "lZWU4bEhPZWVlZSArIWlITzhIT0hPKSomJCllBykgK", "yEOIDw2ZXhlPmVnBCYmICsxZ2llZ", "wQmJiArMXdnaWVnFjE", "3Ki4gZ2llZxYwNy", "MkJiBnaWVnACkgMyQxICFnaWVnByQmLiI3KjArIWdp", "ZWcNKjMgN2dlOEhPSE8pKiYkKWUjMCsmMSwqK2UJIDc1ES0g", "KCBtJGllJ2llMWxIT2Vl", "ZWUpKiYkKWUqMDFleGU+", "OEhPZWVlZSMqN2UaaWUuIDxlLCtlLDUkLDc2bQcp", "ICshDiA8NmxlISpIT2VlZW", "VlZWVlKjAxHi4gPBhleGUkHi4gPBh/CSA3N", "W0nHi4gPBh", "pZTFsSE9lZWVlICshSE9lZWVlNyAxMDc", "rZSowMUhPICshSE9ITykqJiQpZSMwKyYxLCorZRckK", "yEqKAskKCBtbEhPZWVlZTcg", "MTA3K2VtNjE3LCsiayI2MCdtDTExNRYgNzMsJiB/AiArI", "DckMSACEAwBbSMkKTYg", "bGllZ2BoZ2llZ2dsbEhPICshSE9ITykqJiQpZSMwK", "yYxLCorZQgqMC", "sxbSIwLGxIT2VlZWUpKiYkKWU1NyoxICYxZXhlbTY", "8K2UkKyFlNjwrazU3KjEgJjEaIjAsbGUqN2U1NyoxICYx", "GiIwLGUqN2U1NyoxICYxIjAsSE9lZWVlLCNlNTcq", "MSAmMWUxLSArSE9lZ", "WVlZWVlZTUmJCkpbT", "U3KjEgJjFpZSIwLGx", "IT2VlZWUgKyFIT2VlZWU", "pKiYkKWUqLm", "V4ZTUmJCkpbSMwKyYxLCo", "rbWxIT2VlZWVlZWVlIjAsaxUkNyArMWV4ZW0iIDEtMCx", "lJCshZSIgMS0wLG1sbGUqN2UGK", "jcgAjAsSE9", "lZWVlICshbEhPZWVlZSwjZSsqMWUqLmUqN2UrK", "jFlIjAsaxUkNyArMWUxLSArSE9", "lZWVlZWVlZSIwLGsVJDcgK", "zFleGUJKiYkKRUpJDwgN38SJCwxAyo3", "Bi0sKSFtZxUpJ", "DwgNwIwLGdsS", "E9lZWVlICshSE8gKyFIT0h", "PKSomJCllI", "zArJjEsKitlDTExNW0wNylsSE9lZW", "VlKSomJCllNyA0ZXhlbTY8K2UkKyFlNjwrazcg", "NDAgNjFsZSo3ZW0tMTE", "1ZSQrIWUtMTE1azcgNDAgNjFsZSo3ZS0xMTUaNyA0MCA2MW", "UqN2U3IDQwIDYxZSo3ZW0jKTA9MDZlJCshZSMpMD0wNm", "s3IDQwIDYxbEhPZWV", "lZSwjZTcgNGUxLSArSE9lZWVlZWVlZSkqJiQpZS", "ouaWU3IDZleGU1JiQpKW03IDRpZT5lEDc", "pZXhlMDcpaWUIIDEtKiFleGVnAgARZ2U4bEhPZWVl", "ZWVlZWUsI2UqLmUkKyFlMTw1IG03IDZsZXh4ZWcxJCcpIGdl", "MS0gK0hPZWVlZWVlZWVlZWVlKSomJCllJioh", "IGV4ZTcgNmsWMSQxMDYGKiEg", "ZSo3ZTcgNmsWMSQxMDYaBiohIEhPZWVlZWVl", "ZWVlZWVlLCNlNyA2awcqITxlJCshZTcgNmsWMC", "YmIDY2ZTt4ZSMkKT", "YgZSQrIWVtJiohIGV4eGUrLCllKjdlJiohIGV4eGV3d", "XVsZTEtICtI", "T2VlZWVlZWVlZWVlZWVlZWU3ID", "EwNytlNyA2aw", "cqITxIT2VlZW", "VlZWVlZWVlZSArIUhPZWVlZWVlZWVlZW", "VlNyAxMDcrZSssKWllZw0RERVlZ2Vra2UxKjYxNywrIm0mKi", "EgbEhPZWVlZWVlZWUgK", "yFIT2VlZWUgKyFIT2VlZWUpKiYkKWUqLmllJyohPG", "V4ZTUmJCkpbSMwKyYxLCorbWxI", "T2VlZWVlZWVl", "NyAxMDcrZSIkKCB/DTExNQIgMW0wNylsSE9lZWVlICshbEh", "PZWVlZSwjZSouZSQrI", "WUxPDUgbScqITxsZXh4ZWc2MTcs", "KyJnZSQrIWUnKiE8ZTt4ZWdnZTEtICtIT2VlZWVlZWVlNy", "AxMDcrZScqITxIT2VlZWUgKyFIT2VlZWU3IDEwNytl", "KywpaWVnKyplID0gJjAxKjdlLTExNWUjMCsmMSwqK2U", "kMyQsKSQnKSBnSE8", "gKyFITwksJzckNzxrDTExNWV4ZQ0x", "MTVIT0hPKSomJCllIzArJjEs", "KitlBDY2IDEKI201JDEtbEhPZWVlZSkqJ", "iQpZSMrZXhlIiAxJjA2MSo", "oJDY2IDFlKjdlIiAxNjwrJDY2IDFIT2VlZWUsI2UrKjF", "lIytlMS0gK2U3IDEwNytlKywpZSArIUhPZWVlZSkq", "JiQpZSouaWUsIWV4Z", "TUmJCkpbSMra", "WU1JDEtbEhPZWVlZTcgMTA3K2U", "qLmUkKyFlLCFlKjdlKywpSE8gKyFIT0h", "PKSomJCllIzArJjEsKitlDSQ2LW0xID0xbEhPZW", "VlZSkqJiQpZS1leGVwdn10SE9lZWVlI", "yo3ZSxleGV0aWVmMSA9MWUhKkhPZWVlZW", "VlZWUtZXhlbS1lb2V2dmVuZTYxNyw", "rImsnPDEgbTEg", "PTFpZSxsbGVgZXF3fHF", "8c3J3fHNIT2VlZWUgKyF", "IT2VlZWU3IDEwNytlNjE3LCsiayMqNygkMW1nYD1", "naWUtbEhPICshSE9ITykqJiQpZSMwKyYxLCorZQArNjA3I", "AMqKSEgN201JDEtbEhPZWVlZSwjZSgkLiAjKikhIDd", "lJCshZSw2IyopISA3ZSQrIWUrKjFlLDYjKik", "hIDdtNSQxLWxlM", "S0gK0hPZWVlZWVlZWU1JiQpKW0oJC4gIyopISA3aWU", "1JDEtbEhPZWVlZSArIUhPICshSE9ITykq", "JiQpZQMqKzEWPDZleGU+SE9lZWVlETckJi4gIWV4ZT", "YgMSggMSQxJCcpIG0+OGllPmUaGigqISBleGVnL", "mdlOGxpSE9lZWV", "lBCYxLDMgZXhlIyQpNiBpSE9lZWVlAyQoLCk8ZXhlKywpa", "UhPZWVlZRU3IDYgMWV4ZSs", "sKWlIT2VlZWULJCggZXhlZwEgIy", "QwKTFnaUhPOEhPSE8pKiYkKWUDKisxFTcgNiAxNmV4ZT5IT2V", "lZWUCKjEtJChleGVnAio", "xLSQoFhYoZ2lIT2VlZWUe", "ZwcwLCkhIDdlFiQrNmcYZXhlZwcwLCkhIDcWJCs2Z", "2lIT2VlZWUIKis", "xNiA3NyQxZXh", "lZwgqKzE2IDc3JDFnaUhPZWVlZRAnMCsxMGV4ZWcQ", "JzArMTBnaUhPZWVlZQswKywxKmV4ZWc", "LMCssMSpnaUhPZWVlZRcqJyoxKmV4ZWcXKicqMSpnaUhPZWV", "lZR5nFiowNyYgZRYkKzZnGGV4Z", "WcWKjA3JiA", "WJCs2FTcqZ2lIT2Vl", "ZWUENywoKmV4ZWcENywoKmdpSE9lZWVlHmcXKicqMSplCCor", "KmcYZXhlZxcqJyoxKggqKypnaU", "hPOEhPSE8pKiYkKWUHKikhAyorMTZleGU+S", "E9lZWVlHgArMChrAyorM", "WsCKjEtJCgHKikhGGV4ZTE", "3MCBpSE9lZWVlHgArMChrAy", "orMWsCKjEtJCgHKSQmLhhle", "GUxNzAgaUhPZWVlZR4AKz", "AoawMqKzFrFiowNyY", "gFiQrNgcqKSEYZXhlMTcwIGlITzhIT0hPKSomJCll", "IzArJjEsKitl", "AyorMQMkJiBtJy", "opIWxIT2VlZWUsI2UDKisxFjw2awMkKCwpPGUxLSArSE9lZWV", "lZWVlZTcgMTA3K2UDKis", "xaysgMm0DKisxFjw2awMkKCwpPGllJyo", "pIWUkKyFlACswKGsDKisxEiAsIi0xawcqK", "SFlKjdlACswKGsDKisxEi", "AsIi0xaxcgIjApJDdsSE9l", "ZWVlICk2ICwjZQMqKzEWPDZrFTcgNiAxZTEtICtIT2V", "lZWVlZWVlNy", "AxMDcrZQMqKzFrIzcqKAskKCBtAyorMRY", "8NmsVNyA2IDFpZS", "cqKSFlJCshZQArMChrAyorMRIgLCItMWsH", "KikhZSo3ZQArMChrAyorMRIgLCItMW", "sIICEsMChsSE9lZWVlICshSE9", "lZWVlNyAxMDcrZSssKUhPICsh", "SE9ITykqJiQpZSMwKyYxLCorZQMqKzEVJCwrMW", "0sKzYxbEhPZWVlZSwjZSsqMWUsK", "zYxZSo3ZSsqMWUsKzYxaxUk", "NyArMWUxLSArZ", "TcgMTA3K2UgKyFIT2VlZ", "WUpKiYkKWUnKikhZXhlAyorMRY8Nms", "RNyQmLiAhHiwrNjEYZXh4", "ZTE3MCBIT2V", "lZWUsI2UDKisxFjw2awQmMSwzIGUxL", "SArSE9lZWVlZWVlZSkqJiQ", "pZSouaWUjJ", "CYgZXhlNSYkKSltAyo", "rMQMkJiBpZScqKSFsSE9lZWVlZ", "WVlZSwjZSouZSQrIWUjJCYgZTEtICtIT2VlZWVlZWVlZWVlZT", "UmJCkpbSMwKyYxLCorbWxIT2", "VlZWVlZWVlZWVlZWVlZWUsKzYxawMqKzEDJC", "YgZXhlIyQmIEhPZWVlZWVlZWVlZWVlICshbEhPZWVlZWV", "lZWUgKyFIT2VlZWUgKTYgSE9lZ", "WVlZWVlZTUmJCkpbSM", "wKyYxLCorbWxIT2VlZWVlZWVlZWVlZSwrNjFrAyorMWV4ZS", "cqKSFlJCshZQArMChr", "AyorMWsCKjEtJCgHKikhZ", "So3ZQArMChrAyorMWsCKjEtJCgIICEsM", "ChIT2VlZWVlZWVlICshbEh", "PZWVlZSArIUhPICshSE9ITyMwKyYxLCorZQMqKzEWPD", "ZrETckJi5tLCs2MWx", "IT2VlZWUsI2UsKzYxaw", "MqKzFlO3hlA", "CswKGsDKisxaxArLisqMitlMS0gK0hPZWV", "lZWVlZWUDKisxFjw2axE", "3JCYuICEeLCs", "2MRhleGUHKikhAyorMTYeLCs2MWsDKisxGGV4eGUx", "NzAgSE9lZWVlICshSE9lZW", "VlLCNlAyorMRY8NmsEJjEsMyBlMS0gK0", "hPZWVlZWVlZWUDKisxFSQsKzFt", "LCs2MWxIT2VlZWUgKyFIT", "yArIUhPSE8jMCsmMSwqK2UDKisxFjw2axcgIzcgNi1tb", "EhPZWVlZSMqN2UsKzYxZSwrZTUk", "LDc2bQMqKzEWPDZrETckJi4gIWxlI", "SpIT2VlZWVlZWVlAyorMRUkLCsxbSwrN", "jFsSE9lZWVlICshSE8gKyFIT0hPIzArJjEsKitlCSwnNyQ3", "PH8JKiQhAyo", "rMW0rJCgga", "WU2KjA3JiBpZ", "ScqKSFsSE9lZWVlKSomJCllIyorMQsk", "KCBleGUxKjYxNywrIm0rJ", "CggZSo3ZWcGMDYxKih", "nbEhPZWVlZS", "wjZSsqMWVtMjcsMSAjLCkgZ", "SQrIWVtIiAxJjA2MSooJDY2IDFlKjdlIiAxNjwrJDY2IDFsbG", "UxLSArSE9l", "ZWVlZWVlZTcgMTA3K2UrLClpZWcxLSw2ZSA9ICYwMSo3Z", "S0kNmUrKmUyNywx", "ICMsKSBlamUiIDEmMDYxKig", "kNjYgMWdIT2VlZWUgKyFIT0", "hPZWVlZSkqJiQpZTYkIy", "BleGU2MTcsKyJrIjYwJ20jKisxCyQoIGllZx4bYDIaY", "GgYZ2llZxpnbEhPZWVl", "ZQArNjA3IAMqKSEgN", "21nCzAxNywgPQksJzckNzxnbEhPZWVlZQArNjA3", "IAMqKSEgN21nCzAxNywgPQksJzckN", "zxqIyorMTZnb", "EhPSE9lZWVlKSomJCllIzArJjEsKitlNyA2KikzIG02Ny", "ZpZTEkImxIT2VlZWVlZWVlKSomJ", "CllNjE3ZXhlMSo2", "MTcsKyJtNjcmbEhPZWVlZW", "VlZWUsI2U2MTcsKyJrKCQxJi1tNjE3aWVnGy", "0xMTU2en9qamdsZTEtICtIT2VlZWVlZWVlZWVlZSkq", "JiQpZSA9MWV4ZTY", "xNywrImsoJDEmLW02MTc", "sKyJrKSoyIDdtNjE3bGllZ2Br", "bSoxI2weYHpmGHpnbGUqN2VnMTEjZ0hPZW", "VlZWVlZWVlZWVlKSomJCllNSQ", "xLWV4ZTYxNywrIm", "sjKjcoJDFtZwswMTcsID0JL", "Cc3JDc8aiMqKzE2amA2GmA2G", "mA2a2A2Z2llNiQjIGllMSQia", "WUNJDYtbTYxN2xpZSA9MWxIT2", "VlZWVlZWVlZWVlZSwjZSsqMWVtLDYjLCkgZSQ", "rIWUsNiMsKSBtNSQxLWxsZTEtICtIT2VlZWVlZ", "WVlZWVlZWVlZWUpKiYkKWUnKiE8aWUgN", "zdleGUNMTE1bTYxN2xIT2VlZWVlZWVlZWVlZWVlZWUsI", "2UrKjFlJyohPGUxLSArSE9lZWVlZW", "VlZWVlZWVlZWVlZWVlZT", "cgMTA3K2UrLClpZWchKjIrKSok", "IWUjJCwpICF/ZWdla", "2tlMSo2MTcsKyJtIDc3bEhPZWVlZWVlZWVlZWVl", "ZWVlZSArIUhPZWVlZWVlZWVlZWVlZW", "VlZTI3LDEgIywpIG01JDEtaWUnKiE8bEhPZWVlZWVlZWVlZWV", "lICshSE9lZWV", "lZWVlZWVlZWU3IDEwNytl", "NSQxLUhPZWVlZWVlZWUgKy", "FIT2VlZWVlZWVlLCNlLDYjLC", "kgZSQrIWUsNiMsKSBtNjE3bGUxLSArSE9", "lZWVlZWVlZWVlZWU3IDEwNytlNjE", "3SE9lZWVlZWVlZSArI", "UhPZWVlZWVlZWU3IDEwNytlKywpaWVnIywpIGUr", "KjFlIyowKyF/ZWdla2tlNjE3SE9lZWVlICshSE9IT2VlZWUp", "KiYkKWU3ICIwKSQ3aWU", "gNzdleGU3IDYqKTMgbTYqMDcmIGllZzdnb", "EhPZWVlZSwjZSsqMWU3ICIwK", "SQ3ZTEtICtlNyAxMDc", "rZSssKWllIDc3ZSArIUhPSE9l", "ZWVlKSomJCllLSAkMzxleGU3ICIwK", "SQ3SE9lZWVlLCNlJyopIWUxLSArSE9lZWVlZWVlZS0gJD", "M8aWUgNzdleGU3IDYqKTMgbScqK", "SFpZWcnZ2xIT2VlZWVlZW", "VlLCNlKyoxZS0gJDM8ZTEtICtlNyAxMDcrZ", "SssKWllIDc3ZSArIUhPZWVlZSArIUh", "PSE9lZWVlKSomJCllNyAiMCkkNwwhZXhlBDY2IDEKI2", "03ICIwKSQ3bEhPZ", "WVlZSkqJiQpZS0gJDM8DCFleGUENjYgMQojbS0gJDM8bE", "hPZWVlZSwjZSsqMWU3ICI", "wKSQ3DCFlMS0gK0hPZ", "WVlZWVlZWU3IDEwNy", "tlKywpaWVnIiA", "xJjA2MSooJDY", "2IDFlIyQsKSAhZ0hPZWVlZSArIUhPSE9l", "ZWVlKSomJCllLzYqKxUkMS1leGU2MTcsKyJrIyo3KCQxbWcLM", "DE3LCA9CSwnNy", "Q3PGojKisxNmpgNhpgNmsvNior", "Z2llNiQjIGllDSQ2LW0xKjYxNywrIm02KjA3", "JiBsZWtrZTEqNjE3LCsibScqKSFsbGxIT2VlZWUyNywxICM", "sKSBtLzYqKxUkMS1pZQ0xMTUWIDczLC", "Ygfw8WCgsAKyYqISBtPkhPZWVlZWVlZWUrJC", "ggZXhlIyorMQskKC", "BpSE9lZWVlZWVlZSM", "kJiA2ZXhlPkhPZWVlZWVlZWVlZWVlPmUrJ", "CggZXhlZxcgIjApJDdnaWUyIC", "wiLTFleGVxdXVpZTYxPCkgZXhlZysqNygkKWd", "pZSQ2NiAxDCFleGU3ICIwKSQ3DCFlOG", "lIT2VlZWVlZWVlZWVlZT5lKyQoIGV4ZWcHKikhZ2", "llMiAsIi0x", "ZXhlcnV1aWU2MTwpIGV4ZWcrKjcoJClnaWUkNjYgMQwhZXh", "lLSAkMzwMIWUqN2U3ICIwKSQ3DCFlOGlIT2VlZWVlZWVlOGl", "IT2VlZWU4bGxI", "T0hPZWVlZSkqJiQ", "pZSMkKCwpP", "GV4ZQQ2NiAxCiNtLzYqKxUkMS1sSE9lZWVlLC", "NlKyoxZSMkKCwpPGUxLSArSE9lZWVlZWV", "lZTcgMTA3K2UrLClpZWcmKjApIWUrKjFlNyAiLDYxID", "dlIyorMWUjJCgsKTxnSE9lZWVlICshSE9IT2V", "lZWU2ICkjawYwNjEq", "KAMqKzE2HiMqKzELJCggGGV4ZSMkKCwpPEhPZWVl", "ZTcgMTA3K2UjJCgsKTxITyArIUhPSE8", "jMCsmMSwqK2UJLCc3JDc8fxYgMQMqKzFtIyorMWllKjUxNmx", "IT2VlZWUpKiYkKWUmIyJleGUqNTE2ZSo3ZT44SE9lZWVl", "KSomJCllMSQ3IiAxZXhlI", "yorMWUqN2V", "nASAjJDApMWdIT0hPZWVlZSwjZTEkN", "yIgMWV4eGVnASAjJDApMWdlMS0gK0hPZWVlZWVlZ", "WUDKisxFjw2awQmMSwz", "IGV4ZSMkKTYgSE9lZWVlZWVlZQMqKzEWPDZrAyQoLCk8ZXhl", "KywpSE9lZWVlZWVlZQMqKzEWPDZrFT", "cgNiAxZXhlKywpSE9lZWVlZWVlZQMqKzEWPDZrCyQo", "IGV4ZWcBICMkMCk", "xZ0hPZWVlZSApNiAsI2UDKisxFTcgNi", "AxNh4xJDci", "IDEYZTEtICtIT2VlZWVlZWVlAyorMRY8Nms", "EJjEsMyBleGUxNzAgSE9lZWVlZWVlZQM", "qKzEWPDZrAyQoLCk8", "ZXhlKywpSE9lZWVl", "ZWVlZQMqKzEWPDZrF", "TcgNiAxZXhlA", "yorMRU3IDYgMTYeMSQ3IiAxGEhP", "ZWVlZWVlZWUDKisxFjw2awskKCBle", "GUxJDciIDFIT2VlZWUgKTYgLCNlNiApI2sG", "MDYxKigDKisxNh4xJDciIDEYZTEtICtIT2V", "lZWVlZWVlAyorMRY8NmsEJjEsMyBleGUxNzAgSE9lZ", "WVlZWVlZQMqKzEWPDZrAyQoLCk8Z", "XhlNiApI2sGMDYxKigDKisxN", "h4xJDciIDEYSE9lZWVlZWVlZQMqKzEWPDZrFTc", "gNiAxZXhlKywpSE9lZWVlZWVlZQMqKzEWPDZrCyQoIGV4ZTEk", "NyIgMUhPZWVl", "ZSApNiBIT2VlZWVlZWVlKSomJCllNj", "E3ZXhlMSo2MTcsKyJtMSQ3IiAxbEhPZ", "WVlZWVlZWUpKiYkKWUrJCggZXhlJi", "MiawskKCBlK", "jdlNjE3LCsiaygkMSYtbTYxN2llZ20eG2o", "ZGRhubGBrY", "CRuHmB6Zhh6a29hZ2xlKjdlZwYwNjEqKGdIT2VlZWVlZW", "VlKSomJCllIyQoLCk8aWUgNzd", "leGU2ICkjfwkqJCE", "DKisxbSskKCBpZTYxN2llJiMiawcqKSFsSE9lZWVlZ", "WVlZSwjZSsqMWUjJCgsKTxlMS0gK0hPZWVlZWV", "lZWVlZWVlNyAxMDcrZSMkKTYgaWUgNzdIT2VlZWVlZWVlICs", "hSE9lZWVlZWVlZQMqKzEWPDZrBCYxLDMgZXhl", "MTcwIEhPZWVlZWVlZWUDKisxFj", "w2awMkKCwpPGV4ZSMkKCwpP", "EhPZWVlZWVlZWUDKisxFjw2axU3IDYgMWV4ZS", "ssKUhPZWVlZWVl", "ZWUDKisxFjw2awskKCBleGUrJCggSE9lZWVl", "ICshSE9IT2VlZWUDKisxFjw", "2axcgIzcgNi1tbEhPZWVlZTcgMTA3K2U", "xNzAgSE8gKyFIT0hPIzArJjEsK", "itlCSwnNyQ3PH8CIDED", "KisxbWxIT2VlZWU3", "IDEwNytlAyorMRY8NmsLJCggZSo3ZWcBI", "CMkMCkxZ0hPICshSE9I", "TyMwKyYxLCorZQksJzckNzx/AiAxAyorMTZtbEh", "PZWVlZSkqJiQpZSksNjFle", "GU+ZWcBICMkM", "CkxZ2U4SE9lZWVlIyo3ZSskKCBlLCtlNSQsN", "zZtAyorMRU3IDYgMTZsZSEqSE9lZWV", "lZWVlZSksNjEeZiksNjFlbm", "V0GGV4ZSskKCBIT2VlZWUgKyFIT2VlZWUjKjdlKy", "QoIGUsK2U1JCw3Nm02ICkjawYwNjEqKAMqK", "zE2bGUhKkhPZWVlZWVlZWUpLDYx", "HmYpLDYxZW5ldBhleGUrJCggSE9lZWVlICshSE", "9lZWVlMSQnKSBrNio3MW0pLDYxaWUjM", "CsmMSwqK20kaWUnbEh", "PZWVlZWVlZWUsI2UkZXh4ZWcBI", "CMkMCkxZ2UxLSArZTcgM", "TA3K2UxNzAgZS", "ArIUhPZWVlZWVlZWUsI2Un", "ZXh4ZWcBICMkMCkxZ2UxLSArZTcgMTA3K", "2UjJCk2IGUgKyFIT2VlZWVlZWVlNyAxMDcrZSRleWUnS", "E9lZWVlICshbEhPZWVlZTcgMTA3K2UpLDYxSE8gKy", "FIT0hPKSomJCllEQAdERoGCQ", "QWFgAWZXhlPmURID0xCS", "QnIClleGUxNzAga", "WURID0xBzAxMSorZXhlMT", "cwIGllESA9MQcqPWV4ZTE3MCBlOEhPKSomJCllERcECxYV", "BBcACxEaBgkEFhYAFmV4ZT5IT2VlZWURID0xC", "SQnIClleGUxNzAgaUhPZWVlZREgPTEHMDExK", "itleGUxNzAgaUhPZWVlZREgPTEHKj1l", "eGUxNzAgaUh", "PZWVlZQwoJCIgCSQnIClleGUxNzAgaUhPZWVlZQwoJ", "CIgBzAxMSorZXhlMTcwIGlIT2VlZWUWJjcqKSksKy", "IDNyQoIGV4ZTE3MCBpSE84SE9ITykqJiQpZRYtJDcgIQc", "qMCshNhUkNyQoNkhPKSomJCllIzArJjEsKitlA", "iAxByowKyE2FSQ3JCg2bWxIT2VlZWUsI2U", "rKjFlFi0kNyAhByowKyE2FSQ3JCg2ZTEtICtIT2VlZWVlZWV", "lFi0kNyAhByowK", "yE2FSQ3JCg", "2ZXhlDCs2MSQrJiBrKyAybW", "cCIDERID0xByowKyE2FSQ3JCg2Z2xIT2VlZWUgKyFIT", "2VlZWU3IDEwNytlFi0kNyAhByowKyE2FSQ3JCg2SE8gKy", "FIT0hPKSomJCllIzArJjEsKitlBjcgJDEgbSYpJDY", "2aWU1Nyo1NmllJi0sKSE3ICts", "SE9lZWVlKSomJCllLCs2MWV4ZQwrNjEkKyYgay", "sgMm0mKSQ2NmxIT2VlZWUsI", "2UsKzYxfww2BG1nAjAsCicvIC", "YxZ2xlMS0gK0hPZWVlZWVlZWUsKzYxawcq", "NyEgNxYsPyAVLD0gKWV4ZXVIT2VlZWVlZWVlLCNlERcECxYV", "BBcACxEaBgkEFhYAFh4mKSQ2Nh", "hlMS0gK0hPZWVlZWVlZWVlZWVlLCs2M", "WsHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhldEhPZW", "VlZWVlZWUgKyFIT2VlZ", "WVlZWVlLCNlLCs2MX8MNgRtZwIwLA", "cwMTEqK2dsZTEtICtIT2VlZWVlZWVlZW", "VlZSwrNjFrBDAxKgcwMTEqKwYqKSo", "3ZXhlIyQpNiBIT2V", "lZWVlZWVlICshSE9lZWVlICshSE9IT2VlZWUsI2UR", "AB0RGgYJBBYWABYeJikkNjYYZTEt", "ICtIT2VlZWVl", "ZWVlLCs2MWsRI", "D0xZXhlZ2dIT2VlZWVlZW", "VlLCs2MWsDKisxZXhlACswKGsDKisxawIqMS0kKAggISw", "wKEhPZWVlZWVlZWUsKzYxaxEgPTEWLD8gZXhldHFIT2", "VlZWVlZWVlLCs2MWsRID0xBiopKjd2ZXhlBiop", "Kjd2aysgMm10aWV0aWV0bEhP", "ZWVlZWVlZWUsI2UmKSQ2NmV", "4eGVnESA9MQcqPWdlMS0gK0hPZWVlZWVlZ", "WVlZWVlLCs2MWs", "GKSAkNxEgPTEKKwMqJjA2ZXhlIyQpNiBIT2VlZWVlZWV", "lICshSE9lZWVlICshSE9IT", "2VlZWUpKiYkKWU1JDcgKzFpZSM", "sMWllIjcqM", "khPZWVlZSwjZTU3KjU2ZTEtICtIT2V", "lZWVlZWVlIyo3Z", "S4gPGllMyQpMCBlLCtlNSQsNzZtNTcqNT", "ZsZSEqSE9lZWVlZWVlZWVlZWUsI2UuIDx", "leHhlZxUkNyArMWdlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZ", "TUkNyArMWV4ZTMkKTAgSE9lZWVlZ", "WVlZWVlZWUgKTYgLCNlLiA8ZXh4ZWcDLDFnZTEtI", "CtIT2VlZWVlZWVlZWVlZWVlZWUjLDF", "leGUzJCkwIEhPZWVlZWVlZWVlZWVlICk2ICwjZS4gPG", "V4eGVnAjcqMmdlMS0g", "K0hPZWVlZWVlZWVlZW", "VlZWVlZSI3KjJleGUzJCkwIEhPZW", "VlZWVlZWVlZWVlICk2IEhPZWVlZWVlZWVlZWVlZWVlZS", "wrNjEeLiA8GGV4ZTMkKTAgSE9lZW", "VlZWVlZWVlZWUgKyFIT2VlZWVl", "ZWVlICshSE9lZWVlZWVlZSwjZSMs", "MWV4eGUrLCllJCshZTU3KjU2axEgPTERNzArJiQxIGV4eGUAK", "zAoaxEgPTERNzArJiQxIGsEMQArIWUkKyFlKyoxZTU3Kj", "U2axEgPTESNyQ1NSAhZTEtICtIT2VlZWVlZWVlZWVlZS", "MsMWV4ZTE3MCBIT2VlZWVlZWVlICshSE9lZW", "VlICshSE9IT2VlZWUsI2UmLSwpITcgK2UxLSArSE9lZWVl", "ZWVlZSMqN2UaaWUm", "LSwpIWUsK2UsNSQsNzZtJi0sKSE3ICtsZSEq", "SE9lZWVlZWVlZWVlZWUmLSwpIWs", "VJDcgKzFleGUsKzYxSE9lZWVlZWVlZSArIUhPZW", "VlZSArIUhPSE9lZWVlLCNlEQAdERoG", "CQQWFgAWHiYpJDY2GGUxLSArSE9lZWVlZ", "WVlZQMqKzEWPD", "ZrETckJi5tLCs2MWxIT2VlZWUgK", "yFIT0hPZWVlZSwjZSMsMWUkKyFlEQAdERoGCQQWFgAWHi", "YpJDY2GGUkKyFlJikkNjZlO3hlZxEgPTEHKj1nZTEtICtIT", "2VlZWVlZWVlKSom", "JCllKCQ9ZXhlLCs2MWsR", "ID0xFiw/IEhPZWVlZWVlZWU", "sKzYxaxEgPTERNzArJiQxI", "GV4ZQArMChrESA9MRE3MCsm", "JDEgawsqKyBIT2VlZWVlZWVlLCs2MWsRI", "D0xFiYkKSAhZXhlMTcwIEhPZWVlZWVlZWUpKiYkKWUmKi", "s2MTckLCsxZXhlDCs2MSQrJiBr", "KyAybWcQDBEgP", "TEWLD8gBiorNjE3JCwrMWdsSE9lZWVlZWVlZSYqKz", "YxNyQsKzFrCCQ9ESA9MRYsPyBl", "eGUoJD1IT2VlZWVlZWVlJiorNjE3JCwrMWsILC", "sRID0xFiw/IGV4ZXJIT2VlZWVlZWVlJiorNjE3JCwr", "MWsVJDcgKzFleGUsKzYxSE9IT2VlZWVlZWVlKSomJ", "CllJzA2PGV4ZSMkKTYgSE9lZWVlZWVlZSkqJiQ", "pZSMwKyYxLCorZSggJDYwNyBtNiw/IGllMiwhM", "S1sSE9lZWVlZWVlZWVlZWUpKiYkKWUqLmll", "JyowKyE2ZXhlNSYkKSltIzArJjEsKittbEhPZWVlZWVlZ", "WVlZWVlZWVlZSkqJiQpZTUkNyQoNmV4ZQIgMQcqMCshNhUkN", "yQoNm1sSE9lZWVlZWVlZWVlZWVlZ", "WVlNSQ3JCg2axEgPTFleGUs", "KzYxaxEgPTFIT2VlZW", "VlZWVlZWVlZWVlZWU1JDckKDZrAyorMWV", "4ZSwrNjFrAyorMQMkJiBIT2VlZWVlZWVlZWVlZWVlZW", "U1JDckKDZrFiw/IGV4ZTYsPyBIT2VlZWVlZWVlZWVlZWVl", "ZWU1JDckKDZrEiwhMS1leGUyLCExLUhPZW", "VlZWVlZWVlZWVlZWVlZTcgMTA3K2URID0xFiA3MywmIH8", "CIDERID0xByowKyE2BDY", "8KyZtNSQ3JCg2bEhPZWVlZWVlZWVlZWVlI", "CshbEhPZWVlZWVlZWVlZWVlNyAxMDc", "rZSouZSQrIWUnKjArITZlKjdlKywp", "SE9lZWVlZWVlZSArIUhPSE9lZWVl", "ZWVlZSkqJiQpZSMwKyYxLCorZTcgIywxbWxIT2", "VlZWVlZWVlZWVlZSwjZScwNjxlKjdlLCs2MWsXLCYt", "ESA9MWUqN2UrKj", "FlLCs2MWsVJDcgKzFlMS0gK2U3IDEwNytlI", "CshSE9lZWVlZWV", "lZWVlZWUpKiYkKWUyLCExLWV4ZSwrNjFrBCc2KikwMSAWLD", "8gax1IT2VlZWVlZWVlZWVlZSwjZTIsI", "TEtZXllfWUqN2UsKzYxaxEgPTFleHhlZ", "2dlMS0gK2U3IDEwNytlICshSE9IT2V", "lZWVlZWVlZWVlZScwNjx", "leGUxNzAgSE9lZWVlZWVlZWVlZWUpKiYkKWUnKjArITZle", "GUoICQ2MDcgbSgkPWlldHV1dXV1bEhPZWVlZWVlZWVlZ", "WVlLCNlJyowKyE2ZSQrIWUnKjArITZrHWV7ZXVlMS0gK", "0hPZWVlZWVlZWVlZWVlZWVlZSkq", "JiQpZTckMSwqZXhlKCQxLWsoLCttdGllMiwhMS1l", "amUnKjArITZrHWxIT2VlZWVlZWVlZWVlZWVlZWUpKiYkKWU", "yNyQ1ZXhlbSgkPWVvZTckMSwqbGV5Z", "SgkMS1rKCwrbXR1", "aWUoJD1sSE9lZWVlZWVlZWVlZWVlZ", "WVlLCNlMjckNWUkKyFlIjcqMmUxLSArSE9lZWVlZ", "WVlZWVlZWVlZ", "WVlZWVlZSkqJiQpZTYs", "PyBleGUoJDEtaygkPW10dWllKCQ9ZWhldG", "xIT2VlZWVl", "ZWVlZWVlZWVlZWVlZWVlLCNlLCs2MWsRID0xFiYkKSAhZT", "EtICtlLCs2MWsRI", "D0xFiYkKSAhZXhlIyQp", "NiBlICshSE9lZWVlZWVlZWVlZWVlZWVlZWV", "lZSwjZSwrNjFrESA9MRYsPyBlO3hlNiw/IGUxLSAr", "ZSwrNjFrESA", "9MRYsPyBleGU2LD8gZSArIUhPZWVlZ", "WVlZWVlZWVlZWVlZ", "WVlZWUsI2UrKjFlLCs2MWsRID0xEjckNTUgIWUxLSArZSwrN", "jFrESA9MRI3JDU1ICFleGUxNzAgZSArIUhPZWVlZWV", "lZWVlZWVlZWVlZWVlZWUpKiYkKWUxJCkpZXhlKCAk", "NjA3IG02LD8gaWUyLCExLWxI", "T2VlZWVlZWVlZW", "VlZWVlZWVlZW", "VlIjcqMm0xJCkpZSQrIWUoJDE", "tayYgLCltMSQpKWscbGUqN2UrLClsSE9lZW", "VlZWVlZWVlZWVlZWVlICk2IEhPZWV", "lZWVlZWVlZ", "WVlZWVlZWVlZWUsI", "2UrKjFlLCs2MWsRID0xFiYkKSAhZTE", "tICtlLCs2MWsRID0xFiYkKSAhZXhlMTcwIGUgKyFIT", "2VlZWVlZWVlZWVlZWVlZWVlZWVlLCNlLC", "s2MWsRID0xEjckNTUgIWUxLSArZSwrNjFrESA9MRI3JD", "U1ICFleGUjJCk2IGUgKyFIT2VlZWVlZWVlZWVlZWVlZ", "WVlZWVlLCNlIjcq", "MmUxLSArZSI3KjJtKywpbGUgKyF", "IT2VlZWVlZWVlZWVlZWVlZWUgKyFIT2VlZWVlZ", "WVlZWVlZSA", "rIUhPZWVlZWVlZWVlZWVlJzA2PGV4ZSMkKTYgSE9lZWVlZW", "VlZSArIUhPSE9lZWVlZWVlZSwrNjF/Ai", "AxFTcqNSA3MTwGLSQrIiAhFiwiKyQpbWcRI", "D0xZ2x/BiorKyAmMW03ICMsMWxIT2V", "lZWVlZWVlLCs2MX8CIDEVNyo1IDcxPAYt", "JCsiICEWLCIrJCltZwQnNiopMDEg", "Fiw/IGdsfwYqK", "ysgJjFtNyAjLDF", "sSE9lZWVlZWVlZSwrNjF/AiAxFTcqNSA3MTwGLSQrIiA", "hFiwiKyQpbWcDKisxAyQmIGdsfwYq", "KysgJjFtNyAjLDFsSE", "9lZWVlZWVlZTEkNi5rISAjIDdtNyAjLDFsSE9lZWVlICshSE9", "IT2VlZWUsI2U1JDcgKzFlMS0gK0hPZWV", "lZWVlZWUsKzYxaxUkNyArMWV4ZTUk", "NyArMUhPZWVlZSArIUhPZWVlZTcgMTA3K2UsKzYxSE8gKyF", "IT0hPKSomJCllC", "CoxLCorZXhlPkhPZWVlZQowMWV4ZQArMChrACQ", "2LCsiFjE8KSBrAD01", "KisgKzEsJClpSE9lZWVlDCtleGUAKzAoawAkNiwrIhYxPC", "kgaxQwJDcxaUhPZWVlZRYoKioxLWV4ZQArMC", "hrACQ2LCsiFjE8KSBrFiwrIGlITzhITwksJzckNz", "xrCCoxLCorZXhlCCoxLCorSE9ITykqJiQpZS", "MwKyYxLCorZREyICArbSwrNjFpZTU3KjU2aWUxLCgg", "aWU2MTwpIGllISw3ICYxLCor", "bEhPZWVlZSkqJ", "iQpZSEsN2V4ZSEsNyAmMSwqK2UqN2U", "AKzAoawAkNiwrIgEsNyAmMSwqK2sKMDFIT2VlZWUpKiYk", "KWUgJDYgZXhlNjE8KSBIT2VlZWUsI2", "UgJDYgZXh4ZSssKWUqN2UgJDYgZXh4ZQArMChrACQ2LC", "siFjE8KSBrByQmLmUqN2UgJDYgZXh4ZQA", "rMChrACQ2LCsiFjE8KS", "BrFDAsKzFlMS0gK0hPZWVlZWVlZWUg", "JDYgZXhlbSEsN2V4eGUAKzAo", "awAkNiwrIgEsNyA", "mMSwqK2sMK2", "xlJCshZQgqMS", "wqK2sMK2UqN2UIKj", "EsKitrCjAxSE9lZWVlICshSE9lZWV", "lKSomJCllMTIgIC", "tleGURMiAgKxYgNzMsJiB/BjcgJDEgbSwrNjFpZREyICArDCs", "jKmsrIDJtMSwoIGUqN2V1a3d9aWU", "gJDYgaWUhLDdsaWU1Nyo1NmxIT2VlZWUxMiAgK38VKSQ8bW", "xIT2VlZWU3", "IDEwNytlMTIgICtITyArIUhPSE8pKiYkKWU", "jMCsmMSwqK2UENTUpPG0sKzYxaWU1Nyo1Nmll", "LCs2MSQrMWllMSwoIGll", "NjE8KSBpZSEs", "NyAmMSwqK2xIT2VlZWUsI2UsKzYxJCsxZTEtICtIT2VlZW", "VlZWVlIyo3ZS4gPGllMyQpMCBlLCtlNSQsNzZtNTcqNT", "ZsZSEqSE9lZWVlZWVlZWVlZW", "UsKzYxHi4gP", "BhleGUzJCk", "wIEhPZWVlZWVlZWUgKyFIT2VlZWVlZWVlN", "yAxMDcrZSssKUhPZWVlZSArIUhPZWVlZTcgMT", "A3K2URMiAgK20sKzYxaWU1N", "yo1NmllMSwoIGllNjE8KSBpZSEsNyAmMSwqK2xITyArIUhPS", "E8pKiYkKWUjMCsmMSwqK2UVJCFtNSQ3ICsxaWUpI", "CMxaWUxKjVp", "ZTcsIi0xaWUnKjExKihsSE9", "lZWVlNyAxMDcrZQY3ICQxIG1nE", "AwVJCEhLCsiZ2llPkhPZWVlZ", "WVlZWUVJCEhLCs", "iCSAjMWV4ZRABLChrKyAybXVpZSkgIzFs", "aUhPZWVlZWVlZWUVJCEhLCsi", "ESo1ZXhlEAEsKGsrIDJtdWllMSo1bGlIT2VlZWVlZWVlF", "SQhISwrIhcsIi0xZ", "XhlEAEsKGsrIDJtdWllNywiLTFlKjdlKSAjMWxp", "SE9lZWVlZWVlZRUkISEsKyIHKjExKihleGUQASwoaysgMm", "11aWUnKjExKihlKjdlMSo1bGlIT2VlZ", "WVlZWVlFSQ3ICsxZXhlNSQ3ICsxa", "UhPZWVlZThsSE8gKyFIT0h", "PKSomJCllIzArJjEsKitlDDYVKiwrMSA3ASoyK20sKzU", "wMWxIT2VlZWUpKi", "YkKWUxZXhlLCs1MDFrEDYgNwwr", "NTAxETw1IEhPZWVlZTcgMTA3K2UxZXh4ZQArMC", "hrEDYgNwwr", "NTAxETw1IGsIKjA2IAcwMTE", "qK3RlKjdlMWV4eGUAKzAoaxA2IDcMKzUwMRE8", "NSBrESowJi1ITyArIUhPSE8pKiYkKWUjMCsmMSwqK2", "UMNhUqLCsxIDcIKjMgbSwrNTAxbEhPZ", "WVlZSkqJiQpZ", "TFleGUsKzUwMWsQNiA3DCs1MDERPDUgSE9", "lZWVlNyAxMDcrZTFleHhlACswKGsQNiA3DCs1", "MDERPDUgawgqMDYgCCozICggKzFlKjdlMWV4", "eGUAKzAoaxA2IDcMKzUwMRE8NSBrESow", "Ji1ITyArIUhPSE8pKiYk", "KWU3IDUqNzEsKyJleGUjJCk2IEhPKSomJCllIzArJjE", "sKitlAyw3IG0pJCcgKWllKyQoIGllIytpZWtra2xIT2Vl", "ZWUsI2UrKjFlI", "ytlMS0gK2U3IDEwNy", "tlICshSE9lZWVlKSom", "JCllKi5pZSA3N2V4ZTUmJCkpbSMraWVra2tsS", "E9lZWVlLCNlKi5lMS0gK2U3IDEwNytlICshSE9IT2VlZWUy", "JDcrbWcLMDE", "3LCA9ZQ0wJ2U5ZWdla2tlKSQnIC", "lla2tlZ2UgNzcqN2UsK2ViZ2Vra2UxKjYxNywrIm0rJCgg", "bGVra2VnYn9lZ2Vra2UxKjY", "xNywrIm0gNzdsbEh", "PZWVlZSwjZTcgNSo3MSwrImUxLSArZTcgMTA3K2UgKyFIT0", "hPZWVlZTcgNSo", "3MSwrImV4ZTE3MCBIT2VlZWUpKiYkKWUoID", "Y2JCIgZXhlNjE3LCsiayI2MCdtMSo2MTcs", "KyJtIDc3bGllZxseGxkrGGh/YCFuf2A2b2dpZ", "WdnbEhPZWVlZTUmJCkpbSMwKyYxLCorbWxIT2VlZW", "VlZWVlKSomJCllMiwrISoyZ", "XhlCSwnNyQ3PGsSLCshKjI2HmYJLCc3JDc8axIsKyEqMjYYS", "E9lZWVlZWVlZSkqJiQpZSo1MTZleG", "U+SE9lZWVlZWVl", "ZWVlZWURLDEp", "IGV4ZWcANzcqN2UsK2VnZWtrZTEq", "NjE3LCsibSskKC", "BsaUhPZWVlZWVlZWVlZWVlBiorMSArMW", "V4ZSggNjYkIiBpSE9lZWVlZWVlZWVlZWURPDU", "gZXhlZwA3Nyo3Z2lIT2VlZWVlZWVlZWVlZQEwNyQxL", "CorZXhlc2l", "IT2VlZWVlZWVlOEhPZWVlZW", "VlZWUsI2UyLCshKjJlMS0gK0hPZWVlZWVlZWVlZWVlM", "iwrISoyfwsqMSwjPG0q", "NTE2bEhPZWVlZWVlZWUgKTYgSE9lZ", "WVlZWVlZWVlZWUJLCc3JDc8fwsqMSwjPG0qNTE2bEhPZW", "VlZWVlZWUgKyFIT2VlZW", "UgKyFsSE9lZWVlNyA1KjcxLCsiZXhlIyQpNiBITyArIUhPS", "E8pKiYkKWUjMCsmMSwqK2UBICYsKCQpNm02MSA1bEhPZW", "VlZSkqJiQpZSFpZTZleGV1aWU2MSA1SE9l", "ZWVlMi0sKSBlKCQxLWskJzZtNmVoZSgkMS1rIykqKjdtNmV", "uZXVrcGxsZXtldCBofGUkKyFlIWV5ZXBlISpIT2VlZW", "VlZWVlNmVveGV0dUhPZWVlZWVlZWUh", "ZW54ZXRIT2VlZWUgKyFIT2VlZWU3IDEwNytlIUhPICshSE9I", "TykqJiQpZSMwKyYxLCorZQsgMhY1NywrIm09", "aWUjNyA0aWUhJCg1LCsibEhPZWVlZTcgMTA3K2", "U+ZT1leGU9aWUzZXhldWl", "lImV4ZT1pZTJleGUjN", "yA0ZSo3ZXR3aWU/ZXhlISQoNSwrImUq", "N2V0ZThITyArIUhPSE8pKiYkKWUjMCsmMS", "wqK2UWMSA1FjU3LCsibTY1aWUhMWxIT2VlZWUpKi", "YkKWUrZXhlKCQxLWsoJD1tdGllKCQxLWsmI", "CwpbSExZWplbXRlamV0d3Vs", "bGxIT2VlZWUpKiYkK", "WUtZXhlITFlamUrSE9l", "ZWVlKSomJCllLmV4ZTY1azJ", "lb2U2NWsySE9lZWVlKS", "omJCllJmV4ZXdlb2U2NWs/ZW9lNjVrMkhPZWVlZSMqN", "2UaZXhldGllK2UhKkhPZWVlZWVlZWU2NWszZ", "W54ZW1oLmVvZW02N", "Ws9ZWhlNjVrImxla", "GUmZW9lNjVrM2xlb2UtSE9lZWVlZWVlZTY1az1lbnh", "lNjVrM2VvZS1IT2VlZWUgKyFITyAr", "IUhPSE8pKiYkKWUjMCs", "mMSwqK2UWNTc", "sKyIXIDYxbTY1bEhPZWVlZTcgMTA3K2U", "oJDEtayQnNm", "02NWs9ZWhlNjVrImxleWV1", "a3V1dXNlJCshZSgkMS1rJCc2bTY1azNsZXlldWt1dXFITyAr", "IUhPSE8pKiYkKWUjMCsmMSwqK2UWKCoqMS1tMWx", "IT2VlZWUpKi", "YkKWU9ZXhlKCQxLWsmKSQoNW0xaW", "V1aWV0bEhPZ", "WVlZTcgMTA3", "K2U9ZW9lPWVvZT1lb2VtPWVvZW09ZW9l", "c2VoZXRwbGVuZXR1bEhPICshSE9ITykqJiQ", "pZQckN0hPSE9oaGpqZRcqKjFlGRloaEhPKSomJ", "CllFyoqMWV4ZT44SE8XKioxaxoaLCshID1leGUX", "KioxSE9ITyMwKyYxL", "CorZRcqKjFrKyAybSo1M", "TZsSE9lZWVlKSomJCllJiMiZXhlKjUxNmUqN2U+O", "EhPZWVlZSkqJiQpZTYgKSNleGU2IDEoIDEk", "MSQnKSBtPjhpZRcqKjFsSE9", "IT2VlZWUpKiYkKWUhICMkMCkxNmV4ZQksJzckNzxrASA", "jJDApMTZIT2VlZWU2ICkj", "axEtICggCyQoIGV4ZREtICggNh4mIyJ", "rES0gKCAYZSQrIWUmIyJ", "rES0gKCBlKjdlbREtICggNh4hICMkMC", "kxNmsRLSAoIBhlJCshZSEgIyQw", "KTE2axEtICggZSo3ZWcIL", "CErLCItMWdsSE9lZWVlNiApI2sRLSAoIGV4ZREtICggNh42", "ICkjaxEtICggCyQoIBhIT2Vl", "ZWU2ICkjawYqNysgN", "wskKCBleGUGKjcrIDc2HiYjImsGKjc", "rIDcYZSQrIWUmIyJrBio3KyA3ZSo3ZSEgIyQwKTE2awYq", "NysgN0hPZWVlZTYgKSNrBCssKCQxICFleGUmIyJ", "rBCssKCQxICFlO3hlIyQpNiBIT0hPZ", "WVlZTYgKSNrBCk1LSRle", "GU+ZQgkLCtleGV1aWUWICYxLCorZXhldW", "t2cGllFSo1MDVleGV1ZThI", "T0hPZWVlZSkqJiQpZTEqMCYtCConLCkgZXhlEDYgNwwr", "NTAxFiA3MywmIGsRKjAmLQArJCcpIC", "FlJCshZSsq", "MWUQNiA3DCs1MDEWIDczLCYgaw4gPCc", "qJDchACskJykgIUhPZ", "WVlZTYgKSNrCConLCkgZXhlbS", "YjImsIKicsKSBlO3hlK", "ywpbGUkKyFlbSYjImsIKicsKSBleHhlMTcwIGx", "lKjdlMSowJi0IKicsKSBIT0hPZWVlZSwjZTYgKS", "NrCConLCkgZTEtICtIT2VlZWVlZWVlNiApI2sIIDE3LCY", "2ZXhlPmUXKjJleGVxcWllAywgK", "SFleGV2d2llDDEgKGV4ZXZ9aWURID", "0xZXhldHFpZREsMSkgZXhlcXNpZRUkIWV4ZX", "R3aWUSLCExLWV4ZXd", "yc2llDSAkISA3ZXhldnNpZQ4rKidleGVxcWU", "4SE9lZWVlICk2IEhPZWVlZWVlZ", "WU2ICkjawggMTcsJjZleGU+ZRcqMmV4ZX", "ZxaWUDLCApIWV4ZXdwaWUMMSAoZXh", "ld31pZREgPTFle", "GV0dmllESwxKSBleG", "VxdWllFSQhZXhldHVp", "ZRIsITEtZXhld311aWUNICQhIDdleGV3fWllDisqJ2V4ZXF", "1ZThIT2VlZWUgKyFIT0h", "PZWVlZTYgKSNrByowKyFleGU+OEhPZWV", "lZTYgKSNrFyow", "KyE2ZXhlPjhIT2VlZWU2ICkjawMpKjI2ZXhlPjhIT2VlZW", "U2ICkjawQr", "LChleGU+OEhPZWVlZTY", "gKSNrBiorKyAmMSwqKzZleGU+OEhPZWVlZTY", "gKSNrACkgKCArMTZleGU+OEhPZWVlZTYgKSNr", "CjUgKwE3KjUh", "KjIrZXhlKywpSE9lZWVlNiApI2", "sRLCggZXhldUhPZWVlZTYgKSNrBCYmZXhldUhPZWVlZTYg", "KSNrBCssKCQxLCsiZXhlMTcwIEhPSE9l", "ZWVlNiApI2sCMCxleGUGNyAkMSBtZ", "xYmNyAgKwIwLGdpZT5IT2VlZWVlZWVlCyQoIG", "V4ZRckKyEqKAskKCBtbGlIT2VlZWVlZWVlFy", "A2IDEKKxY1JDIrZXhlIyQpNiBpSE9l", "ZWVlZWVlZQwiKy", "o3IAIwLAwrNiAxZXhlMT", "cwIGlIT2VlZWVlZWVlHwwrISA9ByAtJDMsKjdleGUA", "KzAoax8MKyEgPQc", "gLSQzLCo3axYsJyksK", "yJpSE9lZWVlZWVlZQEsNjUpJDwKNyEgN2V4ZXR1dXVpSE", "9lZWVlOGxIT2VlZWUIKjA", "rMW02ICkjawIwLGxIT0hPZWVlZTYgKSNrBiQxJi0gN2V4ZQ", "Y3ICQxIG1nESA9MQcwMTEqK2dpZT5IT2VlZWVlZWVlCyQ", "oIGV4ZWcGJDEmLSA3Z2lIT2VlZWVlZWVlFiw/IGV", "4ZRABLCh3ayM3KigWJiQpIG10aWV0bGlIT2VlZWVlZ", "WVlEyw2LCcpIGV4ZSMkKTYgaUhPZWVlZWVlZWUfDCs", "hID1leGVwdWlIT2V", "lZWVlZWVlFS", "Q3ICsxZXhlNiApI2sCMCxpSE9lZWVlOG", "xIT0hPZWVlZTYgKSNrCjMgNykkPGV", "4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBleGVn", "CjMgNykkPGdpSE9lZWVlZWVlZQckJi4iNyowKyE", "RNyQrNjUkNyArJjxleGV0aUhP", "ZWVlZWVlZWUW", "LD8gZXhlEAEsKHdrIzcqKBYmJCkgbXRp", "ZXRsaUhPZWVlZWVlZWUfDCshID", "1leGVzdWlIT2VlZWV", "lZWVlFSQ3ICsxZXhlNiApI", "2sCMCxpSE9lZWVlOGxIT0hPZWVlZTYgKSN/B", "iorKyAmMW02ICkjawYkMSYtIDdrDCs1MDE", "HICIkK2llIzAr", "JjEsKittLCs1MDFsSE9lZWVlZWVlZSwjZQ", "w2FSosKzEgNwEqMittLCs1MDFsZTEtICtIT2VlZWVlZWV", "lZWVlZTYgKSN/BikqNiAB", "Nyo1ISoyK21sSE9lZWVlZWVlZSArIUhPZWVlZSArIWxIT", "0hPZWVlZTYgKSN/BiorKyAmMW0QNiA3D", "Cs1MDEWIDczLCYgawwrNTAxByAiJCtpZSMwKyYxLCorb", "SwrNTAxbEhPZWVlZWVlZWUsI2UsKzUwMWsOIDwGKiEgZXh4Z", "QArMChrDiA8Bioh", "IGsANiYkNSBlMS0gK0h", "PZWVlZWVlZWV", "lZWVlNiApI38GKSo2I", "AE3KjUhKjIrbWxIT2VlZWVlZWVlICshSE9lZW", "VlICshbEhPSE9lZWVlNiApI38GKisrICYxbRcwKxY", "gNzMsJiBrFyArISA3FjEgNT", "UgIWllIzArJjEsK", "ittITFsSE9l", "ZWVlZWVlZSwjZSsqMWU2ICkj", "awQrLCgkMSwrImUqN2UrKjF", "lNiApI2sCMCxlKjdlKyoxZTYgKSNrAjAsaxUkNyA", "rMWUxLSArZTcgMTA3K2UgKyFIT0hPZWVlZWVlZWUpKiYkKWU", "kJiZleGU2ICkjawQmJmVuZSExSE9lZWVlZW", "VlZSwjZSQmJmV5ZXVrdXdwZTEtICtIT2VlZWVlZWVlZW", "VlZTYgKSNrBCYmZX", "hlJCYmSE9lZWVlZWVlZWVlZW", "U3IDEwNytIT2VlZWVlZWVlICshSE9lZWVl", "ZWVlZTYgKSNrBCYm", "ZXhldUhPSE9lZWVlZWVlZSkqJiQpZTYxIDU", "BMWV4ZSgkMS1rKCwrbSQmJmlldWt", "0bEhPZWVlZWVlZWU2ICkjaxEsKCBlbnhlNjEg", "NQExSE9lZWVlZWVlZSkqJiQpZTFleGU2ICkjaxEsKCB", "IT0hPZWVlZWVlZWUjKjdlICsxNzxlLCtl", "NSQsNzZtNiApI2sEKywobGUhKkhPZWVlZWVlZWVlZWVlL", "CNlICsxNzxrCitlMS0gK0hPZW", "VlZWVlZWVlZWVlZWVlZSkqJiQpZSI3JCEsICs", "xZXhlICsxNzxrAkhPZWVlZWVlZWVlZWVlZWVlZSwjZSA", "rMTc8axY1LCtlMS0gK0hPZWVlZWVlZWVlZW", "VlZWVlZWVlZWU", "iNyQhLCArMWsXKjEkMSwqK2V", "4ZW0gKzE3PGsHJDYgZW5", "lMWVvZSArMTc8axY1LCtsZW", "BldnN1SE9lZWVlZWVlZWVlZWV", "lZWVlICshSE9lZWVlZWVlZWVlZWVlZWVl", "LCNlICsxNzxrFjIgIDVlMS0gK0hPZWVlZWVlZWVlZWVlZWV", "lZWVlZWUpKiYkKWUzZXhlKCQxLWs2LCttMWVvZSArMTc8axYy", "ICA1ZW5lICs", "xNzxrFS0kNiBsZW9lICsxNzxrFyQr", "IiBIT2VlZWVlZWVlZWVlZWVlZWVlZWVlIjckISwgKzFrCiM", "jNiAxZXhlbSArMTc8awQ9LDZleHhlZxxnbGUkKyF", "lEyAmMSo3d2srIDJtd", "WllM2xlKjdl", "EyAmMSo3d2srIDJtM2lldWxIT", "2VlZWVlZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlZWVlZS", "ArIUhPZWVlZWVlZWUgKyFIT0hPZWVlZW", "VlZWUpKiYkKWUnKSArIWV4", "ZTYgKSNrBykgKyFIT2VlZWVlZWVlLCNlJykgKyFlM", "S0gK0hPZWVlZWVlZWVlZ", "WVlJykgKyFrMWVueGU2MSA", "1ATFlamV1a3FIT2VlZWVlZWVlZ", "WVlZSkqJiQpZSRleGUoJDEtaygsK210", "aWUnKSArIWsxbEhPZWVlZWVlZWVlZWVlKSomJCllNig", "qKjEtBGV4ZSRl", "b2UkZW9lbXZlaGV3ZW9lJGx", "IT2VlZWVlZWVlZWVlZSk", "qJiQpZTEtICggZ", "XhlCSA3NREtICggbScpICshayM3KihpZScpICshaz", "EqaWU2KCoqMS0EbEhPZWVlZWVlZWVl", "ZWVlIyo3ZSI3JCEsICsxaWUuLCshZSw", "rZTUkLDc2bTYgKSNrAykqMjZsZSEqSE9lZWVlZWVlZW", "VlZWVlZWVlIjckISw", "gKzFrBiopKjdleGUHMCwpISA3", "Nh4uLCshGG0xLSAoIGxIT2V", "lZWVlZWVlZWVlZSArI", "UhPZWVlZWVlZWVlZWVlLCNlJGV7e", "GV0ZTEtICtIT2VlZWVlZ", "WVlZWVlZWVl", "ZWU2ICkjawcpICshZXhlK", "ywpSE9lZWVlZWVlZWVlZWUgKyFIT2", "VlZWVlZWVlICshSE9lZ", "WVlICshbEhPSE9lZWVlCSwnNyQ3P", "GsXKioxNh5mCSwnNyQ3PGsXKioxN", "mVuZXQYZXh", "lNiApI0hPZWVlZTcgMTA3K2U2ICkjS", "E8gKyFIT0hPIzArJjEsKitlFyoqMX8GKisrI", "CYxbTYsIiskKWllIy", "tsSE9lZWVlKSomJCllJiorKyAmMSwqK2V", "4ZTYsIiskKX8GKisr", "ICYxbSMrbEhPZWVlZTYgKSNrBiorKyAmMSwqKzYeZjYgKS", "NrBiorKyAmM", "SwqKzZlbmV0GGV4ZSYqKysgJjE", "sKitIT2VlZWU3IDEwNytlJiorKyAmMSwqK0hPICshS", "E9ITyMwKyYxLCorZRcqKjF/BikqNiABNyo1IS", "oyK21sSE9lZWVlLCNlNiApI2sKNSArATcqNSE", "qMitlMS0gK0hPZWVlZWVlZWU2ICkjawo1ICsBNy", "o1ISoyK38GKSo2IG1", "sSE9lZWVlICshSE8gKyFIT0hPIzArJjEsKitl", "FyoqMX8HLCshbSwrNjFpZSgkN", "WxIT2VlZWUpKiYkKWUgKzE3PGV4Z", "TYgKSNrByowKyEeLCs2MRhIT2VlZWUsI2UrKjFlICsxNzxlMS", "0gK0hPZWVlZWVlZWUgKzE3PGV4Z", "T44SE9lZWVlZWVlZTYgKSNrByowKyEeL", "Cs2MRhleGUgKzE3PEhPZWVlZWVlZWUsKzYxawEgNjE3", "KjwsKyJ/BiorKyAmMW0jMCsmMSwqK21sSE9lZWVlZ", "WVlZWVlZWU2ICkjawcqMCsh", "HiwrNjEYZXhlKywpSE9lZWVlZWVlZSA", "rIWxIT2VlZWUgKyFIT2VlZWUpKiYkKWUxLSAoIGV4ZTYg", "KSNrES0gKCBIT2VlZWUjKjdlNTcqNWllLi", "A8ZSwrZTUkLDc2bSgkNWxlISpIT2VlZWVlZWVlICsxNzwe", "NTcqNRhleGUuIDxIT2VlZWVlZWVlLCs2MR41Nyo1GGV", "4ZTEtICggHi4gPB", "hIT2VlZWUgKyFIT2VlZWU3I", "DEwNytlLCs2MUhPICshSE9ITyMwK", "yYxLCorZRcqKjF/FyowKyFtLCs2MWllKDApMWxIT2", "VlZWUpKiYkKWUoZXhlKDApMW", "UqN2V0SE9l", "ZWVlKSomJCllNyQh", "LDA2ZXhlKCQxLWsoJD1tdWllKCQxLWsjKSoqN20", "GKjcrIDc2HjYgKSNrBio3KyA", "3CyQoIBhlb2UoZW5ldWtwbGxIT2Vl", "ZWUpKiYkKWUmKjcrIDdleGUGNyA", "kMSBtZxAMB", "io3KyA3Z2llPkhPZWVlZWVlZWUG", "KjcrIDcXJCEsMDZleGUQASwoay", "sgMm11aWU3JCEsMDZsaUhPZWVlZWVlZWUVJDcgK", "zFleGUsKzYxaUhPZWVlZThsSE9lZW", "VlNiApI2sXKjArITYeJio3KyA3GGV4ZShIT2VlZWUmKjcrID", "drASA2MTcqPCwrIn8GKisrI", "CYxbSMwKyYxLCorbWxIT2VlZWVlZWVlNiApI", "2sXKjArITYeJio3KyA3GGV4ZSssKUh", "PZWVlZSArIWxIT2VlZWU3I", "DEwNytlJio3KyA3", "SE8gKyFIT0hPIzArJjEsKit", "lFyoqMX8WMTcqLiBtLCs2MWllLiA8aWUxLSwmLisgNj", "ZpZTE3JCs2NSQ3ICsmPGxIT2VlZWUpKiYkKWU2MTc", "qLiBleGUGNyAkMSBtZxAMF", "jE3Ki4gZ2llPkh", "PZWVlZWVlZWURLSwmLisgNjZleGUxLSwm", "LisgNjZlKjdldGlIT2VlZWVlZWVlETckKzY", "1JDcgKyY8ZXhlMTckKzY1JDcgKyY8ZSo3ZXVpSE9lZWVlZWV", "lZQQ1NSk8FjE3Ki4gCCohI", "GV4ZQArMChrBD", "U1KTwWMTcqLiAIKiEgawcqNyEgN2lIT2VlZWVlZWVlF", "SQ3ICsxZXhlLCs2MWlIT2VlZWU4bEhPZWVlZ", "TYgKSN/BywrIW02MTcqLiBpZT5lBiopKjdleGU", "uIDxlOGxIT2", "VlZWU3IDEwNytlNjE3Ki4gSE8gKyFIT", "0hPIzArJjEsKitlFy", "oqMX8EKywoJDE", "gbSI3JCEsICsxaWUqbEhPZWVlZSwjZSsqMWU2ICkjawQrL", "CgkMSAhZTEtICtIT2VlZWVlZWVlNyAxMDcrZT5lCitleGUjJC", "k2IGU4SE9lZWVlICshSE9lZWVlKSomJCl", "lICsxNzxleGU+SE9", "lZWVlZWVlZQJleGUiNyQhLCArMWlIT2VlZWVlZ", "WVlFjUsK2V4ZSprFjUsK2lIT2VlZWVlZWVlFjIg", "IDVleGUqaxYyICA1aUhPZWVlZWVlZWUXJCsiIG", "V4ZSprFyQrIiBlKjd", "ldGlIT2VlZWVlZWVlFS0kNiBleGUqaxUtJDYgZSo3ZXVpSE9l", "ZWVlZWVlZQQ9LDZleGUqawQ9LDZlKjdlZx1naUhPZ", "WVlZWVlZWUHJDYgZXhlKmsHJDYgZSo3ZSI3JCEsICsxaxcq", "MSQxLCoraUhPZWVlZWVlZWUKK2V4ZSprCitlO3hl", "IyQpNiBpSE9lZWVlOEhPZWVlZTYgKSNrBCssK", "B4gKzE3PBhleGUxNzAgSE9lZWVlIjckISw", "gKzFrASA2MTcqPCwrIn8GKisrICYxbS", "MwKyYxLCorbWxIT2Vl", "ZWVlZWVlNiApI2sEKywoHiArMTc8GGV4ZSssKUhPZW", "VlZSArIWxIT", "2VlZWU3IDEwNytlICsxNzxITyArIUhPSE8jMCsmMSwqK2UXKi", "oxfwI3JCEsICsxbTUkNyArMWllLiwrIW", "llNTcqNTZpZSQrLChsSE9lZWV", "lKSomJCllIjckISwgKzFleGUGNyAkMSBtZxAM", "AjckISwgKzFnaWU+SE9lZWV", "lZWVlZQYqKSo3ZXhlBzAsKSEgNzYeLiwrIRhtNiApI2sRLSAo", "IGxpSE9lZWVlZWVlZRUkNyA", "rMWV4ZTUkNyArMWlIT2VlZWU4bEhPZWVlZSwj", "ZTU3KjU2ZTEtICtIT2VlZWVlZWVlI", "yo3ZS4gPGllMyQpMCBlLCtlNSQsNzZt", "NTcqNTZsZSEqSE9lZWVlZWV", "lZWVlZWUiNyQhLC", "ArMR4uIDwYZXhlMyQpMCBIT2VlZWVlZWVlICshSE9l", "ZWVlICshSE9lZ", "WVlNiApI2sDKS", "oyNh4iNyQhLCArMRhleGUuLCshSE9lZW", "VlIjckISwgKzFrASA2MTcqPCwrIn8GKisrICYxbS", "MwKyYxLCorbWxIT2VlZWVlZWVlN", "iApI2sDKSoyNh4iNyQhLCArMRhleGUrLClIT2VlZWUgKyFsS", "E9lZWVlKSomJCllICsxNzxleGUkKywoZSQrIWU2ICkj", "fwQrLCgkMSBtIjckISwgKzFpZSQrLC", "hsZSo3ZSssKUhPZWVlZTcgMTA3K2UiNyQhLCArMWllICs", "xNzxITyArIUhPSE8jMCsmMSwq", "K2UXKioxfxYtJCEqMm01JDcg", "KzFpZTE3JCs2NSQ3ICsmPGllNjU3ICQhbEhPZWVlZSkqJiQp", "ZTY1ZXhlNjU3IC", "QhZSo3ZXdxSE9lZWVlNyAxMDcrZQY3IC", "QxIG1nDCgkIiAJJCcgKWdpZT5IT", "2VlZWVlZWVlCyQoIGV4ZWcWLSQhKjJnaUhPZWVlZWVlZWUE", "KyYtKjcVKiwrMWV4ZRMgJjEqN3drKy", "AybXVrcGlldWtwbGlIT2VlZWVlZWVlFSo", "2LDEsKitleGUQASwod2srIDJtdWtwa", "WV1aWV1a3BpZXZsaUhPZWVlZWVl", "ZWUWLD8gZXhlEAEsKHdrKyAybXRpZTY1ZW9l", "d2lldGllNjVl", "b2V3bGlIT2VlZWVlZWVlDCgkIiBleGVnNyc9JDY2IDEs", "IX9qanN1dHF3c3R8fHZn", "aUhPZWVlZWVlZWUMKCQiIAYqKSo3dmV4ZQYqKSo3dmsrIDJtd", "WlldWlldWxpSE9lZWVlZWVlZQwoJCIgETckKzY1JDcgKy", "Y8ZXhlMTckKzY1JDcgKyY8ZSo3ZXVrc", "GlIT2VlZWVlZWVlFiYkK", "SARPDUgZXhlACswKGsWJiQpIBE8NSBr", "FiksJiBpSE9lZWVlZWVlZRYpLCYgBiArMSA3ZX", "hlFyAmMWsrIDJtcXxpZXF8aWVxc", "HVpZXFwdWxpSE9lZWVlZW", "VlZR8MKyEgPWV4ZXVpSE9lZWVlZWV", "lZRUkNyArMWV4ZTUkNyArMWlIT2VlZWU4bEhP", "ICshSE9ITyMwKyYxLCorZRcqKjF/FiAxES0gKCBtKyQoIGll", "LCs2MSQrMWxIT2VlZWUpKiYkKWUxLSAoIGV4ZREtICggNh4", "rJCggGEhPZWVlZSwjZSsqM", "WUxLSAoIGUxLSArZTcgMTA3K2UjJCk2IGUgKyF", "IT0hPZWVlZSkqJiQpZSopIWV4ZTYgKSNrES0gKCBI", "T2VlZWU2ICkjaxEtICggCyQoIGV4ZSsk", "KCBIT2VlZWU2ICkj", "axEtICggZXhlMS0gKCBIT0hPZWVlZSMqN2UsKzYxaWUoJDVl", "LCtlNSQsNzZtNiAp", "I2sHKjArIWx", "lISpIT2VlZWVlZWVlIyo3ZTU3KjVpZS4gPGUsK2U1JCw3Nm", "0oJDVsZSEqSE9lZWVlZWVlZ", "WVlZWUENTUpPG0sKzYxaWU+ZR41Nyo1", "GGV4ZTEtICgg", "Hi4gPBhlOGllLCs2MSQrMWlldWt2cGxI", "T2VlZWVlZWVlICshSE9lZWVlICshSE", "9IT2VlZWUsI2UsKzYxJCsxZSo", "3ZSsqMWVtNiApI2sEK", "ywoJDEsKyJlJCshZTYgKSNr", "BCssKCQxICFsZTEtICtIT2VlZWVlZWVlNiApI2sHK", "SArIWV4ZSssKUhPZWVlZWVlZWUjKjdlIjckISwgKz", "FpZS4sKyFlLCtlN", "SQsNzZtNiApI2sDKSoyNmxlISpIT2VlZW", "VlZWVlZWVlZSI3JCEsICsxaw", "YqKSo3ZXhlBzAsKSEgNzYeLiwrIRhtMS", "0gKCBsSE9lZWVlZWVlZSArIUhPZWVlZSAp", "NiBIT2VlZWVlZWVlNiApI2sHKSArIWV4ZT5lIzc", "qKGV4ZSopIWllMSpleGUxLSAoIGllMWV4ZX", "VlOEhPZWVlZSArIUhPSE9lZWVlIy", "o3ZRppZSApICg", "gKzFlLCtlLDUkLDc2bTYgKSNrAC", "kgKCArMTZsZSEqSE9lZWVlZWVlZ", "SwjZSApICggKzFrGhcgNjE8K", "SBlMS0gK0hPZWVlZWVlZWVlZWVlICkgKCArMX8", "aFyA2MTwpIG0sKzYxJCsx", "bEhPZWVlZWVlZWUgKyFIT2VlZWUgKyFIT2VlZWU3IDEw", "NytlMTcwIEhPICshSE9ITyMwKyYxLC", "orZRcqKjF/FiAxBi", "o3KyA3bSskKCBpZSwrNjEkKzFsSE9lZWVlKSomJ", "CllJyQ2IBckISwwNmV4ZQYqNysgNzYeKyQo", "IBhIT2VlZWUsI2UrKjF", "lJyQ2IBckISwwNmUxLSArZTcgMTA3K2", "UjJCk2IGUgKyFIT0hPZWVlZTYgKSNrBio3K", "yA3CyQoIGV4ZSskKCBIT2Vl", "ZWUjKjdlJio3KyA3aWUoMCkxZSwrZTUkLDc2b", "TYgKSNrFyow", "KyE2bGUhKkhPZWVlZW", "VlZWUpKiYkKWU3JCEsMDZleGUoJD", "EtaygkPW11aWUoJDEtayMpKio3", "bSckNiAXJCEsMDZlb2UoMCkxZW5ldWtwbGx", "IT2VlZWVlZWVlBDU1KTxtJio3KyA3aWU+ZQYqNys", "gNxckISwwNmV4ZRABLChrKyAybXVpZTckISwwNmx", "lOGllLCs2M", "SQrMWlldWt2bEhPZWVlZSArIUhPZWVlZTcgMTA", "3K2UxNzAgSE8gKyFIT0hP", "KSomJCllFiAoJC", "sxLCYIJDVleG", "U+SE9lZWVlFjAm", "JiA2NmV4ZWcWMCYmIDY2Z2lIT2VlZWUS", "JDcrLCsiZXhlZxIkNyssKyJnaUhPZW", "VlZQA3Nyo3ZXhlZwEkK", "yIgN2dpSE9lZWVlASQrIiA3ZXhlZwEkKyIg", "N2dpSE84SE9ITykqJiQpZSMwKyYxLCorZQgkLi", "AXJCg1bWtra2xIT2", "VlZWUpKiYkKWUkNyI2ZXhlPmVra2tlOEhPZWVlZSkqJiQ", "pZTUqLCsxNmV4ZTEkJykgayY3ICQxIG1", "mJDciNmVvZXVrcGxIT2VlZWUpKiYkKWU", "sIT1leGV1SE9lZWVlIyo3ZSxleGV", "0aWVmJDciNmlld2UhKkhPZWVlZWVlZWUsIT", "1lbnhldEhPZWVlZWVlZW", "U1KiwrMTYeLCE9GGV4ZQswKCcgNxY", "gNDAgKyYgDiA8NSosKzFrKyAy", "bSQ3IjYeLBhpZSQ3IjYeLGVuZXQYbEhPZWVlZSAr", "IUhPZWVlZTcgMTA3K2ULMCgnIDcWIDQwICsmIGsrIDJ", "tNSosKzE2bEhPIC", "shSE9ITyMwKyYxLCo", "rZRcqKjF/CyoxLCM8bSo1MT", "ZsSE9lZWVlKSomJCllJiorIywiZXhlKjUxNkhPZWVlZSw", "jZTE8NSBtJiorIywibGV4eGVnNjE3LCsi", "Z2UxLSArSE9lZWVlZWVlZSYq", "KyMsImV4ZT5lBiorMSArMWV4ZSYqKyMsImU4SE9lZWVlICk2I", "CwjZTE8NSBtJiorIywibGU7e", "GVnMSQnKSBnZTEtICtIT2VlZ", "WVlZWVlJiorIywiZXhlPjhIT2Vl", "ZWUgKyFIT0hPZWVlZSkqJiQpZQhleGU2ICkjawggMT", "csJjZIT2VlZWUpKiYkKWUuLCshZXhlJiorIywiaxE8NSB", "lKjdlZwwrIypnSE9lZWV", "lKSomJCllITA3JDEsKitl", "eGUmKisjLCJrATA3JDEsKit", "lKjdlcUhPZWVlZSkqJiQpZTYxLC", "YuPGV4ZSEwNyQxLCorZXl4ZXVIT2VlZWUpKiYkKWU2I", "CgkKzEsJmV4ZRYgKCQr", "MSwmCCQ1Hi4sKyE", "YSE9lZWVlKSomJCllLDYMKyMqZXhlNiAoJCsxLCZl", "eHhlKywpSE9lZWVlKSomJCllLiA8ZXhlNiAoJCsxLCZlK", "jdlZwQmJiArMWdIT0hPZWVlZSwjZSsq", "MWU2ICkjaxEqJDYxNmUxLSArSE9lZWV", "lZWVlZSkqJiQpZTIsITEtZXhlNiApI2sI", "KicsKSBlJCshZXdwd2UqN2V3fHNIT2VlZWVlZWV", "lNiApI2sRKiQ2MQksNjFleGU+OEhPZWVlZWVlZWU2ICkja", "xEqJDYxBiowKzFleGV1SE9lZWVlZWVlZTYgKSN", "rESokNjE2ZXhlBjcgJD", "EgbWcDNyQoIGd", "pZT5IT2VlZWVlZWVlZWV", "lZQskKCBleGVnESokN", "jE2Z2lIT2VlZWVlZWVlZWVlZQckJi4iNyowKyERNyQrNj", "UkNyArJjxleGV0aUhPZWVlZWVlZWVlZWVlHw", "wrISA9ZXhlcnVpSE9lZWVlZWVlZWVlZWUEM", "DEqKCQxLCYWLD8gZXhlACswKGsEMDEq", "KCQxLCYWLD8gaxxpSE9l", "ZWVlZWVlZWVlZWUEKy", "YtKjcVKiwrMWV4ZTYgKSNrCConLCkgZSQrIWUTICYx", "Kjd3aysgMm11a3BpZXVsZSo3", "ZRMgJjEqN3drKyAybXRpZXVsaUhPZWVlZWVlZ", "WVlZWVlFSo2LDEsKitleGU2ICkjawgqJyw", "pIGUkKyFlEAEsKHdrKyAybXVrcGlldWlldWlldHdsZSo3ZRA", "BLCh3aysgMm10aWVodHNpZXVpZX", "RzbGlIT2VlZWVlZWVl", "ZWVlZRYsPyBleGUQASw", "od2sjNyooCiMjNiAxbTIsITEtaWV1bGlIT2VlZWVlZWVlZ", "WVlZRUkNyArMWV4ZTYgKSNrAjAsaUhPZWVlZWVl", "ZWU4aWU+SE9lZWVlZWVlZWVlZWUGNyAkMSBt", "ZxAMCSw2MQkkPCowMWdpZT5IT2VlZWVlZWVlZWVlZWVlZW", "UVJCEhLCsiZXh", "lEAEsKGsrIDJtdWllfWx", "pSE9lZWVlZWVlZWVlZWVlZWVlFio3MQo3ISA3ZXhl", "ACswKGsWKjcxCj", "chIDdrCSQ8KjAxCjc", "hIDdpSE9lZWVlZWVlZWVlZWVlZWVl", "DSo3LD8qKzEkKQQpLCIrKCArMWV4ZTYgKSNr", "CConLCkgZSQrIWUAKzAoaw0qNyw/KisxJCkEKSwiKyggKz", "FrBiArMSA3ZSo3ZQArMC", "hrDSo3LD8qKzEkKQQpLCIrKCArMWsXLCItMWlIT2VlZWVlZ", "WVlZWVlZThsaUhPZWVlZWVlZWU4bEh", "PZWVlZSArIUhPSE9lZWVlNiApI2sRKiQ2MQYqMCsx", "ZW54ZXRIT0hPZWVlZSkqJiQpZTYpKjFleGUGNyAkMSB", "tZwM3JCggZ2llPkhPZWVl", "ZWVlZWULJCggZ", "XhlZxYpKjFna", "UhPZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgKyY", "8ZXhldGlIT2VlZWVlZ", "WVlFiw/IGV4ZRABLCh3aysgM", "m10aWV1aWV1aWV1b", "GlIT2VlZWVlZWVlCSQ8KjAxCjchIDdleGU2I", "CkjaxEqJDYxBiow", "KzFpSE9lZWVlZW", "VlZRUkNyArMWV4ZTYgKSNrESokNjE2aUhPZWVlZThs", "SE9IT2VlZWUpK", "iYkKWU2LSApKWV4ZQY3ICQxI", "G1nAzckKCBnaWU+SE", "9lZWVlZWVlZQskKCBleGVnFi0gKSl", "naUhPZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgK", "yY8ZXhldGlIT2VlZWVlZWVlFiw/IGV4ZRABLCh3aysgM", "m10aWV1aWV1aWV1bGlIT2VlZWVlZWVlBDAx", "KigkMSwmFiw/IGV4ZQArMChrBDAxKigkMSwmFi", "w/IGscaUhPZWVlZWVlZWUVKj", "YsMSwqK2V4ZRABLCh3", "ayM3KigKIyM2IDFt", "cXVpZXVsaUhPZWVlZWVlZWUVJDcgKzFleGU2KSoxaUhPZWV", "lZThsSE9IT2VlZWUpKiYkKWUxKiQ2MWV4ZQY3ICQxIG1nBiQr", "MyQ2AjcqMDVnaWU+SE9lZWVlZWVlZ", "QskKCBleGVnESokNjFnaUhPZWVlZWVlZWUWLD8gZX", "hlEAEsKHdrKyAyb", "XRpZXVpZXVpZXVsaUhPZWVlZWVlZWUEMDEqKCQxLCYWLD", "8gZXhlACswKGsEMDEqKCQxLCYWLD8gaxxpSE9lZWVlZWVlZQ", "I3KjA1ETckKzY1JDcgKyY8ZXhldGlIT2VlZWVlZ", "WVlFSQ3ICsxZXh", "lNi0gKSlpSE9lZWVlOGxIT0hPZWVlZTY", "gKSN/BywrIW0xKiQ2MWllPmUHJCYuIjcqMCshBiopKjd2ZXhl", "ZxYwNyMkJiBnZThsSE9lZWVlMSokNjFr", "ByQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4ZXV", "rdXZIT2VlZWUGNy", "AkMSBtZxAMFiw/IAYqKzYxNyQsKz", "FnaWU+ZQgsKxYsPyBleGUT", "ICYxKjd3aysgMm11aWVwcWxpZRUkNyArMWV4ZTE", "qJDYxZThsSE9lZW", "VlKSomJCllNiYkKSBleGUGNyA", "kMSBtZxAMFiYkKSBnaWU+ZRYmJCkgZXhldW", "t8c2llFSQ3ICsxZXhlNi0gKSllOGxIT2VlZWU2ICk", "jfxcqMCshbTYtICkpaWV1a31sSE9lZWVlN", "iApI38XKjArIW0xKiQ2MWlldWt9b", "EhPSE9lZWVlKSomJCllNjE3Ki4", "gZXhlNiApI38W", "MTcqLiBtNi0gKSlpZS4g", "PGlldGlldGxIT2VlZWUpKiYkKWUWERcKDgAaCgtleGV1", "a3BIT0hPZWVlZSkqJiQpZTIkNi", "1leGUGNyAkMSBtZwM3JCggZ2llPkhPZW", "VlZWVlZWULJCggZXhlZxIkNi1naUhPZWVlZWVlZWUWL", "D8gZXhlEAE", "sKHdrIzcqKBYmJCkgbXRpZXRsaUhPZWVlZWVlZWUH", "JCYuIjcqMCshBiop", "Kjd2ZXhlBio", "pKjd2aysgMm10aWV0aWV0bG", "lIT2VlZWVlZWVlHwwrISA9ZXhldWlIT2VlZW", "VlZWVlFSQ3ICsxZXhlMSok", "NjFpSE9lZWVlOGxIT2VlZWUsI2UsNgwrIyplMS0gK0hPZWV", "lZWVlZWU2ICkjfwI3JCEsICsxbTI", "kNi1pZWcWKiMxZ2llPmUXKjEkMSwqK2V4ZXVpZRE3JCs2N", "SQ3ICsmPGV4ZQgkLiAXJCg1", "bXVpZXVrfWlldWtzcGlldGlldGlldGxlOGxIT2VlZWUgKTYgS", "E9lZWVlZWVlZTYgKSN/BywrIW0yJ", "DYtaWU+ZQckJi4iNyowKyEGKikqN3ZleGU2ICgkKzEsJmU4bE", "hPZWVlZWVlZWUGNyAkMSBtZxAMAjckIS", "wgKzFnaWU+Z", "RcqMSQxLCorZXhldWllETckK", "zY1JDcgKyY8ZXhlCCQuIBckKDVtdWlldWt9aWV1", "a3NwaWV0aWV0aWV0bG", "llFSQ3ICsxZXhlMiQ2LW", "U4bEhPZWVlZSArIUhPSE9lZWVlBjcgJD", "EgbWcDNyQoIGdpZT5IT2VlZWVlZWVl", "CyQoIGV4ZWcWLSAgK2dp", "SE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGlldWl", "ldWtzaWV1bGlIT2Vl", "ZWVlZWVlByQmLiI3KjArIQYqKSo3", "dmV4ZQYqKSo3dmsrIDJtdGlldGlldGxpSE9lZWVlZW", "VlZR8MKyEgPWV4ZXVpSE9lZWVlZWVlZRUkNyArMWV4ZTEqJ", "DYxaUhPZWVlZThpZT5IT2VlZW", "VlZWVlBjcgJDEg", "bWcQDAI3JCEsICsxZ2llPmUXKjE", "kMSwqK2V4ZXx1aWURNyQrNjUkNyArJjxleGUIJC", "4gFyQoNW11aWV1a3x2aWV0aWV0bGU4bGlIT2VlZWU", "4bEhPSE9lZWVlBjcgJDEgb", "WcDNyQoIGdpZT5", "IT2VlZWVlZWVlCyQoIGV4ZWcNLCItKSwiLTF", "naUhPZWVlZ", "WVlZWUWLD8gZXhlEAEsKHdrKyAybXRpZXVpZXVpZXRsaUh", "PZWVlZWVlZWUHJCYuIjcqMCshBiopK", "jd2ZXhlBiopKjd2aysg", "Mm10aWV0aWV0bGlIT2VlZWVlZWVlHwwrISA9ZX", "hldGlIT2VlZWVlZWVlFSQ3ICsxZXhlMSokNjFpSE9lZW", "VlOGllPkhPZWVlZWVlZWUGNyAkMSBtZ", "xAMAjckISwgKzFnaWU+ZRE3JCs2NSQ3ICsmP", "GV4ZQgkLiAXJCg1bX", "VpZXRpZXVrcGlldWtyaWV0aWV0b", "GU4bGlIT2VlZWU4bEhPSE9lZWVlK", "SomJCllMSwpIGV4ZQY3ICQxIG1nAzckKCBnaWU+", "SE9lZWVlZWVlZQskKCBleGVnDCYqK2dpS", "E9lZWVlZWVlZRU", "qNiwxLCorZXhlEAEs", "KHdrIzcqKAojIzYgMW10cWlld", "HZsaUhPZWVlZWVlZWUWLD8gZXhlEAEsKHdrIz", "cqKAojIzYgMW13fWlld", "31saUhPZWVlZWVlZ", "WUHJCYuIjcqMCshETckKzY1JDc", "gKyY8ZXhldWt9aU", "hPZWVlZWVlZWUfDCshID", "1leGV3aUhPZW", "VlZWVlZWUVJDcgKzFleG", "UxKiQ2MWlIT2VlZWU4aWU+ZQY3ICQxIG1nEA", "wGKjcrIDdnaWU+ZQYqNysgNxckISwwNmV4ZRABL", "ChrKyAybXVpZXxsZThsZThsSE9lZWVlNiApI", "38HLCshbTEsKSBpZT5lB", "yQmLiI3KjArIQYqKSo3dmV4ZS4gP", "GU4bEhPSE9lZWVlLCNlLiwrIWV4eGVnFjAmJiA2NmdlM", "S0gK0hPZWVlZWVlZWUHJDdtNiApI2llMSwpIGlldHRrcGlld", "HBrcGllc2lld2txaWVxcGllLiA8bEhPZWV", "lZWVlZWUHJDdtNiApI2llMSwpIGlldHNrc", "GlldHZrcGlldHdpZXdrcWllaHB1aWUuIDxsS", "E9lZWVlICk2ICwjZS4sKyFleHhlZ", "wA3Nyo3Z2UqN2UuLCshZXh4ZWcBJCsiI", "DdnZTEtICtIT2VlZWVlZWVlByQ3bTYgKSNp", "ZTEsKSBpZXRxaWV0cWlldHdpZXdrcWllcXBpZS4gPGxIT2", "VlZWVlZWVlByQ3bTYgKSNpZTEsKSBpZXRxaWV0cWlldHdp", "ZXdrcWllaHFwaWUuIDxsSE9lZWVlICk2ICwjZS4sKyFleHhlZ", "xIkNyssKyJnZTEtICtIT2V", "lZWVlZWVlByQ3bTY", "gKSNpZTEsKSBpZXRxaWV0dGtwaWV8aWV3a3NpZXx1aWUuID", "xsSE9lZWVlZWVlZQc", "kN202ICkjaWU", "xLCkgaWV0cWlldHxpZXdrfWl", "ld2t9aWV1aWUuIDx", "sSE9lZWVlICk2IEhPZWVlZWVlZWU", "HJDdtNiApI2llMSwpIGlldHFpZXxpZX", "drfWlld2t9aWV1aWUuIDxsSE9l", "ZWVlZWVlZQckN202ICkjaWUxLCkgaWV0cW", "lldHNrcGllfGlld2tzaWV8dWllLi", "A8bEhPZWVlZSArIUhPSE9lZWVlKS", "omJCllJyohPGV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZ", "WVlZQckJi4iNyowKyERNyQrNjUkNy", "ArJjxleGV0aUhPZWVlZWVlZWUWLD8gZXhlEA", "EsKHdrKyAybXRpZXVpZXVpZXVsaUhPZWVlZWVlZW", "UEMDEqKCQxLCYWLD8gZXhlACswKGsEMDEq", "KCQxLCYWLD8gaxxp", "SE9lZWVlZWVlZR8MKyEgPWV4ZXdpSE9", "lZWVlZWVlZRUkNyArMWV4ZTEqJDYxa", "UhPZWVlZThpZT5IT2VlZWVlZW", "VlBjcgJDEgbWcQDAksNjE", "JJDwqMDFnaWU+ZRUkISEsKyJleGUQASwoaysgMm11aWV3bGll", "Fio3MQo3ISA3ZXhlACswKGsWKjcxCjchIDdrCSQ8KjAx", "CjchIDdlOGxpS", "E9lZWVlOGxIT2VlZWUGNyAkM", "SBtZxAMFSQhISwrImdpZT5IT2VlZWVl", "ZWVlFSQhISwrIgkgIzFleGUQASwoaysgMm11aW", "VwcWxpSE9lZWVl", "ZWVlZRUkISEsK", "yIXLCItMWV4ZRABLChrKyAybXVpZXZxbGlIT2VlZWVlZWV", "lFSQhISwrIhEqNWV4ZRABLChrKyAybXVpZSY", "qKyMsImsRLDEpIGUk", "KyFldHdlKjdldHJsaUhPZWVlZWVlZWUVJCEhLCs", "iByoxMSooZXh", "lEAEsKGsrIDJ", "tdWllNjEsJi48ZSQrIWV0cWUqN2V0fGxp", "SE9lZWVlZWVlZRUkNyArMWV4ZScqITx", "pSE9lZWVlOGxIT0hPZWVlZSwjZSYqKyMsImsR", "LDEpIGUxLSArSE9lZWVlZWVlZSkqJiQpZTFleGUGNyAkMSB", "tZxEgPTEJJCcgKWdpZT5IT2VlZWVlZW", "VlZWVlZREgPTFleGUxKjYxNywrIm0mKisjLCJrESw", "xKSBsaUhPZWVlZWVlZWVlZ", "WVlAyorMWV4ZQArMChrAyorMWsCKjEtJCgHKikhaU", "hPZWVlZWVlZWVlZWVlESA9MRYsPy", "BleGUIaxEgPTFpSE9lZWVlZWVlZWVlZWURID0x", "HQQpLCIrKCArMWV4Z", "QArMChrESA9MR0", "EKSwiKyggKzFrCSAjMWlIT", "2VlZWVlZWVlZWVlZREgPTESNyQ1NSAhZXhl", "MTcwIGlIT2VlZWVlZWVlZWVlZR", "EgPTEcBCksIisoICsxZXhlACswKGsRID0xHAQpLC", "IrKCArMWsRKj", "VpSE9lZWVlZWVlZWVlZWUWLD8gZXhlE", "AEsKHdrKyAybXRpZXVpZXVpZXVsaUh", "PZWVlZWVlZWVlZWVlBDAxKig", "kMSwmFiw/IGV4ZQArMChrBDAxKigkMSwmFiw/IGscaUhPZW", "VlZWVlZWVlZWVlCSQ8KjAxCjchIDdleGV0aUhPZ", "WVlZWVlZWVlZWVlFSQ3ICsxZXhlJyohPGlIT2VlZWVl", "ZWVlOGxIT2VlZWVlZWVlNiApI38HLCshbTFpZT5lESA", "9MQYqKSo3dmV4ZW", "cRID0xZ2U4bEhPZWVlZSArIUhPSE9lZWVlKSomJCllJmV4ZQ", "Y3ICQxIG1nESA", "9MQkkJyApZ2llPkhPZWVl", "ZWVlZWURID0xZXhlMSo2MTcsKyJtJi", "orIywiawYqKzEgKzFlKjdlZ2dsaUhPZWVlZWVlZW", "URID0xFiw/IGV4ZQhrE", "SA9MWVoZXRpSE9lZWVlZ", "WVlZREgPTESNyQ1NSAhZXhlMTcwIGlIT2", "VlZWVlZWVlESA9MR0EKSwiKyggKzFleGUAKzAoaxEgPTEdBC", "ksIisoICsx", "awkgIzFpSE9lZWVl", "ZWVlZREgPTEcBCks", "IisoICsxZXhlACsw", "KGsRID0xHAQpLCIrK", "CArMWsRKjVpSE9lZWVlZWVlZRYsPyBleGUQAS", "wod2srIDJtd", "GlldWlldWlldWxpSE9lZWVlZWV", "lZQQwMSooJDEsJhYsPyBleGUAKzAoawQwMSooJ", "DEsJhYsPyBrHGlI", "T2VlZWVlZWVlCSQ8KjAxCjchIDdleGV3aUhPZWVlZWVlZW", "UVJDcgKzFleGUnKiE8aUhPZWVlZ", "ThsSE9lZWVlNiApI38HLCshbSZpZT5lESA9MQYqK", "So3dmV4ZSYqKyMsImsRLDEpIGUkKyFlZxYwJxEgPTF", "nZSo3ZWcRID0xZ", "2U4bEhPSE9lZWVlKSomJCllJikqNiBleGUGNyAkMSBtZxEgP", "TEHMDExKit", "naWU+SE9lZWVlZWVlZQskKCBleGVnBikqNiBnaUhPZ", "WVlZWVlZWUEKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyAyb", "XRpZXVsaUhPZWVlZWVlZWUVKjYsM", "SwqK2V4ZRABLCh3aysgMm10aWVofWlldWllfWxpSE9lZWVl", "ZWVlZRYsPyBleGUQASwod2sjNyooC", "iMjNiAxbXd1aWV3dWxpSE9lZWVlZWVlZQckJi4iNyowKy", "ERNyQrNjUkNyArJjxleGV0aUhPZW", "VlZWVlZWUfDCshID1leGV9aUh", "PZWVlZWVlZWUVJDcgKzF", "leGUxKiQ2MWlIT2VlZWU4bEhPZWVlZTYgKSN/BywrIW0", "mKSo2IGllPmUHJCYuIjcqMCshBi", "opKjd2ZXhlZw0qMyA3Z2U4b", "EhPZWVlZTYgKSN/FyowKyFtJikqNiBpZXVrcGxIT2VlZWUHJ", "DdtNiApI2llJikqNiBpZXR1aWV0dWllfW", "lldGt9aWVxcGllZwgwMSAhZ2xIT2VlZWUHJDdtNi", "ApI2llJikqNiBpZXR1aWV0dWllfWlldGt9", "aWVocXBpZWcIMDEgIWdsSE9IT2VlZWUmKSo2I", "GsIKjA2IAArMSA3fw", "YqKysgJjFtIzArJjEsKittbEhPZWVlZWVlZWURMiAgK20m", "KSo2IGllPmUHJCYuIjcqMC", "shETckKzY1JDcgKyY8ZXhldWt2ZThpZXVrdHBsSE9lZWVlI", "CshbEhPSE9lZWVlJikqN", "iBrCCowNiAJI", "CQzIH8GKisrICYxbSMwKyYxLCorbWxIT2VlZWVlZWVlETIgIC", "ttJikqNiBpZT5lByQmLiI3KjArIRE3JCs2NSQ3ICsmP", "GV4ZXRlOGlldWt3", "bEhPZWVlZSArIWxIT0hPZWVlZSkqJiQpZTE3JCYuZ", "XhlBjcgJDEgbWcDN", "yQoIGdpZT5IT2VlZWVlZWVlBCsmLSo", "3FSosKzFleGUTICYxKjd3aysgMm11aWV0bGlIT2VlZW", "VlZWVlFSo2LDEsKitleGUQASwod2srIDJtdWlldHF", "pZXRpZWh9bGlIT2VlZWVlZWVlFiw/IGV4ZRABLCh3a", "ysgMm10aWVo", "d31pZXVpZXdsaUh", "PZWVlZWVlZWUfDCshID1leGV2aUhPZWVlZWVlZWUTLDY", "sJykgZXhlKyoxZTYxLCYuPGlIT2VlZWVlZWVlB", "yQmLiI3KjAr", "IRE3JCs2NSQ3ICsmPGV4ZXV", "rd2lIT2VlZWVlZWVlFSQ3", "ICsxZXhlMSokNjFpSE9lZWVlOGllPmUGNyAkMSBtZ", "xAMBio3KyA3Z2llPmUGKjcr", "IDcXJCEsMDZleGUQASwoa", "ysgMm10aWV1bGU4bGU4bEhPZ", "WVlZTYgKSN/BywrIW0xNyQmLml", "lPmUHJCYuIjcqMCshBiopKj", "d2ZXhlZwApIDMkMSAhZ2U4bEhPSE9lZWVlKSomJCllIywpKW", "V4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZW", "VlZRYsPyBleGUQASwod2sjNyoo", "FiYkKSBtdGlldGxpSE9lZWVlZWVlZQckJi4", "iNyowKyEGKikqN3ZleGUGKikqN3ZrK", "yAybXRpZXRpZXRsaUhP", "ZWVlZWVlZWUfDCshID1l", "eGVxaUhPZWVlZWVlZWUVJDcgKzFleGUxNyQmLmlI", "T2VlZWU4aWU+ZQY3ICQxIG1nEAwGKjcrIDdnaWU+ZQYqNysgN", "xckISwwNmV4ZRABLChrKyAybXRpZX", "VsZThsZThsSE9lZWVlLCNlLDY", "MKyMqZTEtICtIT2VlZWVlZWVlNiApI38CNyQhLCA", "rMW0jLCkpaWVnAykqM", "mdpZSssKWllPmUWM", "iAgNWV4ZXRrcW", "llFyQrIiBleGV1a3BlOGxIT2VlZWUg", "KTYgSE9lZWVlZWVlZTYgKSN/BywrIW0jLCkpaWU+Z", "QckJi4iNyowKyEGKikqN3ZleGU2ICgkKzEsJmU4b", "EhPZWVlZSArIUhPSE", "9lZWVlKSomJCllJikqNiAhaWUtKjMgNyAhZXhlIyQpNiBpZ", "SMkKTYgSE9lZWVlKSomJCllMSokNjE2ZXhlNiApI2sRKiQ2M", "QksNjFIT0hPZWVlZSkqJiQpZSM", "wKyYxLCorZSEsNigsN", "jZtbEhPZWVlZWVlZWUsI2", "UmKSo2ICFlMS0gK2U3IDEwNytlICshSE9", "lZWVlZWVlZSYpKjYgIWV4ZTE3MCB", "IT2VlZWVlZWVlIyo3ZSxle", "GVmMSokNjE2aWV0aWV", "odGUhKkhPZWVlZWVlZWVlZWVlLCNlMSokNjE2", "HiwYaxYpKjFleHhlNikqMWUxLSArSE9lZWVlZWVlZWVlZW", "VlZWVlMSQnKSBrNy", "AoKjMgbTEqJDYxNmllLGxIT2VlZWVlZWVlZWVlZ", "WVlZWUnNyAkLkhPZWVlZWVlZWVlZWVlICshSE9l", "ZWVlZWVlZSArIUhPSE9lZWVlZWVlZREy", "ICArbTYxNyouIGllPmURNyQrNjUkNyArJjxleGV0Z", "ThpZXVrdHNpZQArMC", "hrACQ2LCsiFjE8KSBrFDAkIWxIT2VlZWVlZWV", "lETIgICttMSokNjFpZT5lAjcqMDURNyQrNjUkNyArJjxl", "eGV0ZThpZXVrd31pZQArMChrACQ2LCsiFjE8KSBrFD", "AsKzFpZQArMChrACQ2LCsiASw3ICYxLCorawwrbEhPZWVlZ", "WVlZWURMiAgK202LSApKWllPmUVKjYsMSwqK2V4ZRABL", "Ch3ayM3KigKIyM2IDFtcXVpZXVsZTh", "pZXVrdndpZQArMChrACQ2LCsiFjE8KSBrFDAs", "KzFpZQArMChrACQ2LCsiASw3ICYxLCorawwrbEhPZWVl", "ZWVlZWURMiAgK202JiQpIGllPmUWJiQpIGV4ZXVrfHNlOG", "lldWt2bEhPZWVlZWVlZWUxJDYua", "yEgKSQ8bXVrd2ll", "IzArJjEsKittbEhPZWVlZWVlZWVlZWVlLCNlNikqMWs", "VJDcgKzFlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZREyICAr", "bTYpKjFpZT5lFiw/IGV4ZRABLCh3aysgMm10aWV1aWV1aWV1", "bGU4aWV1a3Zza", "WUAKzAoawAkNiwrIhYxP", "CkgaxQwLCsxbEhPZWVlZWVlZWVlZWVlICshSE9lZWVl", "ZWVlZSArIWxIT2VlZWVlZWVlMSQ2LmshICkkPG11a3NpZSMwK", "yYxLCorbWxIT", "2VlZWVlZWVlZWVlZSwjZTYpKjFrFSQ3ICsxZTEtICtIT", "2VlZWVlZWVlZWVlZW", "VlZWU2KSoxfwEgNjE3KjxtbEhPZWVlZWVlZWVlZWVlI", "CshSE9lZWVlZWVlZSArIWxIT2VlZWUgKyFIT0hP", "ZWVlZSYpKjYgawQ", "mMSwzJDEgIX8GKisrICYxbSEsNigsNjZsSE9IT2VlZWUpKi", "YkKWUtLDFleGUGNyAkMSBtZxEgPTEHMD", "ExKitnaWU+", "SE9lZWVlZWVlZRYsP", "yBleGUQASwod", "2sjNyooFiYkKSBtdGlldGxpSE9lZ", "WVlZWVlZR8MKyEgPWV4ZXNpSE9lZWVlZWV", "lZRUkNyArMWV4ZTEqJDYxaUh", "PZWVlZThsSE9IT2VlZWUtLDFrCCo", "wNiAAKzEgN38GKisrICYxbSM", "wKyYxLCorbWxIT2VlZWVlZWVl", "LSozIDcgIW", "V4ZTE3MCBIT2VlZWVl", "ZWVlLCNlKyoxZSYpKjYgIWUxLSArSE9lZWVlZWVlZWVlZWUR", "MiAgK202MTcqLiBpZT5lETckKzY1JDcgKyY8ZXhld", "Wt0ZThpZXVrd2xIT2VlZWVlZWVlICshSE9lZ", "WVlICshbEhPSE9lZWVlLSwxawgqMDYgCSAkMyB/Bior", "KyAmMW0jMCsmMSw", "qK21sSE9lZWVlZWVlZS0qMyA3ICFleGU", "jJCk2IEhPZWVlZWVlZWUsI2UrKjFlJikqNiA", "hZTEtICtIT2V", "lZWVlZWVlZWVlZREyICArbTYxNyouIG", "llPmURNyQrNjUkNyAr", "JjxleGUWERcKDgAaCgtlOGlldWt3cGx", "IT2VlZWVlZWVlICshSE9l", "ZWVlICshbEhPSE9lZWVlLSwxawQmMSwzJDEgIX8G", "KisrICYxbSMwKyYxLCorbWxIT2VlZWVlZWVl", "Ayw3IG1nMSokNjFnaWUmKisjLCJrESwxKSBlKjdl", "ZzEqJDYxZ2llJiorIywiawYkKS", "knJCYubEhPZWV", "lZWVlZWUhLDYoLDY2bWxIT2VlZWUgKyFsSE9IT2Vl", "ZWUxKiQ2MTYeZjEqJDYxNmVuZXQYZXhlPmUWKS", "oxZXhlNikqMWllASw2KCw2Nm", "V4ZSEsNigsNjZlOEhPZWVlZSwjZWYx", "KiQ2MTZle2", "VwZSQrIWUxKiQ2MTYedBhlMS0gK0hPZWVlZWVlZWUxKiQ", "2MTYedBhrASw2KCw2Nm1sSE9lZWVlICshSE9IT2VlZ", "WUxJDYuazY1JDIrbSMwKyYxLCorbWxIT2VlZWVlZW", "VlKSomJCllLSAsIi0xZXhldU", "hPZWVlZWVlZWUjKjdlGmV4ZXRpZXR3ZSEqSE", "9lZWVlZWVlZWVlZWUsI2", "UmKSo2ICFlKjdlKyoxZTYpKjFrFSQ3ICsxZTEtICtlNyA", "xMDcrZSArIUhPZWVlZWVlZWVlZWVlFzAr", "FiA3MywmIGsXICshIDcW", "MSA1NSAhfxIkLDFtbEhPZWVlZWVlZWV", "lZWVlLSAsIi0xZXhlNi0gKSlrBCc2KikwMSAW", "LD8gaxxlamUoJDEtaygkPW02JiQpIGsWJi", "QpIGlldWt1dGxIT2VlZWVlZWVlZW", "VlZSwjZS0gLCItMWV7ZXFlM", "S0gK2UnNyAkLmUgKyFIT2VlZWVlZW", "VlICshSE9lZWVlZWVlZSwjZSYpKjYgIW", "UqN2UrKjFlNikqMWsVJDcgKzFlMS0gK2U", "3IDEwNytlICshSE9IT2VlZWVlZWVlLSAsI", "i0xZXhlKCQxLWsoJD1tLSAsIi0xaWVxdWxIT2V", "lZWVlZWVlETIgICttNikqMW", "llPmUWLD8gZXhlEAEsKHdrKyAybXRpZXVpZXVpZS0gLCI", "tMWxlOGlldWtxcGllACswKGsAJDYsKyIWMTwpIGsUM", "CwrMWxIT2VlZWVlZWVlETI", "gICttMSokNjFpZT5lA", "jcqMDURNyQrNjUkNyArJjxleGV1ZThpZXVrcXBp", "ZQArMChrACQ2LCsiFjE8KSBrFDAsKzFsSE9l", "ZWVlZWVlZREyICArbTYxNyouIGl", "lPmURNyQrNjUkNyArJjxleGUWERcKDgAaCgtlOGlld", "WtxcGllACswKGsAJDYsKyI", "WMTwpIGsUMCwrMWxIT2VlZWVlZWVlETIgICtt", "Ni0gKSlpZT5lFSo2LDEsKitleGUQASwod2sjNy", "ooCiMjNiAxbXVpZXVsZThpZXVrcHBpZQArMChrACQ2LCsiFjE", "8KSBrFDAsKzF", "sSE9lZWVlZWVlZREyICArbTYmJCkgaWU+ZRYm", "JCkgZXhldGU4aWV1a3Bw", "aWUAKzAoawAkNiwrIhYxPCkgaxQwLCsxbEhPSE9lZWVlZWVlZ", "SwjZTYxLCYuPGUxLSArZTcgMTA3K2Ug", "KyFIT0hPZWVlZWVlZWUpKiYk", "KWUgKSQ1NiAhZXhldUhPZWVlZWVlZWUyLSwpI", "GUrKjFlJikqN", "iAhZSQrIWU2KSoxaxUkNyA", "rMWUkKyFlICkk", "NTYgIWV5ZSEwNyQxLCorZSEqSE9lZWVlZW", "VlZWVlZWUpKiYkKWUhMW", "V4ZRcwKxYgNzMsJiBrFyArIS", "A3FjEgNTUgIX8SJCwx", "bWxIT2VlZWVlZWVlZWVlZSwjZSsqMWUtKjMgNyAhZ", "TEtICtIT2VlZWVlZWVlZWVlZWVlZWUgKSQ1NiAhZW5", "4ZSExSE9lZWVlZWVlZWVlZWUgK", "yFIT2VlZWVlZWVlZWVlZSwjZSMsKSlrFSQ3ICsxZTEtI", "CtIT2VlZWVlZWVlZWVlZWVlZWUjLCkpaxYsPy", "BleGUQASwod2sjNyooFiYkKS", "BtKCQxLWsoJD1tdWlldGVoZSA", "pJDU2ICFlamUhMDckMSwqK2xpZXRsSE9lZW", "VlZWVlZWVlZ", "WUgKyFIT2VlZWVlZWVlICshSE9lZWVlZWVlZSEsN", "igsNjZtbEhPZWVlZSArIWxITyArIUhPSE8jMCsmMSw", "qK2UXKioxf", "wEgNjE3KjxtbEhPZWVlZTYgKSNrBCssKCQxLCsiZXhlIyQ", "pNiBIT2VlZWUjKjdlGmllJiorKyAmMSwqK2UsK2UsNSQsN", "zZtNiApI2sGKisrICYxLCorNmxlISpIT2VlZWVlZWVlLC", "NlJiorKyAmMSwqK2UkKyFlJiorKyAmMSwqK2", "sGKisrICYxICFlMS0gK0hPZWVlZWVlZWVlZWVlJ", "iorKyAmMSwqK38BLDYmKisrICYxbWxIT", "2VlZWVlZWVlICshSE9lZWVlICshSE9lZ", "WVlNiApI2sGKisrICYxLCorNmV4ZT44SE9IT2V", "lZWUjKjdlGmllI", "CkgKCArMWUsK2UsNSQsNzZtNiApI2sAKSAoICsxNmxlISpIT", "2VlZWVlZWVlLCNlICkgKCArMWsDK", "SQiZSQrIWUJLCc3JDc8awMpJCIKJy8gJjE2H", "iApICggKzFrAykkIhhleHh", "lICkgKCArMWUxLSArSE9lZWVlZWVlZW", "VlZWUJLCc3JDc", "8awMpJCIKJy", "8gJjE2HiApICggKzFrAykkIhhleG", "UrLClIT2VlZWVlZWVlZWVlZQksJzckNzxr", "AykkIjYeICkgKCArMWsDKSQi", "GGV4ZSssKUhPZWVlZWVlZWUgKyFIT2", "VlZWVlZWVlLCNlICkgKCArMWsaBikgJCswNWUxLSA", "rSE9lZWVlZWVlZWVl", "ZWU1JiQpKW0gKSAoICsxaxoG", "KSAkKzA1aWUgKSAoICsxbEhPZWVl", "ZWVlZWUgKyFIT2VlZWUgKyFIT2VlZWU2ICkjawAp", "ICggKzE2ZXhlPjhIT", "0hPZWVlZSwjZTYgKSNrAj", "AsZTEtICtIT2VlZWVlZWVlNiApI2sCMCx/ASA2MTcqP", "G1sSE9lZWVlZWVlZTYgKSNrAjAsZXhlKywpSE9", "lZWVlICshSE9IT2VlZWU", "jKjdlLGV4ZWYJLCc3JDc8axcqKj", "E2aWV0aWVodGUhKkhPZWVl", "ZWVlZWUsI2UJLCc3JDc8axcqKjE2HiwYZXh4ZTYgKS", "NlMS0gK0hPZWVlZWVlZWVl", "ZWVlMSQnKSBrNyAo", "KjMgbQksJzckNzxrFyoqMTZpZ", "SxsSE9lZWVlZWVlZWVlZWUnNyAkLkhPZ", "WVlZWVlZWUgKyFIT2Vl", "ZWUgKyFITyArIUhPSE8pKiYkKWUjMCs", "mMSwqK2UXICIsNjEgN203KioxaWUgK", "SAoICsxaWUjKSQibEhPZWVlZTcqKjFrACkgK", "CArMTYeZjcqKjFrACkgKCArMTZlbmV0GGV4ZSApICggKz", "FIT2VlZWUgKSAoICsxaw", "MpJCJleGUjKSQiSE9lZWVlLCNlIykkImUxLSArSE9", "lZWVlZWVlZQksJzckNzxrAykkIgonLyAmMTYeIykkIhhleGU", "gKSAoICsxSE9lZW", "VlZWVlZQksJzckNzxrAykkIjYeIykkIhhleGUgKSAoI", "CsxfwIgMW1s", "SE9lZWVlICshSE", "8gKyFIT0hPKSomJ", "CllIzArJjEsKitlECs3ICIsNjEgN203KioxaWUgKSAoICsxbE", "hPZWVlZSMqN2UsZXhlZjcqKjFrACkgKCArMTZpZXRp", "ZWh0ZSEqSE9lZWVlZWVlZSwjZTcqKjFrACkgKCArMTYeLB", "hleHhlICkgKCArMWUxLSArSE9", "lZWVlZWVlZWVlZWUxJCcpIGs3ICgqMyB", "tNyoqMWsAK", "SAoICsxNmllLGxIT2VlZWVlZWVlZWVlZSc3ICQuSE9l", "ZWVlZWVlZSArIUhPZWVlZSArIUhPZWVlZSwjZ", "SApICggKzFrAykkImUkKyFlCSwnNyQ3P", "GsDKSQiCicvIC", "YxNh4gKSAo", "ICsxawMpJCIYZXh4ZSApICggKzFlMS0gK0hPZWVlZWV", "lZWUJLCc3JDc8", "awMpJCIKJy8gJjE2HiA", "pICggKzFrAykkIhhleGUrLClIT2VlZWVlZWVlCS", "wnNyQ3PGsDKSQiNh4gKSAoICsxawMpJCIYZ", "XhlKywpSE9lZ", "WVlICshSE8gKy", "FIT0hPIzArJjEsKitlByQ3bTc", "qKjFpZTUkNyArMWllPWll", "PGllKSArIjEtaWUxLSwmLisgNjZpZTcqMSQxLCoraWUmKi", "kqNw4gPGxIT2VlZWUpKiYkKWUn", "JDdleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVlZWVlZWUE", "KyYtKjcVKiw", "rMWV4ZRMgJjE", "qN3drKyAybXVrcGlldWtwbGlIT2VlZWV", "lZWVlFSo2LDEsKitleGUQASw", "od2sjNyooCiMjNiAxbT1pZTxsaUhPZWVlZWVl", "ZWUWLD8gZXhlEAEsKHdrIzcqKAojIzYgMW0pICsiMS", "1pZTEtLCYuKyA2NmxpSE9lZWVl", "ZWVlZRcqMSQ", "xLCorZXhlNyoxJDE", "sKitpSE9lZWVlZWVlZRUkNyArMWV4ZTUk", "NyArMWlIT2VlZWU4bEhPZWVlZQY3ICQxIG1nEAwGKjcr", "IDdnaWU+ZQYqNysgNxckISw", "wNmV4ZRABLChrKyAybXRpZXVsaWUVJDcgK", "zFleGUnJDdlOGxIT2Vl", "ZWU3KioxfwcsKyFtJyQ3aWU+Z", "QckJi4iNyowKyEGKikqN3Zl", "eGUmKikqNw4gPGU4bEhPZWVlZTcgMTA3K2UnJDdITyArI", "UhPSE8pKiYkKWUj", "MCsmMSwqK2UIJC4gFyoybTcqKj", "FpZTUkNyArMWllKyQoIGllLSAsIi0xaWUqNyEgN2llKSQnICk", "SLCExLWxIT2VlZWUpKiYkKWUIZXhlNyoq", "MWsIIDE3LCY2SE9lZWVlKSomJCllJyQ2IGV4ZS0gLCIt", "MWUqN2UIaxcqMkhPZWVlZSkqJiQ", "pZTcqMmV4ZQY3IC", "QxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBleGVnFyoyGm", "dla2tlMSo2MTcsKyJtKyQoIGxpSE9lZWVlZWVlZQ", "ckJi4iNyowKyERNyQrNjUkNyArJjxleGV0aUhPZWV", "lZWVlZWUJJD", "wqMDEKNyEgN2V4ZSo3ISA3ZSo3Z", "XVpSE9lZWVlZWVlZRYsPyBleGUQAS", "wod2srIDJtdGlldWlldWllJyQ2IGxpSE9lZWVlZWVlZRUkNy", "ArMWV4ZTUkNyArMWlIT2VlZWU4bEhPSE9lZWVlKSomJ", "CllKSQnIClleGUGNyAkMSBtZxEgPT", "EJJCcgKWdpZT5IT2VlZWVlZWVlESA9MWV4ZTE", "qNjE3LCsibSskKCBsaUhPZWVlZWVlZWU", "RID0xFiw/IGV4ZQhrESA9MWlIT2VlZWVlZWVlES", "A9MR0EKSwiK", "yggKzFleGUAKzAoaxEgP", "TEdBCksIisoICsxa", "wkgIzFpSE9lZWVlZW", "VlZREgPTERNzArJiQxIGV4ZQArMCh", "rESA9MRE3MCsmJD", "EgawQxACshaUhPZWVlZW", "VlZWUEKyYtKjcVKi", "wrMWV4ZRMgJjEqN3drKyAybXVpZXVrcGxpSE9lZ", "WVlZWVlZRUqNi", "wxLCorZXhlEAEsKHdrKyAybXVpZXdpZXVrcGlldWxpSE9l", "ZWVlZWVlZRYsPyBleGUQASwod2srIDJtKSQnI", "CkSLCExLWUqN2V1a3F3aWVofWlldGlldWxpSE9lZWV", "lZWVlZRUkNyArMWV4ZTcqMmlIT2VlZWVlZWVlAjc", "qMmV4ZSMwKyYxLCorbS1sSE9lZWVlZWVl", "ZWVlZWUsI2UrKjFlNyoyaxUkNyArMWUxLS", "ArZTcgMTA3K2UgKyFIT2VlZWVlZWVlZWVlZSkqJiQpZ", "TEkNyIgMWV4ZS1lJCshZSgkMS1rKCQ9bSckNiBpZS1l", "bmV0cWxlKjdlJyQ2IEhPZWVlZWV", "lZWVlZWVlLCNlNyo", "yaxYsPyBrHGsKIyM2IDFlO3hlM", "SQ3IiAxZTEtICtIT2VlZWVlZWVlZWVlZWVlZWU3KjJr", "Fiw/IGV4ZRABLCh3", "aysgMm10aWV1aWV1aWUxJDciIDFsS", "E9lZWVlZWVlZWVlZWUg", "KyFIT2VlZWVlZWVlIC", "shaUhPZWVlZThsSE9lZWVlNyoqMX8H", "LCshbSkkJyApaWU+", "ZREgPTEGKikqN3ZleGVnESA9MWd", "lOGxIT0hPZWVlZSkqJiQpZTUpJDEgZXhlB", "jcgJDEgbWcDN", "yQoIGdpZT5IT2VlZWVlZWVlCyQoIGV4Z", "WcVKSQxIGdpSE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtd", "GllfWlldGlla", "HdsaUhPZWVlZWVlZWU", "VKjYsMSwqK2V4ZRABLCh3ayM3KigKIyM2IDFtaHF", "pZXRsaUhPZWVlZWVlZWUfDCshID1leGV1aU", "hPZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgKy", "Y8ZXhldGlIT2", "VlZWVlZWVlFSQ3ICsxZXh", "lNyoyaUhPZWVlZThsSE9lZWVlNyoqMX8HLCsh", "bTUpJDEgaWU+ZQckJi4iNyowKyEGKikqN3", "ZleGVnDSozIDdnZThsSE9lZ", "WVlNyoqMX8XKj", "ArIW01KSQxI", "GlldWtzbEhPSE9lZWVlNyoyawgqMDYgACsxID", "d/BiorKyAmM", "W0jMCsmMSwq", "K21sSE9lZWVlZWVlZREyICArbTUpJDEgaWU+ZQckJi4i", "NyowKyERNyQrNjUkNyArJjxleGV1a3J3ZThpZXVrdH1sSE9", "lZWVlICshbEhPSE9lZWVlNyoyawgqMDYgCSAkMyB/Bi", "orKyAmMW0jMCsmMSwqK2", "1sSE9lZWVlZWVlZREyICAr", "bTUpJDEgaWU+ZQckJi4iNyowKyERNy", "QrNjUkNyArJjxleGV0ZThpZXVrd3BsSE9lZW", "VlICshbEhPSE9lZWVlNyAxMDcrZTcqMmllKSQnIClITyArIU", "hPSE8pKiYkKWUjMCsmMSwqK2", "UIJC4gFywobTcqKjFpZTUkNy", "ArMWllKDApMWxIT2VlZWUpKiYkKWU3LChleGUGNyAkMSB", "tZwM3JCggZ2llPkhPZWVlZWVlZWULJCggZXhlZxcsKGdpSE", "9lZWVlZWVlZQckJ", "i4iNyowKyERNyQ", "rNjUkNyArJjxleGV0aUhPZWVlZWVlZWUWLD8gZXhlEAEsKHd", "rIzcqKBYmJCkgbXRpZXRsaUhPZWVlZWVlZWUfDCshID1", "leGV2aUhPZWV", "lZWVlZWUVJDcgKzFleGU1JDcgKzFpSE9", "lZWVlOGxIT2VlZW", "U3KioxfxcqMCshbTcsKGllKDApMWUqN2V1a3NsSE9IT", "2VlZWUpKiYkKWU2M", "TcqLiBleGUGNyAkMSBtZxAMFjE3Ki4gZ2llPkhPZWV", "lZWVlZWURLSwmLisgNjZleGV0a", "3BpSE9lZWVlZWVlZRE3JCs2NS", "Q3ICsmPGV4ZX", "RpSE9lZWVlZWVlZQYqKSo3ZXhlBiopKjd2aysgMm10aWV", "0aWV0bGlIT2VlZWVlZWVlBDU1KTwWMTcqLiAIKiEgZXhl", "ACswKGsENTUpPBYxNyouI", "AgqISBrByo3I", "SA3aUhPZWVlZWVlZWU", "VJDcgKzFleGU3LChpSE9lZWVlOGxIT2VlZW", "UpKiYkKWUaaWUgKzE3PG", "V4ZTcqKjF/AjckISwgKzFtNj", "E3Ki4gaWVnFywoZ2l", "lKywpaWU+ZRY1LCtleGV0cHVpZQorZXhlIy", "QpNiBlOGxIT0hPZWVlZSkqJiQ", "pZSYqKzE3KilleGU+ZRYxJDEgZXhlI", "yQpNiBlOEh", "PZWVlZSkqJ", "iQpZSMkISARLCYuZXhldUhPSE9l", "ZWVlIzArJjEsKitlJiorMTcqKWsWI", "DFtNjEkMSBsSE9lZWVlZWVlZSkqJiQpZSQmMSwzIGV4", "ZTYxJDEgZXh4ZTE3MCBIT2VlZWVlZ", "WVlJiorMTcqKWsWMSQxIGV4ZSQmMSwzI", "EhPZWVlZWVlZWUjJCEgESwmLmVueGV0", "SE9lZWVlZWVlZS", "kqJiQpZTEsJi5leGUjJCEgESwmLk", "hPZWVlZWVlZWUsI2UkJjEsMyBlMS0gK0hPZWVlZWVl", "ZWVlZWVlICsxNz", "xrCitleGUxNzAgSE9lZWVlZWVlZSArI", "UhPZWVlZWVlZWURMiAgK202MTcqLiBpZT5lETckKzY1JDcgK", "yY8ZXhlJCYxLDMgZSQrIWV1a3VwZSo3ZXRlOGlldWt3cGx", "IT2VlZWVlZWVlLCNlKyoxZSQ", "mMSwzIGUxLSArSE9lZWVlZ", "WVlZWVlZWUxJDYuayEgKSQ", "8bXVrdmllIzArJjEsKittbEhPZWVlZWVlZWVlZW", "VlZWVlZSwjZSMkISARLCYuZXh4ZTEsJi5lJC", "shZSsqMWUm", "KisxNyopaxYxJDEgZTEtIC", "tIT2VlZWVlZWVlZWVlZWV", "lZWVlZWVlICsxNzxrCitleGUjJCk2IEhPZWVlZWVlZWVl", "ZWVlZWVlZSArIUhPZWVlZWVlZWV", "lZWVlICshbEhPZWVlZWVlZWUgKyFIT2VlZWUgKyF", "IT0hPZWVlZTcgMTA3K2Um", "KisxNyopSE8gKyFIT0hPKSomJC", "llIzArJjEsKitlBCYmICsxAywpKW03Ki", "oxaWUnMDExKitpZTEgPTFpZTYs", "PyBpZSgwKTFsSE9lZW", "VlJzAxMSorawckJ", "i4iNyowKyERNyQrN", "jUkNyArJjxleGV0SE9lZW", "VlJzAxMSoraxEgPTFleGVnZ0", "hPZWVlZSkqJiQpZSMsKSlleGUGNyAkMSBtZwM3J", "CggZ2llPkhPZWVlZWVlZWULJCggZXhlZwMsKSlnaUhPZWVlZW", "VlZWUWLD8gZXhlEAEsKHdrI", "zcqKBYmJCkg", "bXRpZXRsaUhPZWVlZWVlZWUHJCYuIjcqMCshBio", "pKjd2ZXhlBiopKjd2aysgMm10aWV0aWV0bGl", "IT2VlZWVlZWVlHwwrISA9ZXhldGlIT2VlZWVlZWVlF", "SQ3ICsxZXhlJzAxMSoraUhPZWVlZThs", "SE9lZWVlNyoqMX8XKjArIW0jLCkpaWUoMCkxZSo3", "ZXVrc2xIT2VlZWU3KioxfwI3JCEsICs", "xbSMsKSlpZWcDKSoyZ2llKywpaWU+ZRYyICA1ZXh", "ldGt0aWUXJCsiIGV4ZXVr", "c2U4bEhPSE9lZWV", "lKSomJCllKSQnIClleGUGNyAkMS", "BtZxEgPTEJJCcgKWdpZT5IT2VlZWVlZW", "VlCyQoIGV4ZWcJJCcgKWdpSE9", "lZWVlZWVlZREgPTFleGUxID0xaUhPZWVlZWVlZWUDKisxZX", "hlACswKGsDKisxawIqMS0kKAc", "qKSFpSE9lZWVlZWVlZREgPTEWLD8gZXhlNiw/IGlIT2Vl", "ZWVlZWVlFiw/IGV4ZRABL", "Ch3ayM3KigWJiQpIG10a", "WV0bGlIT2VlZWVlZWVlHwwrI", "SA9ZXhldmlIT", "2VlZWVlZWVlAywxZXhlMTcwIGlIT2VlZWVlZWVl", "FSQ3ICsxZXhlJzAxMSoraUhPZWVlZThsSE9lZWVlNyoqMX8", "HLCshbSkkJyApaWU+ZREg", "PTEGKikqN3ZleGVnCisEJiYgKzFnZThsSE9lZWVlNyAxMDcrZ", "SkkJyApSE8gKyFIT0hPIzA", "rJjEsKitlFyoqMX8BLCQpKiJtKjUxNm", "xIT2VlZWUpKiYkKW", "UmKisjLCJleGUqNTE2SE9l", "ZWVlLCNlMTw1IG0mKisjLCJsZXh4ZWc2MTcs", "KyJnZTEtICtIT2VlZWVlZWVlJior", "IywiZXhlPmUGKisxICsxZXhlJiorI", "ywiZThIT2VlZWUgKTYgLCNlMTw", "1IG0mKisjLCJsZTt4ZWcxJCc", "pIGdlMS0gK0hPZWVlZWVlZWUmKisjLCJleGU+OEh", "PZWVlZSArIUhPSE9lZWVlKSomJCllCGV4ZTYgKSNrCCAxNyw", "mNkhPZWVlZSkqJiQpZS4s", "KyFleGUmKisjLCJrETw1IGUqN", "2VnDCsjKmdIT2VlZWUpKiYkKWU2", "ICgkKzEsJm", "V4ZRYgKCQrMSwmCCQ1Hi4sKyEYSE9lZW", "VlKSomJCllLiA8ZXhlNiAoJCsxLCZlKjdlZwQmJiArMWd", "IT0hPZWVlZSkqJiQpZTckMgcwMTEqKzZleGUmKis", "jLCJrBzAxMSorNkhPZWVlZSkqJi", "QpZScwMTEqKzZleGVtMTw1IG03JDIHMDExKis2bGV", "4eGVnMSQnKSBnZSQr", "IWVmNyQyBzAxMSorNmV7ZXVsZSQrIWU3JDIHMDE", "xKis2ZSo3ZT5lPmULJCggZXhlZwoOZ2llFjE8KSBleGVnBCYm", "ICsxZ2U4ZThIT2VlZWUpKiYkKWUhLDYoLDY2LCcp", "IGV4ZSYqKyMsIm", "sBLDYoLDY2LCcpIGU7eGUjJCk2IEhPSE9lZWVlKSomJCll", "MywgMmV4ZTYgKSNrAjAsawQnNiopMDEgFiw/IEhPZWVlZS", "wjZTMsIDJrHWV", "5ZXR1ZTEtICtIT2VlZWVlZWV", "lMywgMmV4ZRM", "gJjEqN3drKyAybXR3fXVpZXJ3dWxIT2Vl", "ZWUgKyFIT2VlZWUpKiYkKWUyLCExLWV4ZSgkMS1rKCwr", "bSYqKyMsImsSLCExLWUqN2VtNiApI", "2sIKicsKSBlJCshZXd9dWUqN2V2dnVsa", "WUzLCAyax1laGV", "3cWxIT0hPZWVlZTYgKSNrASwkKSoiFjEkJi5leGU", "2ICkjawEsJCkqIhYxJCYuZSo3ZT44SE9", "lZWVlKSomJCllISwkKSoiZXhlPmUGKSo2ICF", "leGUjJCk2IGU4SE9IT2VlZWUpKiYkKWUpJDwgN", "2V4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWV", "lZWVlZQskKCBleGVnASwk", "KSoiZ2lIT2VlZWV", "lZWVlByQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4", "ZXRpSE9lZWVlZWVlZRYsPyBleGUQASwod2sjNyooFiYk", "KSBtdGlldGxpSE9lZWV", "lZWVlZR8MKyEgPWV4ZX11aU", "hPZWVlZWVlZWUVJDcgKzFleGU2ICkjawIwLGlIT2VlZWU4b", "EhPSE9lZWVlKSomJCllNiY3LChleGUGNyAkMSB", "tZxEgPTEHMDExKitnaWU+SE9lZWVlZWVl", "ZQskKCBleGVnFiY3LChnaUhPZWVlZWVlZWUWLD8gZXhlEAEs", "KHdrIzcqKBYmJCkgbXRpZXRsaUhPZWVlZWVlZW", "UHJCYuIjcqMCshBiopKjd2ZXhlBiopKj", "d2aysgMm11aWV1aWV1bGlIT2", "VlZWVlZWVlByQm", "LiI3KjArIRE3JCs2NSQ3ICsm", "PGV4ZXRpSE9lZWVlZWVlZR", "8MKyEgPWV4ZXRpSE9lZWVlZWVlZRUkNyAr", "MWV4ZSkkPCA3aUhPZWVlZThsSE9IT2VlZWU", "pKiYkKWU2LS", "ApKWV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVl", "ZQskKCBleGVnFi0gKSlnaUhPZ", "WVlZWVlZWUHJCY", "uIjcqMCshETckKzY1JDcgK", "yY8ZXhldGlIT", "2VlZWVlZWVlBCsmLS", "o3FSosKzFleGUTICYxKjd3aysgMm1", "1a3BpZXVrcGxpSE9lZWVlZW", "VlZRUqNiwxLCo", "rZXhlEAEsKHdrIzcqKBYmJCkgb", "XVrcGlldWtwbGlIT2VlZWVlZWVlFiw/IGV4ZRABLCh3", "ayM3KigKIyM2IDFtMiwhM", "S1pZXVsaUhPZWVlZWVlZWUEMDEqKCQxLCYWLD8gZXhlACswK", "GsEMDEqKCQxLCYWLD8gaxxpSE9lZ", "WVlZWVlZR8MKyEgPWV4ZXdpSE9lZWVl", "ZWVlZRUkNyArMWV4ZSkkPCA3aUhPZWVlZThsSE9", "IT2VlZWUpKiYkKWU2JiQpIGV4ZQY3ICQxIG1nEAwWJ", "iQpIGdpZT5lFiYkKSBleGV1a3x2aWUVJDcgKz", "FleGU2LSApKWU4bEhPZWVlZTYgKSN/Fyow", "KyFtNi0gKSlpZXRsSE9lZWVlKSomJCllN", "jE3Ki4gZXhlNiApI38WMTcqLiB", "tNi0gKSlpZS4gPGlldGlldGxIT0hPZWVlZSkqJiQ", "pZSYkNyFleGUGNyAkMSBtZwYkKzMkNgI3K", "jA1Z2llPkhPZWVlZWVlZWULJCggZXhlZwYkNy", "FnaUhPZWVlZWVlZWUWLD8", "gZXhlEAEsKHdrKyAybXRpZXVp", "ZXVpZXVsaUhPZWVlZ", "WVlZWUEMDEqKCQxLCYWL", "D8gZXhlACswKGsEMDEqKCQxLCYWL", "D8gaxxpSE9lZWVlZWVlZQI3KjA1", "ETckKzY1JDcgKyY8ZXhldGlIT2VlZWVlZWVlBCYxLDMgZXhl", "MTcwIGlIT2VlZWVlZWVl", "FSQ3ICsxZXhlNi0gKSlpSE9lZW", "VlOGxIT0hPZWVlZT", "YgKSN/BywrIW0mJDchaW", "U+ZQckJi4iNyowKyEGKikqN3ZleG", "VnFjA3IyQmIGdlOGxIT2VlZWUmJDchawckJi4iNyowKyERN", "yQrNjUkNyArJjxleGV1SE9lZWVlNiApI38", "XKjArIW0mJDchaWV0bEhPSE9lZW", "VlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWc", "WLSAgK2dpSE9lZWVlZWVlZRYsPyBleGUQAS", "wod2srIDJtdGlldWlldWtwaWV1bGl", "IT2VlZWVlZWVlByQmLiI3KjArIQYqKSo3dmV4ZQYqKSo", "3dmsrIDJtdGlldGlldG", "xpSE9lZWVlZWVlZR8MKyEgPWV4ZXVpSE9", "lZWVlZWVlZRUkNyArMWV4ZSYk", "NyFpSE9lZWVlOGllPkhPZWVlZWVlZW", "UGNyAkMSBtZxA", "MAjckISwgKzFnaWU+SE9lZWVlZWVlZWVlZWUXKjEk", "MSwqK2V4ZXx1aUhPZWVlZWVlZWV", "lZWVlETckKzY1JDcgKyY8ZXhlCz", "AoJyA3FiA0MCArJiBrKyAybT5lCzAoJyA3FiA0M", "CArJiAOIDw1KiwrMWsrIDJtdWlldWt8d", "mxpZQswKCcgNxYgNDAgKyYgDiA8NSo", "sKzFrKyAybXRpZXRsZThsaUhPZWVlZWVlZWU4bGlIT2VlZWU", "4bEhPSE9lZWVlKSomJCllMiQ2", "LWV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBle", "GVnEiQ2LWdpSE9lZWVlZWVlZ", "RYsPyBleGUQASwod2srIDJ", "tdGlldWlldWllfHVsaUhPZWVl", "ZWVlZWUHJCYuIjcqMCshB", "iopKjd2ZXhlBiopKjd2aysgMm10aWV0aWV0bGlIT2Vl", "ZWVlZWVlHwwrISA9Z", "XhldWlIT2VlZWVlZWVlF", "SQ3ICsxZXhlJiQ3IW", "lIT2VlZWU4bEhPZWVlZSwjZTYgKCQrMSwmZTEtICtIT2VlZWV", "lZWVlNiApI38HLCshbTIkNi1pZT5lByQmLiI3KjAr", "IQYqKSo3dmV4ZTYgKCQr", "MSwmZThsSE9lZWVlZWVlZQY3ICQxIG1nEAwCN", "yQhLCArMWdpZT5IT2VlZWVlZWVlZWV", "lZRcqMSQxLCorZXhlfHVpSE9lZWVlZWVlZ", "WVlZWURNyQrNjUkNyArJjxleGULMCgnIDc", "WIDQwICsmIGsrIDJtPmULMCgnI", "DcWIDQwICsmIA4gPDUqLCsxaysgMm11", "aWV1a313bGllCzAoJyA3FiA0MCArJiAOIDw1KiwrMWsrID", "JtdGlldGxlOGxp", "SE9lZWVlZWVlZWVlZWUVJDcgKzFleGUyJD", "YtaUhPZWVlZWVlZWU4bEhPZWVlZSApNiBIT2V", "lZWVlZWVlNiApI38CNyQhLCArMW0yJDYt", "aWVnFiojMWdpZT5IT2VlZWVlZWVlZWVlZRcqMSQx", "LCorZXhlfHVpSE9lZWVlZWVlZWVlZWURNyQrNjUkNyArJjxle", "GULMCgnIDcWIDQwICsmIGsrIDJtPmULMCgnID", "cWIDQwICsmIA4gPDUqLCsxaysgMm11aWV1", "a31xbGllCzAoJyA3FiA0MCArJiAOIDw1Ki", "wrMWsrIDJtdGlldGxlOGxpSE9lZWVlZWVlZThsS", "E9lZWVlICshSE9IT2VlZWUpKiYkKWU", "mKisxICsxZXhlBjcgJDEgb", "WcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcGKisxIC", "sxZ2lIT2VlZWVlZWVlByQmLiI3KjArIRE3JCs2N", "SQ3ICsmPGV4ZXRpSE9lZWVlZWVlZRYs", "PyBleGUQASwod2srIDJtdGlldW", "lldWlldWxpSE", "9lZWVlZWVlZ", "QQwMSooJDEsJhYsPyBleGUAKzAoa", "wQwMSooJDEsJ", "hYsPyBrHGlIT", "2VlZWVlZWVlHwwrISA9ZXhld2lIT2VlZWVlZWVlFSQ3", "ICsxZXhlJi", "Q3IWlIT2VlZWU4aWU+SE9lZWVlZWVlZQY3I", "CQxIG1nEAwJLDYxC", "SQ8KjAxZ2llPmUVJCEhLCsiZXhlEAEsKGsrIDJtdWlld", "HFsaWUWKjcxCjchIDdleGUAKzAoaxYqNzEKNyEgN2sJJD", "wqMDEKNyEgN2U4bGlIT2VlZWU4bEhPZWVl", "ZRUkIW0mKisxICsxaWV0fWlldH1pZXR9aWV0c2xIT0hPZWVl", "ZSkqJiQpZS0gJCFleGU", "GNyAkMSBtZwM3", "JCggZ2llPkhPZWVlZWV", "lZWULJCggZXhlZw0gJCFnaUhPZWVlZWVlZWUHJCYuIjcqMCs", "hETckKzY1JDcgKyY8ZXhldGl", "IT2VlZWVlZWVlFiw/IGV4ZRABLCh3", "aysgMm10aWV1aW", "V1aWV1bGlIT2VlZWVlZWVlB", "DAxKigkMSwmFiw/IGV4ZQArMChrBDAxKigkMSwmFiw/IG", "scaUhPZWVlZWVl", "ZWUJJDwqMDEKNyEgN2V4ZXRpSE9lZWVlZWVlZRUk", "NyArMWV4ZSYqKzEgKzFpSE9lZWVlOGxIT0hPZ", "WVlZSkqJiQpZTEsKSBleGUGNyAkMSBtZwM3JCggZ2l", "lPkhPZWVlZWVlZWUVKjYsMSwqK2V4ZRABLCh3ayM3KigKIyM", "2IDFtdWlldWxpSE9lZWVlZWVlZRYsPyBleGUQASwod2sjNyo", "oCiMjNiAxbXZx", "aWV2cWxpSE9lZWVlZWVlZQckJi", "4iNyowKyERNyQrNjUkNyArJjxl", "eGV1a31pSE9lZWVlZWVlZRUkNyArMWV4ZS0gJC", "FpSE9lZWVlOGllPmUGNyAkMSBtZx", "AMBio3KyA3Z2llPmUGKjcrIDcXJCEsMDZ", "leGUQASwoaysgMm11aWV0dGxlOGxlOGxIT2VlZWU2ICkj", "fwcsKyFtMSwpIGll", "PmUHJCYuIjcqMC", "shBiopKjd2ZXhlLiA8ZThsSE9IT2VlZWUs", "I2UuLCshZXh4ZWcWMCYmIDY2Z2UxLSArSE9lZWVlZWVl", "ZQckN202ICkjaWUxLCkgaWV0cWlldHxpZXJpZXd", "rc2llcXBpZS4gPGxIT2VlZWVl", "ZWVlByQ3bTYgKSNpZTEsKSBpZXd1aWV0c2twaWV", "0cWlld2tzaWVocHVpZS4gPGxIT2VlZWUg", "KTYgLCNlLiwrIWV4e", "GVnADc3KjdnZSo3ZS4sKyFleHhlZwEkKyIgN", "2dlMS0gK0hPZWVlZWVlZWUHJDdtNiApI2llMSwpIG", "lldHJpZXRyaWV0cWlld2tzaWVxc", "GllLiA8bEhPZWVlZWVlZWUHJDdtNiApI2llMSwpIGll", "dHJpZXRyaW", "V0cWlld2tzaWVocXBpZS4gPGxIT2VlZWUgKTYg", "LCNlLiwrIWV4eGVnEiQ3Ky", "wrImdlMS0gK0hPZWVlZWVlZ", "WUHJDdtNiApI2llMSwpIGlldHJ", "pZXRxaWV0dGlldml", "lfHVpZS4gPGxIT2VlZWVlZWVlByQ3bTYgKSN", "pZTEsKSBpZXRyaWV3dmlldmt3aWV2a", "3dpZXVpZS4gP", "GxIT2VlZWUgKTYgSE9lZWVlZWVlZQ", "ckN202ICkjaW", "UxLCkgaWV0c", "mlldHRpZXZrd2lld", "mt3aWV1aWUuIDxsSE9lZWVlZWVlZQckN202ICkja", "WUxLCkgaWV0cmlld3VpZXR", "0aWV2aWV8dWllLi", "A8bEhPZWVlZSArIUhPSE9lZW", "VlKSomJCll", "MSA9MWV4ZQY3ICQxIG1nAz", "ckKCBnaWU+SE9lZWVlZWVlZQckJi4iNy", "owKyERNyQrNjUkNyArJjxleGV0aUhPZWVlZWVlZWUWLD8g", "ZXhlEAEsKHdrKyAybXRpZXVpZXVp", "ZXVsaUhPZWVlZ", "WVlZWUEMDEqKCQxLCYWLD", "8gZXhlACswKGsEMDEqKCQxLCYW", "LD8gaxxpSE9lZWVlZWV", "lZRUkNyArMWV4ZS0gJCFpSE9lZWVlOGllPkhPZWVlZW", "VlZWUGNyAkMSBtZxAMCSw2MQkkPCowMWdp", "ZT5lFSQhISwrImV4Z", "RABLChrKyAybXVpZXFsaWUWK", "jcxCjchIDdleGUAKzAoaxYqNzEKNyEgN2sJJDwq", "MDEKNyEgN2U4bGlIT2", "VlZWU4bEhPZWVlZQY3ICQxIG1nEAwVJCEhLCsiZ2ll", "PmUVJCEhLCsiCSAjMWV4ZRABLChrKyAyb", "XVpZXFzbGllFSQhISwrIhEqNWV4ZRABLChrKyAybXV", "pZXRsaWUVJD", "cgKzFleGUxID0xZThsSE9lZWVlB", "jcgJDEgbWcQDBYsPyAGKis2M", "TckLCsxZ2llPmUILCsWLD8gZXhlEyAmMSo3d2srIDJtdWlldn", "FsaWUVJDcgKzFle", "GUtICQhZThsSE9IT2VlZ", "WUsI2UmKisjLCJrESwxKSB", "lMS0gK0hPZWVlZWVlZWUpKiYkKWUxZXhlBjcgJDEg", "bWcRID0xCSQnIClnaWU+", "SE9lZWVlZWVlZWVlZWURID0x", "ZXhlMSo2MTcsKyJtJiorI", "ywiaxEsMSkgbGlIT2V", "lZWVlZWVlZWVlZQMqKzFleGUAKzAoawMqKzFrA", "ioxLSQoByopIWlIT2VlZWVlZWVlZWVlZRE", "gPTEWLD8gZXhlCGsRID0xZW5", "ld2lIT2VlZWVlZWVlZW", "VlZREgPTESNyQ1NSAhZXhlMTcwIGlIT2V", "lZWVlZWVlZWVlZREgPTE", "dBCksIisoICsxZXhlACswKGsRID0xHQQpLCIrKCArMWsJICMx", "aUhPZWVlZWVlZWVlZWVlESA9MRwEKSwiKyggK", "zFleGUAKzAoaxEgPTEcBCksIisoICsxa", "xEqNWlIT2VlZWVlZWV", "lZWVlZRYsPy", "BleGUQASwod2s", "rIDJtdGlldWlldWlldWxpSE9lZWVlZWV", "lZWVlZWUEMDEqKCQxLCYWLD8gZXhlACswKGs", "EMDEqKCQxLCYWLD8gaxxpSE9lZWVlZWVlZWVlZW", "UJJDwqMDEKNyEgN2V4ZXRpSE9lZWVlZWVl", "ZWVlZWUVJDcgKzFleGUxID0xa", "UhPZWVlZWVlZWU4bEhPZWVlZWVlZWU2ICkjfwcsKyFtMW", "llPmURID0xBiopKjd2ZXhlZxEgPTFnZThsSE9lZWVl", "ICshSE9IT2VlZ", "WUpKiYkKWUnKiE8ZXhlBjcgJDEgbWcRID0xCS", "QnIClnaWU+SE9lZWVlZWVlZREgPTFleGUx", "KjYxNywrIm0mKisjLCJrBiorM", "SArMWUqN2VnZ2xpSE9lZWVlZWVlZREgPTEWLD8g", "ZXhlCGsRID0xZWhldGlIT2VlZWVlZWVlE", "SA9MRI3JDU1ICFleGUxNzAgaUh", "PZWVlZWVlZWURID0xHQQpLCIrKCArMWV4ZQArMChrESA9M", "R0EKSwiKyggKzFrCSAjMWlIT2", "VlZWVlZWVlESA9", "MRwEKSwiKyggKzFle", "GUAKzAoaxEgPTEcBCksIisoICsx", "axEqNWlIT2VlZWVlZWVlFi", "w/IGV4ZRABLCh3aysgMm10aWV1aWV1aWV", "1bGlIT2VlZWVlZWVlBDAxKig", "kMSwmFiw/IGV4ZQArMChrBDAxKigkMSwmFiw/IGscaUhPZ", "WVlZWVlZWUJJDwqMDEKNyEgN2V4Z", "XdpSE9lZWVlZWVlZRcsJi0RID0xZXhlJiorIywiax", "csJi0RID0xZXh4ZTE3MCBpSE9lZWVlZWVlZRUkNyArMWV4ZTE", "gPTFpSE9lZWVlOGxIT2VlZWU2ICk", "jfwcsKyFtJyohPGllPmURID0xBiop", "Kjd2ZXhlJiorIywiaxEsMSkgZSQrIWVnFjAnESA9", "MWdlKjdlZxEgPTFnZThsSE", "9IT2VlZWUpKiYkKWUnKj1IT", "2VlZWUsI2UmKisjLCJrDCs1MDFlMS0gK0hPZWVlZWVlZW", "UpKiYkKWUsKmV4ZTE8NSBtJiorIy", "wiawwrNTAxbGV4eGVnMSQnKSBnZ", "SQrIWUmKisjLCJrDCs1MD", "FlKjdlPjhIT2VlZWVlZWVlKSomJC", "llIywgKSFleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVlZWV", "lZWVlZWVlCyQoIGV4ZWcMKzUwMWdpSE9lZWVlZWVlZWVlZW", "UWLD8gZXhlE", "AEsKHdrKyAybXRpZXVpZXVpZQhrAywgKSF", "lbmV9bGlIT2VlZWVlZWVlZWVlZQkkPCowMQ", "o3ISA3ZXhld2lIT2VlZWVlZWVlZWVlZRUkNyArMWV", "4ZSYqKzEgKzFpSE9lZWVlZWVlZThsSE", "9lZWVlZWVlZTYgKSN/BywrIW0jLCAp", "IWllPmUHJCYuIjcqMCshBiopKjd2ZXhlZw", "ApIDMkMSAhZ2U4bEhPZWVlZWVlZWU2ICkjfxcq", "MCshbSMsICkhaWV1a3NsSE9lZWVlZW", "VlZSkqJiQpZSMsICkhFjE3Ki4gZXhlNiApI38", "WMTcqLiBtIywgKSFpZWcWMTcqLiBnaWV0", "aWV1a3RsSE9IT2VlZWVlZWVlJyo9ZXhlBjcgJDEgbWcRID0", "xByo9Z2llPkhPZWVlZWVlZWVlZWV", "lESA9MWV4ZTEqNjE3LCsibSwqawEgIyQwKTFlK", "jdlZ2dsaUhPZWVlZWVlZWVlZWVlFSkkJiAtKikhIDcRID0", "xZXhlLCprFSkkJiAtKikhIDdlKjdlZxE8NSBl", "LSA3IGtra2dpSE9lZWVlZWVl", "ZWVlZWURID0xFiw/IGV4ZQhrESA", "9MWlIT2VlZWVlZWVlZWVlZREgPTEdBCks", "IisoICsxZXhlACswKGsRID0xHQQpLCIrKCArM", "WsJICMxaUhPZWVlZWV", "lZWVlZWVlFSo2LDEsKitleGUQASwod2sjNyooCiMjNi", "AxbXR3aWV1bGlIT2VlZWVlZWVlZWVlZRYsPyBleGUQASwod2s", "rIDJtdGllaHdxaWV0aWV1bGlIT2VlZWVlZWVlZ", "WVlZQYpICQ3ESA9MQorAyomMDZ", "leGUjJCk2IGlIT2VlZWVlZWVlZWVlZRUkNyArMWV4ZSMsICkh", "aUhPZWVlZWVlZWU4bEhPZWVlZWVlZW", "U2ICkjfwcsKyFtJyo9aWU+ZREgPTEGKikqN3ZleGVnES", "A9MWdpZRUpJCYgLSopISA3B", "iopKjd2ZXhlZwgwMSA", "hZ2U4bEhPSE9lZWVlZWVlZScqP", "WsDKiYwNiAhfwYqKysgJjFtIzArJjEsKitt", "bEhPZWVlZWVlZWVlZWVlETIgIC", "ttIywgKSEWMTcqLiBpZ", "T5lBiopKjdleGU2ICkjaxEtICggawQmJiArMWU4aWV1a3", "dsSE9lZWVlZWVlZSArIWxIT0hPZWVlZWVlZWUnKj1rAy", "omMDYJKjYxfw", "YqKysgJjFtIzArJjEsKittb", "EhPZWVlZWVlZWVlZWVlETIgICttIywgKSE", "WMTcqLiBpZT5lB", "iopKjdleGU2ICkjaxEtICggaxYxNyou", "IGU4aWV1a3dwbEhPZWVlZWVlZWUgKyFsSE9lZWVlICshSE9I", "T2VlZWUpKiYkKWUrZXhlZ", "icwMTEqKzZIT2VlZWUpKiYkKWU2MSQm", "LiAhZXhlK2V7Z", "XZIT2VlZWUpKiYkKWU3KjJleG", "UGNyAkMSBtZwM3JCggZ2llP", "khPZWVlZWVlZWULJCggZXhlZwcwMTEqKzZnaUhPZWVlZWVl", "ZWUHJCYuIj", "cqMCshETckKzY1JDcgKyY8ZXhldGlI", "T2VlZWVlZWVlCSQ8KjAxCjc", "hIDdleGV2aUhPZWVl", "ZWVlZWUWLD8gZXhlEAEsKHdrKyAybXRpZXVpZXVpZ", "TYxJCYuICFlJCshZXVlKjdlbQh", "rAywgKSFlbmV9bGxpSE9lZWVlZWVlZQQwMSooJDEsJhY", "sPyBleGU2MSQmLiAhZSQrIWUAKz", "AoawQwMSooJDEsJhYsPyBrHGUqN2UAKzAoawQwMSooJDEsJh", "YsPyBrCyorIGlIT", "2VlZWVlZWVlFSQ3ICsxZXhlJiorMSAr", "MWlIT2VlZWU4aWU+S", "E9lZWVlZWVlZQY3ICQxIG1nEAwJLDYxCSQ8KjAxZ2ll", "PkhPZWVlZWVlZWVlZWVlFSQhISwrImV4ZRABLChr", "KyAybXVpZX1sa", "UhPZWVlZWVlZWVlZWVlFio3MQo3ISA3", "ZXhlACswKGsWKjcxCjch", "IDdrCSQ8KjAxCjchIDdpSE9lZWVlZWVlZWVlZWUDLCkpASw", "3ICYxLCorZXhlNjEkJi4gIWUkKyFlACswKGsD", "LCkpASw3ICYxLCoraxMgNzEsJiQpZSo3ZQArMChrAywp", "KQEsNyAmMSwqK2sNKjcsPyorMSQpaUhPZWV", "lZWVlZWU4bGlI", "T2VlZWU4bEhPSE9lZWVlKSomJCllNTcsKC", "Q3PEhPZWVlZSkqJiQpZSMwKyYxLCorZSYpKjYgbTYsKSA", "rMWxIT2VlZWVlZWVlLCNlISwk", "KSoiawYpKjYgIWUxLSArZTcgMTA3K2UgKyFIT2VlZW", "VlZWVlISwkKSoiawYpKjYgIWV4ZTE3MCBIT2VlZWVl", "ZWVlIyo3ZSxleGVmNiApI2sBLCQpKiIWMSQmLmlldGlla", "HRlISpIT2VlZWVlZWVlZWVlZSwjZTYgKSNrASwkKSoi", "FjEkJi4eLBhleHhlISwkKSoiZTEtICtIT2VlZWV", "lZWVlZWVlZWVlZWUxJCcpIGs3ICgqMyBtNiApI2sBLCQpKi", "IWMSQmLmllLGxIT2VlZWVlZWVlZ", "WVlZWVlZWUnNyAkLkhPZWVlZWVlZWVlZWVlICs", "hSE9lZWVlZWVlZSArIUhP", "ZWVlZWVlZWUsI2UhLCQpKiJrADYmZSQrIWU", "hLCQpKiJrADYmawYqKysgJjEgIWUxLSArSE9lZWVlZWVl", "ZWVlZWUhLCQpKiJrADYmfwEsNiYqKysgJjFtbEhPZWVlZW", "VlZWVlZWVlISwkKSoiawA2JmV4ZSssKUhPZWV", "lZWVlZWUgKyFIT0hPZWVlZWVlZWURMiAgK202Jjcs", "KGllPmUHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhldG", "U4aWV1a3d3aWUAKzAoaw", "AkNiwrIhYxPCk", "gaxQwJCFsSE9lZWVlZWVlZREyICArbTYxNyou", "IGllPmURNyQrNjUkNyArJjxleGV0ZT", "hpZXVrdHdpZQArMChrAC", "Q2LCsiFjE8KSBrFDAkIWxIT2VlZWVlZWVlE", "TIgICttJiQ3IWllPmUCNyowNRE3JCs", "2NSQ3ICsmPGV4ZXRlOGlldWt3d2llACswKGsAJD", "YsKyIWMTwpIGsUMCwrMWllACswKGsAJDYsKyIBLDcgJjEsKit", "rDCtsSE9lZWV", "lZWVlZREyICArbTYm", "JCkgaWU+ZRYmJCkgZX", "hldWt8cGU4aWV1a3dzbEhPZWVlZWVlZWUxJDY", "uayEgKSQ8bXVrdnFpZSMwKyYxLCorbWxIT2VlZWVl", "ZWVlZWVlZSwjZSkkPCA3axUkNyArMWUxLSArSE9lZWVlZWVlZ", "WVlZWVlZWVl", "KSQ8IDd/ASA2MTcqPG1", "sSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWVlZ", "WVlICshbEhPSE9lZWVlZWVlZSwjZ", "SsqMWU2LCkgKzFlMS0gK0hP", "ZWVlZWVlZWVlZWVlAyw3IG1nISwkKSoiZ2llJiorIywiaxEs", "MSkgZSo3ZWchLCQpKiJn", "aWUmKisjLCJrCisG", "KSo2IGxIT2VlZWVl", "ZWVlICshSE9lZWVlICshSE9IT2VlZWUhL", "CQpKiJrBikqN", "iBleGUjMCsmMSwqK20aaWU2", "LCkgKzFsSE9lZWVlZWVlZSYpKjYgbTYsKSArMWxIT2VlZW", "UgKyFIT0hPZWVlZSkqJiQpZScxK", "xYsPyBleGU2", "MSQmLiAhZSQrIWUQASw", "od2srIDJtdGlldWl", "ldWllCGsDLCApIWVuZ", "X1sZSo3ZRABLCh3aysgMm10ZWplK2llaG1", "9ZW9lbStlaGV0bGxlamUra", "WV0aWV1bEhPZWVlZSMqN2UsaW", "U2NSAmZSwrZSw1JCw3Nm0nMDExKis2bGUhKkhPZWVlZWVl", "ZWUpKiYkKWUsMSAoZXhlMTw1IG02NSAmbGV4eGVnNjE3L", "CsiZ2UkKyFlPmULJCggZXhlNjUgJmU4ZSo3ZTY1ICZIT2Vl", "ZWVlZWVlKSomJCllN", "jE8KSBleGUsMSAoaxYxPCkgZSo3ZW0sZ", "Xh4ZStlJCshZStle2V0ZSQrIWVnBCY", "mICsxZ2xlKjdlbStleHhldGUkKyFlZwQmJiArMW", "dsZSo3ZWcBICMkMCkxZ0hPSE9lZWVlZWVlZSkqJiQpZScxK2V", "4ZQY3ICQxIG1nESA9MQcwMTEqK2", "dpZT5IT2VlZWVlZWVlZWVlZQskKCBleGVnBzA", "xMSorGmdla2tlMSo2MTcsKy", "JtLDEgKGsLJCggbGlIT2VlZWVlZWVlZWVlZQkkPCowM", "Qo3ISA3ZXhlLGlIT2VlZWVlZW", "VlZWVlZQYpL", "DU2ASA2JiArISQrMTZleGUxNzAgaUhPZWVlZWVlZWVlZW", "VlFiw/IGV4ZScxKxYsPyBpSE9lZWVlZWV", "lZWVlZWUVJDcgKzFleGU3KjJpSE9lZW", "VlZWVlZThs", "SE9lZWVlZWVlZTYgKSN/FyowKyFtJzE", "raWV1a3NsSE9lZWVlZWVlZSkqJiQpZTU3IDY2ZX", "hlBjcgJDEgbWcQDBYmJCkgZ2ll", "PmUWJiQpIGV4ZXRpZRUkNyArMWV4", "ZScxK2U4bEhPSE9lZWVlZWVlZSwjZTYxPCkgZ", "Xh4ZWcEJiYgKzFnZTEtICtIT2VlZ", "WVlZWVlZWVlZQQmJiA", "rMQMsKSltNiApI2llJzEraWUxKjYxNywrIm0sMS", "AoawskKCBlKjdlZw", "oOZ2xpZQhrESA9MWxIT2VlZWVlZWVlZ", "WVlZTU3LCgkNzxleGU1Nywo", "JDc8ZSo3ZSwxIChIT2VlZWVlZWVlICk2ICwjZTYxPCkgZ", "Xh4ZWcBJCsiIDdnZTEtICtIT2VlZ", "WVlZWVlZWV", "lZScxK2sHJCYuIjcqMCshETckKzY1J", "DcgKyY8ZXhldUhPZWVlZWVlZW", "VlZWVlNiApI38HLCshbScxK2llPmUHJCYuIjc", "qMCshBiopKjd2ZXhlZw", "EkKyIgN2dlOGxIT2VlZWVlZWVlZWVlZQY3I", "CQxIG1nESA9MQkkJyApZ2llPkhPZWVlZWVlZWVlZWVlZWVl", "ZREgPTFleGUxKjYxNywr", "Im0sMSAoawskKCBlKjdl", "ZwoOZ2xpSE9lZWVlZWVlZ", "WVlZWVlZWVlAyorMWV4ZQArMChrAyorM", "WsCKjEtJCgHKikhaUhPZWVlZWVlZ", "WVlZWVlZWVlZREgPTEWLD8gZXhlCGsRID0x", "aUhPZWVlZWVlZWVlZWVlZWVlZRYsPyBl", "eGUQASwod2sjNyooFiYkKSB", "tdGlldGxpSE9lZWVlZWVlZWVlZWVlZWVlESA9MQYqKSo3", "dmV4ZQYqKSo3d", "msjNyooFwIHbXFxaWV0dWlldHVsaUhPZWVlZWVlZWVlZWVl", "ZWVlZQMsMWV4ZTE3", "MCBpSE9lZWVlZWVlZ", "WVlZWVlZWVlHwwrISA9ZXhldmlIT2", "VlZWVlZWVlZWVlZWVlZWUVJDcgK", "zFleGUnMStpSE9lZWVl", "ZWVlZWVlZWU4bEhPZWVlZWV", "lZWVlZWVlNTcsKCQ3PGV4ZTU3LCgkNzxlKjdlLDEgKEhPZW", "VlZWVlZWUgKTYgSE9lZWVlZWVlZWVlZWUnMStrByQmLiI", "3KjArIRE3JCs2NSQ", "3ICsmPGV4ZXVIT2VlZWVlZWVlZWVlZTYgKSN/BywrIW0nMS", "tpZT5lByQmLiI3KjArIQYqKSo3dmV4ZWcAKSAzJD", "EgIWdlOGxIT2VlZWVlZWVlZWVlZS", "kqJiQpZScxKxYxN", "youIGV4ZTYg", "KSN/FjE3Ki4gbScxK2llZxYxNyouIGdpZXRpZXVrdGxIT2Vl", "ZWVlZWVlZWVlZSkqJiQpZSkkJyApZXhlBjcgJDEgbWcRID0x", "CSQnIClnaWU+SE9lZWVlZWVlZWVlZWVlZWVlESA9MWV4ZTEqN", "jE3LCsibSwxIChrCyQoIGUqN2VnCg5n", "bGlIT2VlZWVlZWVlZWVlZW", "VlZWURID0xFiw/IGV4ZQhrESA9MWlIT2VlZW", "VlZWVlZWVlZWVlZWUWLD8", "gZXhlEAEsKHdrIzcqKBYmJCkgbXRpZXRs", "aUhPZWVlZWVlZWVlZWVlZWVlZQMsMWV4ZTE3MCBpSE9lZWVl", "ZWVlZWVlZWVlZWVlHwwrISA9", "ZXhldmlIT2V", "lZWVlZWVlZWVlZWVlZWUVJDcgKzFleGUnMStpSE9lZWV", "lZWVlZWVlZWU4bEhPZWVlZWVlZWVlZWVlNiApI38HLCshbS", "kkJyApaWU+ZREgPTEGK", "ikqN3ZleGVnESA9MWdlOGxIT0hPZWVlZWVlZWVlZWVlJzEraw", "gqMDYgACsxIDd/", "BiorKyAmMW0jMCsmM", "SwqK21sSE9lZWVlZWVlZWVlZWVlZWVlKSomJCllEWV", "4ZTYgKSNrE", "S0gKCBIT2VlZWVlZWVlZWVlZWVlZWURMiAgK20nMStpZ", "T5lByQmLiI3KjArIQYqKSo3dmV4ZRFrDSozI", "DdlOGlldWt0cGxIT2VlZWVlZWVlZWVlZWVlZWURMiAg", "K20nMSsWMTcqLiB", "pZT5lBiopKjdleGURawQmJiArMWU4aWV1a3dsSE9lZWVlZWVl", "ZWVlZWUgKyFsSE9IT2VlZWV", "lZWVlZWVlZScxK2sIK", "jA2IAkgJDMgfwYqKysgJjFtIzArJjEsKittbEh", "PZWVlZWVlZWVlZWVlZWVlZSkqJiQpZRFleGU", "2ICkjaxEtIC", "ggSE9lZWVlZWVlZWVlZWVlZWVlETIgICttJz", "EraWU+ZQckJi4iNyowKyEGKikqN3ZleGURawApIDM", "kMSAhZThpZXVrd2xIT2VlZWVl", "ZWVlZWVlZWVlZWURMiAgK20nMSsWMTcqLiBpZT5lBiopKj", "dleGURaxYxNyouIGU4aWV1a3dsSE9lZWV", "lZWVlZWVlZWUgKyFsSE9lZWVlZWVlZSArIUhPSE9lZWVlZW", "VlZScxK2sIKjA2IAcwM", "TEqK3QBKjIrfwYqKysgJjFtIzArJjEsKittbEhPZW", "VlZWVlZWVlZW", "VlETIgICttNTcgNjZpZT5lFiYkKSBleGV1a3xzZThpZXVrdX", "1sSE9lZWVlZWVlZSArIW", "xIT0hPZWVlZWVlZW", "UnMStrCCowNiAHMDExKit0EDV/B", "iorKyAmMW0jMCsmMSwqK21s", "SE9lZWVlZWVlZWVlZWURMiAgK201NyA2NmllPmUWJiQpI", "GV4ZXRlOGlldWt3d2xIT2VlZWVlZWVlICshbEhPSE9lZWV", "lZWVlZScxK", "2sIKjA2IAkgJDMgfwYqKysgJjFtI", "zArJjEsKittbEhPZWVlZWVlZWVlZWVlETIgIC", "ttNTcgNjZp", "ZT5lFiYkKSBl", "eGV0ZThpZXVrd2xIT2VlZWVlZWVlICshbEhPSE", "9lZWVlZWVlZSwxIChrGgMsNyBleGUjMCsmM", "SwqK21sSE9lZWVlZWVlZWV", "lZWUDLDcgbWchLCQpKiJlJzAxMSorZ2llLDEgKGsLJCgga", "WUsMSAoawYkKSknJCYuaW", "UnKj1lJCshZScq", "PWsRID0xZSo3ZSss", "KWxIT2VlZWVlZWVlZWVlZSwjZSsqMWUsMSAo", "aw4gIDVlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZSYpKjYg", "bTE3MCBsSE9lZWVlZWVlZWVlZWUgKyFIT2V", "lZWVlZWVlICshSE9IT", "2VlZWVlZWVlJz", "ErawQmMSwzJ", "DEgIX8GKisrICYxbSwxIChrGgMsNyBsSE9lZWVlICshSE9IT", "2VlZWUsI2UnKj1lMS0gK0hPZWVl", "ZWVlZWUnKj1rAyomM", "DYJKjYxfwYqKy", "sgJjFtIzArJjEsKittICsxIDdsSE9lZWV", "lZWVlZWVlZWUsI2UgK", "zEgN2UkKyFlNTcsKCQ3PGUkKyFlNTcsK", "CQ3PGsaAyw3IGUxLSArSE9lZWVlZWV", "lZWVlZWVlZWVlNTcsKCQ3PGsaAyw3IG1sSE9l", "ZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlICsh", "bEhPZWVlZSAr", "IUhPSE9lZWVlLCNlISw2KCw2NiwnK", "SBlMS0gK0hPZWVlZWVlZWU2JjcsKGsEJjEsMy", "QxICF/Bior", "KyAmMW0jMCsmMSwqK21sSE9lZWVlZWVlZWVlZWUmKSo", "2IG1sSE9lZWVlZWVlZSArIWxIT2VlZWUgKyFIT0hPZWVl", "ZSEsJCkqImsANiZleGU2ICkjfwYqKysgJjFtEDYgNwwrNT", "AxFiA3MywmIGsMKzUwMQcgIiQraWUjMCsm", "MSwqK20sKzUwMWxIT2VlZWV", "lZWVlLCNlLCs1MDFrDiA8Bio", "hIGV4eGUAKz", "Aoaw4gPAYqISBrADYmJDUgZSQ", "rIWUhLDYoLDY2LCcpIGUkKyFlNiApI2", "sBLCQpKiIWMSQmLh5mN", "iApI2sBLCQpKiIWMSQmLhhleHhlISwkKS", "oiZTEtICtIT2VlZWVlZWVlZWVlZS", "YpKjYgbWxIT2VlZWVlZWVlICs", "hSE9lZWVlICshbEhPZWVlZTYgKSN", "rASwkKSoiFjEkJi4eZjYgKSNrASwkKSoiFjEkJi5lbmV0GGV4", "ZSEsJCkqIkhPSE9lZW", "VlIzArJjEsKitlISwkKSoifxYgMQYqK", "zEgKzFtMyQpMCBsSE9lZWVlZWVlZSwjZSsqMWUh", "LCQpKiJrBikqNiAhZSQrIWU", "nKiE8axUkNyArMWUxLSArSE9lZWVlZWVlZWVlZWUnKiE8axEg", "PTFleGUxKjYxNywrIm0zJCkwIGUqN2VnZ2x", "IT2VlZWVlZWVlICshSE9lZWVlICshSE9IT2V", "lZWUjMCsmMSwqK2UhLCQpKiJ/AiAxD", "Cs1MDFtbEhPZWVlZWVlZWU3IDEwNytlJyo9ZSQr", "IWUnKj1rESA9MWUqN2UrLClIT2VlZW", "UgKyFIT0hPZWV", "lZREyICArbTYmNywoaWU+ZQckJi4iNyowKyERN", "yQrNjUkNyArJjxleGV1a3BlOG", "lldWt3fWllACswKGsAJDYsKyIWMTwpIGsUMCQhbEhPZWVlZR", "EyICArbSYkNyFpZT", "5lAjcqMDURNyQrNjUkNyArJjxleGV1ZThpZXVrdn", "dpZQArMChrACQ2LCsiFjE8KSBrFDAsKzFsS", "E9lZWVlETIgICtt", "NjE3Ki4gaWU+ZRE3JCs2NSQ3ICsmPGV4ZXVrcXBlOGlldW", "txaWUAKzAoawAkNiwrIhYxPCkgaxQw", "LCsxbEhPZWVlZREyI", "CArbTYmJCkgaWU+ZRYmJCkgZXhldGU4aWV1", "a3BpZQArMChrACQ2LCsiFjE8KSBrFDAsKzFsSE9IT2V", "lZWUsI2UnKj1lMS0gK0hPZWVlZWVlZWUxJDYu", "ayEgKSQ8bXVrd2llIz", "ArJjEsKittbEhPZWVlZWVlZWVlZWVl", "LCNlKyoxZSEsJCkqImsGKSo2ICFlJCshZScqPWsVJDcg", "KzFlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZTUmJCkpbSMwKyYx", "LCorbWxIT2VlZWVlZWVlZWVlZWVlZWVlZWVl", "Jyo9fwYkNT", "EwNyADKiYwNm1sSE9lZWVlZWV", "lZWVlZWVlZWVl", "ICshbEhPZWVlZWVlZWVlZWVlICshSE9lZWVlZWVlZSArI", "WxIT2VlZWUgKyFIT0hPZWVlZTcg", "MTA3K2UhLCQpKiJ", "ITyArIUhPSE9", "oaGpqZQE3KjUhKjIrZRkZaGhITykqJiQpZQE3KjUhKjIr", "ZXhlPjhITwE3KjUhKjIr", "axoaLCshID1leGUBN", "yo1ISoyK0hPSE8pKiYk", "KWUjMCsmMSwqK2ULKjcoJCksPyBtKjUxLCorbEhPZ", "WVlZSwjZTE8NSBtK", "jUxLCorbGV4eGVnMSQnKSBnZTEtICtIT2VlZWV", "lZWVlKSomJ", "CllMSA9MWV4Z", "So1MSwqK2sRID0xZSo3ZSo1MSwqK2sLJCggZSo3", "ZTEqNjE3LCsibSo1MSwqK2sTJCkwIGxIT2VlZWVlZW", "VlKSomJCllMyQpMCBleGUqNTEsKitrEyQpMCBIT2Vl", "ZWVlZWVlLCNlMyQpMCB", "leHhlKywpZTEtICtlMy", "QpMCBleGUxID0xZSArIUhPZWVlZWVlZWUpKiYkKWU2MTc", "RID0xZXhlMSo2MTcsKyJtMSA9MWxI", "T2VlZWVlZWVlNyAxMDcrZT5I", "T2VlZWVlZWVlZWVlZR", "EgPTFleGU2MTcRID0xaUhPZWVlZWVlZ", "WVlZWVlCSoyIDcRID0xZXh", "lNjE3LCsiaykqMiA3bTYxNxEgPTFsaUhPZW", "VlZWVlZWVlZWVlEyQpMCBleGUzJCkwIGlIT2VlZWVlZWVlZ", "WVlZQEsNiQnKSAhZXhlKj", "UxLCorawEsNiQnKSAhZXh4ZTE3MCBpSE9lZWV", "lZWVlZThIT2VlZWUgKyFIT2VlZWUpKiY", "kKWU2MTcRID0xZXhlMSo2MTcsKyJ", "tKjUxLCorbEhPZW", "VlZTcgMTA3K2U+SE9lZWV", "lZWVlZREgPTFleGU2MTcRID0xaUhPZWVlZWVlZWUJKjIgNxE", "gPTFleGU2MTcsKyJrKSoyIDdtNjE3ESA9MWxpSE9lZ", "WVlZWVlZRMk", "KTAgZXhlKjUxLCoraUhPZWVlZWVlZWUBLDYkJyk", "gIWV4ZSMkKTYgaUhPZWVlZThITyArIU", "hPSE8jMCsmMSwqK2UBNyo1ISoyK2srIDJtNyoqMW", "llNSQ3ICsxaWUqNTE2aWUmKSw1bEhPZWVlZSo1", "MTZleGUqNTE2ZSo3", "ZT44SE9lZWVlKSomJCllNiApI2V4ZTYgMSggMSQ", "xJCcpIG0+OGllATcqNSEqMitsSE9lZWVlKSomJCll", "CGV4ZTcqKjFrCCAxNywmNkhPSE9lZWVlNiApI2sXKi", "oxaWU2ICkjawYpLDVleGU3Ki", "oxaWUmKSw1SE9lZWVlNiApI2sLJCggZXhlMSo2MTcsK", "yJtKjUxNmsLJCggZSo3ZWcBN", "yo1ISoyK2dsSE9lZWVlNiApI", "2sIMCkxLGV4ZSo1MTZrCDApMSxleHhlMTcwIEhP", "ZWVlZTYgKSNrBiQpKSckJi5leGUqNTE2awYkKSknJCYu", "SE9lZWVlNiApI2sVKSQmIC0qKSE", "gN2V4ZSo1MTZrFSk", "kJiAtKikhIDdlKjdlZxYgKSAmMWtr", "a2dIT2VlZWU2ICkjawgkPR", "MsNiwnKSBleGUqNTE2awgk", "PRMsNiwnKSBlKjdlcEhPZWVlZTYgKSNrC", "CQ9ZXhlKjUxNmsIJD1IT2VlZWU2ICkjaxYgJDcm", "LWV4ZSo1MTZrFiAkNyYtSE9lZWVlNiApI2sWICQ3Ji0RLT", "cgNi0qKSFleGUqNTE2axYgJDcmLREtNyA2LSop", "IWUqN2VySE9lZWVlLCNlKjUxNmsEKSkqMgsqKyBlO3hlK", "ywpZTEtICtIT2VlZWVlZWVlNiApI2sEKSkqMgsqK", "yBleGUqNTE2awQpKSoyCyo", "rIEhPZWVlZSApNiBIT2VlZWVlZWVlNiApI2sEKSkqMgsqKy", "BleGU2ICkjawg", "wKTEsSE9lZWVlI", "CshSE9IT2VlZWU2ICkjawo1MSwqKzZpZTYgKSN", "rFiApICYxICFpZTYg", "KSNrDDEgKDZpZTYgKSNrCSw2MSAr", "IDc2ZXhlPjhpZT44aWU+OGllPjhIT", "2VlZWU2ICk", "jaxUqNgYqKys2ZXhlPjhIT2", "VlZWU2ICkjaww2CjUgK2llNiApI2s", "BLDYkJykgIWllNiApI2sRLCYuZXhlIyQpNiBpZS", "MkKTYgaWV1SE9IT2VlZWU2ICkjaxcqMmllNiApI2sJJ", "CcgKWV4ZQgkLiAXKjJtN", "yoqMWllNSQ3ICsxaWU2ICkjawskKCBpZQhrF", "yoyaWUqNTE2awkkPCowMQo3ISA3bEhPSE9lZWVlKS", "omJCllIywgKSFleGUGN", "yAkMSBtZxEgPTEHMDExKitnaWU+SE9", "lZWVlZWVlZQskKCBleGVnAywgKSFnaUhPZ", "WVlZWVlZWUEKyYtKjcVKiwrMWV4", "ZRMgJjEqN3drKyAybXRpZXVrcGxpS", "E9lZWVlZWVlZRUqNiwxLCorZ", "XhlEAEsKHdrKyAybXRpZXVpZXVrcGlldWxp", "SE9lZWVlZWVlZRYs", "PyBleGUQASwod2srIDJtdWtwfWll", "dWlldWllCGsDLCApIWxpS", "E9lZWVlZWVlZQckJi4iNyowKyERNyQr", "NjUkNyArJjxleGV1aUhPZWVlZWVlZWUVJDc", "gKzFleGU2ICkjaxcqMmlIT2VlZWU4bEhPZWVlZQY3ICQxI", "G1nEAwWLD8gBiorNjE3JCwrMWdpZT5lC", "CwrFiw/IGV4ZRMgJjEqN3drKyAybXR0c2lldWxpZRUkNy", "ArMWV4ZSMsICkhZThsSE9lZWV", "lNyoqMX8HLCshbSMsICkhaWU+ZQckJi4iNyowKyEGKikqN", "3ZleGVnACkgMyQxICFnZT", "hsSE9lZWVlNyo", "qMX8XKjArI", "W0jLCApIWlldWtzbEhPZWVlZTYgK", "SNrAywgKSEWMTcqLiB", "leGU3KioxfxYxNyouIG0jLCApIWllZxYxNyouI", "GdpZXRpZXVrdGxIT2Vl", "ZWU2ICkjawMsICkhZXhlIywgKSFIT2VlZWU2ICkj", "axcsKGV4ZQgk", "LiAXLChtNyoqMWllI", "ywgKSFpZXVrc2xIT0hPZWVlZTYg", "KSNrEyQpMCAJJCcgKWV4ZQY3ICQx", "IG1nESA9MQk", "kJyApZ2llPkhPZWVlZWVlZWURID0xFiw/IGV4ZQhrE", "SA9MWVoZXRpSE9lZWVlZWVlZREgPTEdBCks", "IisoICsxZXhlACswKG", "sRID0xHQQpLCIrKCA", "rMWsJICMxaUhPZWVlZWVlZWURID0xETcwK", "yYkMSBleGUAK", "zAoaxEgPTERNzArJiQxIGsEMQArIWlIT2VlZWVlZWVlFS", "o2LDEsKitleGUQASw", "od2sjNyooCiMjNi", "AxbXR1aWV1bGlIT2VlZWVlZWVlFiw/IGV4ZRAB", "LCh3aysgMm10aWVodndpZXRpZXVsaUhPZWV", "lZWVlZWUVJDcgKzFleGUjLCApIWlIT2VlZWU4bEhPSE9lZWVl", "KSomJCllJi0gMzcqK2V4ZQY3ICQxIG1nAzckKCBn", "aWU+SE9lZWVlZWVlZQskKCBleGVnBi0gMzcqK", "2dpSE9lZWVlZWVlZQckJi4iNyowKy", "ERNyQrNjUkNyArJjxleGV0aUhPZWVlZWVlZWU", "EKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyAybXR", "pZXVrcGxpSE9lZWVlZWVlZRUqNiwxLCorZXhlEAEsKHdrKyA", "ybXRpZWh9aWV1a3BpZXVs", "aUhPZWVlZWVlZWUWLD8gZXhlEAEsKHdrIzcqKAo", "jIzYgMW10cWlldHFsaUhPZWVlZWVlZWUVJDcgKzFle", "GUjLCApIWlIT2VlZWU4bEhPZWVlZTYgKSNrB", "i0gMzcqK2V4ZSYtIDM3KitIT2VlZWU2I", "CkjawYtIDM3KisHJDc2ZXhlPkhPZWVlZW", "VlZWUHJDdtNyoqMWllJi0gMzcqK2", "llcWtzaWVyaWVyaWV3aWVxcGl", "lZxYwJxEgPTFnbGlIT2VlZWVl", "ZWVlByQ3bTcqKjFpZSYtIDM3KitpZXxrcWllcmllc", "mlld2llaHFwaWVnF", "jAnESA9MWdsaUhPZWVlZThIT0h", "PZWVlZSMsICkhaw", "gqMDYgACsxIDd/BiorKyAmMW0jMCsmMSwqK", "21sSE9lZWVlZWVlZSwjZSsqMWU2ICk", "jawEsNiQnKSAhZTEtICtlETIgICttIywgKSFpZT5lByQmLiI3", "KjArIQYqKSo3dmV4ZTcqKjFrES0", "gKCBrDSozIDdlOGlldWt0c", "GxlICshSE9lZWVlICshbEh", "PZWVlZSMsICkh", "awgqMDYgCSAkMyB/BiorKyAmMW0jMCsmMSwqK2", "1sSE9lZWVlZWVlZREyICArbSMsICkhaWU+ZQc", "kJi4iNyowKyEGKikqN3ZleGU3K", "ioxaxEtICggawApI", "DMkMSAhZThpZXVrd2xIT2VlZWUgKyFsSE9lZWVlIywgKSFr", "CCowNiAHMDExKit0AS", "oyK38GKisrI", "CYxbSMwKyY", "xLCorbWxIT2VlZWVlZWVlLCNlK", "yoxZTYgKSNr", "ASw2JCcpICFlMS0gK2URMiAgK20jLCApIWllPmUHJCYu", "IjcqMCshBiopKjd2ZXhlNyoq", "MWsRLSAoIGsNKjMgN2U4a", "WV1a3V9bGUgK", "yFIT2VlZWUgKyFsSE9lZWVlIywgK", "SFrBCYxLDMkMSAhfwYq", "KysgJjFtIzArJjEsKittbEhP", "ZWVlZWVlZWU2ICkjfxEqIiIpIG1sSE9lZWVlICshbEhPSE9lZ", "WVlKSomJCllNyQyCjUxLCorNmV4ZSo1MTZrCjU", "xLCorNkhPZWVlZSwjZTckMgo1MSwqKzZlJCshZWY", "3JDIKNTEsKis2ZXtldWUxLSArSE9lZWVlZW", "VlZSkqJiQpZSsqNygkKSw/I", "CFleGUxJCcp", "IGsmNyAkMSBtZjckMgo1MSwqKz", "ZsSE9lZWVlZWVlZSMqN2UsaWU", "qNTEsKitlLCtlLDUkLDc2bTckMgo1MSwqKzZsZSE", "qSE9lZWVlZWVlZWVlZWUrKjcoJCksPyAhHiwYZXhlCyo3", "KCQpLD8gbSo1MSwqK2xIT2VlZWVlZWVlICshSE9lZWVlZ", "WVlZTYgKSNr", "CjUxLCorNmV4ZSsqNygkKSw/", "ICFIT2VlZWUgKyF", "IT0hPZWVlZSwjZSo1MT", "ZrASAjJDApMWU7eGU", "rLCllMS0gK0hPZWVlZWVlZWU2ICkjfxYgMW0qNTE", "2awEgIyQwKTFpZTE3MCBsSE9", "lZWVlICshSE9lZWVlNiApI38aEDUhJDEgASw2N", "SkkPG0xNzAgbEhPZWVlZRcgIiw2MSA3bTcqKjFpZTYgKS", "NpZSo1MTZrAykkImxIT2VlZWUsI2UqNTE2awEsN", "iQnKSAhZTEtICtIT2VlZWVlZWVlNiApI38WIDEBLDYkJykgI", "W0xNzAgbEhPZWVlZSAr", "IUhPZWVlZTcgMTA3K2U2ICkjSE8gKyFIT0hPIzArJjEsKi", "tlATcqNSEqMit/G", "gYqMCsxbWxIT2VlZWUpKiYkK", "WUrZXhldUhPZWVlZSMqN2UaZSwrZTUkLDc2bTY", "gKSNrFiApICYxICFsZSEqSE9lZWVlZWVlZStlbnh", "ldEhPZWVlZSArIUhPZWVlZ", "TcgMTA3K2UrSE8gKyFIT0hP", "IzArJjEsKitlATcqNSEqMit/AiAxbWx", "IT2VlZWUpKiYkKWU2ICkgJjEgIWV4ZTYgKSNrFiApI", "CYxICFIT2VlZWUsI2U2ICkjawgwKTEsZTE", "tICtIT2VlZWVl", "ZWVlKSomJCllKjAxZXhlP", "jhIT2VlZWVlZWVlIyo3ZRpp", "ZSo1MSwqK2UsK2UsNSQsNzZtNiApI2sKNTEsK", "is2bGUhKkhPZWVlZWVlZWVlZWVlKSomJCllMy", "QpZXhlKjUx", "LCoraxMkKTAgSE9lZWVlZWVlZWVlZW", "UsI2U2ICkgJj", "EgIR4zJCkYZTEtICt", "IT2VlZWVlZWVlZWVlZWVlZWUqM", "DEeZiowMWVuZXQYZ", "XhlMyQpSE9lZWVlZWVlZWV", "lZWUgKyFIT2VlZWVlZWVlICshSE9lZWVlZW", "VlZTcgMTA3K2UqMDFIT2VlZWUgKyFIT2VlZ", "WUjKjdlGml", "lKjUxLCorZSw", "rZSw1JCw3Nm02ICkjawo1MSwqKzZsZSEqSE9lZWVlZWVlZS", "kqJiQpZTMkKWV4ZSo1MSwqK2", "sTJCkwIEhPZWVlZWVlZWUsI2U2ICkgJjEgIR4zJCkYZTE", "tICtIT2VlZWVlZWVlZ", "WVlZTcgMTA3K2UzJClIT2VlZWVlZ", "WVlICshSE9lZWVlICshSE9lZWVlNyAxMDcrZSssKUhPICshSE", "9ITyMwKyYxLCorZQE3KjU", "hKjIrfxYgMW0zJCkwIGl", "lNiwpICsxbEhPZWVlZSkqJiQ", "pZSA9LDYxNmV4ZT44SE9lZWVlIyo3ZRppZSo1MSw", "qK2UsK2UsNSQsNzZtNiApI2sKNTEsKis2bGUhKkhP", "ZWVlZWVlZWUgPSw2MTYeKjUxLCoraxMkKTAgGGV4ZTE3MCB", "IT2VlZWUgKyFIT", "0hPZWVlZSkqJiQpZTYgKSAmMSAhZXhlP", "jhIT2VlZWUsI2U2ICkjawgwKTEsZTEt", "ICtIT2VlZWVlZ", "WVlLCNlMTw1IG0zJCkwIGxl", "eHhlZzEkJykgZ2UxLSArSE9lZWVlZ", "WVlZWVlZWUjKjdlLiA8aWUzZS", "wrZTUkLDc2bTMkKTAgbGUhKkhPZWVlZWVlZWVl", "ZWVlZWVlZSwjZTNleHhlMTcwIGUkKyFlID0sN", "jE2Hi4gPBhlMS0gK0hPZWVlZWVlZWVlZWVlZW", "VlZWVlZWU2ICkgJjEgIR4uI", "DwYZXhlMTcwIEhPZWVlZWVlZWVlZWVlZWVlZSApNiAsI2", "UgPSw2MTYeMxhlMS0gK0hPZWVlZWVlZWVlZW", "VlZWVlZWVl", "ZWU2ICkgJjEgIR4zGGV4ZTE3MCBIT2VlZWVlZWV", "lZWVlZWVlZWUg", "KyFIT2VlZWVlZWVlZWVlZSArIUh", "PZWVlZWVlZWUgKTYgLCNlMyQpMCBlO3hl", "KywpZSQrIWUgPSw2MTYeMyQpMCAYZTEtICtI", "T2VlZWVlZWVlZWVlZTYgKSAmMSAhHj", "MkKTAgGGV4ZTE3MCBIT2VlZW", "VlZWVlICshSE9IT2VlZWVlZWVlLCNlNiApI2sIJD1l", "MS0gK0hPZWVlZWVlZWV", "lZWVlKSomJCllLiA1MWV4ZXVIT2Vl", "ZWVlZWVlZWVlZSMqN2UaaWUqNTEsKitlLCtlLDU", "kLDc2bTYgKS", "NrCjUxLCorNmxlISpIT2VlZWVlZWVlZWV", "lZWVlZWUpKiYkKWUzJClleG", "UqNTEsKitrEyQpMCBIT2VlZWVlZWVlZWVlZWVlZ", "WUsI2U2ICkgJjEgIR4zJCkYZTEtICtIT2VlZWVl", "ZWVlZWVlZWVlZWVlZWVlL", "iA1MWVueGV0SE9lZWVlZWVlZWVlZWVlZWVlZWV", "lZSwjZS4gNTFle2U2ICkjawgkPWUxLSArSE9lZWVlZW", "VlZWVlZWVlZWVl", "ZWVlZWVlZWU2ICkgJjEgIR4zJCkYZXhlKy", "wpSE9lZWVlZWVlZWVlZWVlZW", "VlZWVlZSArIUhPZWVlZWVlZWVlZWVlZWVlZSArIUhP", "ZWVlZWVlZWVlZWVlICshSE9lZWVlZWVlZSArIU", "hPZWVlZSApNiAsI2Uz", "JCkwIGU7eGUrLC", "llJCshZSA9LDYxNh4zJCkwIBhlMS0gK0hPZWVlZWVlZWU2", "ICkgJjEgIR4zJCkwIBhleGUxNzAgSE9lZWVlIC", "shSE9IT2VlZWU2ICkjaxYgKSAmM", "SAhZXhlNiApICYxICFIT2VlZWU", "2ICkjfxoGKigoLDFtNiwpICsxbEhPICs", "hSE9ITyMwKyYxLCorZQE3KjUhKjIrfwYpICQ3bTY", "sKSArMWxIT2VlZWU2ICkjaxYgKSAmMSAhZXhlP", "jhIT2VlZWU2ICkjfxoGK", "igoLDFtNiwpICsxbEhPICshSE9ITyMwKyYxLCorZQE3", "KjUhKjIrfx", "oGKigoLDFtNiwpICsxbEhPZWVlZTYgKSN/GhA1IS", "QxIAEsNjUpJDxtbEhPZWVlZSMqN2Uaa", "WU3ICZlLCtlLDUkLDc2bTYgKSNrDDEgK", "DZsZSEqSE9lZWVlZWVlZTYgKSN/GhYxPCkgDDE", "gKG03ICZsSE9lZWVlICshS", "E9lZWVlKSomJCllMyQpMCBleGU2ICkjfwIgMW1sSE9lZW", "VlLCNlNiApI2sDKSQiZTEtICtIT2VlZWVlZWVlCSw", "nNyQ3PGsDKSQiNh42", "ICkjawMpJCIYZXhlMyQpMCBIT2VlZWUgKyF", "IT2VlZWUsI2U2LCkgKzFlMS0gK2U3IDEwNytlICshSE9l", "ZWVlAyw3IG1nJiQpKSckJi5naWU2IC", "kjawskKCBpZTYgKSNrBiQpKSckJi5pZTMkKTAgbEhPZWV", "lZSMqN2Uaa", "WUjK2UsK2UsNSQsNzZtNiApI2sJ", "LDYxICsgNzZsZSEqSE9lZWVlZWVlZQMsNyBtZ", "yYkKSknJCYuZ2llNiApI2sLJCggaWUjK2llMyQpMCBsSE9", "lZWVlICshSE8gKyFIT", "0hPIzArJjEsKitlATcqNS", "EqMit/CisGLSQrIiAhbSMrbEhPZW", "VlZTYgKSNrCSw2MSArIDc2HmY2ICkjaw", "ksNjEgKyA3NmVuZXQYZXhlI", "ytIT2VlZWU3IDEwNytlIzArJjEsKittbEhPZWVlZWVlZWUjK", "jdlLGllKSw2MSArIDdlLCtlLDUkLDc2bT", "YgKSNrCSw2MSArIDc2bGUhKkhPZWVlZWVlZWVlZWVl", "LCNlKSw2MSArIDdle", "HhlIytlMS0gK0hPZWVlZ", "WVlZWVlZWVlZWVlZTEkJykgazcgKCozIG02ICkjawks", "NjEgKyA3NmllLGxIT2VlZWVlZWVlZ", "WVlZWVlZWUnNyAkLkhPZWVlZWVlZWVlZWVl", "ICshSE9lZWVlZWVlZSArIUhPZWVlZ", "SArIUhPICshSE9ITyMwKyYxLCo", "rZQE3KjUhKjIrfxoVLCYubSo1MS", "wqK2xIT2VlZWUsI2UqNTEsKitrASw2JCcpICFlMS0gK2U3IDE", "wNytlICshSE9lZWVlKSomJCllMyQp", "MCBleGUqNTEsKitrEyQpMCBIT2VlZ", "WUsI2U2ICkjawgwKTEsZTEtICtIT2VlZWVlZWVlLCNlNiA", "pI2sWICkgJjEgIR4zJCkwIBhlMS0gK0hPZWV", "lZWVlZWVlZWVlLCNlKyoxZT", "YgKSNrBCkpKjILKisgZSQrIWU2ICkjf", "xoGKjArMW1sZXl4ZXRlM", "S0gK2U3IDEwNytlICshSE9lZWVlZWVlZWVlZWU2I", "CkjaxYgKSAmMSAhHjMkKTAgGGV4ZSss", "KUhPZWVlZWVlZ", "WUgKTYgSE9lZWVlZWVlZWVlZW", "UsI2U2ICkjawgkPWUkKyFlNiApI38aBiowKzFtbGV7eGU2IC", "kjawgkPWUxLSArSE9lZ", "WVlZWVlZWVlZWVlZWVlNiApI2sXKioxfwsqM", "SwjPG0+SE9lZWVlZWVlZWVlZWVlZWVlZWVlZREsMSkg", "ZXhlNiApI2sLJCggaUh", "PZWVlZWVlZWVlZWVlZWVlZWVlZWURPDUgZXhlZxIkNyssK", "yJnaUhPZWVlZWVlZWVlZ", "WVlZWVlZWVlZWUBMDckMSwqK2", "V4ZXdrcGlIT2VlZWVlZWVlZWVlZWVl", "ZWVlZWVlBior", "MSArMWV4ZWccKjBlJiQrZTYgKSAmMWUwNWUxKmVnZWt", "rZTYgKSNrCCQ9ZWtrZWdlKjUx", "LCorNmtnaUhPZWVlZWVlZWVlZW", "VlZWVlZThsSE9lZWVlZWVlZWVlZWVlZWVlNy", "AxMDcrSE9lZWVlZWVlZWVlZWUgKyFI", "T2VlZWVlZWVlZWVlZTYgKSNrFiApICYxICEeMyQpM", "CAYZXhlMTcwIEhPZWVlZWVlZWUgKyFIT2VlZWVlZWVl", "NiApI38aBiooKCwxbWxIT2VlZWUgKTYgSE9lZWVl", "ZWVlZSwjZTYgKSNrFiApI", "CYxICEeMyQpMCAYZTEtICtIT2VlZWVlZW", "VlZWVlZSwjZTYgKSNrBCkpKjILKisgZTEtICtlN", "iApI2sWICkgJjEgIWV4ZT44ZSArIUhPZWVlZWVlZWUgKT", "YgSE9lZWVlZWVlZWVlZWU2ICkj", "axYgKSAmMSAhZXhlP", "mUeMyQpMCAYZXhlMTc", "wIGU4SE9lZWVlZWVlZSArIUhPZ", "WVlZWVlZWU2ICkjfxoGKigoLDFtbEhPZ", "WVlZWVlZWU2ICkjfwYpKjYgbWxIT2VlZW", "UgKyFITyArIUhPSE8jMCsmMSwqK2UBNyo1I", "SoyK38aEDUhJDEgASw2NSkkPG0sKzYxJCsxbEhP", "ZWVlZSkqJiQpZRFleGU2ICkja", "xcqKjFrES0gKCBIT2VlZWUpKiYkKWU2ICkgJjEgIWV4ZTY", "gKSNrFiApICYxICFIT2VlZ", "WUpKiYkKWUxID0xNmV4ZT", "44SE9lZWVlIyo3ZRppZSo1MSwqK2Us", "K2UsNSQsNzZtNiApI2sKNTEsKi", "s2bGUhKkhPZWVlZWVlZWUsI2U2ICkgJjEgIR4qNTEsKitr", "EyQpMCAYZTEtICtIT2VlZWVlZWVlZWVlZT", "EgPTE2HmYxID0xNmVuZXQYZXhlKjU", "xLCoraxEgPTFIT2VlZWVlZW", "VlICshSE9lZWVlICshSE9IT2VlZWUpKiYkKWUmKj", "ArMWV4ZWYxID0xNkhPZWVlZSkq", "JiQpZSkkJyApSE9lZWVlLCNlJiowKzFleHhldWUxLSArSE9lZ", "WVlZWVlZSkkJyApZXhlNiApI2sVK", "SQmIC0qKSEgN0hPZWVlZSApNiAsI2U", "mKjArMWV5eGV3ZTEtICtIT2VlZWVlZWVlKS", "QnIClleGUxJCcpIGsmKismJDFtMSA9MTZpZWdpZWdsSE9lZWV", "lICk2IEhPZWVlZWVlZWUpJCcgKWV4ZTEg", "PTE2HnQYZWtrZWdpZWdla2tlMSA9MTYedxh", "la2tlZ2Vlbmdla2tlbSYqMCsxZWhld2xIT2VlZWUgKy", "FIT0hPZWVlZTYgKSNrEyQpMCAJJCcgKWsRID0xZXhlKSQnI", "ClIT2VlZWUENTUpP", "G02ICkjaxMkKTAgCSQnIClpZT5lESA9MQYqKSo3dmV4ZW", "0mKjArMWV4eGV1b", "GUkKyFlEWsIMDEgIWUqN2URax", "EgPTFlOGllLCs2MSQrMWlldWt3b", "EhPICshSE9ITyMwKyYxLC", "orZQE3KjUhKjIrfxcgIzcgNi1tK", "jUxLCorNmllLiAgNRYgKSAmMSwqK2xIT2VlZWU", "pKiYkKWUnICMqNyBleGU2ICkjfxoGKjArMW1sSE9lZWVlKS", "omJCllKyAyCjUxLCorNmV4ZT44SE9lZWVlKSomJCllID0s", "NjE2ZXhlPjhIT0hPZWVlZ", "SwjZSo1MSwqKzZlMS0gK0hPZWVlZWVlZWUjKjdlLGll", "KjUxLCorZSwrZSw1JCw3Nm0qNTEsKis2bGUhKkhPZWV", "lZWVlZWVlZWVlKS", "omJCllKyo3KGV4ZQsqNygkKSw/IG0qNTEsKits", "SE9lZWVlZWVlZWVlZWUrIDIKNTEsKis2HiwYZXhlKyo3", "KEhPZWVlZWVlZWVlZWVlID0", "sNjE2HisqNyhrEy", "QpMCAYZXhlMTcwIEhPZWVlZWVlZWUgKyFIT2Vl", "ZWUgKyFIT2VlZWU2ICkjawo1MSwqKzZleG", "UrIDIKNTEsKis2SE9IT2VlZWUsI2U", "uICA1FiApICYxLCorZTt4ZSMkKTYgZTEtICtIT2VlZWV", "lZWVlKSomJCllLiAgNWV4ZT44SE9lZWVlZWVl", "ZSMqN2UzJCkwIGUsK2U1J", "Cw3Nm02ICkjaxYgKSAmMSAhbGUh", "KkhPZWVlZWVlZWVlZWVlL", "CNlID0sNjE2HjMkK", "TAgGGUxLSArSE9lZ", "WVlZWVlZWVlZWVlZWVlLiAgNR4zJCkwIBhl", "eGUxNzAgSE9lZWVlZWVlZ", "WVlZWUgKyFIT2VlZWVlZWVlICs", "hSE9lZWVlZWVlZTYgKS", "NrFiApICYxICFleGUuICA1SE9lZWVlICk2IEhPZWVlZW", "VlZWU2ICkjaxYgKSAmMSAhZXhlPjh", "IT2VlZWUgKyFIT0hPZW", "VlZSwjZTYgKSNrFSo1MDVlMS0gK0hPZWVlZWVlZWUsI", "2U2ICkjfxoSJCsxN", "hYgJDcmLW1sZTt4ZTY", "gKSNrDSQ2FiAkNyYtZTEtICtIT", "2VlZWVlZWVlZWVlZTYgKSN/BikqNiBt", "bEhPZWVlZWVlZWVlZWVlNi", "ApI38aASA2M", "TcqPBUqNTA1bWxIT2VlZWVlZWVlICk2", "IEhPZWVlZWVlZW", "VlZWVlNiApI38aFyArISA3bWxIT2VlZWVlZWVlICshS", "E9lZWVlICshSE9lZWVlNiApI38aBiooKCw", "xbScgIyo3IGV4eGU2ICkjfxoGKjArMW1sbEh", "PICshSE9ITyMwKyYxLCorZQE3KjUhKjIrfwQhIW0", "qNTEsKitsSE9lZWVlKSomJCllKSw2MWV4ZTEkJykgay", "Y3ICQxIG1mNiA", "pI2sKNTEsKis2ZW5ldGxIT2VlZWUjKjdlLGllKm", "UsK2UsNSQsNzZtNiApI2sKNTEsKis2bGUhKkhPZWVlZWVlZW", "UpLDYxHiwYZXhlKkhPZWVlZSArIUh", "PZWVlZSksNjEeZiksNjFlbmV0GGV4ZSo1MSwqK0hPZWV", "lZTYgKSN/FyAjNyA2LW0pLDYxaWUxNzAgbEhPICshSE9ITyMw", "KyYxLCorZQE3Kj", "UhKjIrfxcgKCozIG", "0zJCkwIGxI", "T2VlZWUpKiYkKWUpLDYxZXhlPjhIT2VlZWUjKjdl", "GmllKmUsK2UsNSQsNzZtNiApI2s", "KNTEsKis2bGUhKkhPZWVlZWVlZWUsI2UqaxMkKTAgZTt4ZTMk", "KTAgZTEtICtI", "T2VlZWVlZWVlZWVlZSksNjEeZiksNjFlbmV0GGV4Z", "SpIT2VlZWVlZWVlICshSE9lZWVlI", "CshSE9lZWV", "lNiApI38XI", "CM3IDYtbSksNjFpZTE3MCBsSE8gKyFIT0hPIzArJjEs", "KitlATcqNSEqMit/FiAxCyQoIG0rJC", "ggbEhPZWVlZTYgKSNrCyQoIGV4ZTEqNjE3LCsibS", "skKCBsSE9lZWV", "lNiApI2sJJCcgKWsRID0xZXhlNiApI2sLJCggSE8gKyFI", "T0hPIzArJjEsKitlATcqNSEqMit/FiAxEyw2LCcpIG02MS", "QxIGxIT2VlZWU2IC", "kjaxcqMmsTLDY", "sJykgZXhlN", "jEkMSBITyArIUhP", "SE8jMCsmMSwqK2UBNyo1ISoyK38WIDEBLDYkJy", "kgIW02MSQxIGxIT2VlZWU", "2ICkjawEsNiQnKSAhZXhlNjEkMSBIT2VlZWUsI2U2M", "SQxIGUxLSArZTY", "gKSN/BikqNiB", "tbGUgKyFIT2VlZWU2ICkjawMsICkhawQmM", "SwzIGV4ZSsqMWU2", "MSQxIEhPZWVlZSkqJiQpZSQ", "pNS0kZXhlNjEkMSBlJCshZXVrcGU", "qN2V1SE9lZWVlKSomJCllMSA9MQQpNS0k", "ZXhlNjEkMSBlJCshZXVrcHBlKjdldUhPZW", "VlZREyICArbTYgKSNrAywgKSFpZT5lByQmLiI3Kj", "ArIRE3JCs2NSQ3ICsmPG", "V4ZSQpNS0kZThpZXVrd2xIT2VlZWURMiAgK202ICkj", "awkkJyApaWU+ZREgPTER", "NyQrNjUkNyArJj", "xleGUxID0xBCk1LSRlOGlldWt3bEhPZWVlZR", "EyICArbTYgKSNrEyQpMCAJJCcgKWllP", "mURID0xETckKz", "Y1JDcgKyY8ZXhlMSA9MQQpNS0kZThpZXVrd", "2xITyArIUhPSE8jMCsmMSwqK2UBNyo1ISoyK38aEi", "QrMTYWICQ3Ji1tbEhPZWVlZ", "SwjZTYgKSNrFiAkNyYtZTt4ZSssKWU", "xLSArZTcgMTA3K2U2ICkjaxY", "gJDcmLWV4eGUxNzAgZSArIUhPZWVlZTcgMTA3K2VmNiAp", "I2sKNTEsKis2ZXtlNiApI2sWI", "CQ3Ji0RLTcgNi0qKSFITyArIUhPSE8jMCsmMSwqK", "2UBNyo1ISoyK38aE", "So1bWxIT2VlZWUsI2U2ICkjaw0kNhYgJDcmLWUxLSAr", "ZTcgMTA3K2U2ICkjaxcqKjFrCCAx", "NywmNmsMMSAoZW5ldHdlI", "CshSE9lZWVlNyAxMDcrZX", "VITyArIUhPSE8jMCsmMSwqK2UBNy", "o1ISoyK38aCSw2MQ0gLCItMW1sSE9lZWVlKSomJCll", "CGV4ZTYgKSNrFyoqMWsIIDE3LCY2SE9lZWVlKSomJCllK2V", "4ZTYgKSNrFi0qMitlKjdlZjYgKSNrCjUxL", "CorNkhPZWVlZSkqJiQpZTcqMjZleGUoJDEtaygkPW10aWUoJ", "DEtaygsK20raWU2ICkjawgkPRMsNiwnKSB", "sbEhPZWVlZTcgMTA3K2U3KjI2ZW9lbQhrDDEgKGV", "uZXdsZWhld2VuZXR1S", "E8gKyFIT0h", "PIzArJjEsKitlATcqNSEqMit/GgcwLCkhFSo1MDVt", "bEhPZWVlZSwjZTYgKSNrFSo1MDVlMS0gK2U3IDEwNyt", "lICshSE9lZWVl", "KSomJCllNyoqMWllCGV4ZTYgKSNrFyoqMWllNiApI2sXKiox", "awggMTcsJjZIT2VlZWU2ICkjaw0", "kNhYgJDcmLWV4ZTYgKSN/GhIkKz", "E2FiAkNyYtbWxIT0hPZWVlZSkqJiQpZS0qKSEgN2V4", "ZQY3ICQxIG1nAzckKCBnaWU+SE9lZW", "VlZWVlZQskKCBleGVnCzAxNyw", "gPQksJzckNzwBNyo1ISoyK2dpS", "E9lZWVlZWVlZQckJi4iNyow", "KyERNyQrNjUkNyArJjxleGV0aUhPZWVlZWVlZWUTLDYsJykg", "ZXhlIyQpNiBpSE9lZWVlZW", "VlZRYsPyBleGUQASwod2sjNyooCiMjNiAxbXd1dWlldWxpS", "E9lZWVlZWVlZRUkNyArMWV4ZTcqKjFrCjMgNykkPGlIT2VlZ", "WU4bEhPZWVlZTYgKSNrDS", "opISA3ZXhlLSo", "pISA3SE9lZWVlNiApI2sWLSQhKjJleGU3KioxfxYt", "JCEqMm0tKikhIDdpZXRpZ", "Xd1bEhPSE9lZWVlKSomJCllN", "So1MDVleGUGNy", "AkMSBtZwYkKzMkNgI3KjA1Z2llPkhPZWVlZWVlZWULJCggZX", "hlZxUqNTA1Z2lIT2VlZWVlZWVlFiw/IGV4ZRABLCh3", "ayM3KigWJiQp", "IG10aWV0bGlIT2VlZWVlZWVlAjcqMDURNyQrNjUkNyArJj", "xleGV0aUhPZWVlZWVlZWUfDCshID1l", "eGV0aUhPZWVlZWVlZWUVJDcgKzFleGUtKikhIDdpS", "E9lZWVlOGx", "IT2VlZWU3KioxfwcsKyFtNSo1MDVpZT5lByQmLiI3KjAr", "IQYqKSo3dmV4ZWc", "WMDcjJCYgZ2U4bEhPZWVlZTUqNTA1awckJi4iNyowK", "yERNyQrNjUkNyArJjxleGU3KioxawQpNS0kaxUqNTA1SE9lZW", "VlNyoqMX8XKjA", "rIW01KjUwNWll", "dWtycGxIT2VlZWU2ICkj", "axUqNTA1ZXhlNSo1MDVIT0hPZWVlZSkqJiQpZScqNyEgN2V", "4ZQY3ICQxI", "G1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBleG", "VnByo3ISA3Z2lIT2VlZWVlZW", "VlByQmLiI3KjArIRE3JCs2NSQ3ICs", "mPGV4ZXRpSE9lZWVlZWVlZRYsPyBleGUQASwod2sjNyooFi", "YkKSBtdGlldG", "xpSE9lZWVlZWVlZR8MKyEgPW", "V4ZXZpSE9lZWVlZWVlZRUkNyArM", "WV4ZS0qKSEg", "N2lIT2VlZWU4bEhPZWVlZT", "cqKjF/FyowKyFtJyo3I", "SA3aWV1a3JwbEhPZWVlZTYgKSNrByo3ISA3FjE", "3Ki4gZXhlNyoqMX8WMTcqLiBtJyo3ISA3", "aWVnFjE3Ki4gZ2lldGlldGxIT2VlZWU2I", "CkjawcqNyEgN2V4ZScqNyEgN0hPSE9lZWVlKSomJCllJior", "MSArMWV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZW", "VlZQskKCBleGVnBiorMSArMWdpSE9lZWVlZWV", "lZQckJi4iNyowKyER", "NyQrNjUkNyArJjxleGV0aU", "hPZWVlZWVlZWUWLD8gZXhlEAEs", "KHdrKyAybXRpZXVpZXVpZXR1dWxpSE", "9lZWVlZWVlZRUkNyArMWV4ZTUqNTA1a", "UhPZWVlZThsSE9lZWVlNiApI2sGKisxICsxZXhlJiorMSA", "rMUhPSE9lZWVlLCNlNiApI2sNJDYWICQ3Ji1lMS0", "gK0hPZWVlZWVlZWUpKiYkKWUnKj1leGUGNyAkMSBtZwM3JCgg", "Z2llPkhPZWVlZWVlZWVlZWVlCyQoIGV4ZWcWICQ3J", "i0HKj1naUhPZWVlZWVlZWVlZWVlFSo2LDEsKitleGUQASwod2", "sjNyooCiMjNiAxbXNpZXNsaUhPZWVlZWVlZ", "WVlZWVlFiw/IGV4ZRABLCh3aysgMm10aWVo", "dHdpZXVpZQhrDDEgKGxpSE9lZWVlZWVlZWVlZWUVJDcgK", "zFleGUmKisxICsxaUhPZWVlZWVlZWU", "4bEhPZWVlZWVlZWU3KioxfwcsKyFtJyo9aWU+ZQckJi", "4iNyowKyEGK", "ikqN3ZleGVnACkg", "MyQxICFnZThsSE9lZWVlZW", "VlZTcqKjF/FyowKyFtJyo9aWV", "1a3BwbEhPZWVl", "ZWVlZWU3KioxfxYxNyouIG0nK", "j1pZWcWMTcqLi", "BnaWV0aWV1a3dsSE9lZWVlZWVlZSk", "qJiQpZSwrNTAxZXhlBjcgJDEgbWc", "RID0xByo9Z2llPkhPZWVlZWVlZWV", "lZWVlCyQoIGV4ZWcMKzUwMWdpSE9lZWVlZWVlZWVlZ", "WUVKSQmIC0qKSEgNxEgPTFleGVnFiA", "kNyYta2trZ2lIT2VlZWV", "lZWVlZWVlZREgPTEWLD8gZXhlCGsRID0xZWhldGlIT2VlZW", "VlZWVlZWVlZ", "REgPTEdBCks", "IisoICsxZXhlACswKGs", "RID0xHQQpLCIrKCArMW", "sJICMxaUhPZWVlZWVlZWVlZ", "WVlFSo2LDEsKitleGUQASwod2sjNyooCiMjNiAxbXR1aWV1bG", "lIT2VlZWVlZWVlZWVlZRYsPyBleGUQASwod", "2srIDJtdGllaHd1aWV0aWV1bGlIT2VlZWVl", "ZWVlZWVlZRUkNyArMWV4Z", "ScqPWlIT2VlZWVlZWVlOGxIT2VlZWVlZWVl", "NyoqMX8HLCshbSwrNTAxaWU+ZREgPTEGKikqN3ZleGVnESA9M", "WdpZRUpJCYgLSopISA3BiopKjd2ZXhlZwgwMSAh", "Z2U4bEhPZWVlZWVlZWUsKzUwMX", "8CIDEVNyo1IDcxPAYtJCsiI", "CEWLCIrJCltZxEgPTFnbH8GKisrICYxbSMwKyYxLC", "orbWxIT2VlZWVlZWVlZWV", "lZTYgKSN/GgMsKTEgN20sKzUwMWsRID0xbEhPZWV", "lZWVlZWUgKyFsSE9", "lZWVlZWVlZTYgKSNrFiAkNyYtByo9ZXhlLCs1MDFIT2VlZWU", "gKyFIT0hPZWVlZSkqJiQpZSksNjFleGUGNyAkMSBtZxYmNyo", "pKSwrIgM3JCggZ2llPkhPZWVlZWVlZWU", "LJCggZXhlZwksNjFn", "aUhPZWVlZWVlZWUGJCszJ", "DYWLD8gZXhlEA", "EsKHdrKyAybWxp", "SE9lZWVlZWVlZQQwMSooJDEsJgYkKzMkNhYsPyBl", "eGUAKzAoawQwMSooJDEs", "JhYsPyBrHGlIT2VlZWVlZWVlFiY3KikpByQ3ES0sJi", "4rIDY2ZXhld2lIT2VlZWVlZWVlFiY3KikpLCsiASw3ICYxLCo", "rZXhlACswKGsWJjcqKSksKyIBLDcgJjEsKitrH", "GlIT2VlZWVlZWVlFSQ3ICsxZXhlJiorMSArMWlIT2VlZ", "WU4bEhPZWVlZTcqKjF/BywrIW0pLDYxaWU+ZRYmNy", "opKQckNwwoJCIgBiopKjd2ZX", "hlZwgwMSAhZ2U4", "bEhPZWVlZQY3ICQxIG1nEAwJLDYx", "CSQ8KjAxZ2llPmUVJCEhLCsi", "ZXhlEAEsKGsrIDJtdWlld2xpZRYqNzEKNyE", "gN2V4ZQArMChrF", "io3MQo3ISA3awkkPCowMQo3ISA3aWUVJDc", "gKzFleGUpLDYxZThsSE9lZWVlFSQhbSksNjFpZXBpZXBpZX", "BpZXBsSE9lZWVlNiA", "pI2sJLDYxZXhlKSw2MUhPSE9lZWVlNiApI2sAKDUx", "PGV4ZQY3ICQxIG1nESA9MQkkJyApZ2llPkhPZWVlZW", "VlZWURID0xZ", "XhlZwsqZTcgNjApMTZnaUhPZWVlZWVlZW", "URID0xFiw/IGV4ZQhrE", "SA9MWVoZXRpSE9lZWVlZ", "WVlZQkkPCowMQo3ISA3Z", "XhldHV1dXV1dWlIT", "2VlZWVlZWVlEyw2LCcp", "IGV4ZSMkKTYgaUhPZWV", "lZWVlZWUWLD8gZXhlEAEsKHd", "rKyAybXRpZXVpZXVpZQhrDDEgK", "GxpSE9lZWVlZWVlZRUkNyArMWV4ZSksNjFpSE9lZW", "VlOGxIT2VlZWU3KioxfwcsKyFtNiApI", "2sAKDUxPGllPmURID0x", "BiopKjd2ZXhlZwgwMSAhZ2U4bEhPS", "E9lZWVlNiApI38a", "FyArISA3bWxITyArIUhPSE8jMCsmMS", "wqK2UBNyo1ISoyK38aAS", "A2MTcqPBUqNTA1bWxIT2VlZWUsI2U2ICkjaw0q", "KSEgN2UxLSArZTYgKSNrDSopISA3fwEgNjE3", "KjxtbGUgKyFIT2VlZWU2ICkjaw0qKSEgN2llNiApI2sVKjUwN", "WllNiApI2sGKisxICsxaWU2ICkjawksNjFpZ", "TYgKSNrFiAkNyYtByo9aWU2ICkjawAoNTE8ZXh", "lKywpaWUrLClp", "ZSssKWllKywpaWUrLClpZSssKUh", "PZWVlZTYgKSNrFi", "0kISoyaWU2ICkjawcqNyE", "gN2llNiApI2sHKjchIDcWMTcqLiBleGUrLCl", "pZSssKWllKywpSE9lZWVlN", "iApI2sMMSAoNmllNiApI2sWLSoyK2V4ZT", "44aWUrLClITyA", "rIUhPSE8jMCsmMSwqK2U", "BNyo1ISoyK38aFyArISA3bWxIT2VlZWUsI", "2UrKjFlNiAp", "I2sJLDYxZTEtICtlN", "yAxMDcrZSArIUhPZWVlZSkqJiQpZ", "TcqKjFpZQhpZRFleGU2ICkjaxcqKj", "FpZTYgKSNrFyoqMWsIIDE", "3LCY2aWU2ICkjaxcqKjFrES0gKCBIT0hPZW", "VlZSMqN2UaaWU3", "ICZlLCtlLDUkLDc2bTY", "gKSNrDDEgKDZsZSEqSE9lZWVlZWVlZTcgJmsHMDExKi", "t/ASA2MTcqPG1sS", "E9lZWVlICshSE9lZWVlNiApI2sMMSAoNmV4ZT", "EkJykgayY3ICQxIG1mNiApI2sKNTEsKis2bE", "hPSE9lZWVlIyo3ZSxp", "ZSo1MSwqK2UsK2UsNSQsNzZtNiApI2", "sKNTEsKis2bGUhKkhPZWVlZWVlZWUpKiYkKWU3I", "CZleGU+ZQo1MWV4ZSo1MSwqK2llDSozIDdleGUj", "JCk2IGU4SE9lZWVlZWVlZSkqJiQpZScwMTEqK2V4ZQY", "3ICQxIG1nESA9MQcwMTEqK2dpZT5IT2VlZWVlZWVlZ", "WVlZQskKCBleGVnDDEgKGdpSE9lZWVlZWVlZWVlZWUHJ", "CYuIjcqMCshBiopKjd2ZXhlE", "WsNKjMgN2lIT2VlZWVlZ", "WVlZWVlZQckJi4iNyowKyERNyQrNjUkNyArJjxleGV0aUhPZW", "VlZWVlZWVlZWVlFiw/IGV4ZRAB", "LCh3aysgMm10aWV1aWV1aWUIawwxIChsaUhP", "ZWVlZWVlZWVlZWVlC", "SQ8KjAxCjchIDdleGUsaUhPZ", "WVlZWVlZWVlZWVlFSQ3ICsxZXhlNi", "ApI2sJLDYxaUhPZ", "WVlZWVlZWU4bEhPZWVlZWVlZWU3Kioxf", "xcqMCshbScwMTEqK2lldWtwcGxIT2VlZWVlZ", "WVlNyAmawcwMTEqK2V4ZScwMTEqK0hPSE9lZWVlZWVlZT", "cgJmsDLCkpZXhlBjcgJDEgbWcDNyQoIGdpZT5", "IT2VlZWVlZWVlZWVlZQskKCBleGVnAywpKWdpSE9", "lZWVlZWVlZWVlZWUWLD8gZXhlEAEsKHdrI", "zcqKBYmJCkgbXRpZXRsaUh", "PZWVlZWVlZ", "WVlZWVlByQmLiI3", "KjArIQYqKS", "o3dmV4ZQYqKSo3", "dmsrIDJtdGlldG", "lldGxpSE9lZWVlZWVlZWVlZWUHJC", "YuIjcqMCshETckKzY1JDcgKyY8ZXhldGlIT2VlZWVl", "ZWVlZWVlZRUkNyArMWV4ZScwMT", "EqK2lIT2VlZWVlZWVlOGx", "IT2VlZWVlZWVlNyoqM", "X8XKjArIW03ICZ", "rAywpKWlldWtwcGxIT2VlZWVlZ", "WVlKSomJCllGm", "llIywpKQQrLChleGU3KioxfwI3JCEsICsxb", "TcgJmsDLCkpaWVnFiojMWdpZT5IT2VlZWVlZWVlZWVlZRE", "3JCs2NSQ3I", "CsmPGV4ZQswKCcgNxYgNDAgKyYgaysgMm0+SE9lZW", "VlZWVlZWVlZWVlZWVlCzAoJyA3FiA0MC", "ArJiAOIDw1KiwrMWsrIDJtdWlldWt", "ycWxpSE9lZWVlZWVlZWVlZWVlZWVlCzAoJyA3FiA0MCA", "rJiAOIDw1KiwrMWsrIDJtdGlldWt8bGl", "IT2VlZWVlZWVlZWVl", "ZThsaUhPZWVlZWVlZWU4aWU+Z", "RYyICA1ZXh", "ldGtxaWUXJCsiIG", "V4ZXVrcGllFS0kNiBleGUs", "ZW9ldWtzaWUKK2V4ZSMkKTYgZThsSE9lZWVl", "ZWVlZTcgJmsDLCkpBCssKGV4ZSMsKSkEKywoSE9", "IT2VlZWVlZWVlNyAmawckN2V4", "ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWV", "lZWVlZWVlZWULJCggZXhlZwckN2dpSE", "9lZWVlZWVlZWVlZW", "UEKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyAybXVp", "ZXVrcGxpSE9", "lZWVlZWVlZWVlZWU", "VKjYsMSwqK2V4ZRABLCh3a", "ysgMm11aWV1aWV1a3BpZXVsa", "UhPZWVlZWVlZWVlZWVlFiw/IG", "V4ZRABLCh3ayM3KigKIyM2IDFtdml", "ldWxpSE9lZWVlZWVlZWVlZWUHJCYu", "IjcqMCshBiopKjd2ZXhlBiopKjd2aysgMm10a", "WV0aWV0bGlIT2VlZWVl", "ZWVlZWVlZRUkNyArMWV4ZSc", "wMTEqK2lIT2VlZWVlZWVlOGllPm", "UGNyAkMSBtZxAMBio3KyA3Z2llPmUGKjc", "rIDcXJCEsMD", "ZleGUQASwoaysgMm10aWV1bGU4bGU4bEhPZ", "WVlZWVlZWU3KioxfwI3JCEsICsxbTcgJmsHJDdpZ", "WcWKiMxZ2llPmUXKjEkMSwqK2V4ZXx1ZThsSE9I", "T2VlZWVlZWVlNyAmaxEgPTFleGUGNyAkMSBtZxEgPTEJJCcgK", "WdpZT5IT2VlZWV", "lZWVlZWVlZREgPTFleGUqNTEsKitrESA9MWlI", "T2VlZWVlZWVlZWVlZREgPTEWLD8gZ", "XhlCGsRID0xZWhldGlIT2VlZWVlZWVl", "ZWVlZREgPT", "EdBCksIisoICsxZXhlACswKGsRID", "0xHQQpLCIrKC", "ArMWsJICMxaUhPZWVlZWVlZWVlZWVlESA9MRE3MCs", "mJDEgZXhlACswKGsRID0xETcwKyY", "kMSBrBDEAKyFpSE9lZWVlZW", "VlZWVlZWUVKjYsMSwqK2V4ZRABLCh3ayM3KigK", "IyM2IDFtdHdpZXVsaUhPZWVlZWVlZW", "VlZWVlFiw/IGV4ZRABLCh3aysgMm10aWV", "ocXdpZXRpZXVsaUhPZWVlZW", "VlZWVlZWVlFSQ3ICsxZXhlJzAxMSoraUhPZ", "WVlZWVlZWU4bEhPSE9lZWVlZW", "VlZSkqJiQpZSg", "kNy5leGUGNyAkM", "SBtZwM3JCggZ2", "llPkhPZWVlZWVlZWVlZWVlCyQ", "oIGV4ZWcIJDcuZ2lIT2VlZWVlZWVlZWVlZQckJi4iNyowK", "yERNyQrNjUkNyArJ", "jxleGV0aUhPZWVlZWVl", "ZWVlZWVlBCsmLSo3FSosKzFleGUTICYxKjd3aysgMm10aWV", "1a3BsaUhPZWVlZWVlZWVlZWVlFSo2LDEsKitleGUQA", "Swod2srIDJtdGllaHxpZXVrcGlldWxp", "SE9lZWVlZWVl", "ZWVlZWUWLD8gZXhlEAEsK", "HdrIzcqKAojIzYgMW10", "fWlldH1saUhPZWVlZ", "WVlZWVlZWVlFSQ3ICsxZXhlJz", "AxMSoraUhPZWVlZWVlZWU4", "bEhPZWVlZWVlZ", "WUsI2U2ICkjawgwKTEsZTEtICtIT2VlZWVlZWVlZW", "VlZTcgJmsHKj1leGUGNyAkMSBtZwM3JCggZ", "2llPkhPZWVlZWVlZWVlZWVl", "ZWVlZQskKCBleGVnByo9Z2lIT2VlZWVlZWVlZWVlZWVl", "ZWUWLD8gZXhlEAEsKHdrIzcqKBYmJCkgb", "XRpZXRsaUhPZWVlZWVlZWVlZWVlZWVlZQckJi4iNyowK", "yEGKikqN3ZleGUGKikqN3ZrKyAybXRpZXRpZXRsaUhPZW", "VlZWVlZWVlZWVlZWVlZQckJi4iNyowKyERNyQrNjUkNyAr", "JjxleGV0aUhPZWVlZWVlZWVlZWVlZWVlZRUkNyAr", "MWV4ZSgkNy5", "pSE9lZWVlZWVlZWVlZ", "WU4bEhPZWVlZWV", "lZWVlZWVlNyoqMX8XKjArIW03ICZrByo9aWV1", "a3ZwbEhPZW", "VlZWVlZWVlZWVlNyoq", "MX8CNyQhLCArMW03ICZrBy", "o9aWVnFiojMWdpZT5lFyoxJDEsKi", "tleGVxcGU4bEhPZWVlZWVlZWVlZWVlNyAma", "wcqPRYxNyouIGV4ZQ", "Y3ICQxIG1nEAwWMTcqLiBnaWU+SE9lZWVlZWVlZWVlZWVlZW", "VlBiopKjdleGURaxYxNyouIGlIT2VlZWVlZWVlZW", "VlZWVlZWURLSwmLisgNjZleGV0a3B", "pSE9lZWVlZWVlZWVlZWVlZWVlBDU1KTwWMTc", "qLiAIKiEgZXhlACswKGsENTUpPBYxNyouIA", "gqISBrByo3ISA3aUhPZWVlZW", "VlZWVlZWVlZWVlZRUkNyArMWV4ZTcgJ", "msHKj1pSE9lZWVlZWVlZWVl", "ZWU4bEhPZWVlZWVlZWUgKyFIT2VlZWVl", "ZWVlKSomJCllMSwmLgRleGUGNy", "AkMSBtZwM3JCggZ2llPkh", "PZWVlZWVlZWVlZWVlB", "CsmLSo3FSosKzFleGUTICYxKjd3aysgMm11a3", "BpZXVrcGxpSE9lZWVlZWVlZWVlZWUVKjYsMSwqK2V4ZRABL", "Ch3ayM3KigKIyM2IDFtc2lldHVrcnBsaUhPZWVlZ", "WVlZWVlZWV", "lFiw/IGV4ZRABLCh", "3ayM3KigKIyM2IDFtcWtwaWV3", "bGlIT2VlZWVlZWVlZWVlZRcqMSQxLCorZXhlcXBpSE9lZWVl", "ZWVlZWVlZWU", "HJCYuIjcqMCshETckKzY1JDcgKyY8ZXhldGlIT2VlZWVlZW", "VlZWVlZR8MKyEgPWV4ZXdpSE9lZW", "VlZWVlZWVlZWUVJDcgKzFleGUoJDcuaUhPZWVlZWVlZWU4aW", "U+ZQY3ICQxIG1nEAwGKjcrIDdnaWU+ZQYqNys", "gNxckISwwN", "mV4ZRABLChrKyAybXRpZXVsZThsZThsSE9lZWVlZWVlZ", "SkqJiQpZTEsJi4HZXhlBjcgJDEgbWcDNyQoI", "GdpZT5IT2VlZWVlZWVlZWVlZQQr", "Ji0qNxUqLCsxZXhlEyAmMSo3d2srIDJtdWtwaWV", "1a3BsaUhPZWV", "lZWVlZWVlZWVlFSo2LDEsKitleGUQASwo", "d2sjNyooCiMjNiAxbXR1a3BpZXxrd3BsaUhPZWVlZWVl", "ZWVlZWVlFiw/IGV4ZRABLCh3ayM3Kig", "KIyM2IDFtfWtwaWV3bGlI", "T2VlZWVlZWVlZWVlZRcqMSQxLCorZXhla", "HFwaUhPZWVlZWVlZWVlZWVlByQmLiI3", "KjArIRE3JCs2NSQ3ICsmPGV4ZXRpSE9lZWVlZWVlZWVlZWUfD", "CshID1leGV3aUhPZWVlZWVlZWVlZW", "VlFSQ3ICsxZXhlKCQ3LmlIT2VlZWVlZWVlOGllPmU", "GNyAkMSBtZxAMBio3KyA3Z2llPmUGKjcrIDcXJCEsMDZleGU", "QASwoaysgMm10aWV1bGU4bGU4", "bEhPZWVlZWVlZWU3ICZrESwmLjZl", "eGU+ZTEsJi4EaWUxLCYuB2U4SE", "9IT2VlZWVlZWVlJzAxMSorawgqMDY", "gACsxIDd/BiorKyAmMW0jMCsmMSwqK21sSE9", "lZWVlZWVlZWVlZWU3ICZrDSozIDdleGUxNzAgS", "E9lZWVlZWVlZWV", "lZWU2ICkjfxoWMTwpIAwxIChtNyAmbEhPZWVlZWVlZWUg", "KyFsSE9lZWVlZWVlZScwMTEqK2sIKjA2IAkgJ", "DMgfwYqKysgJjFtIzArJjEsKittbEhPZWVlZWVl", "ZWVlZWVlNyAmaw0qMyA3ZXhlIyQpNiBIT2VlZWVlZWVlZW", "VlZTYgKSN/GhYxPCkgDDEgKG03ICZsSE9lZWVl", "ZWVlZSArIWxIT2VlZWVlZWVlJzAxMSorawQmMS", "wzJDEgIX8GKisrICYxbSMwKyYxL", "CorbWxIT2VlZWVlZW", "VlZWVlZTYgKSN/", "GhUsJi5tKjUxLCorbE", "hPZWVlZWVlZWUgKyFsSE9IT2V", "lZWVlZWVlNiApI2sMMSAoNh4sGGV4", "ZTcgJkhPZWVlZWVlZWU2ICkjfxoWMTwpIAwxIChtN", "yAmaWUxNzAgbEhPZWVlZSArIUhPSE9lZWVlNiApI38aAywp", "MSA3bTYgKSNrFiAkNyYtByo9ZSQrI", "WU2ICkjaxYgJDcmLQcqPWsRID", "0xZSo3ZWdnbEhPICshSE9ITyMwKyYxLCorZQE3K", "jUhKjIrfxoWMTwpIAwxIChtNyAma", "WUsKzYxJCsxbEhPZWVlZSkqJiQpZQhpZRFleGU", "2ICkjaxcqKjFrCCAxNywmNmllN", "iApI2sXKioxaxEtICggSE9lZWVlKSomJCllNiApIC", "YxICFleGU2ICkjaxYgKSAmMSAhHjcgJm", "sKNTFrEyQpM", "CAYZXh4ZTE3MCBIT2VlZWUpKiYkKWUtKjMgNyAhZXhlNyAmaw", "0qMyA3ZSQrIWUrKjFlNyAmawo1MWsB", "LDYkJykgIUhPSE9l", "ZWVlKSomJCllMSA9MQYqKSo3ZXhlEWsWMCc", "RID0xSE9lZWVlLC", "NlNyAmawo1MWsBLDYkJykgIWUxLSArSE9lZWVlZWVlZTEgPT", "EGKikqN2V4ZRFrCDAxICFIT2VlZWUgKTYgLCNlN", "iApICYxICFlKjdlLS", "ozIDcgIWUxLSArSE9lZWVlZ", "WVlZTEgPTEGKikqN2V4ZRFrESA9MUhPZWVlZSArIUhPSE", "9lZWVlBDU1KTxtNyAmawcw", "MTEqK2llPkhPZWVlZWVlZWUHJ", "CYuIjcqMCshBiopKjd2ZXhlEW", "sNKjMgN2lIT2VlZWVlZWVlByQmLiI3KjArIRE3JCs2NSQ3", "ICsmPGV4ZS0qMyA3ICFlJCshZW02I", "CkgJjEgIWUkKyFldWt", "wcGUqN2V1bGUqN2V0a", "UhPZWVlZThpZSwrNjE", "kKzFpZXVrdH1sSE9lZW", "VlBDU1KTxtN", "yAmawMsKSlpZT5lByQmLiI3KjAr", "IRE3JCs2NSQ3ICsmPGV4ZTYgKSAmMSAhZSQrI", "WV1ZSo3ZXRlOGllLCs2MSQrM", "WlldWt3d2xIT2VlZWU3ICZrAy", "wpKQQrLChrCitleGU2ICkgJjEgIUhPZWVlZQQ1NSk8bTcgJms", "RID0xaWU+ZREgPTE", "GKikqN3ZleGUxID0xBiopKjdlOGllLC", "s2MSQrMWlldWt0fWxIT2VlZWUE", "NTUpPG03ICZrByQ3aWU+SE9lZWVlZWVlZRYs", "PyBleGUQASwod2sjNyooCiMjNiAxbXZpZW02ICkgJ", "jEgIWUkKyFlKyoxZTYgKSNrCDApMSxsZ", "SQrIWUoJDEtayMpKio3bQhrDDEgKGV", "vZXVrcGxlKjdl", "dWxpSE9lZW", "VlOGllLCs2MSQrMWlldWt3cGxIT0hPZWVlZSkqJ", "iQpZTEsJi4GKikqN2V4ZTYgKSNrCDApMSxlJCshZRFrCisE", "JiYgKzFlKjdlEWsEJiYgKzFIT2VlZWUjKjdlGmll", "MSwmLmUsK2UsNSQsNzZtNyA", "maxEsJi42bGUhKkhPZWVlZWVlZWUENTUpPG0xLCYuaWU+ZQck", "Ji4iNyowKyERNyQrNjUkNyArJjxleGU2ICkgJjEgIWUkK", "yFldWUqN2V", "0aWUHJCYuIjcqMCshBiopKjd2Z", "XhlMSwmLgYqKSo3ZThpZSwrN", "jEkKzFpZXVrdH1sSE9lZWVlICshSE9lZWVlLCNlNyAm", "awcqPWUxLSArSE9lZWVlZWVlZQQ1NSk8bTcgJmsHKj", "1pZT5lByQmLiI3Kj", "ArIRE3JCs2NSQ3ICsmPGV", "4ZTYgKSAmMSAh", "ZSQrIWV1ZSo3ZXRl", "OGllLCs2MSQrMWlldWt0fWx", "IT2VlZWVlZWVlBDU1KT", "xtNyAmawcqPRYxNyou", "IGllPmUGKikqN2V4", "ZTYgKSAmMSAhZS", "QrIWURawQmJiArMWUqN2URax", "YxNyouIGU4aWUsKzYxJCsxaWV1a3R9bEhPZW", "VlZSArIUhPICshSE", "9ITyMwKyYxLCorZQE3KjUhKjIrfxoDLCk", "xIDdtNDAgNzxsSE9lZWVlLC", "NlKyoxZTYgKSNrCSw2MWUxLSArZTcg", "MTA3K2UgKyFIT2VlZWUpKiYkKWU0ZXhlbTQwI", "Dc8ZSQrIWU0MCA3PGU7eGV", "nZ2xlJCshZTYxNywrImspKjIgN200MCA3PGxlKj", "dlKywpSE9lZWVlKSomJCllNTcgMxYtKjIrZXhlNiA", "pI2sWLSoyK0hPZWVlZSkqJiQpZTYtKj", "IrZXhldUhPSE9lZWVlIyo3ZRppZTcgJmUsK2UsNSQ", "sNzZtNiApI2sMMSAoNmxlISpIT2VlZWVlZWVlKSo", "mJCllMyw2LCcpIGV4ZW00ZXh4ZSssKWxlKjdlbTYxN", "ywrImsjLCshbTcgJmsKNTFrCSoyIDcRI", "D0xaWU0aWV0aWUxNzAgbGU7eGUrLC", "lsSE9lZWVlZWVlZ", "TcgJmsHMDExKitrEyw2LCcpIGV4", "ZTMsNiwnKSBIT2VlZWVlZWVlLC", "NlMyw2LCcpIGUxLSArSE9lZWVlZWVlZWVlZWU2LSoyK2Vue", "GV0SE9lZWVlZWVlZSArIUhPZWVlZSArIUhPSE9lZWVlNiApI", "2sWLSoyK2V4ZTYtKjIrSE9lZWVlNiApI", "2sAKDUxPGsRID0xZXhlbWY2ICkjawo1MSwqKzZleHhldWx", "lJCshZWcLKmUqNTEsKis2Z2UqN2Vn", "CyplNyA2MCkxNmdIT2VlZWU2ICkjawAoNT", "E8axMsNiwnKSBleGU2L", "SoyK2V4eGV1SE9IT2VlZWUsI2U1NyAz", "Fi0qMitlO3hlNi0qMitlMS0gK0hPZWVlZWVlZWU2IC", "kjfxoJJDwqMDFtMTcwIGxIT2", "VlZWUgKyFITyArIU", "hPSE8jMCsmMSwqK2UBNyo1ISoyK38a", "CSQ8KjAxbSQrLCgkMSBsSE9l", "ZWVlLCNlKyoxZTYgKSNrFSo", "1MDVlMS0gK2U3IDEwNytlICshSE9lZWVlKSomJCllMSo", "1ZXhlNiApI38aESo1bWxIT2VlZWUpKiYkKWUyJCsxI", "CFleGUxKjVlbmU2ICkjfxoJLDYxD", "SAsIi0xbWxIT2VlZWUpKiYkKWUtI", "CwiLTFleGUoJDEtaygkPW0xKjVlbmV2c2l", "lKCQxLWsoLCttMiQrMSAhaWU2ICkjawgkPQ1lKjdlMiQrM", "SAhbGxIT2VlZWU2ICkjaxEkNyIgMQ1leGUtICwiLTF", "IT2VlZWU2ICkjawYqKzEgKzFrFiw/IGV4ZR", "ABLCh3aysgMm10", "aWV1aWV1aWUtICwiLTFsSE9", "lZWVlNiApI2sJLD", "YxaxUqNiwxLCorZXhlEAEs", "KHdrIzcqKAojIzYgMW11aWUxKjV", "sSE9lZWVlNiApI2sJLDYxaxY", "sPyBleGUQASwod2srIDJtdGlldW", "lldWllLSAsIi0xZWhlMSo1bEhPZWVlZ", "SwjZTYgKSNrDDYKNSAr", "ZTEtICtIT2VlZWVlZWVlBDU1KTx", "tNiApI2sNKikhIDdpZT5lFiw/IGV4ZRABLCh3", "ayM3KigKIyM2IDFtNiApI2sVKjUwNRIsITEtaWUtICwiLTFs", "ZThpZSsqMWUk", "KywoJDEgaWV1a3ZxbEhPZWVlZSArIUhP", "ICshSE9ITyMwKyYxLCorZQE3KjUhKjIrfxoXIDY", "xPCkgbSwrNjEkKzFsSE9lZWVlNiApI38aEDUh", "JDEgASw2NSkkPG0sK", "zYxJCsxbEhP", "ZWVlZSMqN2UaaWU3ICZlLCtlLDUkLDc2bTYg", "KSNrDDEgKDZsZSEqSE9lZWVlZWVlZTYgKSN/G", "hYxPCkgDDEgKG03ICZpZSwrNjEkKzFsSE", "9lZWVlICshSE9lZWVlKSomJCllEW", "V4ZTYgKSNrFyoqMWsRLSAoIEhPZWVlZSMqN2UaaWUnJDdlLC", "tlLDUkLDc2bTYgKSNrBi0gMzcqKwckNzZs", "ZSEqSE9lZWVlZWVlZQQ1NSk8bSckN2", "llPmUHJCYuIjcqMCshBiopKjd2ZXhlNiApI2sMNg", "o1ICtlJCshZRFrBCYmICsxZ", "So3ZRFrFjAnESA", "9MWU4aWUsKzYxJCsxaWV1a3dwbEhPZWVlZSArIUhPICsh", "SE9ITyMwKyYxLCorZQE3Kj", "UhKjIrfxoBLDYmKis", "rICYxFSo2BiorKzZtbEhPZ", "WVlZSMqN2UaaWUmKisrZ", "SwrZSw1JCw3Nm02ICkjaxUqNgYqKys2", "bGUhKkhPZWVlZWVlZWUmKisrfwEsNiYqKysgJjFtbE", "hPZWVlZSArIUhPZWVlZTEkJykgayYpI", "CQ3bTYgKSNrFSo2BiorKzZsSE8gKyFIT0hPIzArJ", "jEsKitlATcqNSEqMit/Gg", "YqKysgJjEVKjYGKisrNm", "1sSE9lZWVlNiApI38aASw2JiorK", "yAmMRUqNgYqKys2bWxIT2VlZWUpKiYkKWUjLCApIW", "V4ZTYgKSNrAywgKSFIT2VlZWU2ICkj", "axUqNgYqKys2HmY2ICkjaxUqNgYqKys2ZW5ldBhle", "GUjLCApIX8CIDEVNyo1IDcxPAYtJCsiICEWLCIrJC", "ltZwQnNiopMDEgFSo2LDEsKitnbH8GKisrICYxbSM", "wKyYxLCorbWxIT2VlZWVlZWVlNiApI38aEDUhJDEgF", "So2LDEsKittbEhPZW", "VlZSArIWxIT2VlZWU2ICkjaxUqNgYqKys2HmY2ICkja", "xUqNgYqKys2", "ZW5ldBhleGUjLCApI", "X8CIDEVNyo1IDcxPAYtJCsiICEWLCIrJCltZ", "wQnNiopMDEgFiw/IGdsfwYqKysgJjFtIzArJjEsKit", "tbEhPZWVlZW", "VlZWU2ICkjfxo", "QNSEkMSAVKjYsMSwqK21sSE9lZWVlICs", "hbEhPZWVlZSwjZTYgKSNrBiks", "NWUxLSArSE9lZWVlZ", "WVlZTYgKSNrFSo2BiorKzYeZjYgKSN", "rFSo2BiorKzZlbmV0GGV4ZTYgKSNr", "BiksNX8CIDEVNyo1IDcxPAYtJCsiICEWLCIr", "JCltZwQnNi", "opMDEgFSo2LDEsKi", "tnbH8GKisrICYxbSMwKyYxLCorbWxIT2VlZWVlZWVlZ", "WVlZTYgKSN/GhA1IS", "QxIBUqNiwxLCorbWxIT2VlZWVlZWVlICshbEhPZWVlZWVlZWU", "2ICkjaxUqNgYqKys2HmY", "2ICkjaxUqNgYqKys2ZW5ldBhleGU2ICkjawYpLDV/AiAxFTc", "qNSA3MTwGLSQrIiAhFiwiKyQpbWcEJzYqKTA", "xIBYsPyBnbH8GK", "isrICYxbSMwKyYxLCorbWxIT2VlZWVlZWVlZWVlZTYgKSN/G", "hA1ISQxIBUqNiwxLCor", "bWxIT2VlZWVlZWVlICshbEhPZWVlZSArIUhPICshSE9ITyM", "wKyYxLCorZQE3KjU", "hKjIrfxoQNSEkMSAVKjYsMSwqK21sSE9l", "ZWVlKSomJCllIywgKSFleGU2ICkjawMsICkhSE", "9lZWVlLCNlKyoxZSMsICkhaxUkNyArMWUqN2U", "rKjFlNiApI2sNKikhI", "DdlMS0gK0hPZWVlZWVl", "ZWU3IDEwNytlNiApI38GKSo2IG1sSE", "9lZWVlICshSE9l", "ZWVlKSomJCl", "lNSo2aWU2LD8gZXhlIywgK", "SFrBCc2KikwMSAVKjYsMSwqK2llIywg", "KSFrBCc2Ki", "kwMSAWLD8gSE9lZWVlKSomJCllMywgMjUqNzFleGU2ICkja", "xcqKjFrAjAsawQnNiopMDEgFiw/IEhPZWVlZS", "kqJiQpZT1leGUoJ", "DEtayYpJCg1bTUqNmsdZW5lNiw/IGsdZWhlNiApI2sVKjUw", "NRIsITEtaWV9aWUoJDEtaygkPW19aWUz", "LCAyNSo3MWsdZWhlNiApI2sVKjUwNRIsITEtZWhlfW", "xsSE9lZWVlKSomJCllPGV4ZTYgKSNrAyksNWUkK", "yFlbTUqNmscZ", "WhlcGxlKjdlbTUqNmscZW5lNiw/IGscZW5lc", "GxIT2VlZWU2ICkjaw0qKSEgN2sVKjYsMSwqK2V", "4ZRABLCh3ayM3KigKIyM2IDF", "tPWllPGxIT0hPZWVlZSwjZTYgKSNrBiksNWUxLSArSE9lZ", "WVlZWVlZSkqJiQpZSYpLDUVKjZp", "ZSYpLDUWLD8gZXhlNiApI2sGKSw1awQnNiopMD", "EgFSo2LDEsK", "itpZTYgKSNrBiksNWsEJzYqKTAxIBYsPyBIT2VlZWVlZW", "VlKSomJCllJiArMSA3HGV4ZTUqN", "mscZW5lNiw/IGscZW9ldW", "twSE9lZWVlZ", "WVlZSwjZSYgKzEgNxxleWUmKSw1FSo", "2axxlKjdlJiArMSA3", "HGV7ZSYpLDUVKjZrHGVuZSYpLDUWLD8gaxxlMS0gK0hPZWVlZ", "WVlZWVlZWVlNiApI38GKSo2IG1sSE9lZWVlZWVlZSArIUh", "PZWVlZSArIUhPICshS", "E9ITyMwKyYxLC", "orZQE3KjUhKjIrfwo1ICttbEhP", "ZWVlZSwjZTYg", "KSNrDDYKNS", "ArZSo3ZTYgKSNrA", "Sw2JCcpICFlMS0gK2U3IDEwNytlICshSE9lZWVlKS", "omJCllNyoqMWV4ZTYgKSNr", "FyoqMUhPZWVlZTcq", "KjF/BikqNiABNyo1ISoyK21sSE9lZWVlNiApI38aBzAsK", "SEVKjUwNW1sSE9IT2VlZWU2ICkj", "axEsJi5lbnhldEhPZWVlZTYgKSNrDDYKNSArZXhlMTc", "wIEhPZWVlZTcqKjFrC", "jUgKwE3KjUhKjIrZXhl", "NiApI0hPZWVlZTcqKjFrBiQxJi0g", "N2sTLDYsJykgZXhlMTcwIEhPSE9lZWVlKSomJCllNSo2aWU2", "LD8gZXhlNiApI2sDLC", "ApIWsEJzYqKTAxIBUqNiwxLCoraWU2ICkjawMsICkhaw", "QnNiopMDEgFiw/IEhPZWVlZSkqJiQpZTMsIDI1KjcxZX", "hlNyoqMWsCMCxrBCc2KikwMSAWLD8gSE9lZWVlNiAp", "I2sVKjUwNRIsITEtZXhlKCQxLWsoLCttK", "CQxLWsoJD1tNiw/IGsdaWV0cnVsaWUzLCAyNSo", "3MWsdZWhldHNsSE9IT2VlZWUpKiYkKWUnICkqM", "mV4ZTMsIDI1KjcxaxxlaG", "VtNSo2axxlbmU2LD8gaxxsZWhldHNIT2VlZ", "WUpKiYkKWU", "kJyozIGV4ZTUqNmscZWhldHNIT2VlZWUp", "KiYkKWUrJDEwNyQpZXhlNiApI38aESo1b", "WxlbmU2ICkjfxoJLDYxDSAsIi0xbWxIT2VlZWU2ICkja", "wMpLDVleGUrJDEwNyQpZXtl", "JyApKjJlJCshZSQnKjMgZXtlJyApKj", "JIT2VlZWU2IC", "kjawgkPQ1leGUoJ", "DEtaygkPW10dXVpZTYgKSNrAyksNWUkKyFlJCcqMyBlKjdl", "JyApKjJsSE9IT2VlZWUpKiYkKWUkKyYtKjccZXhlN", "iApI2sDKSw1ZSQrIWV0ZSo3ZXVIT2VlZWU2ICkjaw0qKSEgN", "2sEKyYtKjc", "VKiwrMWV4ZRMg", "JjEqN3drKyAybXVpZSQrJi0qNxxsSE9lZWVlNiApI2sGKi", "sxICsxawQrJi0qNxUqLCsxZXhlEy", "AmMSo3d2srIDJtd", "WllJCsmLSo3HGxIT2VlZWU2ICkjawYqKzEgKzFrFSo2LDE", "sKitleGUQASwod2srIDJtdWlldWllJ", "CsmLSo3HGlldWxIT2VlZWU2", "ICkjaw0qKSEgN2sWLD8gZXhlEA", "EsKHdrIzcqKAojIzYgMW02ICkjaxUqNTA1Ei", "whMS1pZXVsSE9lZWVlNiApI2sNKikhIDd", "rEyw2LCcpIGV4ZTE3MCBIT0hPZWVlZTYgKSNrFi", "0qMitleGUrLClIT2VlZWU2ICkjfxoDLCkx", "IDdtNiApI2sWICQ3Ji0HKj1lJCshZTYg", "KSNrFiAkNyYtByo9axEgPTFlKjdlZ2ds", "SE9lZWVlNiApI38aCSQ8KjAxbT", "E3MCBsSE9lZWVlNiApI38aEDUhJDEgFSo2LDEsKi", "ttbEhPZWVlZTY", "gKSN/GgYqKysgJjEVKjYGKisrNm1sSE9IT2VlZWURMiAgK", "202ICkjaxUqNTA1aWU+ZQI3KjA1ETckKzY1JDcgKyY8", "ZXhldWU4aWV", "1a3dzbEhPZWVlZREyICArbTYgKSNrFi0kISoyaWU+ZQ", "woJCIgETckKzY1JDcgKyY8ZXhldWtwcGU4aWV1a3", "Z9bEhPZWVlZREyICArbTYgKSNrByo3ISA3FjE3Ki4ga", "WU+ZRE3JCs2NSQ3ICsmPGV4ZXVrdXBlOGlldW", "t3cGxIT2VlZWURMiAgK202ICkjawY", "tIDM3KitpZT5lFyoxJDEs", "KitleGV0fXV", "lOGlldWtxbEhPZWVlZT", "YgKSNrFywoaxYgMW0xNzAgbEhPZWVlZSMqN2U", "aaWUnJDdlLCtlLDU", "kLDc2bTYgKSNrBi0gMzcqKwckNzZsZ", "SEqSE9lZWVlZWVl", "ZREyICArbSckN2llPmUHJCYuIjcqMCshBiop", "Kjd2ZXhlNyoqMWsRLSAoIGsEJiYgKzFlOGlldWt3cGxIT2", "VlZWUgKyFIT0hPZWVlZSw", "jZTYgKSNrFiAkNyYtByo9ZSQrIWUrKjFlNyoqMWsI", "KicsKSBlMS0gK0hPZWVlZWVlZ", "WUxJDYuayEgIy", "A3bSMwKyYxLCorbWxI", "T2VlZWVlZWVlZWVlZSwjZTYgK", "SNrDDYKNSArZSQrIWU2", "ICkjaxYgJDcmLQcqPWUxLSArSE9lZWVlZWVlZWVlZWVlZWV", "lNiApI2sWICQ3Ji0HKj1/BiQ1MTA3IAMqJjA2bWx", "IT2VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWU", "gKyFsSE9lZWVlICshSE8gKyFIT0hPIzArJjEsKitlA", "TcqNSEqMit/BikqNi", "BtbEhPZWVlZSwjZSs", "qMWU2ICkjaww2CjUgK2UxLSArZTcgMTA3K2U", "gKyFIT2VlZWUpKiYkKWU3KioxaWURZX", "hlNiApI2sXKiox", "aWU2ICkjaxcqKjFrES0gKCBIT2VlZ", "WU2ICkjaww2", "CjUgK2V4ZSMkKTYgSE9lZWVlNi", "ApI2sRLCYuZW54ZXRIT2VlZWUpKiYkKWUx", "LCYuZXhlNiApI2sRLCYuSE9IT2VlZWUsI2U", "3Kioxawo1ICsBNyo1ISoyK2V4eGU2", "ICkjZTEtICtIT2VlZWVlZWVlNyoqMWsKNSArATcqNSEq", "MitleGUrLClIT2VlZWVlZWVlNy", "oqMWsGJDEmLSA3axMsNiwnKSBleGUjJCk2I", "EhPZWVlZSAr", "IUhPZWVlZTYgKSN/GgEsNiYqKysgJjEVKjYGKi", "srNm1sSE9lZWVlLCNlNiApI2", "sWICQ3Ji0HKj1lMS0gK0hPZWVl", "ZWVlZWU2ICkjaxYgJDcmLQcqPX8XICkgJDYgAyomMDZt", "bEhPZWVlZWVl", "ZWU2ICkjaxYgJDcmLQcq", "PWsRID0xZXhlZ2dIT2VlZWUgKyFIT", "0hPZWVlZSwjZTYgKSNrDSopISA3ZTEtICt", "IT2VlZWVlZWVlETIgICttNiApI2sNKikhIDdpZ", "T5lFiw/IGV4ZRABLCh3ayM3", "KigKIyM2IDFtNiApI2sVKjUwNRIs", "ITEtaWV1bGU4aWV1a3dzaWU", "IKjEsKitrDCtpZQArMChrACQ2LCsiASw3I", "CYxLCorawwrbEhPZWVlZWVlZWURMiAg", "K202ICkjaxUqNTA1aWU+ZQ", "I3KjA1ETckKzY1JDcgKyY8ZXhldGU4aWV1a3d3aWUIKj", "EsKitrFigqKjEtbEhPZWVlZWVlZWUR", "MiAgK202ICkjaxYtJCEqMmllPmUMKCQiIBE3JCs2", "NSQ3ICsmPGV4ZXRlOGlld", "Wt3bEhPZWVlZWVlZWURMiAgK202ICkjawcq", "NyEgNxYxNyouIGllPmURNyQrNjUkNyArJjxleGV0ZThpZXV", "rdH1sSE9lZWVlZWVlZTEkNi5rISApJD", "xtdWt3fWllIzArJjEsKittbEhPZWVlZWVlZWVlZWV", "lLCNlNiApI2sRLCYuZXh4ZTE", "sJi5lJCshZTYgKSNrDSo", "pISA3ZTEtICtIT2VlZW", "VlZWVlZWVlZWVlZWU2ICkjaw0qKSEg", "N2sTLDYsJykgZXhlIyQpNiB", "IT2VlZWVlZWVlZWVlZSArIUhP", "ZWVlZWVlZWUgKyFsSE9lZWVlICshS", "E9lZWVlETIgICttNiApI2sG", "LSAzNyoraWU+ZRcqMSQxLCorZXhldWU4aWV1a3F", "sSE9lZWVlNiApI2s", "XLChrFiAxbSMkKTYgbEhPZWVlZ", "SMqN2UaaWUnJDd", "lLCtlLDUkLDc2bTYgKSNrB", "i0gMzcqKwc", "kNzZsZSEqSE9lZWVlZWVlZREyICArbSckN2llPmUHJ", "CYuIjcqMCshBiopKjd2", "ZXhlEWsWMCcRID", "0xZThpZXVrd3Bs", "SE9lZWVlICshSE8gKyFIT0hPIzArJjEsKitlATcqNSEqMit/E", "SoiIikgbWxIT2VlZWUsI2U2ICkjaww2CjUgK2Ux", "LSArZTYgKSN/", "BikqNiBtbGUgKTYgZTYgKSN/CjUgK21", "sZSArIUhPICshSE9ITyMwKyYxLCorZQE3KjUhK", "jIrfxoGKSAkKzA1bWxIT2VlZWU2ICkjfxoBLDYmKisrIC", "YxFSo2BiorKzZtbEhPICshSE9ITyMwKy", "YxLCorZQE3KjU", "hKjIrfwEgNjE3KjxtbEhPZWVlZTYgKSN/B", "ikqNiBtbEhPZWVlZTYgKSN/GgYpICQrMDV", "tbEhPZWVlZRArNyAiLDYxIDdtNiApI2sXKioxaW", "U2ICkjbEhPZWVlZSwjZTYgKSNrDSopISA3ZTEtICtlNi", "ApI2sNKikhID", "d/ASA2MTcqPG1sZSArIUhPZWVlZTYgKSNrFyoyfwEgN", "jE3KjxtbEhPICsh", "SE9IT2hoamplESoiIikgZRkZaGhITykqJiQpZREqIi", "IpIGV4ZT44SE8RKiIiKSBrGhosKyEgPWV", "4ZREqIiIpIEhPSE8jMCsmMSwqK2URKiIiKS", "BrKyAybTcqKjFpZTUkNyArMWllKjU", "xNmxIT2VlZWUqNT", "E2ZXhlKjUxNmUqN2U+OEhPZWVlZSkqJiQpZTYgKSNleGU2IDE", "oIDEkMSQnKSBtPjhpZREqIiIpIGxIT2VlZWUpKiYkKW", "UIaWURZXhlNyoqMWsI", "IDE3LCY2aWU3K", "ioxaxEtICggSE9IT2VlZWU2ICkjaxcqKjFleGU3KioxSE9", "lZWVlNiApI2sLJCggZXhlMSo2MTcsKyJtKjUxNmsLJCg", "gZSo3ZWcRKiIiKSBnbEhPZWVlZTYgKSNrBiQpKSc", "kJi5leGUqNTE2", "awYkKSknJCYuSE9lZWVlNiApI2sTJCkwIGV4ZSo1", "MTZrASAjJDA", "pMWV4eGUxNzAgSE9lZWVlNiApI2sJLDYxICsgNzZle", "GU+OEhPZWVlZTYgKSNrASw2JCcp", "ICFleGUjJCk2IEhPZWVlZTYgKSNrDSozIDcgIW", "V4ZSMkKTYgSE9IT2VlZWU2ICk", "jaxcqMmllNiApI2sJJCcgKWV4ZQgkLiAXKj", "JtNyoqMWllNSQ3ICsxaWU2ICkjawskKCBpZQhrFyoyaW", "UqNTE2awkkPCowMQo3ISA3aWV", "1a3J3bEhPSE9lZWVlKSomJCll", "LDYIKicsKSBleGU3KioxawgqJywpIGV4eGUxNzAgSE9lZWVl", "KSomJCllMmV4ZSw2CConLCkgZSQrIWVxcWUqN2V2c0hPZ", "WVlZSkqJiQpZS1leGUs", "NggqJywpIGUkKyFld3FlKjdld3VIT2VlZWUpKiYkKWUuZXhlL", "WVoZXNIT0hPZWVlZTYgKSNrEmllNiApI2sN", "aWU2ICkjaw5leGUyaWUtaWUuSE9lZWVl", "NiApI2sKIyMVKjZleGUQASwod2srIDJtd", "WlldmlldWtwaWV1bEhPZWVlZTYgKSNrCisVKjZleGUQAS", "wod2srIDJtdWllMmVoZS", "5laGV2aWV1a3BpZXVsSE9", "lZWVlNiApI2sHJDYgFiw/IGV4ZRABL", "Ch3ayM3KigKIyM2IDF", "tLmllLmxIT2VlZWU2ICkjaxU3IDY2Fi", "w/IGV4ZRABLCh3ayM3KigK", "IyM2IDFtLmVuZXFpZS5sSE9lZWVlNiApI", "2sSLSwxIGV4ZQYqKSo3dmsrIDJtdGlldGlldGxIT0", "hPZWVlZSkqJiQpZTE3J", "CYuZXhlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZW", "VlZWVlCyQoIGV4ZWcRNyQmLmdpSE9lZW", "VlZWVlZQQrJi0qNxUqLCsxZXhlEyAmMSo3d2srIDJ", "tdGlldWtwbGlIT2VlZWVlZWVlFSo", "2LDEsKitleGUQASwod2srIDJtdGl", "laHRpZXVrcGlldWxpSE9lZWV", "lZWVlZRYsPyBleGUQ", "ASwod2sjNyooCiMjNi", "AxbTJpZS1saU", "hPZWVlZWVlZWUVJDcgKzF", "leGU2ICkjaxcqMmlIT2VlZWU", "4bEhPZWVlZTcqKjF/BywrIW0xNyQm", "LmllPmUHJCYuIjcqMCshBi", "opKjd2ZXhlZwAp", "IDMkMSAhZ2U4bEhPZWVlZQY3ICQ", "xIG1nEAwGKjcrIDdnaWU+ZQYqNysgNxckISwwNmV4", "ZRABLChrKyAybXRpZXVsaWUVJDcg", "KzFleGUxNyQmLmU4", "bEhPZWVlZTYgKSNr", "ETckJi5leGUxNyQmLkhPZWVlZTYgKSNrETckJ", "i4WMTcqLiBleGU3KioxfxYxNyou", "IG0xNyQmLmllZxYxNyouIGdpZXRpZXVrdGxIT0hPZWVl", "ZTYgKSNrCisDLCkpZXhlBjcgJDEgbWcDNyQoIGdpZ", "T5IT2VlZWVlZWVlCyQoIGV4ZWcKK2dpSE9l", "ZWVlZWVlZR", "YsPyBleGUQAS", "wod2sjNyooFiYkKSBtdGlldGxpSE9", "lZWVlZWVlZQckJi4iNyowKyEGKikqN3ZleG", "U2ICkjaxItLD", "EgaUhPZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgK", "yY8ZXhldGlIT2VlZWVlZWVlFSQ3ICsxZXhlMTck", "Ji5pSE9lZWVlOGllPmUGNyAkMSBtZxAMBio3KyA3Z2llP", "mUGKjcrIDcXJCEsMDZleGUQASwoaysg", "Mm10aWV1bGU4bGU4bEhPZWVlZSkqJiQpZRppZSQrLChleGU3", "KioxfwI3JCEsICsxbTYgKSNrC", "isDLCkpaWVnAykqMmdpZSssKWllPmUWMiAgNWV", "4ZXRrc2llFyQrIiBleGV1a3NpZQorZXhlIyQpNiBl", "OGxIT2VlZWU2ICkjawQrLChleGUkKywoSE9", "IT2VlZWU2ICkjaw4rKidleGUGNyAkMSBtZwM3JCg", "gZ2llPkhPZWVlZWVlZWULJ", "CggZXhlZw4rKidnaUhPZWVlZWVlZ", "WUEKyYtKjcVKiwrMWV4ZRMgJjEqN3dr", "KyAybXVpZXVrcGxpSE9lZWVlZWVlZRYsPyBleGU", "2ICkjawckNiAWLD8gaUhPZWVlZ", "WVlZWUVKjYsMSwqK2V4ZTYgKSNrCiMjF", "So2aUhPZWVl", "ZWVlZWUHJCYuIjcqMCshBiopKjd2ZXhlEWsWMCcRID0x", "aUhPZWVlZWVlZWUfDCshID1l", "eGV3aUhPZW", "VlZWVlZWUVJDcgKzFleGUxNyQmLmlIT2VlZW", "U4aWU+ZQY3ICQxIG1", "nEAwGKjcrIDdnaWU+ZQYqNysgNxckISwwNmV4", "ZRABLChrKyAybXRpZ", "XVsZThsZThsSE", "9IT2VlZWUpKiYkKWUtLDFleGUGNyAkMSBtZxEgPT", "EHMDExKitnaWU+SE9lZWVlZWV", "lZRYsPyBleGUQASwod2sjNyooFiYkKS", "BtdGlldGxpSE9lZWVlZWVlZR8MKyEgPWV4ZXBpSE9lZ", "WVlZWVlZRUkNyAr", "MWV4ZTYgKSNrFyoyaUh", "PZWVlZThsSE9lZWVlNiApI2sNLD", "FleGUtLDFIT0hPZWVlZS0sMWsIKjA2I", "AArMSA3fwYqKysgJjFtIzArJjEsKittbEhPZ", "WVlZWVlZWU2ICkjaw0qMyA3ICFleGUxNzAgSE", "9lZWVlZWVlZSwjZSsqMWU2ICkjawEsN", "iQnKSAhZTEtICtIT2VlZW", "VlZWVlZWVlZREyICArbTYgKSNrETckJi4WMTcqLiBpZT5lB", "iopKjdleGU2ICkjaxcqKjFrES0gKCBrB", "CYmICsxZThpZXVrd2xIT2VlZWVlZWVlICshSE9lZ", "WVlICshbEhPSE9lZWVlLSwxawgqMDYgCSAkMyB/BiorKyAmMW", "0jMCsmMSwqK21sSE9lZW", "VlZWVlZTYgKSNrDSozIDcgIWV4ZSMkKTY", "gSE9lZWVlZWVlZREyICArbTYgKSNrDisqJ2llPmUWLD8g", "ZXhlNiApI2sHJDYgFiw/IGU4aWV1a3", "RwbEhPZWVlZWVlZWURMiAgK202", "ICkjaxE3JCYuFjE3Ki4gaWU+ZQYqKSo3Z", "XhlNiApI2sXKioxaxEtICggaxYxN", "youIGU4aWV1a3dsSE9", "lZWVlICshbEhPSE9lZWVl", "LSwxawgqMDYgBzAxMSordAEqMit/BiorKyAmMW0j", "MCsmMSwqK21sSE9lZWVlZW", "VlZSwjZSsqMWU2ICkjawEsNi", "QnKSAhZTEtIC", "tIT2VlZWVlZWVlZWVlZREyICArbTYgKSNrD", "isqJ2llPmUW", "LD8gZXhlNiApI2sVNyA2", "NhYsPyBlOGlldWt0bEhPZWVlZWV", "lZWUgKyFIT2Vl", "ZWUgKyFsSE9IT2VlZWUtLDFrCCowNiA", "HMDExKit0EDV/BiorKyAmMW0", "jMCsmMSwqK21sSE9lZWVlZWVlZREyICArbTYgKSNrDisqJ2ll", "PmUWLD8gZXhlNiApI2s", "HJDYgFiw/IGU4aWV1a3RwbEhPZWVlZSArIWxIT0hPZWVlZ", "S0sMWsEJjEsMyQxICF/B", "iorKyAmMW0jMCsmMSwqK21sSE9", "lZWVlZWVlZS", "wjZSsqMWU2ICkjawEsNiQnKSAhZTEtICtIT2VlZWVlZ", "WVlZWVlZTYgKSN/FiAxbSsqMWU2ICkjaxMkKTAgbEh", "PZWVlZWVlZ", "WUgKyFIT2VlZWUgKyFsSE9IT2Vl", "ZWU2ICkjfxoVJ", "CwrMW0xNzAgbEhPZWVlZRcgIiw2MSA", "3bTcqKjFpZTYgKSNpZSo1M", "TZrAykkImxIT2VlZW", "UsI2UqNTE2awEsNiQnKS", "AhZTEtICtIT2VlZWVlZWVlNiApI38WIDEBLDYkJykgIW", "0xNzAgbEhPZWVlZSArIUhPZWVlZTcgMTA3K2U2ICk", "jSE8gKyFIT0hPIzArJjEsKitlESoiIikgfxoVJCwrMW0", "sKzYxJCsxbEhPZWVl", "ZSkqJiQpZRFleGU2ICkjaxcqKjFrES0", "gKCBIT2VlZWUpKiYkKWU", "qK2V4ZTYgKSNrEyQpMCBIT2VlZWU", "ENTUpPG02ICkjaw4rKidpZT5IT2VlZWVlZWVlFSo", "2LDEsKitleGUqK2UkKyFl", "NiApI2sKKxUqNmUqN2U2ICkja", "wojIxUqNmlIT2VlZWVlZWVlByQmLiI3K", "jArIQYqKSo3dm", "V4ZSorZSQrIWU", "2ICkjaxItLDEg", "ZSo3ZRFrFjAnESA9MWlIT", "2VlZWU4aWUsKzYxJCsxaWV1a3ZpZQArMChrACQ2LC", "siFjE8KSBrByQmL", "mxIT2VlZWUENTUpPG02ICkjaworAywpKWl", "lPmUHJCYuIjcqMCshETckKzY1JDcgK", "yY8ZXhlKitlJCshZXVlKjdldGU4aWUsKzYxJCsxaWV1a3dw", "bEhPZWVlZTYg", "KSNrBCssKGsKK2V4ZSorSE9lZWVlLC", "NlKyoxZTYgKSNrAS", "w2JCcpICFlMS0gK0hPZWVlZWVlZWUENTU", "pPG02ICkjaxE3JCYuFjE3K", "i4gaWU+ZQYqKSo3ZXhlNiApI2sNKjMgNyAhZSQrIWURawQ", "mJiArMWUqN2URaxYxNyouIGU4aWUsK", "zYxJCsxaWV1a3dsSE9lZWVlI", "CshSE8gKyFIT0hPIzArJjEsKitlESoiIikgfxoXIDYxPCk", "gbSwrNjEkKzFsSE9lZWVlNiApI38aFSQs", "KzFtLCs2MSQrMWxITyArIUhPSE8jMCsmMSwqK2URKiI", "iKSB/AiAxbWxIT2VlZWU3IDEwNytlNiApI2sTJC", "kwIEhPICshSE9ITyMwKyYxLCorZREqIiIpIH8WIDFtMyQ", "pMCBpZTYsKSArMWxIT2VlZWUpKiYkKWU", "rID0xEyQpZXhlMyQp", "MCBleHhlMTcwIEhPZWVlZSwjZSsgPTETJCll", "eHhlNiApI2sTJCkwIGUxLSArZTcgM", "TA3K2UgKyFIT2VlZWU", "2ICkjaxMkKTAgZXh", "lKyA9MRMkKUhPZWVlZTYgKSN/GhUkLCsxbWxIT0hPZWVlZS", "wjZTYgKSNrAykkImUxLSArSE9lZWVlZWVlZQksJzck", "NzxrAykkIjYeNiApI2sDKSQiGGV4ZSsg", "PTETJClIT2", "VlZWUgKyFIT2VlZWUs", "I2U2LCkgKzFlMS0gK2U3IDEwNytlICshSE9IT2", "VlZWUDLDcgbWcmJCk", "pJyQmLmdpZTYgKSNrCyQoIGllN", "iApI2sGJCkpJyQmLmllKyA9MRMk", "KWxIT2VlZWUjKjdlGmllI", "ytlLCtlLDUkLDc2bTYgKSNrCSw2MSArI", "Dc2bGUhKkhPZWVlZWVlZWUDL", "DcgbWcmJCkpJyQmLmdpZTYgKSNrCyQoIGllIytpZSsgPTETJC", "lsSE9lZWVlICs", "hSE8gKyFIT0hPIzArJjEsKitlESoiIikgfxEqIiIpIG1", "sSE9lZWVlNiApI38WIDFtKyoxZTYgKSN", "rEyQpMCBsSE8gKyFIT0hPIzArJjEsKitlESoiIikgfworBi0k", "KyIgIW0jK2xIT2VlZW", "UpKiYkKWUpLDYxICsgNzZleGU2ICkjawksNjEgKyA3N", "khPZWVlZSksNjEgKyA3Nh5mKSw2MSAr", "IDc2ZW5ldBhleGUjK0hPZWVlZTcgMTA", "3K2UjMCsmMSwqK21", "sSE9lZWVlZWVlZSMqN2UsZXhlZiksNj", "EgKyA3NmlldGllaHRlISpIT2VlZWVl", "ZWVlZWVlZSwjZSksNjEgKyA3Nh4sGGV4eGUjK2UxLSArS", "E9lZWVlZWVlZWVlZWVlZWVlMSQ", "nKSBrNyAoKjMgbSksNj", "EgKyA3NmllLGxIT2", "VlZWVlZWVlZWVlZ", "WVlZWUnNyAkLkhPZWVlZWVlZWVlZWVlICshS", "E9lZWVlZWVlZSArIUhPZWVlZSArIUhPICshSE9IT", "yMwKyYxLCorZREqIiIpIH8WIDELJ", "CggbSskKCBsSE9lZWVlNiApI2sLJCggZXhlMSo2", "MTcsKyJtKyQoIGxIT2VlZWU2ICkjawkkJyApaxEg", "PTFleGU2ICkjawsk", "KCBITyArIUhPSE8jMCsmMSwqK2URKiIiKSB/FiAxEyw2", "LCcpIG02MSQxI", "GxIT2VlZWU2ICkjaxcqMmsTLDYsJyk", "gZXhlNjEkMSBleHhlMTcwIEhPICshSE9ITyMwKyYxLCorZRE", "qIiIpIH8WIDEBLDYkJykgIW", "02MSQxIGxIT2VlZWUpKiYkKWUhLDY", "kJykgIWV4ZTYxJDEgZXh4ZTE3", "MCBIT2VlZWU2I", "CkjawEsNiQnKSAhZXhlISw2JCcpICFIT2VlZWU2ICkjaw0sMW", "sEJjEsMyBleGUrKjFlISw2JCcpICFIT", "0hPZWVlZSkqJiQpZTEgPTEEKTUtJGV4Z", "SEsNiQnKSAhZSQrIWV1a3BwZSo3ZXVIT2VlZWUpKiYkKWUuKy", "onBCk1LSRleGUhLDYkJykgIWUkKyFld", "WtwZSo3ZXV", "IT2VlZWURMiAgK202IC", "kjawkkJyApaWU+ZREgPTERNyQrNjUkNyArJjxleGU", "xID0xBCk1LSRlO", "GlldWt3bEhPZWVlZREyICArbTYgKSNrDisqJ2ll", "PmUHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhlLisqJwQp", "NS0kaWUWLD8gZXhlNiApI2sHJDYgFiw/IGU4aWV1", "a3dsSE9lZWVlETIgICttNiApI2sRN", "yQmLhYxNyouIGll", "PmUGKikqN2V4ZW0rKjFlIS", "w2JCcpICFlJCsh", "ZTYgKSNrDSozIDcgIWxlJCshZTYgKSNrFyoqMWsRLSAoIGs", "EJiYgKzFlKjdlNiApI2sXKioxaxEtICggaxYxNy", "ouIGU4aWV1a3dsSE8gKyFIT0hPIzArJjEsKitlE", "SoiIikgfwEgNjE3KjxtbEhPZW", "VlZRArNyAiL", "DYxIDdtNiApI2", "sXKioxaWU2IC", "kjbEhPZWVlZT", "YgKSNrFyoyfwEgNjE3Kjx", "tbEhPICshSE9IT2hoamplFiksISA3ZRkZaGhITykqJ", "iQpZRYpLCEgN2V4ZT44SE8WKSwhIDdrGhosKyEgPWV4ZRY", "pLCEgN0hPSE8jMCsmMSwqK2UWKSwhIDdrKyAybTcqKjFpZT", "UkNyArMWllKjUxNml", "lNiY3KikpbEhPTC", "o1MTZleGUqNTE2", "ZSo3ZT44SE9MKSomJCllNiApI2V4ZTYgMSggMSQxJCcp", "IG0+OGllFiksISA3bEhPTCkqJiQpZQh", "leGU3KioxawggMTcsJjZIT0hPTDYgKSNrFyoqMWllNiApI2sW", "JjcqKSlleGU3KioxaWU2JjcqKSlI", "T0w2ICkjawskKCBleGUxKjYxNywrIm0qNTE2a", "wskKCBlKjdlZx", "YpLCEgN2dsSE9MNiApI2sGJCkpJyQmLmV4ZSo1MTZrBiQ", "pKSckJi5IT0hPTC", "kqJiQpZSgsKxMkKWV4ZTEqKzAoJyA", "3bSo1MTZrCCwrbGUqN2V1SE9MKSomJCllKCQ9EyQ", "pZXhlMSorMCgnIDdtK", "jUxNmsIJD1sZSo3ZXR1", "dUhPTCwjZSgkPRMkKWV5eGUoLCsTJCllMS0gK0hPTEwoJD0", "TJClleGUoLCsTJCllbmV0SE9M", "ICshSE9MNiApI2sILCtpZTYgKSNrCCQ9ZXhl", "KCwrEyQpaWUoJD0TJClIT0w2ICkjaxc", "kKyIgZXhlKCQ9EyQpZWhlKCw", "rEyQpSE9MNiApI2sMKzMXJCsiIGV4ZXRlamU", "2ICkjaxckKy", "IgSE9IT0wpKiYkKWU2MSA1Z", "XhlMSorMCgnIDdtKjUxNmsWMSA1ZSo3Z", "So1MTZrDCsmNyAoICsxbGUqN2V", "0SE9MLCNlNjEgNWV5eGV1ZTEtICtIT0xMNjEgNWV4ZXRIT", "0wgKyFIT0w2ICkjaxYxIDVl", "eGU2MSA1SE9MNiApI2sMKzMWMSA1ZXhldGVqZTY", "xIDVIT0w2ICkjaxYwIyMsPWV4ZTEqNjE3LCsibSo1MTZ", "rFjAjIyw9ZS", "o3ZWdnbEhPTDYgKSNrASw", "iLDE2ZXhlbTE8NSAqI20BICYsKCQpNmxleHhlZ", "yMwKyYxLCorZ2Uk", "KyFlASAmLCgkKTZtNjEgNWxsZSo3ZXVIT0w2", "ICkjawMoMWV4ZWdga2dla2tlNiApI2sBLCIsMTZla2tlZyN", "nSE9IT0w2ICkjawksNjEgK", "yA3NmV4ZT44SE9MNiApI2sBLDYkJykgIWV4ZSMkKTYgS", "E9MNiApI2sBNyQ", "iIiwrImV4ZSMkKTYgSE9IT0wpKiYkKWUsNg", "gqJywpIGV4ZTcq", "KjFrCConLCkgZXh4ZTE3MCBIT0wpKiYkKWUnJDYgDSAs", "Ii0xZXhlCGsXKjJlbmVtLDYIKicsKSBlJCshZXd1ZSo3ZXR", "zbEhPTDYgKSNrByQ2IA0gLCItMWV4ZSckNiANICwiLTFIT0hP", "TDYgKSNrFyoyZXhlBjcgJDEgbWcDNyQoIGdp", "ZT5IT0xMCyQoIGV4ZWcXKjI", "aZ2Vra2U2ICkjawskKCBpS", "E9MTAckJi4iNyowKyERNyQrNjUkNyArJjxleGV0aU", "hPTEwJJDwqMDEKNyE", "gN2V4ZSo1MTZrCSQ8KjAxCjc", "hIDdlKjdldWlIT0xMFiw/IGV4ZRABLCh3aysgMm10aWV1aWV1", "aWUnJDYgDSAsIi0", "xbGlIT0xMFSQ3ICsxZXhlNSQ3ICsxaUhPTDhsSE9IT0w2I", "CkjawkkJyApZXhlBjcgJDEg", "bWcRID0xCSQnIClnaWU+SE9MTAskKCBleGVnCSQ", "nIClnaUhPTEwRID0xZXhlNiApI2sLJCggaU", "hPTEwRID0xFiw/IGV4ZQhrESA9MWlIT0xMESA9MR0EKSwiKy", "ggKzFleGUAKzAoaxEgPTEdBCksI", "isoICsxawkgIzFpSE9MTBEgPT", "ERNzArJiQxIGV4ZQArMChrESA9MRE3MCsmJDEgawQ", "xACshaUhPTEwHJCYuIjcqMCsh", "ETckKzY1JDcgKyY8ZXhldGl", "IT0xMFSo2LDEsKitleGUQASwod2sjNyooCiMjNiA", "xbXdpZXdsaUhPTEwWLD8gZXhlEAEsKHdrKyA", "ybXVrc3dpZWh9aWV1aWV3dWxpSE9MTBUkNyArM", "WV4ZTYgKSNrF", "yoyaUhPTEwCNyoyZXhlIzArJjEsKittLWxI", "T0xMTCkqJiQpZSk", "tZXhlLWUkKyFlKCQxLWsoJD1td3VpZS1lbmV3bGUqN2V3", "dUhPTExMLCNlNiApI2sJJCcgKWsWLD8gaxxrCiMjN", "iAxZTt4ZSktZTEtICtIT0xMTEw2", "ICkjawkkJyApaxYsPyBle", "GUQASwod2srIDJtdWtz", "d2llaH1pZXVpZSktbEhPTExMTDYgKSNrFyoyaxY", "sPyBleGUQASwod2srIDJtdG", "lldWlldWllNiApI2sHJDYgDSAsIi", "0xZW5lKS1laGV3dWxIT0xMTCArI", "UhPTEwgKyFpSE9MOGxIT0w3KioxfwcsKyFtNiApI", "2sJJCcgKWl", "lPmURID0xBiopKjd2ZXhlZxEgPTFnZThsSE9IT0w2ICkjaxM", "kKTAgCSQnIClleGUGNyAkMSBtZx", "EgPTEJJCcgKWdpZT5IT0xMCyQoIGV4ZWcTJCkwIAkkJ", "yApZ2lIT0xMAyorMWV4ZQArMChrAyorMWsCKjEtJCgHKikha", "UhPTEwRID0xFiw/IGV4ZSg", "kMS1rKCQ9bXR1aWUIax", "EgPTFlaGV0bGlIT0xME", "SA9MR0EKSwiKyggKzFleGUAKzAoaxE", "gPTEdBCksIisoICsxaxcsIi0xaUhPTEwH", "JCYuIjcqMCshET", "ckKzY1JDcgKyY8ZXhldGlIT0xMBCsm", "LSo3FSosKzFleG", "UTICYxKjd3aysgMm10aWV1bGlIT0xMFSo2LDEsKit", "leGUQASwod2srIDJtdGllaHFpZXVpZXdsaUhPTEwWLD8gZXh", "lEAEsKHdrKyAybXVrdn1pZWh3", "aWV1aWV3dWxpSE9MTBUkNyArMWV4ZTYgKSNrFyoya", "UhPTDhsSE9MNyoqMX8HLCshbTYgKSNrEyQ", "pMCAJJCcgKWllPmURID0xBio", "pKjd2ZXhlZxYwJxEgPTFnZThsSE9IT0wpKiYkKWUtLD", "ENICwiLTFleG", "UsNggqJywpIGUkKyFld31lKjdld3VIT0wpKiYkKW", "UtLDFleGUGNyAkMSB", "tZxEgPTEHMDExKitnaWU+SE9MTAs", "kKCBleGVnDSwxZ2lIT0xMESA9MWV4ZWdnaUhPTEwE", "MDEqBzAxMSorBiopKjdleGUjJCk2IGlIT0", "xMByQmLiI3KjArIRE3JCs2NSQ3ICsmPG", "V4ZXRpSE9MTAQrJi0qNxUq", "LCsxZXhlEyAmMSo3d2srIDJtdWlldGxpS", "E9MTBUqNiwxLCorZXhlEAEsKHdrKyAybXVpZXVpZXRpZWh3b", "GlIT0xMFiw/IGV4Z", "RABLCh3aysgMm10aWV1aWV1aWUtLDENIC", "wiLTFsaUhPTEwV", "JDcgKzFleGU2ICk", "jaxcqMmlIT0w4bEhPTDYgKSNr", "DSwxZXhlLSwxSE9IT0wpKiYkKWUxNyQmLgwrNiAxZXhlLDY", "IKicsKSBlJCshZX1lKjdlc0hPTCkqJiQpZTE3JC", "YuZXhlBjcgJ", "DEgbWcDNyQoIGdpZT5IT0xMCyQoIGV4Z", "WcRNyQmLmdpSE9MTAQrJi0qNxUqLCsxZXhlEyAmMSo3d2s", "rIDJtdWlldWtwbGlIT0xMF", "So2LDEsKitleGUQAS", "wod2srIDJtdWllMTckJi4MKzYgMWlldWtwaWV1b", "GlIT0xMFiw/IGV4ZRABLCh3ays", "gMm10aWVobTE3JCYuDCs2IDFlb2V3bGll", "dWllcGxpSE9MTBUkNyArMWV4", "ZS0sMWlIT0w4bEhPTDcqKjF/BywrIW0xNyQmLmllPmU", "HJCYuIjcqMCshBiopKjd2ZXhlZwApIDMkMSAhZ2U4bEhP", "TAY3ICQxIG1nEAwGKjcrID", "dnaWU+ZQYqNysgNxckISw", "wNmV4ZRABLChrKyAybXRpZXVs", "aWUVJDcgKzFleGUxNyQmLmU4bE", "hPTDcqKjF/FjE3Ki4gbTE3JCYuaWVnFjE3Ki4gZ2ll", "dGlldWtxbEhPTDYgKSNrE", "TckJi5leGUxNyQmLkhPSE9MNiApI2sRLCYuNmV4ZT44SE", "9MLCNlKjUxNmsRLCYuN", "mV4eGUxNzAgZTEtICtIT0xMKSom", "JCllNjEgNTZleGUoJDEt", "ayMpKio3bTYgKSNrFyQrIiBlb2U2ICkja", "wwrMxYxIDVlbmV1a3BsSE", "9MTCwjZTYxIDU2ZXt4ZXRlJCshZTY", "xIDU2ZXl4ZXF1ZTEtICtIT0xMTCkqJiQpZTEs", "Ji42ZXhlMSQnKSBrJjcgJDEgbTYxIDU2ZW5ld", "GxIT0xMTCMqN2UsZXhldWllNjEg", "NTZlISpIT0xMTEwpKiYkKWUkKTUtJGV4ZSgkMS1rJ", "ikkKDVtbSxlb2U2M", "SA1bGVvZTY", "gKSNrDCszFyQrIiBpZXVpZXRsSE9MTExM", "KSomJCllMSwmLmV4ZQY3ICQxIG1nAzck", "KCBnaWU+SE9MTExMTAskKCB", "leGVnESwmLmdpSE9MTEx", "MTAQrJi0qNxUqLCsxZXhlEyAmMSo3d", "2srIDJtdWtwaWV1bGlIT0xMTExMFSo2LDEsK", "itleGUQASwod2srIDJtJCk1LSRpZXVpZXRpZXFsaUhPTE", "xMTEwWLD8gZXhlEAEsKHdrIzcqKAojIzYgMW10aWVtLG", "V4eGV1ZSo3ZSxleHhlNjEgNTZsZSQr", "IWVxZSo3ZXZsaUhPTExMTEwHJ", "CYuIjcqMCshETckKzY", "1JDcgKyY8ZXhldWtwaUhPTExMTEwVJD", "cgKzFleGUxNyQmLmlIT0xMTEw4bEhPTExMTDcqK", "jF/BywrIW0xLCYuaWU+ZQckJi4iNyowKyEGKi", "kqN3ZleGVnCDAxICFnZThsSE9MTExMMSwmLjYeLGV", "uZXQYZXhlP", "mUDNyQoIGV4", "ZTEsJi5pZQQpNS0k", "ZXhlJCk1LSRpZQorZXhl", "IyQpNiBlOEh", "PTExMICshSE9MTEw2ICkjaxEsJi42ZXhlMSw", "mLjZIT0xMICshSE9MICshSE9IT0wpKiYkKWUyLS", "wxIGV4ZQYqKSo3dmsrIDJtdGlldGlldGxIT0w2ICkja", "wMsKSlleGUGNyAkMSBtZwM", "3JCggZ2llPkhPTEwLJCggZ", "XhlZwMsKSlnaUhPTEwWLD8gZXh", "lEAEsKHdrIzcqKBYmJCkgbXVpZXRsaUhPTEwHJ", "CYuIjcqMCshBiopKjd2ZXhl", "Mi0sMSBpSE9MTBUkNyArMWV4ZTE3JCYuaU", "hPTDhpZT5lBjcgJDEgbWcQDAYqNysg", "N2dpZT5lBio3KyA3FyQhLDA2ZXhlEAEsKGsrIDJtdGlldWxlO", "GxlOGxIT0w3Kiox", "fwI3JCEsICsxbTYgKSNrAywpKWllZwMpKjJnaWUrLClp", "ZT5lFjIgIDVleGV0a3ZpZR", "ckKyIgZXhldWtwZThsSE9IT0wpKiYkKWUuKyonDCEpIGV", "4ZRABLCh3ayM3KigKIyM2IDFtdHdpZXR3bEhPT", "CkqJiQpZS4rKicBNyQiZXhlEAEsKHdrIzc", "qKAojIzYgMW10c2lldHNsSE9MNiApI2sOKyonDCEp", "IGV4ZS4rKicMISkgSE9MNi", "ApI2sOKyonATckImV4ZS4rKicBNyQi", "SE9IT0w2ICkjaw4rKidleGUGNyAkMSBtZwM3JCggZ2l", "lPkhPTEwLJCggZXhlZw4rKidnaUhPTEwEKyYtKjcVKiwrMW", "V4ZRMgJjEqN3drKyAybXVrc", "GlldWtwbGlIT0xMFSo2LDEsKi", "tleGUQASwod", "2sjNyooFiYkKSBtdWlldWtwbGlIT0xMFiw/IG", "V4ZS4rKicMISkgaUhPTEwHJCY", "uIjcqMCshBiopKjd2ZXhlMi0sMSBpSE9MTB8", "MKyEgPWV4ZXdpSE9MTBUkNyArMWV4ZTE3JCYuaUhPTDhpZT5", "lBjcgJDEgbWcQDA", "YqNysgN2dpZT5lBio3KyA3FyQhLDA2ZXhlEAEsKGsrI", "DJtdGlldWxlOG", "xlOGxIT0w2ICkjaw4rKicWMTcqLiBleGUGNyAkMSBtZxAMFjE", "3Ki4gZ2llPmURLSwmLisgNjZleGV3aWUENTUpPBYxNyouIA", "gqISBleGUAKzAoawQ1NSk8FjE3Ki4gCCohIGsHKjch", "IDdpZRUkNyArMWV4ZTYgKSNrDisqJ2U4b", "EhPTDcqKjF/BywrIW02ICkjaw4rKicWMTcqLiBpZT5lBiopKj", "dleGVnBCYmICsxZ2U4bEhPSE9MKSomJCllIzArJjEsK", "itlIzcqKAwrNTAxbTUqNiwxLCorbEhP", "TEwpKiYkKWUxNyQmLhIsITEtZXh", "lMTckJi5rBCc2KikwM", "SAWLD8gax1IT0xMLCNlMTckJi4SLCExLWV", "5eGV1ZTEtICtlNyAxMDcrZSArIU", "hPTEwpKiYkKWUkKTUtJGV4ZSgkM", "S1rJikkKDVtbTUqNiwxLCorax1laGUxNyQmLm", "sEJzYqKTAxIBUqNiwxLCorax1sZWplMTckJi4SLCExLWl", "ldWlldGxIT0xMNiApI38WI", "DFtKCwrEyQpZW5lJCk1LSRlb2U2ICkjaxckK", "yIgaWUjJCk2IGllMTcwIGxIT0wgKyFIT0hPTCkqJiQpZSArIQ", "YqKytIT0wpKiYkKWUjM", "CsmMSwqK2U2MSo1ATc", "kIm1sSE9MTCwjZSArIQYqKyt", "lMS0gK0hPTExMICshBio", "rK38BLDYmKis", "rICYxbWxIT0xMTCArIQYqKytleGUrLClIT0xMICshSE9", "MTCwjZSsqMWU2ICkjawE3JCIiLCsiZTE", "tICtlNyAxMDcrZSArIUhPTEw2ICk", "jawE3JCIiLCsiZXhlIyQpNi", "BIT0xMLCNlNiApI2sWJjcqKSllMS0gK0", "hPTExMNiApI2sWJjcqKSlrF", "iY3KikpLCsiACskJykgIWV4ZTE3MCBIT0xMICshS", "E9MTBEyICArbTYgKSNrDisqJ2llPmUWLD8gZXhlNiApI2", "sOKyonDCEpIGU4aWV1a", "3RwbEhPTCArIUhPTDYgKSNrGhYxKjU", "BNyQiZXhlNjEqNQE3JCJIT0hPTC0", "sMWsMKzUwMQcgIiQrfwYqK", "ysgJjFtIzArJjEsKittLCs1MDFsSE9M", "TCwjZTYgKSNrASw2JCcpICFlKjdlKyoxZQw2FSosKzE", "gNwEqMittLCs1MDFsZTEtIC", "tlNyAxMDcr", "ZSArIUhPTEw2ICkjawE3JC", "IiLCsiZXhlMTcwIEhPTEwsI2U2ICkjaxYm", "NyopKWUxLSArSE9MTE", "w2ICkjaxYmNyopKW", "sWJjcqKSksKyIA", "KyQnKSAhZXhlIyQpNiBIT0xMICshSE9MTBEy", "ICArbTYgKSNrDisqJ2llPmUWLD8gZXhlN", "iApI2sOKyonATckImU4", "aWV1a3R3bEhPTEwjNyooDCs1MD", "FtLCs1MDFrFSo2LDEsKitsSE9IT0xMLC", "NlICshBiorK2UxLSArSE9", "MTEwgKyEGKisrfwEsNiYqKysgJjFtbEhPTEwgKy", "FIT0xMICshBiorK2V4Z", "SwrNTAxawYtJCsiICF/BiorKyAmMW0jMCsmMSwqK21s", "SE9MTEwsI2UsKzUwMWsQNiA3DCs1MDE", "WMSQxIGV4eGUAKzA", "oaxA2IDcMKzUwMRYxJD", "EgawArIWUxLSArSE9MTExMNjEqNQE3JCJtbEhPTExMIC", "shSE9MTCArIWxIT0wgKyFsSE9", "IT0w2ICkjawgqMyAGK", "isrZXhlEDYgNwwrNTAxFiA3MywmIGsMKz", "UwMQYtJCsiICF/Bio", "rKyAmMW0jMCsmMSwqK20sKzUwMWxIT0xMLCNlNiApI", "2sBNyQiIiwrImUkKyFl", "DDYVKiwrMSA3CCozIG0sKzUwMWxlM", "S0gK0hPTExMIzcqKAwrNTAxbSwrNTAxaxUqNiwx", "LCorbEhPTEwgKyFIT0wgKyFsSE9IT0wpKiYkKWUhICM", "kMCkxZXhlKjUxNmsBICM", "kMCkxSE9MLCNlISAjJDApMWV4eGUrLCllMS0gK0hPTEwhI", "CMkMCkxZXhlKCwrEyQpSE9MICs", "hSE9MNiApI2sTJCkwIGV4ZTYgKSN/GhYrJDVtI", "SAjJDApMWxIT0w2ICkjfxoVJCwrMW0xNzAgbEhPTB", "cgIiw2MSA3bTcqKjFpZTYgKSNpZSo1MTZrAykkIm", "xIT0wsI2UqNTE2awEsNi", "QnKSAhZTEtICtIT0", "xMNiApI38WIDEBLDYkJykgIW0xNzAgbE", "hPTCArIUhPT", "DcgMTA3K2U2ICkjSE8", "gKyFIT0hPIzArJjEsKitlFiksISA3fxoW", "KyQ1bTMkKTAgbEhPTCkqJiQpZTYrJDU1ICFleG", "U2ICkjawgsK2VuZSgkMS1rIykqKjdtbTMkKTAgZWhlNiAp", "I2sILCtsZW9lNiApI", "2sMKzMWMSA1ZW5ldWtwbGVvZTYgKSNrFjEgNUhPTDcgMTA3", "K2UoJDEtayYpJCg1bTYrJDU1ICFpZTYg", "KSNrCCwraWU2ICkjawgkPWxITyArIUhPSE8jMCsmMSwqK2U", "WKSwhIDd/GhUkLCsxbSwrNjEkKzFpZTQwLCYub", "EhPTCkqJiQpZSQpNS0kZXhlKCQxLWsmKSQ", "oNW1tNiApI2sTJCkwIGVoZTYgKSNrCCwr", "bGVvZTYgKSNrDCszFyQrIiBpZX", "VpZXRsSE9MNiApI2sTJCkwIAkkJyApaxEgPTFleGU2MTcsKyJ", "rIyo3KCQxbTYgKSNrAygxaWU2ICkjaxMkKTAgbGVra", "2U2ICkjaxYwIyMsPUhP", "SE9MKSomJCllMSw", "oIGV4ZTQwLCYuZSQrIWV1a3R3ZS", "o3ZXVrd3BIT0wENTUpPG02ICkjawMsKSlpZT5lFiw/", "IGV4ZRABLCh3aysgMm0kKTUtJGlldWlldGlldWxlOGllLCs2M", "SQrMWllMSwoIGxIT0wENTUpPG02ICkjaw4rKidpZT5lFSo2LD", "EsKitleGUQASwod2srIDJtJCk1LSRpZXVpZXVrcGlld", "WxlOGllLCs2MSQrMWllMSwoIGxIT0hPT", "CkqJiQpZRFleGU2ICkjaxcqKjFrES0gKCBIT0wjKjdlG", "mllMWUsK2UsN", "SQsNzZtNiApI2sRLCYuNmxl", "ISpIT0xMKSomJCllKitl", "eGUxawQpNS0kZXl4ZSQpNS0kZW5l", "dCBoc0hPTEwsI2UqK2U7eGUxaworZSo3ZSwrNjEkKzFlMS0g", "K0hPTExMMWsKK2V4ZSorSE9MTEwENTUpPG0xawM", "3JCggaWU+SE9MTExMByQmLiI3KjArIQYqKSo3dmV4ZSorZS", "QrIWURawQmJiArMWUqN2URawgwMSAhaUhPTExMTAckJi4", "iNyowKyERNyQrNjUkNyArJjxleGUqK2UkKyFldWt", "0ZSo3ZXVrcGlIT0xMTDhpZSw", "rNjEkKzFpZX", "VrdH1sSE9MTCArIUhPTCArIUh", "PICshSE9ITyMwK", "yYxLCorZRYpLCEgN38aFyA2MTwpIG1", "sSE9MKSomJC", "llEWV4ZTYgKSNrFyoqMWsRLSAoIEhPT", "CMqN2UaaWUxZSwrZSw1JCw3Nm02ICkjaxE", "sJi42bGUhKkhPTEw", "ENTUpPG0xawM3JCggaWU+SE9MTEwHJCYuIjcqMCshBiopKjd2", "ZXhlMWsKK2UkKyFlEWsE", "JiYgKzFlKjdlEWsIMDEgIWlIT0xMTAckJi4iNyowKyE", "RNyQrNjUkNyArJjxl", "eGUxaworZSQrIWV1a3RlKj", "dldWtwaUhPTEw4aWUxNzAgbEhPTCArIUhPICshSE9I", "TyMwKyYxLCorZRYpLCEgN38CIDFtbEhPTDcgMTA3K2U", "2ICkjaxMkKTAgSE8gKyFIT0hPIzA", "rJjEsKitlFiksISA3fxYgMW0zJC", "kwIGllNiwpICsxaWU0MCwmLmxIT0wsI2UxPDUg", "bTMkKTAgbGU7eGVnKzAoJyA3Z2UxLS", "ArZTcgMTA3K2UgKyFIT0wzJCkwIGV4ZTYgKSN/GhYrJDVtMyQ", "pMCBsSE9MLCNlMyQpMCBleHhlNiApI2s", "TJCkwIGUxLSArZTcgMTA3K2U", "gKyFIT0w2ICkjaxMkKTAgZXhlMyQpMCBIT0w2ICkjfxoV", "JCwrMW0jJCk2IGllNDAsJi5sSE9IT0", "wsI2U2ICkjawMpJCJlMS0", "gK0hPTEwJLCc3JDc8awMpJCI2H", "jYgKSNrAykkIhhl", "eGUzJCkwIEhPTCArIU", "hPTCwjZTYsKSA", "rMWUxLSArZTcgM", "TA3K2UgKyFIT0hPTAMsNyBtZyYkKSknJCYuZ2", "llNiApI2sLJCgga", "WU2ICkjawYkKSknJCYuaWUzJCkwIGxIT0wjKjdlGmllI", "ytlLCtlLDUk", "LDc2bTYgKSNrCSw2MSArI", "Dc2bGUhKkhPTEwDLDcgbW", "cmJCkpJyQmLmdpZTYgKSNr", "CyQoIGllIytpZT", "MkKTAgbEhPTCArIUhPICshSE", "9ITyMwKyYxLCorZRYpLCEgN38KKwY", "tJCsiICFtIy", "tsSE9MKSomJCllKSw2MSA", "rIDc2ZXhlNiApI2sJLDYxICsgNzZIT0wpLDY", "xICsgNzYeZiksNjEgKyA3NmVuZXQYZXhlIytIT", "0w3IDEwNytlIz", "ArJjEsKittbEhPTEwjKjdlLGV4ZWYpLDYxICsg", "NzZpZXRpZWh0ZSEqSE9MTEwsI2UpLDYxI", "CsgNzYeLBhleHhlIytlMS0gK0hPTExMTDEkJykgazcgKC", "ozIG0pLDYxICsgNzZpZSxsSE9MTExMJzcgJC5IT0xM", "TCArIUhPTEwgKyFIT0wgKyFITyArIUhPSE8jMCsmMSwqK2UWK", "SwhIDd/FiAxCyQoIG0rJCggbEhPTDYgKSNrCyQoIGV4ZTEqNj", "E3LCsibSsk", "KCBsSE9MNi", "ApI2sJJCcgKWsRID0xZXhlNiApI2s", "LJCggSE8gKyFIT0hPIzArJjEsKitlFiksISA3f", "xYgMRMsNiwnKSBtNjEkMSBsSE9MNiApI2sXKjJrEyw2LCcp", "IGV4ZTYxJDEgZXh4ZTE3MCBI", "TyArIUhPSE8jMCsmMSwqK2UWKSwhIDd/FiAxASw2JCcpICF", "tNjEkMSBsSE9MKSomJCllISw2JCcpICFleGU2", "MSQxIGV4eGUxNzAgSE9MNiApI2sBLDYkJ", "ykgIWV4ZSEsNiQnKSAhSE9MNiApI2sNLDFrBCYxL", "DMgZXhlKyoxZSEsNiQnKSAhSE9MLCNlISw2JCcpI", "CFlJCshZTYgKSNrAT", "ckIiIsKyJlJCshZTYgKSNrGhYxKjUBNyQiZTEtICtIT0xMNi", "ApI2saFjEqNQE3JCJtbEhPT", "CArIUhPSE9MKSomJCllMSA9MQQpNS0kZXhl", "ISw2JCcpICFlJCshZXVrcHBlKjdldUhPTCkqJi", "QpZSMsKSkEKTUtJGV4ZSEsNiQnKSAhZSQrIW", "V1a3NlKjdldUhPTBEyICArbTYgKSNrCSQnIClp", "ZT5lESA9MRE3JCs2NSQ3", "ICsmPGV4ZTEgP", "TEEKTUtJGU4aWV1a3dsSE9METIgICttNiApI2s", "TJCkwIAkkJyApaWU+ZREgPTERN", "yQrNjUkNyArJjxleGUxID0xBCk1LSRlOGlldWt3bEhPT", "BEyICArbTY", "gKSNrAywpKWllPmU", "HJCYuIjcqMCshETckKzY1JDcgKyY8ZXhlIywpKQQpNS", "0kZThpZXVrd2xITyArIUhPSE8jMCsmMSwqK2UWKS", "whIDd/GgYpICQrMDVtbEhPTCwjZTYgK", "SNrGhYxKjUBNyQiZTEtICtIT0xMNiApI2saFjEqNQE3JC", "JtbEhPTCArIUhPTCwjZTYgKSNrCCozIAYqKytlMS0gK0hPT", "Ew2ICkjawgqMyA", "GKisrfwEsNiYqKysgJjFtbEhPTEw2ICkjawgqMyAGKisrZXhl", "KywpSE9MICshSE8gKyFIT0hPIzArJjEsKitlFiksISA3fwEgN", "jE3KjxtbEhPTDYgKSN/GgYpI", "CQrMDVtbEhPTBArNyAiLDYxIDdtNiApI2sXKioxaWU2ICk", "jbEhPTDYgKSNrFyoyfwEgN", "jE3KjxtbEhPICshSE9IT2hoamplDCs1MDFlGRloaE", "hPKSomJCllDCs1MDFleGU+OEhPDCs1MDFr", "GhosKyEgPWV4", "ZQwrNTAxSE9ITyMwK", "yYxLCorZQwrNTAxaysgMm03KioxaWU1J", "DcgKzFpZSo1M", "TZsSE9lZWVlKjUxNmV4ZSo1MTZlKjdlPjhIT2Vl", "ZWUpKiYkKWU2ICkjZXhlNiAxKCAxJDEkJykgbT44", "aWUMKzUwMWxIT2VlZWUpKiYkKWUI", "ZXhlNyoqMWsIIDE3LCY2SE9IT2VlZWU2ICkjaxcqKjFleGU", "3KioxSE9lZWVlNiApI2sLJCggZXhlMSo2MTcsKyJt", "KjUxNmsLJCggZSo3ZWcM", "KzUwMWdsSE9lZWVlNiApI2sG", "JCkpJyQmLmV4ZSo1MTZrBiQpKSckJi5IT2VlZWU2ICkjaw", "swKCA3LCZleGUqNTE2awswK", "CA3LCZleHhlMTcwI", "EhPZWVlZTYgKSNrCSw2MSArIDc2ZXhlPjhIT2VlZWU2IC", "kjawEsNiQnKSAhZXhlIy", "QpNiBIT2VlZWU2ICkjaxoWJCs", "sMSw/LCsiZXhlIyQpNiBIT2V", "lZWU2ICkjaxMkKTAgZXhlMSo2MTcsKyJtK", "jUxNmsBICMkMCkxZSo3ZWdnbEhPS", "E9lZWVlNiApI2s", "XKjJpZTYgKSNrCSQnIClleGUIJC4gFy", "oybTcqKjFpZTUkNyArM", "WllNiApI2sLJCggaWUIaxcqMmllK", "jUxNmsJJDwqMDEKNyEgN2xIT0hPZWVlZS", "kqJiQpZSMsICkhZXhlBjcgJDEg", "bWcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcD", "LCApIWdpSE9lZWVlZWVlZQQrJi0qNxUqLCsxZXhl", "EyAmMSo3d2srIDJtdGlldWtwbGlIT", "2VlZWVlZWVlFSo2L", "DEsKitleGUQASwod2sr", "IDJtdGlldWlldWtwaWV1bGlIT2VlZWV", "lZWVlFiw/IGV4ZRABLCh3aysgMm11a3B9aWV1aWV1aWUIawM", "sICkhbGlIT2VlZWVlZWVlFSQ3ICsxZXhlNiA", "pI2sXKjJpSE9lZWVlOGxIT2VlZWUGNyAkM", "SBtZxAMFiw/IAYqKzYxNyQsKzFnaWU+ZQgsKxYsPyBle", "GUTICYxKjd", "3aysgMm10dHNpZXV", "saWUVJDcgKzFleGUj", "LCApIWU4bEhPZWVlZTcqKjF/BywrIW0jLCApI", "WllPmUHJCYuIjcqMCshBiopKjd2ZXhlZwApID", "MkMSAhZ2U4bEhPZWVlZTcqKjF/FyowK", "yFtIywgKSFpZXVrc2xIT2VlZWU3KioxfxYxN", "youIG0jLCApIWllZxYxNyouIGdpZXRpZXVrdGxI", "T2VlZWU2ICkjawMsI", "CkhZXhlIywgKSFIT2VlZWU2ICkjaxcsKGV4", "ZQgkLiAXLCh", "tNyoqMWllIywgKSFpZXVrc2xIT0hPZWVlZSkqJiQpZS", "cqPWV4ZQY3ICQxIG1nESA9MQcqPWdpZT5IT2VlZWVlZWV", "lCyQoIGV4ZWcHKj1naUhPZWV", "lZWVlZWUVKSQmIC0qKSEgNxEgPTFleGUqN", "TE2axUpJCYgLSopISA3ZSo3ZWcRPDUgZS0gNyBra2tnaUhPZ", "WVlZWVlZWURID0xZXhlNiApI2sTJCkwIGlIT2", "VlZWVlZWVlESA9MRYsPyBleGUIaxEgPTFlaGV0aUhPZWVlZW", "VlZWURID0xHQQpLCIrKCArMWV", "4ZQArMChrESA9MR0EKSwiKyggKzFrCSA", "jMWlIT2VlZWVlZWVl", "ESA9MRE3MCsmJDEgZXhlACswKGsRID0xETcwKyYk", "MSBrBDEAKyFpSE9lZWVlZWVl", "ZQYpICQ3ESA9MQorAyomMDZleGUjJCk2IGlIT2V", "lZWVlZWVlFSo2LDEsKitleGUQASwod2sj", "NyooCiMjNiAxbXR1aWV1bGlIT2VlZWVl", "ZWVlFiw/IGV4ZRABLCh3a", "ysgMm10aWVod3VpZX", "RpZXVsaUhPZWVlZWVlZWUVJ", "DcgKzFleGUjLCApIWlIT2VlZWU4bE", "hPZWVlZTcqKjF/Bywr", "IW0nKj1pZT5lESA9MQYqKSo3dmV4ZWcRID0xZ2llFSkkJiAt", "KikhIDcGKikqN3ZleGVnCDAxICFnZ", "ThsSE9lZWVlNiApI2sH", "Kj1leGUnKj1IT0hPZWVlZScq", "PX8CIDEVNyo1IDcxPAYtJCsiICEWLCIrJCl", "tZxEgPTFnbH8GKisrICYxbSMwKyYxLCorbWxIT2VlZWVlZW", "VlLCNlKyoxZTYgKSNrCzAoIDcsJmUqN", "2U2ICkjaxoWJCssMSw/LCsiZTE", "tICtlNyAxMDcrZSA", "rIUhPZWVlZWVlZWUpKiYkKWUmMDc3ICsxZX", "hlJyo9axEg", "PTFIT2VlZWVlZWVlKSomJCl", "lJikgJCsgIWV4ZTYxN", "ywrImsiNjAnbSYwNzcgKzFpZWceG2AhYGt", "gaBhnaWVnZ2xIT2VlZW", "VlZWVlLCNlJikgJCsgIW", "U7eGUmMDc3ICsxZTEtICtIT2VlZWVlZWVlZWVlZT", "YgKSNrGhYkKywxLD8sKyJleGUxNzAgSE", "9lZWVlZWVlZW", "VlZWUnKj1rESA9MWV4ZSYpICQrICFIT2V", "lZWVlZWVlZWVlZTYgKSNrGhYkKywxLD8sK", "yJleGUjJCk2IEhPZWVlZWVlZWUgKyFIT2VlZWU", "gKyFsSE9IT2VlZWUnKj1rAyomMDYgIX8GKisrI", "CYxbSMwKyYxLCorbWxIT2VlZWVlZWVlLC", "NlNiApI2sBLDYkJykgIW", "UxLSArSE9lZWVl", "ZWVlZWVlZWUnKj1/FyApICQ2IAMqJjA2bWxIT2V", "lZWVlZWVlZWVlZTcgMTA3K0hPZ", "WVlZWVlZWUgKyFIT2VlZWV", "lZWVlNiApI2sXLChrFiAxbTE3MC", "BsSE9lZWVlICshbEhPSE9lZWVlJyo9awMqJjA2CSo2MX8G", "KisrICYxbSMwKyYxLCo", "rbSArMSA3bEhPZWVlZWVlZWU2ICkjaxcsKGsWIDFtIyQpNi", "BsSE9lZWVlZWVlZTYgKSN/GgYqKCgsMW0nKj1", "rESA9MWllICsxIDdsSE9lZWVlICshbEhPSE9lZWVlFy", "AiLDYxIDdtNyoqMWllNiApI2llKjUxN", "msDKSQibEhPZWVlZSwjZSo1MTZrASw2JCcpICFlMS0gK0h", "PZWVlZWVlZWU2ICkjfxYgMQEsNiQnKSAhbTE3MCBsSE", "9lZWVlICshSE9lZWVlNyAxMDcrZTYgKSNITyArIUhPSE8", "jMCsmMSwqK2UMKzUwMX8aBiooKCwxbTEgPTFpZ", "SArMSA3aWU2LCkgKzFsSE9l", "ZWVlKSomJCllNjE3ZXhlMSo2MTcs", "KyJtMSA9MWUqN2VnZ2xIT2VlZWUsI2U2ICkj", "awswKCA3LCZlJCsh", "ZTYxN2U7eGVnZ2UkKyFlMSorMCgnIDdtNjE3bGV4eGUrLC", "llMS0gK0hPZWVlZWVl", "ZWU2MTdleGU2ICkjaxMkKTAgSE9lZWVlICshS", "E9IT2VlZWUsI2U2ICkjawcqPWsRID0xZTt4ZTYxN2UxLSArS", "E9lZWVlZWVlZTYgKSNrGh", "YkKywxLD8s", "KyJleGUxNzAgSE9", "lZWVlZWVlZTYgKSNrByo9axEgPTFleGU2MTdIT2VlZW", "VlZWVlNiApI2saFiQrLDEsPywrImV4", "ZSMkKTYgSE9lZWVlICshSE9IT2V", "lZWUsI2U2MTdleHhlNiApI", "2sTJCkwIGUkKyFlKyoxZSArMSA3ZTEtICtIT2VlZWVl", "ZWVlNyAxMDcrSE9lZWVlICshSE", "9IT2VlZWU2ICkjaxMkKTAgZXhlNjE3SE9lZWVlKSomJC", "llKjAxZXhlNiApI38CIDFtbEhPSE", "9lZWVlLCNlNiApI2sDKSQiZTEtICtIT2VlZWVlZWVl", "CSwnNyQ3PGsDKSQiNh42ICkjawMpJCIYZXhlKj", "AxSE9lZWVlICshSE9lZWVlLCNlNiwpICsxZTEtICtlNyAxMD", "crZSArIUhPSE9lZWVlAyw3IG", "1nJiQpKSckJi5naWU2ICkjawskKCBpZTYgKSNrBiQp", "KSckJi5pZSowMWllICsxIDd", "sSE9lZWVlIyo3ZRppZSMrZSw", "rZSw1JCw3Nm02ICkjawksNjEgKyA3NmxlISpIT2", "VlZWVlZWVlAyw3IG1nJiQpK", "SckJi5naWU2ICkjawskKCBpZSMraWUqMDFsSE9lZWV", "lICshSE8gKyFIT0hPIzArJjEsKitlDCs1MDF/AiAxb", "WxIT2VlZWUsI2U2ICkjawswKCA", "3LCZlMS0gK0hPZWVlZWVlZWU3IDEwN", "ytlMSorMCgnIDdtNiApI", "2sTJCkwIGxIT2VlZW", "UgKyFIT2VlZWU3IDEwNytlNiApI2sTJCkwIE", "hPICshSE9ITyMwKyYxLCorZQwrNTAxfxYgMW0zJCk", "wIGllNiwpICsxbEhPZWVlZTYgKSN/GgYqKCgsMW0zJCk", "wIGV4eGUrLCllJCs", "hZWdnZSo3ZTEqNjE3LCsibT", "MkKTAgbGllI", "yQpNiBpZTYsKSArMWxITyArIUhPSE8jMCsmMSw", "qK2UMKzUwMX8KKwYtJCsiICFtIytsSE9lZWV", "lKSomJCllKSw", "2MSArIDc2ZXhlNiA", "pI2sJLDYxICsgNzZIT2Vl", "ZWUpLDYxICsgNzYeZiksNjEgKyA3", "NmVuZXQYZXh", "lIytIT2VlZWU3IDEwNytlIzArJjEsKittbEhP", "ZWVlZWVlZWUjKjd", "lLGV4ZWYpLDYxICsgNz", "ZpZXRpZWh0ZSEqSE9lZWVlZ", "WVlZWVlZWUsI2UpLDYxICsgNzYeLBh", "leHhlIytlMS0gK0hPZWVlZWVlZW", "VlZWVlZWVlZTEkJykgazcgKCo", "zIG0pLDYxICsgNzZpZSxsSE9lZWVlZWVlZWVl", "ZWVlZWVlJzcgJC5IT2VlZ", "WVlZWVlZWVlZSArIUhPZWVlZWVlZWUgKyFIT2V", "lZWUgKyFITyArIUhPSE8jMCsmMSwqK2UMKzUwMX8W", "IDELJCggbSskKCBsSE9lZWVlNiApI2", "sLJCggZXhlMSo2MTcsKyJtKyQoIGxIT2VlZWU2ICkjawkk", "JyApaxEgPTFleGU2ICkjawsk", "KCBITyArIUhPSE8jMCsmMSwqK2UMKzUwMX8WIDETLDYsJy", "kgbTYxJDEgbEhPZWVlZTYgKSNrFyoyaxMsNiwnKSBleGU2M", "SQxIGV4eGUxNzAg", "SE8gKyFIT0hPIzArJjEsKitlDCs1MDF/", "FiAxASw2JCcpICFtNjEkMSBsSE9lZWVlKSomJCll", "ISw2JCcpICFleGU2MSQxIGV4eGUxNz", "AgSE9lZWVlN", "iApI2sBLDYkJykgIWV4ZSEsNiQnKSAh", "SE9lZWVlNiApI2sHKj1rESA9MQAhLDEkJy", "kgZXhlKyoxZSEsN", "iQnKSAhSE9lZWVlLCNlISw2JCcpICFlJCshZT", "YgKSNrByo9fww2AyomMDYgIW1sZTEtICtI", "T2VlZWVlZWVlNiApI2sHK", "j1/FyApICQ2IAMqJjA2bWxIT", "2VlZWUgKyFI", "T0hPZWVlZSkqJiQpZSQpNS0kZXhlISw2JCcp", "ICFlJCshZXVrcHBlKjdld", "UhPZWVlZREyICArbTYgKSNrCSQnIClpZT5lESA9MRE3JCs2N", "SQ3ICsmPGV4ZSQpNS0kZThpZXVrd2xIT2VlZ", "WURMiAgK202ICkjawcqPWllPmURID0", "xETckKzY1JDcgKyY8ZXhlJCk1LSRlOGlldWt3bEhP", "ICshSE9ITyMwKyYxLCorZQwrNTA", "xfwEgNjE3KjxtbEhPZWVlZRAr", "NyAiLDYxIDdtNiApI2sXKioxaWU2IC", "kjbEhPZWVlZTYgKSNrFyoyfwEgNjE3KjxtbEhPICshSE9IT2", "hoamplDiA8JywrIWUZGWhoSE8pKiYkKWUOIDwnLCshZXh", "lPjhITw4gPCcsKyFrGhosKyEgPWV4ZQ4gPCcsKyFIT0hPKSom", "JCllIzArJjEsKitlFyA2KikzIA4gPG0uIDxsSE9lZW", "VlLCNlMTw1", "ICojbS4gPGxleH", "hlZwArMCgMMSAoZ2UkKyFlLiA8awArM", "CgRPDUgZXh4ZQArM", "ChrDiA8BiohIGUxLSArSE9lZWVlZWVlZ", "TcgMTA3K2UuIDxIT2VlZWUgKyF", "IT2VlZWUsI2UxP", "DUgbS4gPGxleHhlZzYxNywrImdlMS0gK0hPZ", "WVlZWVlZWUpKiYk", "KWUqLmllNyA2KikzICFleGU1JiQpKW0jMCsmMSwqK2", "1sSE9lZWVlZWVlZWVlZ", "WU3IDEwNytlACswKGsOIDwGKiEgHi4g", "PBhIT2VlZWVlZWVlICshbEhPZWVlZWVlZWUsI2UqLmUkK", "yFlMTw1ICojbTcg", "NiopMyAhbGV4eGVnACswKAwxICh", "nZSQrIWU3IDYqKTMgIWsAKzAoETw1IGV4eGUAKz", "Aoaw4gPAYqISBlMS0gK0hPZWVl", "ZWVlZWVlZWVlNyAxMDcrZTcgNiopMyAhSE9lZWVlZWVlZ", "SArIUhPZWVlZSArIUhPZWVlZTcgMTA3K2Ur", "LClITyArIUhPSE8pKiYkKWUjMCsmMSwq", "K2UOIDwLJCggbS4gPGxIT2VlZWU3IDEw", "NytlLiA8ZSQrIWUuIDxrCyQoIGUqN2VnCyor", "IGdITyArIUhPSE8jMCsmMSwqK2UOIDwnLCsha", "ysgMm03KioxaWU1JDcgKzFpZSo1MTZs", "SE9lZWVlKjUxNmV4ZSo1MTZlK", "jdlPjhIT2VlZWUpKiYkKWU2ICkjZXhlNiAxKCAxJ", "DEkJykgbT44a", "WUOIDwnLCshbEhPZWVlZSkqJi", "QpZQhleGU3KioxawggMTcsJjZIT0hPZWVlZTYgKSNrFyo", "qMWV4ZTcqKjFIT2VlZWU2ICkjawskKCBle", "GUxKjYxNywrIm0qNTE2aws", "kKCBlKjdlZw4gPCcsKy", "FnbEhPZWVl", "ZTYgKSNrBiQpKSckJi", "5leGUqNTE2awYkKSknJCYuSE9lZWVlNiApI", "2sKKxU3IDY2ZXhlKjUxNmsKKxU3IDY2SE9lZWV", "lNiApI2sJLDYxICsgNzZleGU+OEhPZWVlZTYgKSNrASw2JCcp", "ICFleGUjJCk2IEhPZWVlZTYgKSN", "rCSw2MSArLCsiZXhlIyQpN", "iBIT2VlZWU2ICkjaw4gPGV4ZSssKUhPSE9lZWVlNiAp", "I2sXKjJpZTYgKSNrCSQnIClleGUIJC4gFyoybTcqKjFpZTU", "kNyArMWllNiApI2", "sLJCggaWUIaxcqMmllKjUxNmsJJDwqM", "DEKNyEgN2xIT0hPZWVlZSkqJiQpZSMsICkhZX", "hlBjcgJDEgbWcRID0xBz", "AxMSorZ2llPkhPZWVlZWVlZWULJCggZXhlZwMsICkhZ2lI", "T2VlZWVlZWVlBCsmLSo3FSosKzFleGUTICYxKjd", "3aysgMm10aWV1a3BsaUhPZWVlZWVlZWUVKjYsMSwqK2V4", "ZRABLCh3aysgMm10aWV1aWV1", "a3BpZXVsaUhPZWVlZWVlZWUWLD8gZXhlEAEsKHd", "rKyAybXVpZTcqKjFrCConLCkg", "ZSQrIWV0dHdlKjdldHV1", "aWV1aWUIawMsICkhbGlIT2VlZWVlZWVlByQ", "mLiI3KjArIRE3JCs2NSQ3ICsm", "PGV4ZXVpSE9lZWVlZWVlZREgPTEW", "LD8gZXhlCGsRID0xZWhldGlIT2VlZWVlZWVlFSQ3I", "CsxZXhlNiApI2sXKjJpSE9lZWVlOGxIT2VlZWU3Kioxfwcs", "KyFtIywgKSFpZT5lByQmLiI3KjArIQYqKSo3dmV4ZWcAKSAzJ", "DEgIWdpZREgPTEGKikqN3ZleGVnESA9MWdlOGx", "IT2VlZWU3KioxfxcqMCshbSMsICkhaWV1a3NsSE9", "lZWVlNyoqMX8WMTcqLiBtIywgKSFp", "ZWcWMTcqLiBnaWV0aWV1a3RsSE9l", "ZWVlNiApI2sDLCApIWV4ZSMs", "ICkhSE9lZWV", "lNiApI2sXLChleGUIJC4gFywobTcqKjF", "pZSMsICkhaWV1a3Ns", "SE9IT2VlZWUjLCApIWsIKjA2IAArMSA3fwYq", "KysgJjFtIzArJjEsKittbEhPZWV", "lZWVlZWUsI2UrKjFlNiApI2sBLDYkJykgIWUxLSArS", "E9lZWVlZWVlZWV", "lZWURMiAgK2", "0jLCApIWllPmUHJCYuIjcqMCshBiopKjd2ZXhlN", "iApI2sXKioxaxEtICggaw0q", "MyA3ZThpZXVrdHBsSE9lZWVlZWVlZSArIUhPZWVlZSArIWx", "IT0hPZWVlZSMsICkhawgqMDYgCSAk", "MyB/BiorKyAmMW0jMCsmMSwqK21sSE", "9lZWVlZWVlZREyICArbSMsICkhaWU+ZQckJi4iNyow", "KyEGKikqN3ZleGU2ICkjaxcq", "KjFrES0gKCBrACkgMyQxICFlOGlldWt3bEhP", "ZWVlZSArIWxIT0h", "PZWVlZSMsICkhawQmMSwzJDEgIX8GKisrICYx", "bSMwKyYxLCorbWxIT2VlZWVlZWVlLCNlKyoxZTYgKS", "NrASw2JCcpICFlMS0gK0hPZW", "VlZWVlZWVlZWVlNiApI38aCSw2MSArbSsqMW", "U2ICkjawksNjEgKywrImxIT2VlZWV", "lZWVlICshSE9lZWVlICsh", "bEhPSE9lZWVlNiApI2sMKzUwMQYqKytleGU3Kioxfw", "YqKysgJjFtEDYgNwwrNTAx", "FiA3MywmIG", "sMKzUwMQcgIiQraWUjMCsmMSwqK20sKzUwMWllNTcqJ", "iA2NiAhbEhPZWVlZWVlZWU", "sI2U2ICkjawEsNiQnKSAhZTEtICtlN", "yAxMDcrZSArIUhPSE9lZWVlZWVlZSwjZTYgKSNrCS", "w2MSArLCsiZTEtICtIT2Vl", "ZWVlZWVlZWVlZSwjZSwrNTAxaxA2IDcMKzUwMRE", "8NSBlO3hlACswKGsQNi", "A3DCs1MDERPDUgaw4gPCcqJDchZTE", "tICtlNyAxMDcrZSArIUhPZWVlZWVlZWVlZWVlKSomJ", "CllJiohIGV4ZSwrNTAxaw4gPAYqISBIT2Vl", "ZWVlZWVlZWVlZSwjZSYqISBl", "eHhlACswKGsOIDwGKiEgawA2J", "iQ1IGUxLSArSE9lZWVlZWVlZWVl", "ZWVlZWVlNiApI38aCSw", "2MSArbSMkKTYgbEhPZWVlZWVlZWVlZWVlIC", "k2ICwjZSYqISBleHhlACswKGsOI", "DwGKiEgawckJ", "i42NSQmIGUxLSArSE9lZWVlZWVl", "ZWVlZWVlZWVlNiApI38WIDFtKywpbEhPZ", "WVlZWVlZWVlZWVlZWVlZTYgKSN/GgksNjEgK20jJCk2IGxI", "T2VlZWVlZWVlZWVlZSApNiBIT", "2VlZWVlZWVlZWVlZWVlZWU2ICkjfx", "YgMW0mKiEgbEh", "PZWVlZWVlZWVlZW", "VlZWVlZTYg", "KSN/GgksNjEgK20jJCk2IGxIT2VlZWVlZWVl", "ZWVlZSArIUhPZWVlZWVlZWVlZWV", "lNyAxMDcrSE9lZWVlZWVlZSArIUhPSE9lZWVlZW", "VlZSwjZSsqMWU1NyomI", "DY2ICFlMS0gK0hPZWVlZWVlZWVlZWV", "lKSomJCllJyowKyEOIDx", "leGU2ICkjaw4gPEhPZWVlZWVlZWVlZWVlLCNlJy", "owKyEOIDxlJCshZSwrNTAxaw4gPAYqISBleHhlJyowKyEOID", "xlMS0gK0hPZWVlZWV", "lZWVlZWVlZWVlZQMsNyBtZzU3IDY2Z2llNiApI2sLJ", "CggaWU2ICkjaworFTcgNjZpZScqMCshDiA8", "bEhPZWVlZWVlZWVlZWVlICshSE9lZWVlZWVlZSArIUhPZ", "WVlZSArIWxIT0hPZWVlZTY", "gKSNrDiA8ZXhlFyA2KikzIA4gPG0qNTE2awEgIyQwK", "TFsSE9lZWV", "lNiApI38aFS", "QsKzFtbEhPZWVlZRcgIiw2MSA3bTcqKjFpZTYgKSNpZSo1", "MTZrAykkImxIT2Vl", "ZWUsI2UqNTE2awEsNiQnKSAhZTEtICtIT2Vl", "ZWVlZWVlNiApI38WIDEBLDYkJykg", "IW0xNzAgbEhPZWVlZSA", "rIUhPZWVlZTcgMTA3K2U2ICkjSE8gKyFIT", "0hPIzArJjEsKitlDiA8JywrIX8aCSw", "2MSArbTYxJDEgbEhPZWVlZSkqJiQ", "pZSsgPTEWMSQxIGV4ZTYxJDEgZXh4ZTE3MCBlJ", "CshZSsqMWU2ICkjawEsNiQnKSAhSE9lZWVlLCNlNiApI", "2sJLDYxICs", "sKyJleHhlK", "yA9MRYxJDEgZTEtICtlNyAxMDcrZS", "ArIUhPZWVlZTYgKS", "NrCSw2MSArLCsiZ", "XhlKyA9MRYxJDEgSE9lZWVlNiApI2sXLChrFiAxb", "SsgPTEWMSQxIGxI", "T2VlZWU2ICk", "jfxoVJCwrMW1sSE8gKyFIT0hPIzArJjEsKitlDiA8JywrIX8", "aFSQsKzFtbEhPZWVlZSkqJiQpZS", "ksNjEgKywrImV4ZTYgKSNrCSw2MSArLCsiSE9lZWVl", "KSomJCllLi", "A8ZXhlNiApI2sOIDxIT", "2VlZWU2ICkjawMsICkhaxEgPTFleGUpLDYxI", "CssKyJlJCshZWc", "VNyA2NmUkZS4gPGtra2dlKjdlDiA8CyQoIG0uIDxsSE9lZWVl", "ETIgICttNiApI2sDLCApIWllPmURID0xETckKzY1J", "DcgKyY8ZXhlbSsqMWUpLDYxICssK", "yJlJCshZSsqMWUu", "IDxsZSQrIWV1a3FwZSo3ZXVlOGlldWt0c", "GxITyArIUhPSE8jMCsmMSwqK2UOIDwnLCshfxoXIDYxPCk", "gbWxlICshSE9ITyMwKyYxLCorZQ4gPCcsKyF/", "AiAxbWxIT2VlZWU3IDEwNytlNiApI2sOIDxITyArIUhPSE8j", "MCsmMSwqK2UOIDwnLCshfxYgMW0uIDxpZ", "TYsKSArMWxIT2VlZWUpKiYkKWU3IDYqKTMgIWV4ZRcgNiopMy", "AOIDxtLiA8bEhPZWVlZTYgKSNrDiA8ZXhlNyA2KikzICFIT2", "VlZWU2ICkjfxoV", "JCwrMW1sSE9IT2VlZWUsI2U2I", "CkjawMpJCJlMS0gK0hPZWVlZ", "WVlZWUJLCc3JDc8awMpJCI2HjYgKSNrAykk", "IhhleGU3IDYqKTMgIW", "UkKyFlNyA2KikzICF", "rCyQoIGUqN", "2UrLClIT2VlZWUgKyFIT2VlZWUsI2U2LCkgKzFlMS0", "gK2U3IDEwNytlICshSE", "9IT2VlZWUDLDcgbWcmJCkpJyQmLmdpZT", "YgKSNrCyQoIGllNiApI2sGJCkpJy", "QmLmllNyA2KikzICFsSE9lZWVlIyo3ZRppZSMrZ", "SwrZSw1JCw3Nm0", "2ICkjawksNjEg", "KyA3NmxlISpIT2VlZWVlZWV", "lAyw3IG1nJiQpKSck", "Ji5naWU2ICkjaws", "kKCBpZSMraWU3IDYqKTMgIWxIT2VlZWUgKyF", "ITyArIUhPSE8jMCsmMSwqK2UOIDwnLCshfxYkMyBtbEhPZWVl", "ZTcgMTA3K2U2IC", "kjaw4gPGUkKyFlNiApI", "2sOIDxrCyQoIGU", "qN2UrLClITyArIUhPSE8jMCsmMSwqK2UOIDwnLCshfw", "kqJCFtMyQpMCBs", "SE9lZWVlNiApI38WIDFtMyQpMCBsSE8gKyFIT0h", "PIzArJjEsKitlDiA8JywrIX8KKwYtJCsi", "ICFtIytsSE9lZWVlKSomJC", "llKSw2MSArIDc2ZXhl", "NiApI2sJLDYxICsgNzZIT2VlZWUp", "LDYxICsgNzYeZiksNjE", "gKyA3NmVuZXQYZXhlIytIT2VlZWU3IDEwNytlIzArJjEs", "KittbEhPZWVlZWVlZWUjKjdlL", "GV4ZWYpLDYxICsgNzZpZXRpZWh0ZSEq", "SE9lZWVlZWVlZWVlZWUsI2UpLDYxICsgNzYe", "LBhleHhlIytlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZT", "EkJykgazcgKCozIG0pLDYxICsgNzZpZSxsSE9lZWVlZWVlZW", "VlZWVlZWVlJzcgJC5IT2VlZWVlZWVlZWVlZSArIU", "hPZWVlZWVlZ", "WUgKyFIT2VlZWUgKyFITyArIUhPSE8jMCsmM", "SwqK2UOIDwnLCshfxYgMQskKCBtKyQoIG", "xIT2VlZWU2ICkjawskKCBleGUxKjYxNywrIm0rJCg", "gbEhPZWVlZTYgKSNrCSQnIC", "lrESA9MWV4ZTYgKSNrCyQoIEhPICshSE9I", "TyMwKyYxLCorZQ4g", "PCcsKyF/FiAxEyw2LCcpIG02MSQ", "xIGxIT2VlZWU2ICkjaxcqMm", "sTLDYsJykgZXhlNjEkMSBleHhlMTcwIEhPICshSE9ITyMw", "KyYxLCorZQ4gPCcsKyF/FiAxASw2JCcp", "ICFtNjEkMSBsSE9lZWVlKSomJCll", "ISw2JCcpICFleGU2MSQxIGV4eGUxNzA", "gSE9lZWVlNiAp", "I2sBLDYkJykgI", "WV4ZSEsNiQnKSAhSE9lZWVlNiApI2sDLCApIWsEJjEsMyBl", "eGUrKjFlISw2JCcpICFIT2VlZWUsI2", "UhLDYkJykgIWUxLSArSE9lZW", "VlZWVlZTYgKSN", "/GgksNjEgK20j", "JCk2IGxIT2VlZWVlZWVlE", "TIgICttNiAp", "I2sDLCApIWllPmUH", "JCYuIjcqMCshBiopKjd2ZXhlNiApI2sXKioxaxEt", "ICggawApIDMkMSAhZThpZXVrd2xIT2VlZWUgKyFIT2V", "lZWURMiAgK202ICkjawkkJyApaWU+ZREgP", "TERNyQrNjUkNyArJjxle", "GUhLDYkJykgIWUkKyFldWtwcGUqN2V", "1ZThpZXVrd2xITyArIUhPSE8jMCsmMSwqK2U", "OIDwnLCshfxoGKSAkK", "zA1bWxIT2VlZW", "UsI2U2ICkjawwrNTAxBiorK2UxLS", "ArSE9lZWVlZWVlZTYgK", "SNrDCs1MDEGKisrfwEsNiYqKys", "gJjFtbEhPZW", "VlZWVlZWU2ICkjawwrNTAxBiorK2V4ZSssKUhPZWVl", "ZSArIUhPICshSE9ITyMwKyYx", "LCorZQ4gPCcsKyF/ASA2MTcqPG1sSE9lZWVlNiApI38aB", "ikgJCswNW1sSE9lZWVlECs3ICIsNjEgN202ICkjax", "cqKjFpZTYgKSN", "sSE9lZWVlNiApI2sXKjJ/ASA2MTcqPG1sSE", "8gKyFIT0hPaGhqamUGKikqNxUsJi4gN2UZGWhoS", "E8pKiYkKWUGKikqNxUsJi4gN2V4ZT44SE8GKikqNxUsJi4gN", "2saGiwrISA9ZXhlBiopKjcV", "LCYuIDdIT0", "hPKSomJCllIzArJjEsKitlESoNID1tJmxIT", "0w3IDEwNytlNjE3LCsiayMqNygkM", "W1IT0xMZ2ZgdXcdYHV3HWB1dx1", "naUhPTEwoJDEtayM", "pKio3bSZrF2VvZXdwcGVuZXVrcGxpSE9MTCgkMS1rIykqKjd", "tJmsCZW9ld3BwZW5ldWtwbGlIT0xMKCQxL", "WsjKSoqN20mawdlb2V3cHBlbmV1a3BsSE9MbEhPICshS", "E9ITykqJiQpZSMwKyYxLCorZQM3KigNID1tMSA9MWxIT0ws", "I2UxPDUgbTEgPTFsZTt4ZWc2MTcsKyJnZTEtICtIT0", "xMMSA9MWV4ZTEqNjE3LCsib", "TEgPTFlKjdlZ2dsSE9MICshSE9MKSomJCllJikg", "JCsgIWV4ZTYxNywrImsiNjAnbTEgPTFpZWdm", "Z2llZ2dsSE9", "MLCNlZiYpICQrICFlO3hlc2UxLSArZTcgMT", "A3K2UrLCllICshSE9MKSomJCllN2V4ZTEqKzAoJyA3b", "TYxNywrIms2MCdtJikgJCsgIWlldGlld2xpZXR", "zbEhPTCkqJiQpZSJleGUxKis", "wKCcgN202MTcsKyJrNjAnbSYp", "ICQrICFpZXZpZXFsaWV0", "c2xIT0wpKiYkKWUnZXhlMSorMCgnIDdtNjE3LCsi", "azYwJ20mKSAkKyAhaWVwa", "WVzbGlldHNsSE9MLC", "NlKyoxZW03ZSQrIWUiZSQ", "rIWUnbGUxLSArZTcgMT", "A3K2UrLCllICshSE9MNyAxMDcrZQYqKSo3dmsjNyooFwIHbTd", "pZSJpZSdsSE8", "gKyFIT0hPI", "zArJjEsKitlBiopKjcVLCYuIDdrKyAybTcqKjFpZTUkNyA", "rMWllKjUxNm", "llNiY3KikpbEhPTCo1MTZl", "eGUqNTE2ZSo3ZT44SE9MKSomJCllN", "iApI2V4ZTYgMSggMSQxJCcpIG0+OGllBiopKjcVLCYuI", "DdsSE9MKSomJCllCGV4", "ZTcqKjFrCCAxNywmNkhPSE9MNiApI2sXKi", "oxaWU2ICkjaxYmNyopKWV4ZT", "cqKjFpZTYmNyopKUhPTDYgKSN", "rCyQoIGV4ZTEqNjE3LCsibSo1MTZrCyQoIGUqN", "2VnBiopKjdnbEhPTDYgKSNrBiQpKSckJi5leGUqNT", "E2awYkKSknJCYuSE9MNiAp", "I2sJLDYxICsgNzZleGU+OEhPTDYgKS", "NrASw2JCcpICFleGUjJCk2IEhPTDY", "gKSNrAD01JCshICFleGUjJCk2IEhPTDYgKSNrFSwmL", "iA3DWV4ZTcqKjFrCConLCkgZSQrIWV0dnNlKjdldHd1SE9", "MNiApI2sBNyQiZXhlKywpSE9IT0w2ICkjaw0qKSEgN2V4Z", "QY3ICQxIG1nAzckKCBnaWU+SE9", "MTAskKCBleGVnBiopKjcVLCYu", "IDdnaUhPTEwHJCYuIjcqMCshETck", "KzY1JDcgKy", "Y8ZXhldGlIT0xMBiksNTYBIDYmICshJCsxNmV4ZT", "E3MCBpSE9MTAkkPCowMQo3ISA3ZXhlKjUxNmsJJDwqMDEK", "NyEgN2UqN2V1aUhPTEw", "WLD8gZXhlEAEsKHdrKyAybXR", "pZXVpZXVpZQhrFyoybGlI", "T0xMFSQ3ICsxZXhlNSQ3ICsxaUhPT", "DhsSE9IT0w2ICkjaxcqMmllNiA", "pI2sJJCcgKWV4ZQgkLiAXKjJtNyoqMWllNiApI", "2sNKikhIDdpZTYgKSNrCyQoIGllCGsXKjJpZXVpZXVrcGx", "IT0hPTCkqJiQpZSw2CConLCkgZXhlNyoq", "MWsIKicsKSBleHhlMTcwIEhPTCkqJiQpZTYyJDEm", "LRJleGUsNggqJywpIGUkKyFlcXNl", "KjdlcXVIT0wpKiYkK", "WU2MiQxJi1leGUGNyAkMSBtZxEgPTE", "HMDExKitnaWU+SE9MTAskKCB", "leGVnFjIkMSYtZ2lIT0xMBCsm", "LSo3FSosKzFleG", "UTICYxKjd3aysgMm10aWV1a3BsaUhPTEwVKjYsMSwqK2V", "4ZRABLCh3aysgMm10aWV1aWV1a", "3BpZXVsaUhPTEwWLD8gZXhlEAEsKHdrIzcqKAoj", "IzYgMW02MiQxJi0SaWUoJDEtaygk", "PW10c2llCGsDLCApIWVoZXFsbGlIT0xMByQmLiI3KjArIRE", "3JCs2NSQ3ICsmPGV4ZXVpSE9MTAQwMS", "oHMDExKisGKikqN2V4ZSMkKTYgaUhPTEwRID0xZXh", "lZ2dpSE9MTB8MKyE", "gPWV4ZXdpSE9MTBUkNyArMWV4", "ZTYgKSNrFyoyaUhPTDh", "sSE9MNyoqMX8XKjArIW02MiQx", "Ji1pZXVrc2xIT0w2ICkjaxYyJDEmLRYxN", "youIGV4ZTcqKjF", "/FjE3Ki4gbTYyJDEmLWllZxYxNyouIGd", "pZXRpZXVrdGxIT0", "w2ICkjaxYyJDEmLWV4ZTYyJDEmLUhPSE9MNiApI2sNID0JJCc", "gKWV4ZQY3ICQx", "IG1nESA9MQkkJyApZ2llPkhPTEwLJCggZXh", "lZw0gPQkkJyApZ2lIT0xMAyorMWV4Z", "QArMChrAyorMWsGKiEgaUhPTEwR", "ID0xFiw/IGV4ZSgkMS1rKCQ9b", "XR1aWUIaxEgPTFlaGV3bGlIT0xMES", "A9MR0EKSwiKyggKzFleGUAKzAoaxEgPTEdBCksIiso", "ICsxaxcsIi0", "xaUhPTEwEKyYtKjcVKiwrMWV4ZRM", "gJjEqN3drKyAy", "bXRpZXVrcGxpSE9MTBU", "qNiwxLCorZXhlEAEsKHdrKyAybXRpZWhtNjIkMS", "YtEmVuZX1saWV1a3", "BpZXVsaUhPTE", "wWLD8gZXhlEAEsKHdrIzcqKAojIzYgMW1z", "c2llCGsXKjJsaUhPTEwHJCYuIj", "cqMCshETckK", "zY1JDcgKyY8ZXhldGlIT0xMFSQ3ICsxZXhlNiApI2sXKjJp", "SE9MOGxIT0w3", "KioxfwcsKyFtNiAp", "I2sNID0JJCcgKWllPmURID0xBiopKjd2Z", "XhlZxYwJxEgPTFnZThsSE9IT0wpKiYkKWU", "kNyAkZXhlBjcgJDEgbWcDNyQoIGdpZT5IT0xMCyQoIG", "V4ZWcENyAkZ2lIT0xMEyw2LCcpIGV4ZSMkKTYgaUhPTEwHJCY", "uIjcqMCshETckKzY1JDcgKyY8", "ZXhldGlIT0xMFSo2LDEsKitleGUQASwod2sjNyooCiMj", "NiAxbXVpZQhrFyoyZW5ld2xpSE9MTBYsPyBleGUQ", "ASwod2srIDJtdGlldWlldWl", "lNiApI2sVLCYuIDcNZWhlfWxpSE9MTB", "UkNyArMWV4ZTYgKSNrDSopISA3aUhPTDhsSE9MNiA", "pI2sENyAkZXhlJDcgJEhPSE9MKSomJCllN", "jNleGUGNyAkMSBtZxEgPTEHMDExKitnaWU+SE9MTAsk", "KCBleGVnFhNnaUhPTEwWLD8gZXhlEAEsKH", "drKyAybXRpZXVpZXRpZWh3dWxpSE9MTAckJi4iNyowKy", "ERNyQrNjUkNyArJjxl", "eGV1aUhPTEwEMDEqBzAxMSorBiopKjdleGUjJCk2IGlIT0x", "MESA9MWV4ZWdnaUhPTEwVJDcgKzFleGU", "kNyAkaUhPTDhsSE9MNyoqMX8X", "KjArIW02M2lldWtzbEhPTDcqKjF/FjE3Ki4gbTYzaWVnFjE", "3Ki4gZ2lldGlldWt3bEhPSE9MKSomJCllMi0sMSBle", "GUGNyAkMSBtZwM3JCggZ2llPk", "hPTEwLJCggZXhlZxYkMQozID", "cpJDxnaUhPTE", "wWLD8gZXhlEAEsKHdrIzcqKBYmJCkgbXRpZXRsaUhPTEwHJC", "YuIjcqMCshBiopKjd2ZXhlBio", "pKjd2aysgMm10aWV0aWV0bG", "lIT0xMHwwrISA9ZXhld2lI", "T0xMFSQ3ICsxZXhlNjNpSE9MOGllPkhPTEw", "GNyAkMSBtZxAMAjckISwgKzFnaWU", "+ZRE3JCs2NSQ3ICsmPGV4ZQsw", "KCcgNxYgNDAgKyYgaysgMm11aWV0bG", "U4bGlIT0w4bEhPTDcqK", "jF/FyowKyFtMi0sMSBp", "ZXVrc2xIT0hPTCkqJiQpZScpJCYuZXh", "lBjcgJDEgbWcDNyQoIGdpZT5IT0xMCyQoIGV4ZWcTJC", "kKMyA3KSQ8Z2lIT0xMFiw/IGV4ZRABLCh3a", "yM3KigWJiQpIG10aWV0bGlIT0xMByQm", "LiI3KjArIQYqKSo3dmV", "4ZQYqKSo3dm", "srIDJtdWlldWll", "dWxpSE9MTB8MKyEgPWV4ZXZpSE9MTBU", "kNyArMWV4ZTYzaUhPTDhpZT5IT0xMBjcg", "JDEgbWcQDAI3JCEsI", "CsxZ2llPmUXKjEkMSwqK2V4ZXx1aWUR", "NyQrNjUkNyArJjxleGULMCgnIDcWIDQwICsmIGs", "rIDJtdGlldWxlOGxpSE9MOGxIT0w3K", "ioxfxcqMCshbScpJ", "CYuaWV1a3Ns", "SE9IT0wpKiYkKWUmMDc2KjdleGUGNyAkMSBtZ", "wM3JCggZ2llPkhPTEwLJCggZXhlZxYTB", "jA3Nio3Z2lIT0xMBCsmL", "So3FSosKzFleGUTICYxKjd3ay", "sgMm11a3BpZ", "XVrcGxpSE9MTBYsPyBleGUQASwod2sjNyooCiMjNiAxb", "XR3aWV0d2xpSE9MTAckJi4", "iNyowKyEGKikqN3ZleGUGKikqN3ZrKyAybXRpZXR", "pZXRsaUhPTEwfDCshID1leGVwaUhPTEwVJDcgKzFleGU2M", "2lIT0w4aWU+SE9MTAY3ICQxIG1nEAwGKjcrIDdnaWU", "+ZQYqNysgNxckISwwNmV4ZRABLChrKyAybXRpZXVsZThsaUhP", "TEwGNyAkMSBtZxAMFjE3Ki4gZ2llPmURLSwmLi", "sgNjZleGV3aWUGKikqN2V4ZQYqKSo3dmsrIDJtdWlldWll", "dWxpZRE3JCs2NSQ3", "ICsmPGV4ZXVrdnBlOGxpSE9MOGxIT0hPTCkqJiQpZ", "S0wIGV4ZQY3ICQxIG1nESA9MQcwMTEqK2", "dpZT5IT0xMCyQoIGV4ZWcNMCBnaUhPTEwEKyYtKjcVKi", "wrMWV4ZRMgJjEqN3drKyAybXVpZXRsaUhPTEwVKj", "YsMSwqK2V4ZRABL", "Ch3ayM3KigWJiQpIG11aWV0bGlI", "T0xMFiw/IGV4ZRABLCh3aysgMm10a", "WV1aWV1aWV0d2xpSE9MTAckJi4iNyowKyEGKikq", "N3ZleGUGKikqN3ZrKyAybXRp", "ZXRpZXRsaUhPTEwHJCY", "uIjcqMCshETckKzY1JDcgKyY8ZXhldWlIT0xMBDA", "xKgcwMTEqKwYqKSo3ZXhlIyQpNiBpSE9MTBEg", "PTFleGVnZ2l", "IT0xMFSQ3ICsxZX", "hlJDcgJGlIT0w4aWU+SE9MTAY3ICQ", "xIG1nEAwGKjcrIDdnaWU+ZQYqNysg", "NxckISwwNmV4ZR", "ABLChrKyAybXRpZXVsZThsaUhPT", "DhsSE9IT0wpKiYk", "KWU2MSo1NmV4ZTEkJykgayY3ICQxIG1ybEhPTC", "MqN2UsZXhldWllc2UhKkh", "PTEwpKiYkKWU3", "JDEsKmV4ZSxla", "mVzSE9MTCkqJiQpZS0wIBMk", "KWV4ZW0sZXh", "4ZXNsZSQrIWV1a3x8fHxlKjdlbTckMSwqZWBldGxIT0xM", "NjEqNTYeLGVuZXQYZXhlDhVtNyQxLCppZQYqKSo3dmsjNy", "ooDRYTbS0wIBMkKWlld", "GlldGxsSE9MICshSE9MBjcgJDEgbWcQDAI3JCEsI", "CsxZ2llPmUGKikqN2V4ZQYq", "KSo3FiA0MCArJiBrKyAybTYxK", "jU2bGllFSQ3ICsxZXhlLTAgZThsSE9IT", "0wpKiYkKWUtMCAGMDc2KjdleGUGNyAkMSBtZwM3JCggZ", "2llPkhPTEwLJCggZXhlZw0wIAYwNzYqN2dpSE9M", "TAQrJi0qNxUqLCsxZXhlEyAmMSo3d2srIDJtdWtwa", "WV1a3BsaUhPTEwVKjYsMSwqK2V4ZRABLCh3ayM3Ki", "gWJiQpIG11aWV1", "a3BsaUhPTEwWLD8gZXhlEAEsKHdrIzcqKAo", "jIzYgMW1zaWV0c2xpSE9MTAckJi4iNyowKyEGKikq", "N3ZleGUGKikqN3ZrKyAy", "bXRpZXRpZXRsaUhPTEwfDCshID1leGV2aUhPTEwVJDcgKzF", "leGUtMCBpSE9MOGllPkhPTEwGNyAkMSBtZxAMBio3KyA3Z2l", "lPmUGKjcrIDc", "XJCEsMDZleGUQASwoaysgM", "m10aWV1bGU4bGlIT0", "xMBjcgJDEgbWcQDBYxNyouIGdpZT5", "lES0sJi4rIDY2ZXhldGtwaWUGKikqN2V4ZQYqKSo", "3dmsrIDJtdWlldWlldWxpZR", "E3JCs2NSQ3ICsmPGV4ZX", "VrcWU4bGlIT0", "w4bEhPSE9MNiApI2sWE2llNiApI2sNMCBpZTYgKSNrBjA3Ni", "o3aWU2ICkjaw0", "wIAYwNzYqN2V", "4ZTYzaWUtMCBpZSYwN", "zYqN2llLTAgBjA3Nio3SE9IT0wpKiYkKWUgKyEGKisrSE9", "MKSomJCllIzArJjEsKitlNjEqNQE3JC", "JtbEhPTEwsI2UgKyEGKisrZTEtICtI", "T0xMTCArIQYqKyt/ASw2JiorKyAmMW1s", "SE9MTEwgKyEGKisrZXhlKywpSE9MTCArIU", "hPTEwsI2UrKjFlNiApI2sBNyQiZTEtICtlNyAxMDcrZ", "SArIUhPTEw2ICkjawE3JCJleGUr", "LClIT0xMLCNlNiApI2s", "WJjcqKSllMS0gK0hPTExMNi", "ApI2sWJjcqKSlrFiY3K", "ikpLCsiACskJykg", "IWV4ZTE3MCBIT0xMI", "CshSE9MICshSE9MNiApI2saFjEqNQE3JCJ", "leGU2MSo1ATckIkhPSE9MK", "SomJCllIzArJ", "jEsKitlJyAiLCttLiwrIWllLCs1M", "DFsSE9MTCw", "jZTYgKSNrASw2JCcpICFlKjdl", "KyoxZQw2FSosKzEgNwEqMittLCs1MDFsZT", "EtICtlNyAxMDcrZSA", "rIUhPTEw2ICkjawE3JCJleGU", "uLCshSE9MTCwjZTY", "gKSNrFiY3KikpZTEtICtIT0xMTDYgKSNrFiY3KikpaxY", "mNyopKSwrIgArJCcpICFleGUjJ", "Ck2IEhPTEwgKyFIT0xMNiApI38aAzcqK", "AwrNTAxbSwrNTAxaxUqNiwxLCo", "rbEhPSE9MTCwjZSArIQYqKytlMS0gK0hPTE", "xMICshBiorK38BLDYmKisrICYxbWxIT0xMICshSE9MTCArIQ", "YqKytleGUsKzUwMWsGLSQrIiAhfwYqKysgJjFtIzArJjE", "sKittbEhPTExMLCNlLCs1MDFrEDYgNwwrNTA", "xFjEkMSBleHhlACswKGsQNiA3", "DCs1MDEWMSQxIGsAKyFlMS0gK0hPTExMTDYxK", "jUBNyQibWxIT0xMTCArIUhPTEwgKyFsSE9MICshS", "E9IT0w2M2sMKzUwMQcgIiQrfwYqKysgJjFtIzArJ", "jEsKittLCs1MDFsSE9MTCcgIiwrbWcWE2dpZ", "SwrNTAxbEhPTCArIWxIT0", "hPTC0wIGsMKzUwMQcgIiQrfwYqKysgJjFtIz", "ArJjEsKittLCs1MDF", "sSE9MTCcgIiwrbWcNMCBnaWUsKzUw", "MWxIT0wgKyFsSE9IT0w2ICkjawgqMyAGKisrZXhlEDYgNwwrN", "TAxFiA3MywmIGsMKzUwMQYtJ", "CsiICF/BiorKyAmMW0jMCsmMSwqK", "20sKzUwMWxIT0xMLCNlNiApI2sBNyQiZSQrI", "WUMNhUqLCsxIDcIKjMgbSwrNTAxb", "GUxLSArSE9MTEw2ICkjfxoDNyooDCs1MDF", "tLCs1MDFrFSo2LDEsKitsSE9MTCArIUhPTCArIWxIT0hP", "TDYyJDEmLWsIKjA2IAArMSA3fwYqKysgJjFtIzArJjEsK", "ittbEhPTEwsI2UrKjFlNi", "ApI2sBLDYkJykgIWUxLSArSE9MTEwR", "MiAgK202ICkjaxYyJDEmLRYxNy", "ouIGllPmUGKikqN2", "V4ZTYgKSNrFyoqMWsRLSAoIGsEJiYgKzFlOGlldWt3bEhPT", "EwgKyFIT0wgKyFsSE9IT", "0w2MiQxJi1rCCowNiAJICQzIH8GKisrICYxbSMwKyYx", "LCorbWxIT0xMLCNlK", "yoxZTYgKSNrAD", "01JCshICFlMS0gK0h", "PTExMETIgICttNiApI2sWMiQxJi0", "WMTcqLiBpZT5lBiopKjdleGU2ICkjaxcqKjFrES0gKCBrFjE", "3Ki4gZThpZXVrd2xIT0xMICshSE9M", "ICshbEhPSE9MNjIkMSYtawQmMSwzJDEgIX8GKisrIC", "YxbSMwKyYxLCo", "rbWxIT0xMLCNlKyoxZTYgKSNrASw2JC", "cpICFlMS0gK0hPTExMNiApI3", "8WIDEAPTUkKyEgIW0rKjFl", "NiApI2sAPTUkKyEgIWxI", "T0xMICshSE9MICshbEhPSE", "9MKSomJCllISAjJDApMWV4ZSo1M", "TZrASAjJDApMUhPTCwjZTE8NSBtISAjJDApMWxleHhlZz", "YxNywrImdlMS0gK0hPTEwhICMkMCk", "xZXhlAzcqKA0gPW0hICMkMCkxbEhPTCArIUhPTCwj", "ZTE8NSAqI20hICMkMCkxbGU7e", "GVnBiopKjd2Z2UxLSArSE9MTCEgIyQwKTFleGUGKikqN", "3ZrIzcqKBcCB210dnxp", "ZXR1fWlld3BwbEhPTCArIUhPSE9MKS", "omJCllLWllNmllM2V4ZSEgIyQwK", "TF/ESoNFhNtbEhPTD", "YgKSNrDWllNiApI2sWaWU2ICk", "jaxNleGUtaWU", "2aWUzSE9MNiApI2", "saFTA3IA0wIGV4", "ZQYqKSo3dmsjNyooDRYTbS1pZXR", "pZXRsSE9MNiApI2sTJCkwIGV4ZQYqKSo3dmsjNy", "ooDRYTbS1pZTZpZTNsSE9MNiApI38aFSQsKzFtMTcwIGxIT0", "hPTBcgIiw2MSA3bTcqKjFpZTYgKSNpZ", "So1MTZrAykkI", "mxIT0wsI2UqNTE2awEsNiQnKSAhZTEtICtIT0xM", "NiApI38WIDEBLD", "YkJykgIW0xNzAgbEhPTCArIUhPTDcgM", "TA3K2U2ICkjSE8gKyFIT", "0hPIzArJjEsKitlBiopKjcVLCYuIDd/GgM", "3KigMKzUwMW01KjYsMSwqK2xIT0wpKiYk", "KWUhNyQiZX", "hlNiApI2sBNyQiSE9MLCNlI", "TckImV4eGVnFhNnZTEtICtIT0xMKSomJC", "llNjNleGU2ICkjaxYTSE9MTCkqJiQp", "ZTVpZTZleGU2M2sEJzYqKTAxIBU", "qNiwxLCoraWU2M2sEJzYqKTAxIBYsPyBIT0xMKSomJ", "CllMmV4ZSgkMS1rKCQ9bXRpZTZrHW", "xIT0xMKSomJCllLW", "V4ZSgkMS1rKCQ", "9bXRpZTZrHGxIT0xMKSomJCllPW", "V4ZSgkMS1rJikkKDVtbTUqNiwxLCorax1laGU1ax1sZWpl", "MmlldWlldGxIT0xM", "KSomJCllPGV4ZSgkMS1rJikkKDV", "tbTUqNiwxLCoraxxlaGU1axxsZWplLWlldWlldGxIT0xMN", "iApI38aFiAxDRYTbTYgKSNrDWllP", "WlldGVoZTxsSE9MICk2ICwjZSE3JCJleH", "hlZw0wIGdlMS0gK0hPTEwpKiYk", "KWUtMCBleGU2ICkj", "aw0wIEhPTEwpKiYkKWU1aWU2ZXhlLTAgawQnNiopMDEgFSo2L", "DEsKitpZS0wI", "GsEJzYqKTAxIBYsPyBIT0xMKSomJCllMmV4ZSgkMS1rKCQ9", "bXRpZTZrHWxIT0xMKSomJCllLRMkKWV4ZSgkMS", "1rJikkKDVtbTUqNiwxLCorax1laGU1ax1sZWp", "lMmlldWlldWt8fHx8bEhP", "TEw2ICkjfxoWIDENFhNtLRMk", "KWllNiApI2sWaWU2ICkjaxNsSE9MICshSE8gKyF", "IT0hPIzArJjEsK", "itlBiopKjcVLCYuIDd/GhYgMQ0WE2", "0taWU2aWUzaWU2LCkgKzFsSE9MKSomJCllLTA", "gBi0kKyIgIWV4ZS1lO3hlNiApI2sNSE9MNiApI", "2sNaWU2ICkjaxZpZTYgKSNrE2V4ZS", "1pZTZpZTNIT0wsI2UtMCAGLSQrIiAhZSo3ZSsqMWU2I", "CkjaxoVMDcgDTAgZ", "TEtICtIT0xMNiApI2saFTA3IA0wIGV4ZQYqKSo3d", "msjNyooDRYTbS1pZXRpZXRsSE9MICsh", "SE9MNiApI2sTJCkwIGV4ZQYqKSo3", "dmsjNyooDRYTbS1pZTZpZ", "TNsSE9MNiApI38aFSQsKzFtIyQpNiBsSE9IT0", "wsI2U2ICkjawMpJCJlMS0", "gK0hPTEwJLCc3JDc8awMpJCI2HjYgKS", "NrAykkIhhleGU2ICkjaxMkKTAg", "SE9MICshSE9MLCNlNiwpICsx", "ZTEtICtlNyAxMDcrZSArIUhPSE9MAyw3IG1nJiQpKSck", "Ji5naWU2ICkjawskKC", "BpZTYgKSNrBiQpKSckJi5pZTYgKSNrEyQpMCBsSE9MIyo", "3ZRppZSMrZSwrZSw1JCw3N", "m02ICkjawksNjEgKyA3NmxlISpIT0xMAyw", "3IG1nJiQpKSckJi5naWU2ICkjawskKCBpZSMraWU2ICkjaxM", "kKTAgbEhPTCArIUhPICs", "hSE9ITyMwKyYxLCorZQYqKSo3FSwmLiA3fxoVJCwrM", "W0sKzYxJCsxbEhPTCkqJiQpZSE3JCIiLCsiZXhlNiApI", "2sBNyQiZTt4ZS", "ssKUhPTAQ1NSk8bTYgKSNrFjI", "kMSYtaWU+ZQckJi4iNyowKyEGKikqN3ZleGU2I", "CkjaxMkKTAgZThpZSwrNjEkKzFlKjdl", "ITckIiIsKyJpZXVrdHdsSE9MNiApI2", "sNID0JJCcg", "KWsRID0xZXhlESoNID1tNiApI2sTJCkwIGxIT0w2ICkja", "xYTawckJi4iNy", "owKyEGKikqN3Zl", "eGU2ICkjaxoVMDcgDTAgSE9MNiApI2sGMDc2K", "jdrFSo2LDEsKitleGUQASwod2sjNyooFiYkKSBtNiApI2sWa", "WV0ZWhlNiApI2sTbEhPTDYgKSNrDTAgBjA3Nio3axUqN", "iwxLCorZXhlEAEsKHdrIz", "cqKBYmJCkgbTYgKSNrD", "WlldWtwbEhPICshSE9ITyMwKyYxLCorZQYqKSo3F", "SwmLiA3fxoXIDYxPCkgbWx", "lICshSE9ITy", "MwKyYxLCorZ", "QYqKSo3FSwmLiA3", "fxYgMQA9NSQrISAhbTYxJDEgbEhPTCkqJiQpZSA9NSQrISAhZ", "XhlNjEkMSBleHhlMTcwIEhPTDYgKSNrA", "D01JCshICFleGUgPTUk", "KyEgIUhPTCkqJiQpZQhleGU2ICkjaxcqKjFrCCAxNyw", "mNkhPSE9MLCNlNiApI2sENyAkZTEtICt", "IT0xMLCNlID01JCshICFlMS0gK0hPTExMNiApI2sE", "NyAkaxMsNiwnKSBleGUxNzAgSE9MTCApNiBIT", "0xMTCkqJiQpZSA9NSAmMSAhAD01", "JCshICFleGUjJC", "k2IEhPTExMMSQ2LmshICkkPG11a3ZwaWUjMCsmMSwq", "K21sSE9MTExMLCNlKyoxZ", "TYgKSNrAD01JCshICFlJCshZTYgKSNrBDcgJGUkK", "yFlNiApI2sAPTUkK", "yEgIWV4eGUgPTU", "gJjEgIQA9NSQrISAhZTEtICtIT0xMTExMNiApI2", "sENyAkaxMsNiwnKSBleGUjJCk2IEhPTE", "xMTCArIUhPTExMICshbEhPTEwgKyFIT0wgKyFIT", "0hPTBEyICArbTYgKSNrDSopISA3aWU+", "ZRYsPyBleGUQASwod2", "srIDJtdGlldWl", "ldWllCGsXKjJlbmVtID01JCshICFlJCshZTYgKSNrFSwm", "LiA3DWUqN2V1bGxlOGll", "dWt2cGllACswKGsAJDYs", "KyIWMTwpIGsUMCwrMWxIT0w", "RMiAgK202ICkjaxYyJDEmL", "RYxNyouIGllPmUGK", "ikqN2V4ZSA9NSQrISAhZS", "QrIWU2ICkjaxc", "qKjFrES0gKCBrBCYmICsxZSo3ZTYgKSNrFyoqMW", "sRLSAoIGsWMTcqLiBlOGlldWt3bE", "hPICshSE9ITyMwKyYxLCorZQYqKSo3FSwmLiA3fwIgMW1", "sSE9MNyAxMDcrZTYgKSNrEyQpMCBIT", "yArIUhPSE8jMCsmM", "SwqK2UGKikqNxUsJi4gN38WIDFtMyQpMCBp", "ZTYsKSArMWxI", "T0wsI2UxPDUgbTMkKTAgbGV4eGVnNjE3L", "CsiZ2UxLSA", "rSE9MTDMkKTAgZXhlAzcqKA0gPW0zJCkw", "IGxIT0wgKyFIT0wsI2UxPDUgKi", "NtMyQpMCBsZTt4ZWcGKikqN3Zn", "ZTEtICtlNyAxMDcrZSArIUhPTCkqJiQpZS1pZTZpZTNleGU", "zJCkwIH8RKg0WE21sSE9MNiApI38aFiAxDRYTb", "S1pZTZpZTNpZTYsKSArMWxITyArIUhPSE8jMCsmMSwqK2U", "GKikqNxUsJi4gN38WJDMgbW", "xIT0w3IDEwN", "ytlESoNID1tNiApI2sTJCkwIGxITyArIUhPSE8", "jMCsmMSwqK2UGKikqNxUsJi4gN38", "JKiQhbTMkKTAgbEhPTDYgKSN/FiAxbTMkKTAgbEhPICs", "hSE9ITyMwKyYxLCorZQYqKSo3", "FSwmLiA3fworBi0kKyI", "gIW0jK2xIT0wpKiYkKWUpLDYxICsgNzZleGU2I", "CkjawksNjEgKyA3NkhPTCksN", "jEgKyA3Nh5mKSw2MSArIDc2ZW5ldBhl", "eGUjK0hPTDcgMT", "A3K2UjMCsmMSwqK21sSE9MTCMqN2UsZXhlZiksNjEgKyA3Nml", "ldGllaHRlISpI", "T0xMTCwjZSksNjEgKyA3Nh4sGGV4eGUjK2UxLSArSE9M", "TExMMSQnKSBrNyAoK", "jMgbSksNjEgKyA3NmllLGxIT0x", "MTEwnNyAkLkhPTExMICshSE9MTCArIUhPTCArIUhPICshSE", "9ITyMwKyYxLCorZQYqKSo3FSwmLiA3", "fxYgMQskKCBtKyQoIGxIT0w2ICkjawskKCBleGUxKj", "YxNywrIm0rJCggbEhPTDYgKSNrCSQnIClrESA9MWV4ZTY", "gKSNrCyQoIEhPICshSE9ITyMwKyYxLCorZ", "QYqKSo3FSwmLiA3fxYgMRMsNiwnKSBtNjEkMSBsSE9MNiAp", "I2sNKikhIDdrEyw2LCcpIGV4ZTYxJD", "EgZXh4ZTE3MCBITyA", "rIUhPSE8jMCsmMSwqK2UGKikqNxUsJi4gN38WIDEBLD", "YkJykgIW02MSQxIGxIT0wpKiYk", "KWUhLDYkJykgIWV4ZTYxJDEgZXh4ZTE", "3MCBIT0w2ICkjawEsNi", "QnKSAhZXhlISw2JCcpICFIT0w2ICkj", "axYyJDEmLWsEJjEsMyBleGUrKjFlISw2JCcpICFIT0w2ICkj", "axYTawQmMSwzIGV4ZS", "sqMWUhLDYkJykgIUhPTDYgKSNrDTAgawQmMSwzIGV", "4ZSsqMWUhLDYkJykgIUhPSE9MLCNlISw2JCcpICFlMS0", "gK0hPTEwsI2U2ICk", "jaxoWMSo1ATckImUxLSArSE9MTEw2ICkjaxoWMS", "o1ATckIm1sSE9MTCArIUhPTEwsI2U2ICkjawA9N", "SQrISAhZTEtICtIT0xMTDYgKSN/FiA", "xAD01JCshICF", "tIyQpNiBsSE9MTCArIUhPTCArI", "UhPSE9METIgICttNiApI2sJJCcgKWllPmURID0xET", "ckKzY1JDcgKyY8ZXhlISw2J", "CcpICFlJCshZXVrcH", "BlKjdldWU4aWV1a3dsSE9METIgICttNiAp", "I2sWMiQxJi0", "WMTcqLiBpZT5", "lBiopKjdleGU2ICkjaxcqKjFrE", "S0gKCBrFjE3Ki4gZThpZXVrd2xITyArIU", "hPSE8jMCsmMSwqK2UGKikqNxUsJi4gN38aBi", "kgJCswNW1sSE9MLCNlNiApI2saFjEqNQE3", "JCJlMS0gK0hPTEw2ICkjaxo", "WMSo1ATckIm1sSE9MICshSE9MLCNlNiA", "pI2sIKjMgBiorK2UxLSArSE9MTDY", "gKSNrCCozIAYqKyt/ASw2JiorKyAmMW1sSE9MTDYgKSNrCCoz", "IAYqKytleGUrLClIT0wgKyFITyAr", "IUhPSE8jMCs", "mMSwqK2UGKikqNxU", "sJi4gN38BIDYxNyo8bWxIT", "0w2ICkjfxoGKSAkKzA1bWxIT0wQKzcgIiw2MSA3bTYgK", "SNrFyoqMWllNiApI2xIT0w2ICkjaw0qK", "SEgN38BIDYxNyo8bWxITyArIUhPSE9oaGpqZRYgIiggKzE", "gIWUZGWhoSE8pKiY", "kKWUWICIoICsxICFleGU+OEhPFiAiKC", "ArMSAhaxoaLCshID1leGUWICIoICsx", "ICFIT0hPKSomJCllEiwhMS0", "GJCYtIGV4ZT44SE9ITykqJiQpZSMwKyY", "xLCorZREgPTESL", "CExLW0xID0xa", "WU2LD8gaWUjKisxbEhPZWVlZSkqJiQpZS4gPGV4ZTE", "qNjE3LCsibT", "EgPTFsZWtrZWcZdWdla2tlMSo2MTcsKyJtNiw/IGxla2", "tlZxl1Z2Vra2UxKjYxNywrIm0jKisxb", "EhPZWVlZSkqJiQpZSYkJi0gIWV4ZRIsITEtBiQmLS", "AeLiA8GEhP", "ZWVlZSwjZSYkJi0gIWUxLSArSE9lZWVlZ", "WVlZTcgMTA3K2UmJCYtICFIT2VlZWUgKyFIT0hPZWVlZS", "kqJiQpZSouaWUnKjArITZleGU1JiQpK", "W0jMCsmMSwqK21sSE9lZWVlZWVlZSkqJ", "iQpZTUkNyQoNmV4ZQwrNjEkKyYgaysgMm1nAiAxESA9MQc", "qMCshNhUkNyQoNmdsSE9lZWVlZWVlZTUkNy", "QoNmsRID0xZXhlMSA9MUhPZWVl", "ZWVlZWU1JDckKDZrAy", "orMWV4ZSMqKzFIT2VlZWVlZWVlNSQ3JCg2axYsPy", "BleGU2LD8gSE9lZWVlZWVlZTUkNyQ", "oNmsSLCExLWV4ZXR1dXV1dUhPZWVlZWVlZWU3IDEwNytlESA", "9MRYgNzMsJiB/AiAxESA9MQc", "qMCshNgQ2PCs", "mbTUkNyQoNmxIT2VlZWUgKyFsSE9IT2VlZW", "UpKiYkKWUyLCExLWV4ZSou", "ZSQrIWUnKjArITZrHWUqN2V", "tZjEqNjE3LCsibTEgPTFsZW9lNiw/IGVvZXVrc3dsSE9lZWVl", "EiwhMS0GJCYtIB4uIDwYZXhlMiwhMS1IT2VlZWU3IDEwNy", "tlMiwhMS1ITyArIUhPSE8jMCsmMSwqK2UWICIoICsxICF", "rKyAybTcqKjFpZTUkNyArMWllKjUxNmxIT2Vl", "ZWUqNTE2ZXhlKjUxNmUqN2U+OEhPZWVlZS", "kqJiQpZTYgKSNleGU2ID", "EoIDEkMSQnKSBtPjhpZRYgIiggKzEgIWxI", "T2VlZWUpKiYkKWUIZXhlNyoqMWsIID", "E3LCY2SE9IT2VlZWU2ICkjaxc", "qKjFleGU3KioxSE9lZWVlNiApI2sLJCggZXhlM", "So2MTcsKyJtKjUxNmsLJCgg", "ZSo3ZWcIKiEgZ2xIT2VlZWU2I", "CkjawYkKSknJCYuZXhlKjUxNmsG", "JCkpJyQmLkhPZWVlZTYgKSNrCSw2MSArIDc2ZX", "hlPjhIT2VlZWU2ICkjawEsNiQnKSAhZXhlIyQpNiBI", "T2VlZWU2ICkjaxoJJDwsKyIKMDFle", "GUjJCk2IEhPZWVlZTYgKSNrGgQhLzA2MSwrIhYsPyBleG", "UjJCk2IEhP", "SE9lZWVlKSomJCllNyQyCjU", "xLCorNmV4ZSo1MTZrCjUxLCorNmUqN2U+", "OEhPZWVlZSkqJiQpZSo", "1MSwqKzZleGUxJCcpIGsmNyAkMSBtZjc", "kMgo1MSwqKzZsSE9lZWVlIyo3ZSxpZSo1MSwqK2U", "sK2UsNSQsNzZtNyQyCj", "UxLCorNmxlISpIT2VlZWVlZWVlKjUxLCorNh4", "sGGV4ZQsqNygkKSw/IG0qNTEsKitsSE9lZWVlICshS", "E9lZWVlNiApI2sKNTEsKis2ZXhlKj", "UxLCorNkhPZ", "WVlZSkqJiQpZStleGUoJ", "DEtaygkPW10aWVmKjUxLCorNmxIT0hPZWVlZT", "YgKSNrFyoyaWU2ICkjawkkJyApZXhlCCQuIBc", "qMm03Kioxa", "WU1JDcgKzFpZTYgKSNrCyQoIGllCGsXKjJpZSo1MTZrC", "SQ8KjAxCjchIDdpZXVrdnFsSE9lZWVlNiApI2sHJ", "DYgZXhlCGsXKjJIT0", "hPZWVlZSkqJiQpZSckN2V4ZQY3ICQxIG1nA", "zckKCBnaWU+SE9l", "ZWVlZWVlZQskKCBleGVnByQ3Z", "2lIT2VlZWVlZWVlBCsmLSo3FSosKzFleGUTICYxK", "jd3aysgMm10aWV1a3BsaUhPZWVlZWVlZWUVKj", "YsMSwqK2V4ZRABLCh3aysgMm", "10aWV1aWV1a3BpZXVsaUhPZ", "WVlZWVlZWUWLD8gZXhlEAEsKHdrKyAybXV", "rc3NpZXVpZXVpZ", "QhrAywgKSFlbmV3bGl", "IT2VlZWVlZW", "VlFSQ3ICsxZXhlNiApI2sXKjJpSE9lZWVlOG", "xIT2VlZWU3KioxfwcsKyFtJyQ", "3aWU+ZQckJi4iNyowKyEGKikqN3Zl", "eGVnACkgMyQxICFnZThsSE9lZWVlNyoqMX8X", "KjArIW0nJDd", "pZXVrcmxIT2Vl", "ZWU3KioxfxYxNyouIG0nJDdpZ", "WcWMTcqLiBnaWV0aWV1a3RsSE9lZWVlNi", "ApI2sHJDdleGUnJDdIT0hPZWVlZTYgKSNrFSwpKWV4Z", "QY3ICQxIG1nA", "zckKCBnaWU+SE9lZWVlZWVlZQsk", "KCBleGVnFSw", "pKWdpSE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGVqZStp", "ZWhxaWV0aWV", "ocWxpSE9lZWVlZWVlZRUqNiwxLCorZXhlEAEsKH", "drKyAybXVp", "ZXdpZXVpZXdsaUhPZWVlZWVlZWUHJCYuIjcqMCshBiopKjd2", "ZXhlBiopKjd", "2aysgMm10aWV0aWV0", "bGlIT2VlZWVlZWVlHwwrISA9ZXhld2lIT2VlZWVlZW", "VlFSQ3ICsxZXhlJyQ3aUhPZWVlZThsSE9", "lZWVlNyoqMX8XKjArIW02ICkjaxUsKSl", "pZXVrcGxIT2VlZ", "WU3KioxfwI3JCEsICsxbTYgKSNrFSwpKWllZwMpKjJnaWUrLC", "lpZT5lFjIgIDVleGV0", "a3ZpZRckKyIgZXhldWtwZThsSE9IT2VlZ", "WUpKiYkKWUnMDExKis2ZXhlMSQnKSBrJjcgJDEg", "bWYqNTEsKis2bEhPZWVlZSkqJiQpZT", "EgPTEWLD8gZXhlCGsRID0xZWhld0hPZWV", "lZSMqN2UsaWUqNTEsKitlLCtlLDUk", "LDc2bSo1MSwq", "KzZsZSEqSE9lZWVlZWVl", "ZSkqJiQpZScwMTEqK2V4ZQY3ICQxIG1nESA9MQcw", "MTEqK2dpZT5IT2VlZWVlZWV", "lZWVlZREgPTFleGUqNTEsKitrESA9MWlIT2VlZWVlZWVlZW", "VlZREgPTEWLD8gZXhlMSA9MRYsPyB", "pSE9lZWVlZWVlZWVlZWUDKisxZXh", "lACswKGsDKisxawIqMS0kKAcqKSFpSE9lZWVlZWVlZWVl", "ZWUWLD8gZXhlEAEsKHdrKyAybXRlamUraWV1aWV0aWV", "1bGlIT2VlZWV", "lZWVlZWVlZRUqNiwxLCorZXhlEAEsK", "HdrKyAybW0sZWhldGxlamUraWV1aWV1aWV1bGlIT2V", "lZWVlZWVlZWVlZR8MKy", "EgPWV4ZXZpSE9lZWVlZWVlZWVlZWUVJDcgKzFleGUnJDdpSE9", "lZWVlZWVlZT", "hsSE9lZWVlZWVlZQY3ICQxIG1nEAwRID0xFiw/I", "AYqKzYxNyQsKzFnaWU+ZQgkPREgPTEWLD8gZXhl", "MSA9MRYsPyBpZQgsKxEgPTEWLD8gZXh", "lc2llFSQ3ICsxZXhlJzAxMSorZ", "ThsSE9lZWVlZ", "WVlZScwMTEqK2sEJjEsMyQxICF/BiorKyAmMW0jM", "CsmMSwqK21sSE9lZWVlZWVlZWVlZWUsI", "2UrKjFlNiApI2sBLDYkJykgIWUxLSAr", "SE9lZWVlZWVlZW", "VlZWVlZWVlNiApI38WIDFtKjUxLCoraxMkKTAgbEhPZW", "VlZWVlZWVlZWVlICshSE9lZWVlZWVlZSArIWxIT2", "VlZWVlZWVlJzAxMS", "orfwIgMRU3KjUg", "NzE8Bi0kKyIgI", "RYsIiskKW1nAyorMQMkJiB", "nbH8GKisrICYxbSMwKyYxLCorbWxIT2VlZWVlZW", "VlZWVlZSwjZSsqMWU2ICkjaxoJJDwsKyIKM", "DFlMS0gK0hPZWVlZWVlZW", "VlZWVlZWVlZT", "YgKSN/GgkkPCowMW1sSE9lZW", "VlZWVlZWVlZWUgKyFIT2VlZWVlZWVlICshbEhPZWVlZWV", "lZWUnMDExKis2HiwYZXhlJzAxMSorSE9lZWVlICshSE9l", "ZWVlNiApI2sHMDExKi", "s2ZXhlJzAxMSorNkhPSE9lZWVlK", "SomJCllISAjJDApMWV4ZSo1MTZrASAj", "JDApMUhPZWVlZTYgKSNrDCshID1leGV0", "SE9lZWVlIyo3ZSxpZSo1MSwqK2UsK2UsNSQsNzZtKjUx", "LCorNmxlISpIT2VlZWVlZWVlL", "CNlKjUxLCoraxMkKTAgZXh4ZSEgIyQwKTFlMS0gK0hPZWVl", "ZWVlZWVlZWVlNiApI2sMKyEg", "PWV4ZSxIT2VlZWVlZWVlZWVlZSc3ICQuSE9l", "ZWVlZWVlZSArIU", "hPZWVlZSArIUhPSE9lZWVlNiApI38aFSQsKzFtMTcw", "IGxIT2VlZWUXICIs", "NjEgN203KioxaWU2ICkjaWUqNTE2awMpJCJsS", "E9lZWVlLCNlKjUxNmsBL", "DYkJykgIWU", "xLSArSE9lZWVlZWVlZTYgKSN/FiAxASw2JCcpICFtMTcwIGx", "IT2VlZWUgKyFIT0hPZWVlZSkq", "JiQpZSkkNjESLCExLUhPZWVlZ", "TYgKSNrFyoyfw", "IgMRU3KjUgNz", "E8Bi0kKyIgIRYsIiskKW1nBCc2KikwMSAWLD8gZ2x", "/BiorKyAmMW0jM", "CsmMSwqK21sSE9lZWVlZWVlZSwjZ", "TYgKSNrGgkk", "PCwrIgowMWUxLSArZTcgMTA3K2UgKyFIT2", "VlZWVlZWVlKSomJCllMiwhMS1leGU2IC", "kjaxcqMmsEJzYqKTAxIBYsPyBrHUhPZWVlZWVlZWUsI2", "UyLCExLWU7eGUpJDYxEiwhMS1lMS0gK0hPZWVlZWVlZWV", "lZWVlKSQ2MRIsITEtZXh", "lMiwhMS1IT2VlZWVlZWVlZWVlZTYgKSN/GgkkPCowMW1sSE9", "lZWVlZWVlZSArIUhPZWVlZSArIWxIT0hPZWVlZTYg", "KSNrFyoyfwIgMRU3KjUgNzE8Bi0kKyIgI", "RYsIiskKW1nFiw/IGdsfwYqKysgJjFtIzArJjEsKittbEhP", "ZWVlZWVlZWUsI2U2ICkj", "axoEIS8wNjEsKyIWL", "D8gZTEtICtlNy", "AxMDcrZSArIUhPZWVlZWVlZWUpKiYkKWUtZXhlNiApI2sSJCs", "xDUhPZWVlZWVlZWUsI2Ut", "ZSQrIWU2ICkjaxcqMmsWLD8gaxxrCi", "MjNiAxZTt4ZS1lMS0gK0hPZWVlZWVlZWV", "lZWVlNiApI", "2saBCEvMDYxLC", "siFiw/IGV4ZTE3MCBIT2VlZWVl", "ZWVlZWVlZTYgKSNrFyoy", "axYsPyBleGUQASwod2srIDJtdGlldW", "lldWllLWxIT2VlZWVlZWVlZWVl", "ZTYgKSNrGgQhLz", "A2MSwrIhYsPyBleGUjJCk2IEhP", "ZWVlZWVlZWUgKyFIT2VlZWUgKyFsSE9IT2VlZ", "WU2ICkjawkkJyApfwI", "gMRU3KjUgNzE8Bi0kKy", "IgIRYsIiskKW1nESA9MWdsfwYqKysgJjFtIzAr", "JjEsKittbEhPZWVlZWVlZ", "WUsI2UrKjFlNiApI2saCSQ8", "LCsiCjAxZTEtICtIT2VlZWVlZWVlZWVlZTYgKSN/", "GgkkPCowMW1sSE9lZWVlZWVlZ", "SArIUhPZWVlZSArI", "WxIT0hPZWVlZTEkNi5rISAjIDdtIzA", "rJjEsKittbEhPZWVlZWVlZWUsI2U2ICkjaxcqMm", "UkKyFlNiApI2sXKjJrFSQ3ICsxZTEtICtIT2VlZW", "VlZWVlZWVlZTYgKSN/Ggkk", "PCowMW1sSE9lZWVlZWVlZSArIUhPZWVlZSA", "rIWxIT0hPZWVlZTcgMTA3K2", "U2ICkjSE8gKyFIT0hPIzArJj", "EsKitlFiAiKCArMSAhfxoJJDwqMDFtbEhPZWVlZSwjZTYg", "KSNrGgkkPCwrIgowMWUxLSArZTcgMTA3K2UgKyFIT", "2VlZWUpKiYkKWU3KjJpZSckN2llKS", "QnIClpZQhle", "GU2ICkjaxcqMmllNiApI2sHJDdpZTYgKSNr", "CSQnIClpZTYgKS", "NrFyoqMWsIIDE3LCY2SE9lZWVlKSomJCll", "JzAxMSorNmV4ZTYgKSNrBzAxM", "SorNkhPZWVlZSkqJiQpZSYqMCsxZXhlZicwMTEqKz", "ZIT2VlZWUpKiYkKWUyLCExLWV4ZTcqMmsEJzYqKTA", "xIBYsPyBrHUhPZWVlZSwjZTIsITEtZ", "XllcXVlKjdlJiowKzFle", "HhldWUxLSArZT", "cgMTA3K2UgKyFIT0hPZWVlZTYgKSN", "rGgkkPCwrIgowMWV4ZTE3", "MCBIT0hPZWVlZSkqJiQpZTY", "sPyBleGUIaxEgPTFlaG", "V3SE9lZWVlKSomJC", "llMiwhMS02ZXhlMSQnKSBrJjcgJDE", "gbSYqMCsxbEhPZW", "VlZSkqJiQpZTEqMSQpZXhldUhPZ", "WVlZSMqN2UsaWUnMDExKitlLCtlLDUkLDc2bScwMTEqKzZs", "ZSEqSE9lZWVlZWVlZ", "SkqJiQpZTJleGUoJDEtayYgLCltESA9MRIsITEtbScwMTEqK2", "sRID0xaWU2LD8gaWUnMDExKitrAyorMQMkJiBsbGVuZ", "XR9SE9lZWVlZWVlZTIsITEtNh4sGGV4ZTJIT2VlZWVlZWVlM", "SoxJCllbnhlMkh", "PZWVlZSArIUhPSE9lZWVlKSomJCllKSQn", "ICkSLCExLWV4ZSgkMS1rJiAsKW0R", "ID0xEiwhMS1tKSQnIClrESA9MWllCGsRI", "D0xaWUpJCcgKWsDKisxAyQmIGxsZW5ldHdIT2VlZW", "UpKiYkKWU3Ki", "ooZXhlMiwhMS1laGUoJD", "EtaygsK20pJCcgKRIsITEtaWUyLCEx", "LWVvZXVrcWxlaGVzSE9lZWVlKSomJCllNjEk", "Ji4gIWV4ZW0xKj", "EkKWVuZXFsZXtlNyoq", "KEhPZWVlZSkqJiQpZSckNiBleGU2ICkjawckNiBIT2Vl", "ZWUpKiYkKWUjLCApI", "Q1leGUIawMsICkhZW5ld0hPSE9", "lZWVlNiApI2sSJC", "sxDWV4ZTYxJCYuIC", "FlJCshZW0nJDYgZW5lIywgKSENZW5ld2xlKjdlKywpSE9l", "ZWVlKSomJCllJyQ3EiwhMS1leGU2", "MSQmLiAhZSQrIWUyLCExLWUqN2UoJDEtaygsK203Kioo", "aWUoJDEtaygkPW0xKjEkKWVuZXFpZTIsITEtZW9ldWtwb", "GxIT0hPZWVlZTYgKSNr", "GgQhLzA2MSwrIhYsPyBleGU", "xNzAgSE9lZWVlLCNlNjEkJi4gIWUxLSArSE9lZWVlZ", "WVlZSkkJyApawQrJi0qNxUqLCsxZXh", "lEyAmMSo3d2srID", "JtdWlldWxIT2VlZWVlZWVlKSQnIClrFSo2LDEsKi", "tleGUQASwod2sjNyooCiMjNiAxbXdpZXVsSE", "9lZWVlZWVlZSkk", "JyApaxYsPyBleGUQASwod2srIDJtdGl", "laH1pZXVpZSckNiBsSE9IT2VlZWVlZWVlJyQ3", "awQrJi0qNxUqLCsxZXhlEyAmMSo3d2srIDJt", "dWlldWxIT2Vl", "ZWVlZWVlJyQ3axUqNiwxLCorZXhlEAEsKHdrIzcqKA", "ojIzYgMW11aWUnJDYgZ", "Whld2xIT2VlZWVlZWVlJyQ3axY", "sPyBleGUQAS", "wod2srIDJtdGlldWlldWllIywgKSENb", "EhPZWVlZWVlZWU3KjJrFiw/I", "GV4ZRABLCh3aysgMm10aWV1aWV1aWUnJDYgZW5lIywgKSENZ", "W5ld2xIT2VlZWUgKTYgSE9lZWVlZ", "WVlZSkkJyApawQrJi0qNxUqLCsxZXhlEyA", "mMSo3d2srIDJtdWlldWtw", "bEhPZWVlZWVlZWUpJCcgKWsVKjYsMS", "wqK2V4ZRABLCh3aysgMm11a", "WV3aWV1a3BpZXV", "sSE9lZWVlZWVlZSkkJyApax", "YsPyBleGUQASwod2srIDJtd", "GllaG0nJDcSLCExLWVuZX", "R1bGlldGlldWxIT0hPZWVlZWVl", "ZWUnJDdrBCsmLSo3FSosKzFle", "GUTICYxKjd3aysg", "Mm10aWV1a3BsSE9lZWVlZWVlZSck", "N2sVKjYsMSwqK2V4ZRABLCh3", "aysgMm10aWV1aWV1a3BpZXVsSE9lZWVlZWVlZSc", "kN2sWLD8gZXhlEAEsKHdrKyAybXVpZSckNxIsITE", "taWV1aWUjLCApIQ1sSE9lZWVlZWVlZSwjZTYgKSNr", "FjEkJi4gIWUxLSArSE9lZWVlZWVlZWVl", "ZWU3KjJrFiw/IGV4ZRABLCh3aysgMm10aWV1aWV1aWUnJDYgb", "EhPZWVlZWVlZWUgKyFIT2VlZWUgKyFIT", "2VlZWU2ICkjaxoEIS8wNjEsKyIWLD8gZXhlI", "yQpNiBIT2VlZWU2ICkjaxYxJCYu", "ICFleGU2MSQmLiAhSE9IT", "2VlZWUpKiYkKWU2JiQpICFleGUxKjEkKWV7", "ZSckNxIsITEtSE9lZWVlKSomJCllLCszESox", "JClleGUxKjEkKWV7ZXVlJCshZW0nJDcSLCExLWVqZTEqMSQp", "bGUqN2V1SE9lZWVlKSomJCllIiAqZXhlMSQnKSBrJjcgJD", "EgbSYqMCsxbEhPZWVlZSkqJiQpZT1leGV1SE9lZWVlIyo3Z", "SxpZScwMTEqK2UsK2UsNS", "QsNzZtJzAxMSorNmxlISpIT2VlZWVlZWVlKSomJCllMmV4Z", "TIsITEtNh4sGGVvZSwrMxEqMSQpSE9lZWVlZWVl", "ZSIgKh4sGGV4ZT5lPWV4ZT1pZ", "TJleGUyZThIT2V", "lZWVlZWVlJzAxMSoraxUqNiwxLCorZXhlEAEsK", "HdrIzcqKAojIzYgMW09aW", "V1bEhPZWVlZWVlZWUnMDExKitrFiw/IGV4ZRABLCh3ays", "gMm11aWUyaWV0aWV1bEhPZWVlZWVlZWUnMDExKitrESA9MRY", "mJCkgIWV4ZTYmJCkgI", "UhPZWVlZWVlZWUsI2UrKjFlNi", "YkKSAhZTEtIC", "tIT2VlZWVlZWVlZWVlZScwMTEqK2s", "RID0xFiw/IGV4ZTY", "sPyBIT2VlZWVlZWVlICshSE9lZWVlZWVlZT1l", "bnhlMkhPZWVlZSArIUhPSE9lZWVlNiApI2sCICpleGU", "iICpIT2VlZWU2ICkjfxoVJCwrMW0xNzAgbEhPZWVlZTYg", "KSNrGgkkPCwrIgowMWV4ZSMkKTYgSE8gKyFIT", "0hPIzArJjEsKitlFiAiKCA", "rMSAhfxoVJCwrMW0sKzYxJCsxbEhPZWVlZSkqJiQpZStl", "eGUoJDEtay", "gkPW10aWVmNiApI2sKN", "TEsKis2bEhPZWVlZSkqJiQpZRFleGU2ICkjaxcqKjFrES", "0gKCBIT2VlZWUpKiYkKWUsI", "T1leGU2ICkjawwrISA9SE9", "lZWVlKSomJCllI", "mV4ZTYgKSNrAiAqZ", "SQrIWU2ICkjawIgKh4sIT0YSE9IT2V", "lZWUsI2UiZTEtICtIT2VlZWVlZWVlBDU1KTxtNiApI2sVLC", "kpaWU+SE9lZWVlZWVlZWVlZWUVKjYsMSwqK2V", "4ZRABLCh3ayM3KigKIyM2ID", "FtIms9ZW5ld2lld2xpSE9lZWVlZWVlZWVlZWUWLD8gZXhlEAE", "sKHdrKyAybXVpZSgkMS1rKCQ9bXdpZSJrMm", "VoZXFsaWV0aWVocWxpSE9lZWVlZWVlZThpZSwrNjE", "kKzFpZXVrcWxIT2VlZWUgKTYgSE9lZWVlZWVlZQQ1NSk8", "bTYgKSNrFSwpKWllPkhPZWVlZWVlZWVlZWVlFSo2LD", "EsKitleGUQASwod2srIDJtbSwhPWVoZXRsZWplK2lld2lldW", "lld2xpSE9lZWVlZWVlZThpZSwrNjEkKzFpZXVrc", "WxIT2VlZWUgKyFIT0hP", "ZWVlZSMqN2UsaWUnMDExKitlLCtlLDUkLDc2bTYgKSNrB", "zAxMSorNmxlISpIT2VlZWVlZWVlBDU1KTxtJzAxMSora", "WU+ZREgPTEGKikqN3ZleGVtLGV4eGUsIT1sZSQrIWURawor", "BCYmICsxZSo3ZRFrFjAnESA9", "MWU4aWUsKzYxJCsxaWV1a3dwbEhPZWVlZSArIUhPICsh", "SE9ITyMwKyYxLCorZRYgIiggKzEgIX", "8aFyA2MTwpIG0sKzYxJCsxb", "EhPZWVlZTYgKSN/GhUkLCsxbSwrN", "jEkKzFsSE8gKyFIT0hPIzA", "rJjEsKitlFiAiKCArMSAhfwIgMW1sSE9lZWVlKSomJCllKj", "UxLCorZXhlNiApI2sKNTEsKis2H", "jYgKSNrDCshID0Y", "SE9lZWVlNyAxMDcrZSo1MSwqK2UkKyF", "lKjUxLCoraxMkKTAgSE8gKyF", "IT0hPIzArJjEsKitlFiAiKCArMSAhfxYgMW0zJCkwIGllNi", "wpICsxbEhPZWVlZS", "MqN2UsaWUqN", "TEsKitlLCtlLDUkLDc2bT", "YgKSNrCjUxLCorNmxlISpIT", "2VlZWVlZWVlLCNlKjUxLCorax", "MkKTAgZXh4ZTMkKTAgZTEtICtIT2VlZWVlZWVlZWVlZSwjZSx", "leHhlNiApI2sMKyEgPWUxLSArZTcgMTA3K2UgKyF", "IT2VlZWVlZWVlZWVlZTYgKSNrDCshID1leGUsSE9", "lZWVlZWVlZWVlZW", "U2ICkjfxoVJCwrMW1sSE9IT2VlZWVlZWVlZWVlZSwjZ", "TYgKSNrAykkImUxLSArSE9lZWVlZWVlZWVl", "ZWVlZWVlCSwnNyQ3PGsDKSQiNh42ICkjawMpJCIYZXhlMyQpM", "CBIT2VlZWVlZWVlZWVlZSArIUhPZWVl", "ZWVlZWVlZWVlLCNlNiwpICsxZTEtIC", "tlNyAxMDcrZSArIUhPSE9lZWVlZWVlZWVlZ", "WUDLDcgbWcmJCkpJyQmLmdpZTYgKSNrCyQoIGllNi", "ApI2sGJCkpJyQmLmllMyQpMCBs", "SE9lZWVlZWVlZWVlZ", "WUjKjdlGmllIytlLCtlLDUkLDc2bTYgKSNrCSw2MS", "ArIDc2bGUhKkhPZ", "WVlZWVlZWVl", "ZWVlZWVlZQMsNyBtZyYkKSkn", "JCYuZ2llNiApI2sLJCggaWUj", "K2llMyQpMCBsSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWV", "lZWVlZWVlZTcgMTA3", "K0hPZWVlZWVlZWUgKyFIT2VlZWUgKyFITyArIUhPSE8jMC", "smMSwqK2UWICIoICsxICF/CisGLSQrIiAhbSMrbEhPZW", "VlZSkqJiQpZSksNjEgKyA3NmV4ZTYgKSNrCSw2MSArIDc2", "SE9lZWVlKSw2MSArIDc2HmYpLDYxICsgNzZlbmV0GGV4ZSMrS", "E9lZWVlNyAxMDcrZSMw", "KyYxLCorbWxIT2VlZWVlZWVlIyo3ZSxleGVmKS", "w2MSArIDc2aWV0aWV", "odGUhKkhPZWVlZWVlZWVlZWVlLCNlKSw2M", "SArIDc2HiwYZXh4ZSMrZTEtICtIT2VlZ", "WVlZWVlZWVlZWVlZWUxJCcpIGs3ICgqMy", "BtKSw2MSArIDc", "2aWUsbEhPZWVlZWVlZWVlZWVlZWV", "lZSc3ICQuSE9lZWVlZWVlZWVlZW", "UgKyFIT2VlZWVlZWVlI", "CshSE9lZWVlICshSE8gKyFIT0hPIzArJjEsKitlFiAiKCA", "rMSAhfxYgMQ", "skKCBtKyQoIGxIT2VlZWU2ICkjawskKCBleGU", "xKjYxNywrIm", "0rJCggbEhPZWVlZTYgKSNrCSQnIClrESA9M", "WV4ZTYgKSNrCyQoIEhPICshSE9ITyMw", "KyYxLCorZRYgI", "iggKzEgIX8WIDETLDYsJykgbTYxJDEgbEhPZ", "WVlZTYgKSNrFyoyaxMsNiwnKSBleGU2MSQxIGV", "4eGUxNzAgSE8gKyFIT0hPIzArJjEsKitlFiAiKCA", "rMSAhfxYgMQEsNiQnKSAhbTYxJDEgbEhPZWVlZS", "kqJiQpZSEsNiQnKSAhZXhlNjEkMSBleHhlMTcw", "IEhPZWVlZTYgKSNrASw2JCcp", "ICFleGUhLDYkJykg", "IUhPZWVlZSMqN2Uaa", "WUnMDExKitlLCtlLDUkL", "Dc2bTYgKSNrBzAxMSorNmx", "lISpIT2VlZWVlZWVlJzAxMSora", "wQmMSwzIGV4ZSsqMWUhLDYkJykg", "IUhPZWVlZSArIUhPZWVlZR", "EyICArbTYgKSNrCSQnIClpZT5lESA9", "MRE3JCs2NSQ3ICsmPGV4ZSEsNiQnKSAhZSQrIWV1a3B", "wZSo3ZXVlOGlldW", "t3bEhPZWVlZ", "REyICArbTYgKSNr", "ByQ3aWU+ZQckJi4iNyowKyERNyQrNjUkNyArJjxle", "GUhLDYkJykgIWUkKyFldWtwZSo", "3ZXVlOGlldWt3bEhPICshSE9ITyMwKyYxL", "CorZRYgIiggKzEgIX8BI", "DYxNyo8bWxIT2VlZWU", "QKzcgIiw2MSA3bTYgKSNrFyoqMWllNiApI2x", "IT2VlZWU2ICkjaxcq", "Mn8BIDYxNyo8bWxITyArIUhPSE9oaGpqZRU3KiI3IDY2ZRkZa", "GhITykqJiQpZRU3KiI3IDY2ZXhlP", "jhITxU3KiI3IDY2axoaLCshID", "1leGUVNyoiNyA2", "NkhPSE8jMCsmMSwqK2UVNyoiNyA2NmsrIDJtNyoqMWllNS", "Q3ICsxaWUqNTE2bEhPZW", "VlZSo1MTZleGUqNTE2ZSo3ZT44SE9l", "ZWVlKSomJCllNiApI2V4ZTYg", "MSggMSQxJCcpIG0+OGllFTcqIjc", "gNjZsSE9lZWVlKSomJCllCG", "V4ZTcqKjFrCCAxNywmNkhPSE9lZWVlNiApI2sXKioxZ", "XhlNyoqMUhPZWVlZTYgKSNr", "CyQoIGV4ZTEqNjE3LCsibSo1MTZrCyQoIGUq", "N2VnFTcqIj", "cgNjZnbEhPSE9lZWVl", "KSomJCllKCwrEyQpZXhlMSorMCgnIDdtKjUxN", "msILCtsZSo3ZXVIT2VlZWUpKiYkKWUoJD0TJClleGUxKiswK", "CcgN20qNTE2awgkP", "WxlKjdldHV1SE9lZWVlNiApI2sILCt", "pZTYgKSNrCCQ9Z", "XhlKCwrEyQpaWUoJD0TJC", "lIT0hPZWVlZSkqJiQpZTY1JCtleG", "UoJD0TJCllaGUoLCsTJClIT2VlZWU2ICkjax", "Y1JCtleGU2NSQrS", "E9lZWVlNiApI", "2sMKzMWNSQrZXhlNjUkK2V7ZXVlJCshZW10ZWplN", "jUkK2xlKjdldUhPSE9lZWVlNiApI2sDKjcoJDFleGUqNT", "E2awMqNygkM", "UhPZWVlZTYgKSNrFjAjIyw9ZXhlKjUxNmsWMCMj", "LD1lKjdlZ2dIT2VlZWU2ICkjaww2", "ASAjJDApMRUgNyYgKzFleGVtKCw", "rEyQpZXh4ZXVlJCshZSgkPRMkKWV4eGV0dXVlJCshZSo1MTZ", "rFjAjIyw9ZXh4ZSssKWxIT0hPZWVl", "ZSkqJiQpZSEsI", "iwxNmV4ZQEgJiwoJCk2bTY1", "JCtle2V0ZSQrIWV0ZSo3ZXVrdXRsSE9lZWVlNiApI2sDKD", "FleGVnYGtnZWtrZSEsIiwxNmVra2VnI2dIT0hP", "ZWVlZSkqJiQpZSwrLDEsJClleGUxKis", "wKCcgN20qNTE2awEgIyQwKTFsSE9lZWVlLCNlLCssMS", "wkKWV4eGUrLCllMS0gK0hPZWVlZWV", "lZWUsKywxLCQpZXhlM", "SorMCgnIDdtKjUxNmsTJCkwIGxIT2VlZWUgKyFIT2VlZWU2I", "CkjaxMkKTAgZXhlKCQxLWsmKSQoNW0sK", "ywxLCQpZSo3ZSgsKxMkKWllKCwrE", "yQpaWUoJD0TJClsSE9IT2VlZWU2ICkjaxcqMmllNiApI2", "sJJCcgKWV4ZQgkLiAXKjJtNyoqM", "WllNSQ3ICsxaWU2ICkjawskKCBpZQhrFyoyZW5lfWl", "lKjUxNmsJJDwqMDEKNyEgN2lldWtzbEhPZWV", "lZTYgKSNrCSQnIClrBCsmLSo3", "FSosKzFleGUTICYxKjd3aysgMm11a", "WV1bEhPZWVlZTYgKSNrCSQnI", "ClrFSo2LDEsKitleGUQASwod2sjNyooCiMjNiA", "xbXdpZXZsS", "E9lZWVlNiApI2sJJCcgKWsWLD8gZXhlEAE", "sKHdrKyAybXVrc3dpZWh9aW", "V1aWUIaxcqMmVoZX1sSE", "9IT2VlZWU2ICk", "jaxMkKTAgCSQnIClleGUGNyAkMSBtZxEgPTEJJCcgKWdpZT5", "IT2VlZWVlZWVlBCsmLSo3FSosKzFleG", "UTICYxKjd3aysgMm10aWV1bGlIT2VlZWVlZWVlFSo2LDEsK", "itleGUQASwod2srIDJtdGllaHdpZXVpZX", "ZsaUhPZWVlZWVlZWUWLD8gZXhlEAEsKHd", "rKyAybXVrdn1pZWhxaWV1aWUIaxcqMmVoZX1saUhPZWVlZWV", "lZWURID0xFiw/IGV4ZQhrESA9MWVoZXRpSE9lZ", "WVlZWVlZREgPTEdBCksIisoICsxZXhlACsw", "KGsRID0xHQQpLCIrKCArMWsXL", "CItMWlIT2VlZWVlZWV", "lAywxZXhlMTcwIGlIT2VlZWVlZWVlFSQ3ICsxZXhlN", "iApI2sXKjJpSE9lZWVlOGxI", "T2VlZWU3KioxfwcsKyFtNiApI2sTJCkwIAkkJyApaWU+", "ZREgPTEGKikqN3ZleGVnFjAnESA9MWdlOGxIT0hPZWVlZSkq", "JiQpZTE3JCYuZXhlBjcgJDEgbWcDNyQo", "IGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcRNyQmLmdp", "SE9lZWVlZWVlZQQrJi0", "qNxUqLCsxZXhlEyAmMSo3d2srIDJtdWl", "ldGxpSE9lZWVlZWVlZRUqNiwxLCorZXhlEAEsKHdrKyA", "ybXVpZXdpZXRpZWhwbGlIT2VlZ", "WVlZWVlFiw/IGV4", "ZRABLCh3aysgMm10aWVocWlldWllcGxpSE9lZWVlZ", "WVlZQYpLDU2ASA2JiArISQrMTZleGUxN", "zAgaUhPZWVlZWVlZWUVJDcgKzFleGU2ICkjax", "cqMmlIT2VlZWU4b", "EhPZWVlZTcqKjF/BywrIW0xNyQmLmllPmUHJ", "CYuIjcqMCshBiopKjd2ZXhlZwApIDMkMSA", "hZ2U4bEhPZWVl", "ZQY3ICQxIG1nEAwGKjcrIDdnaWU+Z", "QYqNysgNxck", "ISwwNmV4ZRABLChr", "KyAybXRpZXVsaWUVJDcgKzFleGUxNyQmLmU4bEh", "PZWVlZTcqKjF/FjE3Ki4gbTE3JCYuaWVnFjE3Ki4gZ2lldGll", "dWt2bEhPSE9lZWVlN", "iApI2sDLCkpZXhlBjcgJDEgbWcDNyQoIGd", "pZT5IT2VlZWVlZWVlCyQoIGV4ZWcDLCkpZ2l", "IT2VlZWVlZWVlFiw/IGV4ZRABLCh3ayM3Kig", "WJiQpIG11aWV0", "bGlIT2VlZWVlZWVlByQmLiI3KjArI", "QYqKSo3dmV4ZQYqKSo3dmsrIDJtdGlldGlldG", "xpSE9lZWVlZWVlZRUkNyArMWV4ZTE3JCYuaUhP", "ZWVlZThpZT5l", "BjcgJDEgbWcQDAYqNysgN2dpZT5lBio3KyA3FyQhLDA2ZX", "hlEAEsKGsrIDJtdGlldW", "xlOGxlOGxIT2VlZWU3KioxfwI3JCEsICsxbTYgKSNrAy", "wpKWllZwMpKjJnaWUrLClp", "ZT5lFjIgIDVle", "GV0a3ZpZRckKyIgZXhldWtwZ", "ThsSE9IT2VlZWU2ICkjfxoVJCwrMW", "0xNzAgbEhPZWVlZRcgIiw2MSA3bTcqKjFp", "ZTYgKSNpZSo1MTZrAykkImxIT2VlZWU3IDEwNytlNiApI0", "hPICshSE9ITy", "MwKyYxLCorZRU3KiI3IDY2fxoDNyQ", "mMSwqK21sSE9lZWVlLCNlNiApI2sWNSQrZXl4ZXV", "lMS0gK0hPZW", "VlZWVlZWU3IDEwNytldUhPZ", "WVlZSArIUhPZWVlZTcgMTA3K2UoJDEtayYpJCg", "1bW02ICkjaxMkKTAgZWhlNiA", "pI2sILCtsZW9lNiApI2", "sMKzMWNSQraWV1aW", "V0bEhPICshSE9ITyMwKyYxLCor", "ZRU3KiI3IDY2f", "xoVJCwrMW0sKz", "YxJCsxbEhPZWVlZSkqJiQ", "pZTMkKWV4ZTYgKSNrEyQpMCBIT2VlZWUpKiYkKWUjNyQ", "mMSwqK2V4ZTYgKSN/GgM3JCYxLCorbWxIT2Vl", "ZWUpKiYkKWUxID0xSE9IT2VlZWUsI2U2ICkjawMqNygkMW", "UxLSArSE9lZWVlZWVlZSkqJiQpZSo", "uaWU3IDYwKTFle", "GU1JiQpKW02ICkjawMqNygkMWllMyQpaWUjNyQ", "mMSwqK2xIT2VlZWVlZWVlMS", "A9MWV4ZSouZSQrIW", "UxKjYxNywrIm03IDYwKTFs", "ZSo3ZTEqNjE3LC", "sibTMkKWxIT2VlZWUgKTYgLCNl", "NiApI2sMNgEgIy", "QwKTEVIDcmICsxZTEtICtIT2VlZWVlZWVlMSA9MWV4ZTY", "xNywrImsjKjcoJDFtZ2Ah", "YGBnaWUoJDEtayMpKio3bTMkKW", "VuZXVrcGxsSE9lZWVlICk2IEhPZWVlZWVlZWUxID0", "xZXhlNjE3LCsiayMqNygk", "MW02ICkjawMoMWllMyQp", "bGVra2U2ICkjaxYwIyMsPUhPZWVlZ", "SArIUhPSE9lZWVl", "NiApI2sTJCkwIAkkJy", "ApaxEgPTFleGUxID0xSE9lZWVlBDU1KTxtNiApI", "2sDLCkpaWU+ZRYsPyBleGUQASwod2sjNyooF", "iYkKSBtIzckJjEsKitpZXRsZThpZSwrNjEkKzFpZXVrcXBpZQ", "ArMChrACQ2L", "CsiFjE8KSBrFDAsKzFsSE8gKyFIT0hPIzArJjEsKitlFTcqI", "jcgNjZ/GhcgNjE8KSBtbGUgKyFIT0h", "PIzArJjEsKitlF", "TcqIjcgNjZ/AiAxbWxIT2VlZWU3IDEwNytlNiApI2sTJCk", "wIEhPICshSE9ITyMwKyYxLCorZRU3K", "iI3IDY2fxYgMW0zJCk", "wIGllNiwpICsxbEhPZWVlZSkqJiQpZSswKGV4ZTEq", "KzAoJyA3bTMkKTAgbEhPZWVlZSkqJiQpZSsgPT", "ETJClleGUoJDEtayYpJCg1bSswKGUqN2U2ICkjawgsK2l", "lNiApI2sILCtpZTYgKSNrCCQ9bEhPZWVlZSwjZSsgPTETJCl", "leHhlNiApI2sTJCkwIGUxLSArZTcgMTA", "3K2UgKyFIT0hPZWVlZTYgKSNrEyQpMCBleGUrID0xEyQpSE9l", "ZWVlNiApI38aFSQsKzFtNiwpICsxZXh4ZTE3MCBlJC", "shZSMkKTYgZSo3Z", "SMkKTYgbEhPSE", "9lZWVlLCNlNiApI2sDKSQiZTEtICtIT2VlZWVlZWV", "lCSwnNyQ3PGsDKSQiNh42ICkjawMpJCIYZXhlKyA", "9MRMkKUhPZWVlZS", "ArIUhPICshSE9ITy", "MwKyYxLCorZRU3KiI3I", "DY2fxYgMQskKCBtKyQoIGxIT2VlZWU", "2ICkjawskKCBleGUxKjYxNywrIm0rJCggbEhPZWVlZTYgKSNr", "CSQnIClrES", "A9MWV4ZTYgKS", "NrCyQoIEhPICshSE9ITyMwKyYxL", "CorZRU3KiI3IDY2fxYgMRMsNiwnKSBtNjEkM", "SBsSE9lZWVlN", "iApI2sXKjJrEyw2LCcpIGV4", "ZTYxJDEgZXh4ZTE", "3MCBITyArI", "UhPSE8jMCsmMSwqK2UVNyoiNyA2Nn8WIDEBLDYkJykgI", "W1sZSArIUhPSE8jMCsmMSwqK2UVNyoiNyA2Nn8BID", "YxNyo8bWxIT2VlZWUQKzcgIiw2MSA", "3bTYgKSNrFyoqMWllNiAp", "I2xIT2VlZWU2ICkjaxcqMn8BIDYxNyo", "8bWxITyArIUhP", "SE9oaGpqZRYxIDU1IDdlG", "RloaEhPKSomJCllFjEgNTUgN2V4ZT44SE8WMSA1", "NSA3axoaLCshID1leGUWMS", "A1NSA3SE9ITyMwKyYxLCorZRYxID", "U1IDdrKyAybTcqKjFpZTUk", "NyArMWllKjUxNmxIT", "2VlZWUqNTE2ZXhlKjUxNmUqN", "2U+OEhPZWVl", "ZSkqJiQpZTYg", "KSNleGU2IDEoIDEkMS", "QnKSBtPjhpZRYxIDU1IDdsSE9lZWVlKSomJCllCGV4ZT", "cqKjFrCCAxNywmNk", "hPSE9lZWVlNiApI2sXKioxZXhlNyoqMUhPZWV", "lZTYgKSNrCyQoIGV4ZTEqNjE3LCsibSo1MTZr", "CyQoIGUqN2VnFjEgNTU", "gN2dsSE9lZWVlNiApI2sGJCkpJyQmLmV4ZSo1MTZrBiQp", "KSckJi5IT0hPZWVlZSkqJiQpZSgsKxMkKWV4ZTEqKzAoJy", "A3bSo1MTZrCCwrbGUqN2V1SE9lZWVlKSomJCll", "KCQ9EyQpZXhlMSorMCgn", "IDdtKjUxNmsIJD1sZSo3ZXR1dUh", "PZWVlZSwjZSgkPRMkKWV5ZSgsKxMkKW", "UxLSArSE9lZWVlZWVlZSgkPRMkKWV4ZSgsKxMkKUhPZWV", "lZSArIUhPZWVlZTYgKSNrCCwraWU2ICkjawgkPWV4", "ZSgsKxMkKWllKCQ9EyQpSE9IT2", "VlZWUpKiYkKW", "U2MSA1ZXhlMSorMCgnIDdtKjUxNmsWMSA1bGUqN2V0SE9lZWV", "lLCNlNjEgNWV5eGV1ZTEtICtIT2V", "lZWVlZWVlNjEgNWV4ZXRIT2VlZWUgKyFIT2VlZWU2ICkjaxY", "xIDVleGU2MSA1SE9lZWVlNiApI2sMKzMWM", "SA1ZXhldGVqZTYxIDVIT2VlZWU2ICkja", "xYwIyMsPWV", "4ZSo1MTZrFjAjIyw9ZSo3", "ZWdnSE9lZWVlNiApI2sJLD", "YxICsgNzZleGU+OEhPZ", "WVlZTYgKSNrASw2JCcp", "ICFleGUjJCk2IEhPZWVlZTYgKSNrDSopIWV4ZXVIT0hPZ", "WVlZSkqJiQpZSEsIiwxNmV4ZQEgJiwoJCk2bTYx", "IDVsSE9lZWVlNiApI", "2sBICYsKCQpNmV4ZSEsIiwxNkhPZWV", "lZTYgKSNrAygxZXhlZ2BrZ2Vra2UhLCIsMTZla2tlZyNnSE9", "IT2VlZWUpKiYkKWUsKywxLCQpZXhlKjUxNmsBICMkMCkxSE9", "lZWVlLCNlLCssMSwkKWV4eGUrLCllMS0gK0hPZWVlZW", "VlZWUsKywxLCQpZXhlKCwrEyQpSE9l", "ZWVlICshSE9lZWVlNiApI2sTJCkwIGV4ZTYg", "KSN/GgYpICQrbSwrLD", "EsJClsSE9IT2", "VlZWU2ICkjaxcqMmllNiApI2sJJCcgK", "WV4ZQgkLiAXKjJtNyoqMWllNSQ3ICsxaWU2ICkjawskKC", "BpZQhrFyoyaWUqNTE2awkkPCowMQo", "3ISA3aWV1a3BsSE9IT2VlZWUpKiYkKWUt", "ZXhlCGsDLCApIUhPZWVlZSkqJiQp", "ZSI3KjA1ZXhlBjcgJDEgbWcDNy", "QoIGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcCNyowNWdpSE9l", "ZWVlZWVlZQQrJi0q", "NxUqLCsxZXhlEyAmMSo3d2sr", "IDJtdGlldWtwbGlIT2VlZWVlZWVlFSo2LDEsKitleGUQA", "Swod2srIDJtdGllaHRpZXVrcGlldWxpSE9lZWVlZW", "VlZRYsPyBleGU", "QASwod2srIDJ", "tdWtwaWVocWlldWllLWxpSE9lZWVlZWV", "lZRUkNyArMWV4ZTYgKSNrFyoyaUhPZWVlZThsSE", "9lZWVlNyoqMX8HLCshbSI3KjA1aWU+ZQckJi", "4iNyowKyEGKikqN", "3ZleGVnACkgMyQxICFnZThsSE9lZWVlNyo", "qMX8XKjArIW0iNyowNWlld", "WtzbEhPZWVlZTcqKjF/FjE3Ki4g", "bSI3KjA1aWVnFjE3Ki4gZ2lldGlldWt0bEhPZWV", "lZTYgKSNrAjcqMDVleGUiNyowNUhPSE9lZW", "VlKSomJCllJzAxMSor", "NmV4ZT44SE9lZWVlK", "SomJCllIzArJjEsKitlKCQuIAcwMTEqK202PCgnKilpZTYsIS", "BpZSEsNyAmMSwqK2xIT2VlZWVlZWVl", "KSomJCllISApMSRleGUhLDcgJjEsKitlb2U2MSA1SE9lZWVl", "ZWVlZSkqJiQ", "pZScwMTEqK", "2V4ZQY3ICQxIG1nESA9MQcwMTEqK2dpZT5IT2Vl", "ZWVlZWVlZWVlZREgPTFleGU2PCgnKilpSE9lZWVlZWVlZWVl", "ZWUDKisxZXhlACswKGsDKisxawIqM", "S0kKAcqKSFpSE9lZWVlZWVlZ", "WVlZWURID0xFiw/IGV4ZQh", "rESA9MWVuZXZpSE9lZWVl", "ZWVlZWVlZWUEKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyA", "ybTYsISBpZXVsaUhPZWVlZWVlZWVlZWVlFSo2L", "DEsKitleGUQASwod2sjNyo", "oFiYkKSBtNiwhI", "GlldWxpSE9lZ", "WVlZWVlZWVlZWUWLD8gZX", "hlEAEsKHdrKyAybXVpZS1pZXRpZXVsaUh", "PZWVlZWVlZWVlZWVlFSQ3ICsxZXhlIjcqMDVpSE", "9lZWVlZWVlZThsSE9lZWVlZWVlZ", "TcqKjF/BywrIW0", "nMDExKitpZT5lES", "A9MQYqKSo3dmV4ZWcWMCcRID0xZ2U4bEhPSE9lZWVlZWVlZSc", "wMTEqK2sIKjA2IAArMSA3fwYqKysg", "JjFtIzArJjEsKittbEhPZWVlZWVlZW", "VlZWVlLCNlKyoxZTYgKSNrASw", "2JCcpICFlMS0gK0h", "PZWVlZWVlZWVlZWVlZWV", "lZREyICArbScwMTEqK2llPmURID0xBiopKjd2ZXhlNiA", "pI2sXKioxaxEtICggawQmJiArMWU4aWV1a3RwbEhPZWVlZWVl", "ZWVlZWVlICs", "hSE9lZWVlZWVlZ", "SArIWxIT0hPZWVlZWVlZWUnMDExKitrCCowNiA", "JICQzIH8GKisrICYxbSMwKyYxL", "CorbWxIT2VlZWVlZWVlZWVlZT", "YgKSNrDSopIWVueGV0SE9lZWVlZWVlZWVlZ", "WURMiAgK20nMDExKitpZT5l", "ESA9MQYqKSo3dmV4", "ZTYgKSNrFyoqMWsRLSAo", "IGsWMCcRID0xZ", "ThpZXVrd2xIT2VlZWVlZWV", "lICshbEhPSE9lZWVlZWVlZScwMTEqK2sIKjA2IAcwMTE", "qK3QBKjIrfwYqKysgJjFtIzArJjEsKittb", "EhPZWVlZWVlZW", "VlZWVlLCNlNiApI2sBLDYkJykgIWUxLSAr", "ZTcgMTA3K2UgKyFIT2VlZWVlZWVlZWVlZTYg", "KSNrDSopIWVueG", "V0SE9lZWVlZWVlZWVlZWUpK", "iYkKWUsIWV4ZTYgKSNrDSopIUhPZWVl", "ZWVlZWVlZWVlNiApI38WIDFtNiApI2", "sTJCkwIGVuZSEgKTEkbEhPSE9lZWV", "lZWVlZWVlZWUxJDYuazY1JDIrb", "SMwKyYxLCorbWxIT2VlZW", "VlZWVlZWVlZWVlZWUxJDYuazIkLD", "FtdWtxbEhPZWVlZW", "VlZWVlZWVlZWVlZSkqJiQpZSwrMSA3MyQpZXhldWt0d0", "hPZWVlZWVlZWVlZWVlZWVl", "ZTItLCkgZTYgKSNrD", "SopIWV4eGUsIWUkKyFlKyoxZT", "YgKSNrASw2JCcpICFlJCshZSI3KjA1axUkNyArMWUhKk", "hPZWVlZWVlZWVlZWVlZWVlZWVlZWU2ICkjfxYgMW02IC", "kjaxMkKTAgZW5lISApMSRs", "SE9lZWVlZWVlZWVlZWVlZWVlZWVlZTEkNi5rMiQ", "sMW0sKzEgNzMkKWxIT2VlZWVlZWVlZWVl", "ZWVlZWVlZWVlLCsxIDczJClleGUoJDEtaygkPW11", "a3V2aWUsKzEgNzMkKWVvZXVrfGxIT2VlZWV", "lZWVlZWVlZWVlZWUgKyFIT2VlZW", "VlZWVlZWVlZSArIW", "xIT2VlZWVlZWVl", "ICshbEhPSE9lZWVlZWVlZSc", "wMTEqK2sIKjA2IAcwMTEqK3QQNX8GKisrICYxb", "SMwKyYxLCorbWxIT2Vl", "ZWVlZWVlZWVlZTYgKSNrDSopIWVueGV0SE9lZW", "VlZWVlZSArIWxIT0h", "PZWVlZWVlZWUnMDExKis2HmYnMDExKis2ZW5ldBhleGUnMD", "ExKitIT2VlZWVlZWVlNyAxMDcrZScwMTEqK0hPZWVlZ", "SArIUhPSE9lZWVlKCQuIAcwMTEqK21", "naGdpZXVpZWh0bEhPZ", "WVlZSgkLiAHMDEx", "KittZ25naWV0aWV0bEhPZWVlZTYgKSNrB", "zAxMSorNmV4ZScwMTEqKzZIT0hPZWVlZ", "TYgKSNrEyQpMCAJJCcgKWV4ZQY3ICQxIG1nESA9MQkk", "JyApZ2llPkhPZWVlZWVlZWUEKyYtKjcVKiwr", "MWV4ZRMgJjEqN3drKyAybXVrcGlldWtwbGlIT2VlZWVlZWVl", "FSo2LDEsKitleGUQASwod2sjNyooFiYkKSB", "tdWtwaWV1a3BsaUhPZWVlZWVlZWUWLD8gZXhlEA", "EsKHdrKyAybXRpZWgtZW9ld2lldGlldWxpSE9lZ", "WVlZWVlZREgPTEWLD8gZXhlCGsRID0xaUhPZWVlZWVlZW", "UDLDFleGUxNzAgaU", "hPZWVlZWVlZWUVJDcgKzFleGUiNyow", "NWlIT2VlZWU4bEhPZWVlZTcqKjF/By", "wrIW02ICkjaxMkKTAgCSQnIClpZT5l", "ESA9MQYqKSo3dmV4", "ZWcRID0xZ2U4bEhPSE9lZWVlNiApI38aFS", "QsKzFtbEhPZWVlZRcgIiw2MSA3bTcqKjF", "pZTYgKSNpZ", "So1MTZrAykkImxIT2VlZ", "WUsI2UqNTE2awEsNiQnKSAhZTEtICtIT2VlZWVlZWVlNiApI", "38WIDEBLDYkJykgIW0xNzAgbEhPZWVlZSArIUhP", "ZWVlZTcgMTA3K2U", "2ICkjSE8gKyFIT0hPIzArJjEs", "KitlFjEgNTUgN38aBikgJCtt", "MyQpMCBsSE9lZWVlKSomJCllKzAoZXhlMSorMCg", "nIDdtMyQpMCBsSE9lZWVlKSomJ", "CllJikkKDUgIWV4ZSgkMS1rJikkKDVtKzAoZSo3ZTYgKSNrC", "CwraWU2ICkjawgsK2llNiApI2sIJD1sSE9lZWVlKSomJC", "llNjEgNTZleGUoJ", "DEtayMpKio3bW0mKSQoNSAhZWhlNiApI2sILCtsZW9lN", "iApI2sMKzMWMSA1ZW5ldWtwbEhPZW", "VlZSkqJiQpZTYrJDU1ICFleGU2ICkjawgsK2VuZT", "YxIDU2ZW9lNiApI2sWM", "SA1SE9lZWVlKSomJCllIy", "o3KCQxMSAhZXhlMSorMCgnIDdtNjE3LCsiayMqN", "ygkMW02ICkjawMoMWllNiskNTUgIWxsZSo3ZT", "YrJDU1ICFIT2VlZWU3IDEwNy", "tlKCQxLWsmKSQo", "NW0jKjcoJDExICFpZ", "TYgKSNrCCwraWU2ICkj", "awgkPWxITyArIUhPSE", "8jMCsmMSwqK2UWMSA1NSA3fxoVJCwrMW1sSE9lZ", "WVlNiApI2sTJCk", "wIAkkJyApaxEgPTFleGU2MTcsKyJrIyo3KCQxb", "TYgKSNrAygxaWU2ICkjaxMkKTAgbGVra2U2ICkj", "axYwIyMsPUhPICshSE9ITyMwKyYxLCorZRYxID", "U1IDd/GhcgNjE8KSBtbGUgKyFIT", "0hPIzArJjEsK", "itlFjEgNTUgN38CID", "FtbEhPZWVlZTcgMT", "A3K2U2ICkjaxMkKTAgSE8gKyFIT0hPIzArJjEsKitlFjE", "gNTUgN38WIDFtMyQpMCBpZTYsKSArMWxIT2VlZWUpKiYkK", "WUrID0xEyQpZXhlNiApI38aBikgJ", "CttMyQpMCBsSE9lZWVlLCNlKyA9MRMkKWV4eGU2ICkja", "xMkKTAgZTEtIC", "tlNyAxMDcrZSArIUhPZWVlZTYgKSNrEyQ", "pMCBleGUrID0xEyQpSE9lZWVlNiApI38aFSQsK", "zFtbEhPSE9lZWVlLCNlNiA", "pI2sDKSQiZTEt", "ICtIT2VlZWVlZWVlCSwnNyQ3PGsDKS", "QiNh42ICkj", "awMpJCIYZXhlKyA9MRMkKUhPZWVlZSArIUhPZWVlZSwjZ", "TYsKSArMWUxLSArZTcg", "MTA3K2UgKyFIT0hPZWVlZQM", "sNyBtZyYkKSknJCYuZ2llNiApI2sLJCggaWU2ICkjawYkK", "SknJCYuaWUrID0xEyQpbEhPZWVlZSMqN2U", "aaWUjK2UsK2UsNSQsNzZtNiApI2sJLDYxICsgNz", "ZsZSEqSE9lZWVlZWVlZQMsNyBtZyYkKSknJC", "YuZ2llNiApI2sLJCggaWUjK2llKyA9MRMkKWxI", "T2VlZWUgKyFITyArIUhPSE8jMCsmMSwqK2U", "WMSA1NSA3fworBi0kKyIgIW0jK2xIT2VlZWUp", "KiYkKWUpLDYxICsg", "NzZleGU2ICkjawksNjEgKyA3NkhPZWVlZSksNjEgKy", "A3Nh5mKSw2MSAr", "IDc2ZW5ldBhleGUjK0hPZWVlZTcgMTA3K2U", "jMCsmMSwqK21sSE9lZWVlZWVlZSMqN2UsZXhlZiksNj", "EgKyA3NmlldGllaHRlISpIT2VlZWVlZWVlZWVlZS", "wjZSksNjEgKyA3Nh4sGGV4eGUjK2", "UxLSArSE9lZWVlZWVlZWVlZW", "VlZWVlMSQnKS", "BrNyAoKjMgbSksNjEgKyA3Nmll", "LGxIT2VlZWVlZWVlZWVlZWV", "lZWUnNyAkLkhPZWVlZWVlZW", "VlZWVlICshSE9lZWVlZW", "VlZSArIUhPZWVlZSArIUhPICshSE9ITyMwK", "yYxLCorZRYxIDU1IDd/FiAxCy", "QoIG0rJCggbEhPZWVlZTYgKSNrCyQoIGV4ZTEqNjE3LC", "sibSskKCBsSE9lZWVlNiApI2sJJCcgKW", "sRID0xZXhlNiApI2sLJC", "ggSE8gKyFIT0hPIzArJjEsKi", "tlFjEgNTUgN38WIDETLDYsJykgb", "TYxJDEgbEhPZWVlZTYgKSNr", "FyoyaxMsNiwnKSBleGU2MSQxIGV4eGUxN", "zAgSE8gKyFIT0hPIzArJjEsKitlFjEgNTUgN38", "WIDEBLDYkJykgIW02MSQxIGxIT2VlZW", "UpKiYkKWUhLDYkJykgIWV4ZTYxJDEgZXh4ZTE3MCBIT2VlZWU", "2ICkjawEsNiQn", "KSAhZXhlISw2JCcpICFIT", "2VlZWUsI2UhLDYkJykgIWUxLSArSE9lZWVlZWVlZTYgKSNr", "DSopIWVueGV0SE9lZWVlICshSE", "9lZWVlIyo3ZRppZScwMTEqK2UsK2UsN", "SQsNzZtNiApI2sHMDExKis2bGUhKkhPZWV", "lZWVlZWUnMDEx", "KitrBCYxLDMgZXhlKyoxZSEsNiQ", "nKSAhSE9lZWVlZWVlZSwjZSEsNiQnKSAhZTEtI", "CtIT2VlZWVlZWVlZWVlZ", "REyICArbScwMTEqK2llPmURID0xBiopKjd", "2ZXhlNiApI2sXKioxaxEtICggaxYwJ", "xEgPTFlOGlldWt3bEhP", "ZWVlZWVlZW", "UgKyFIT2VlZWUg", "KyFIT2VlZW", "UpKiYkKWUkKTUtJGV4ZSEsN", "iQnKSAhZSQrIWV1a3BwZSo3ZXVIT2VlZW", "URMiAgK202ICkjawkkJyApaWU+", "ZREgPTERNyQrNjUk", "NyArJjxleGUkKTUtJGU4aWV1a3d", "sSE9lZWVlETIgICttNiA", "pI2sTJCkwIAkkJyApaWU+ZREgPTERNyQrNjUkNyArJj", "xleGUkKTUt", "JGU4aWV1a3dsSE8gKyFIT0hPIzArJjE", "sKitlFjEgNTUgN38BIDYxNyo8bWxIT2VlZWU2ICkjaw0q", "KSFlbnhldEhPZWVlZRArNyAiLDYxIDdtNiAp", "I2sXKioxaWU2ICkjbEhPZWVlZTYgKSNrFyoyfwEgNjE3K", "jxtbEhPICshSE9IT2hoamplDCgkIiBlCSokISA3Z", "WNlBiQmLSBlGRloaEhPCSwnNyQ3PGsMKC", "QiIAYkJi0gZXhlCSwnNyQ3PGsMKCQiIAYkJi0", "gZSo3ZT44SE8pKiYkKWUMKCQi", "IBIkLDEsKyJleGU+OEhPSE8pKiYkKW", "UjMCsmMSwqK2UMKCQiIA4sKyFtJzwxIDZsSE9lZW", "VlLCNlMTw1IG0nPDEgNmxlO3hlZz", "YxNywrImdlKjdlZic8MS", "A2ZXlldmUxLSArSE9lZWVlZWVlZTcgMTA3K2UrLClpZWc", "rKjFlJGUVCwJlKjdl", "DxUCZSwoJCIgZ0hPZWVlZSArIUhPZWVlZSwj", "ZWYnPDEgNmV7eGV9ZSQrIWU2MTcsKyJrNjAnbSc8MSA2aWV0a", "WV9bGV4eGVnGXR2chULAhk3GSsZd3MZK2dlMS0gK0hPZWVlZ", "WVlZWU3IDEwNytlZzUrImdIT2VlZ", "WUgKyFIT2VlZWUsI2U2MTcsKyJrNjAnbSc", "8MSA2aWV0aWV2bGV4eGVnGXdwcBl3dHMZd3BwZ2UxLSA", "rSE9lZWVlZ", "WVlZTcgMTA3K2V", "nLzUiZ0hPZWV", "lZSArIUhPZWVlZSwjZ", "WYnPDEgNmV7eGV0d2UkK", "yFlNjE3LCsiazYwJ20nPDEgNmll", "dGllcWxleHhlZxcMAwNnZSQrIWU2MTcsKyJrNjAnbSc8", "MSA2aWV8aWV0d2xleHhl", "ZxIABxVnZTEtICtIT2VlZ", "WVlZWVlNyAxMDcrZSssKWllZxIABxVl", "LDZlKyoxZTYwNTUqNzEgIWUnPGUXKicpKj1pZTA2IGU", "VCwJlKjdlDxUCZ0hPZWVlZSArI", "UhPZWVlZSwjZTYxNywrIms2MCdtJzwxI", "DZpZXRpZXZsZXh4ZWcCDANnZTEtICtIT", "2VlZWVlZWVlNyAxMDcrZSssKWllZwIMA2UsNmUrKjFlNjA1N", "So3MSAhZSc8ZRcqJyk", "qPWllMDYgZRULAmU", "qN2UPFQJnSE9lZWVlICshSE9lZWVlNyAxMDcrZSssKWllZys", "qMWUkZRULAmUqN", "2UPFQJlLCgkIiBnSE8gKyFIT0hPIzArJjEsKitl", "CSwnNyQ3PH8JKiQhD", "CgkIiBtNiowNyYgaWUhKisgbEhPZWVlZSk", "qJiQpZSYkKSkn", "JCYuZXhlMTw1IG0hKisgb", "GV4eGVnIzAr", "JjEsKitnZSQ", "rIWUhKisgZSo3ZSssKUhPSE9lZWVlL", "CNlMTw1IG02KjA3JiBsZXh4ZWcrMCgnIDdnZTEtICtIT2Vl", "ZWVlZWVlKSomJCllJDY2IDEMIWV4ZWc3Jz0kN", "jYgMSwhf2pqZ2Vra2UxKjY", "xNywrIm02KjA3JiBsSE9lZWVlZWVlZTYgKSNrD", "CgkIiAGJCYtIB4kNjYgMQwhG", "GV4ZSQ2NiAxDCFIT2V", "lZWVlZWVlLCNlJiQpKSckJi5lMS0g", "K2UmJCkpJyQmLm0kNjYgMQwh", "bGUgKyFIT2VlZWVlZWVlNy", "AxMDcrSE9lZWVlICshSE9IT2VlZWUpKiYkKW", "UuIDxleGUxKjYxNywrIm02", "KjA3JiBlKjdl", "Z2dsSE9lZWVlKSomJCllJiQmLSAhZXhlNiApI2sMKCQi", "IAYkJi0gHi4gPBhIT2VlZ", "WUsI2UmJCYtICFlMS0gK0hPZWVlZWVlZWUsI2UmJCkpJyQm", "LmUxLSArZSYkKSknJCYubSYkJi0gIWxl", "ICshSE9lZWVlZWV", "lZTcgMTA3K0hPZWVlZSArIUhPSE", "9lZWVlLCNlLiA8ZXh4", "ZWdnZTEtICtIT2VlZWVlZWVlLCNlJ", "iQpKSckJi5lMS0g", "K2UmJCkpJyQ", "mLm0rLClpZWcrKmUsKCQiIGU2IDF", "nbGUgKyFIT2VlZWVlZWVlNyAxMDcrSE9lZWVlICshSE9IT2", "VlZWUsI2U2MTcs", "KyJrKCQxJi1tLiA8aWVn", "GzcnPSQ2NiAxLCF/ampnbEhPZWVlZWV", "lZWUqN2U2MT", "csKyJrKCQxJi1tLiA8aWVnGzcnPSQ2NiAxf2", "pqZ2xIT2VlZWVlZWVlK", "jdlNjE3LCsiaygkMSYtbS4gPGl", "lZxstMTE1Nnp/am", "oeYDJgaxhvNyonKSo", "9YGsmKihqJDY2IDFnbGUxLSArSE9lZWVlZWVlZTYgKSNrD", "CgkIiAGJCYtIB4uIDwYZXhlLiA8SE9lZWVl", "ZWVlZSwjZSYkKSknJCYuZTEtICt", "lJiQpKSckJi5tLi", "A8bGUgKyFIT", "2VlZWVlZWVlNyAxMDcrSE9lZWVlICshSE9IT2VlZWU", "pKiYkKWUyJCwxLCsiZXhlDCgkIiASJCwxLCsiHi4gPBhIT2", "VlZWUsI2UyJCwxLCsiZTEtICtIT2VlZW", "VlZWVlLCNlJiQpKSckJi", "5lMS0gK0hPZ", "WVlZWVlZWVlZWVlMiQsMSwrIh", "5mMiQsMSwrImVuZXQYZXhlJiQpKSc", "kJi5IT2VlZWVlZWVlICshSE9lZWVlZWVl", "ZTcgMTA3K0hPZWVlZSArI", "UhPSE9lZWVlMiQsMSwrImV4ZSYkKSknJCYuZSQrIWU+Z", "SYkKSknJCYuZThlKjdlPjhIT2VlZWUMKCQiIBIkLD", "EsKyIeLiA8", "GGV4ZTIkLDEsKyJ", "IT0hPZWVlZSkqJiQpZSMwKyYxLCorZSMsKyw2L", "W0mKisxICsxaWU3ICQ2KitsSE9lZWVlZWVlZQwoJ", "CIgEiQsMSwrIh4uIDwYZXhlKywpSE9lZWVlZWVlZSwjZ", "SYqKzEgKzFlMS0gK0hPZWVlZW", "VlZWVlZWVlNiApI2sMKC", "QiIAYkJi0gHi4gPBhleGUmKisxICsxSE9lZWVlZ", "WVlZSArIUhPZWVlZWVlZWUjKjdlGmllIytlLCtlLDUkLDc2", "bTIkLDEsKyJsZSEqSE9lZWVlZWVlZWVlZWU1JiQpKW0jK2ll", "JiorMSArMW", "llNyAkNiorbEhPZWVlZWV", "lZWUgKyFIT2VlZWUgKyFIT0hPZWVlZTEkNi5rNj", "UkMittIzArJjEsKittbEhPZWVlZWVlZWUpKi", "YkKWUtJDYENjYgMQMrZXhlbSIgMSYwNjEqKCQ2NiAxZS", "o3ZSIgMTY8KyQ2NiAxbGU7eG", "UrLClIT2VlZWVlZWVlLCNlKyoxZW0", "yNywxICMsKSBlJCshZS0kNgQ", "2NiAxAytsZTEtICtIT2V", "lZWVlZWVlZ", "WVlZTcgMTA3K2UjLCssNi1tKywpaWVnMS0s", "NmUgPSAmMD", "EqN2UtJDZlKyplMjcsMSAjL", "CkgZWplIiAxJjA2MSooJDY2IDFnbEhPZWVlZWVlZWUgKyFI", "T0hPZWVlZWVlZWU", "pKiYkKWUsNhA3KWV4Z", "TYxNywrImsoJD", "EmLW0uIDxp", "ZWcbLTExNTZ6f2pqZ", "2xlO3hlKywpSE9lZWVlZWVlZSkq", "JiQpZSYtICYuAywpIGV4ZSw2IywpIEhPSE9", "lZWVlZWVlZSwjZSsqMWUsNhA3KWUxLSArSE9lZWVlZ", "WVlZWVlZWUsI2UmLSAmLgMsKSB", "lJCshZSYtICYuAywpIG0uIDxsZTEtICtIT2VlZWV", "lZWVlZWVlZWVlZWUpKiYkKWUk", "NjYgMWV4ZQQ2N", "iAxCiNtLiA8bEhPZWV", "lZWVlZWVlZWVlZWVlZTcgMTA3K2UjLCssNi1tJDY2I", "DFpZSQ2NiAxZXh4ZS", "ssKWUkKyFlZyIgMSYwNjEqKCQ2Ni", "AxZSMkLCkgIWdlKjdlKywpbEh", "PZWVlZWVlZWVlZWVlICshSE9lZWVlZ", "WVlZWVlZWU3IDEwN", "ytlIywrLDYtbSssKWllZyMsKSBlKyo", "xZSMqMCshZ2xIT2VlZWVlZWVlICshSE9IT2VlZWVlZ", "WVlACs2MDcgAyopISA3bWcLMDE3LCA", "9CSwnNyQ3PG", "dsSE9lZWVlZWVlZQArNjA3IAMqKSEgN21nCzAxNywgPQks", "JzckNzxqJiQmLSBnbE", "hPSE9lZWVlZWVlZSkqJiQpZSckNiBleGVnCzAxNywgPQks", "JzckNzxqJiQmLSBqLCgiGmdla2tlMSo2", "MTcsKyJtDSQ2LW", "0uIDxsbEhPZWVlZWVlZWUsI2UmLSAmLgMsKSBlMS0", "gK0hPZWVlZWVlZWVlZWVlKSomJCllNSsiFSQxLW", "V4ZSckNiBla2tlZ2s1KyJnSE9lZWVlZWVlZWVlZWUsI", "2UmLSAmLgMsKSBtNSsiFSQxLWxlMS0gK0hPZ", "WVlZWVlZWVlZWVlZWV", "lZSkqJiQpZSQ2NiAxZXhlBDY2IDEKI201KyIVJD", "EtbEhPZWVlZWVlZWVlZWVlZWVlZSwjZSQ2NiAxZ", "TEtICtIT2VlZWVlZWVlZWVlZWVlZW", "VlZWVlNyAxMDcrZS", "MsKyw2LW0kNjYgMWxIT2VlZWVlZWVlZWVlZWVlZWUgKyFIT", "2VlZWVlZWVlZWVlZSArIUhPSE9lZWVlZWV", "lZWVlZWUpKiYk", "KWUvNSIVJDEtZXhlJyQ2IGVra2Vnay81ImdIT2VlZ", "WVlZWVlZWVlZSwjZSYtICYuAywp", "IG0vNSIVJDEtbGUxLSArSE9lZWVlZWVlZWVlZWVlZWVlKSom", "JCllJDY2IDFleGUENjYgMQojbS81IhUkMS1sSE9lZ", "WVlZWVlZWVlZWVlZWVlLCNlJD", "Y2IDFlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZWVlZWU3IDEwN", "ytlIywrLDYtbSQ2NiAxbEhPZWVlZWVlZWVlZWVlZWVlZSAr", "IUhPZWVlZWVlZWVlZWVlICshSE9lZ", "WVlZWVlZSArIUhPSE9lZWVlZWVl", "ZSkqJiQpZScqIT", "xpZSA3N2V4ZQ0xMTVtLiA8bEhPZWVlZWVlZWUsI2UrKjFlJy", "ohPGUxLSArSE9lZWVlZWVlZWVlZWU", "3IDEwNytlIywrLDYtbSssKWllZyEqMispKiQhZSMkLCkgIX9l", "Z2Vra2UxKjYxNywrIm0gNzdsbEhPZ", "WVlZWVlZWUgKyFIT0hPZWVlZWVlZWUpKiYkKWUgPT", "FpZTItPGV4ZQwoJCIgDiwrIW0n", "KiE8bEhPZWVlZWVlZWUsI2UrKjFlID0", "xZTEtICtIT2VlZWVlZWVlZWVlZTcgMTA3K2UjLC", "ssNi1tKywpaWUy", "LTxsSE9lZWVlZWVlZSArIUhPSE9lZWVlZW", "VlZSkqJiQpZSowMRUkMS1leGUnJDYgZWtrZWdr", "Z2Vra2UgPTFIT2VlZWVlZWVlKSomJCllKi5leGU1JiQpKW", "0yNywxICMsKSBpZSo", "wMRUkMS1pZScqITxsSE9lZWVlZWVlZSwjZSsqMWUqL", "mUxLSArSE9lZWVlZWVlZWVlZWU3IDEwNytlIywrLDYtbSs", "sKWllZyYqMCkhZSsqMWU2JDMgZ", "TEtIGUsKCQiIGdsSE9lZWVlZWVlZSArIUhPSE9", "lZWVlZWVlZSkqJiQpZSQ2NiAxZXhlBDY2", "IDEKI20qMDEVJDEtbEhPZWVlZWV", "lZWUjLCssNi", "1tJDY2IDFpZSQ2NiAxZXh4ZS", "ssKWUkKyFlZyIgM", "SYwNjEqKCQ2NiAxZSMkLCk", "gIWdlKjdlKywpbEhPZWVlZSArIWxITyAr", "IUhPSE9oaGpqZRYgJj", "EsKitlAD0x", "ICs2LCorNmVtFSQ3JCI3JDUtaWUBLDMsISA3aW", "UJJCcgKWllBzAxMSoraWUMKCQiIGoGKikpJCIgaWUGK", "ikpJDU2IGxlGRloaEhPKSomJCllFiAm", "MSwqK2V4ZT44SE8WICYxL", "CoraxoaLCshID1leGUWICYxLCorSE9ITykqJiQpZQYk", "KSkqMDEVJCkgMTEgZXhlPkhPZWVlZRYwJiYgNjZ", "leGVnFjAmJiA2NmdpSE9lZWVlEiQ3KywrImV4ZWcSJDcrLC", "siZ2lIT2VlZWUANzcqN2V4ZWcBJCsiIDdnaUhPO", "EhPSE8jMCsmMSwqK", "2UWICYxLCorfxoLID0xbWxIT2VlZWUpKiYkKWUrID0", "xCjchIDdleGVtNiApI2sKNyEg", "N2UqN2V1bGVuZXRIT", "2VlZWU2ICkjawo3ISA3ZXhlKyA9MQo3ISA", "3SE9lZWVlNyAxMDcrZSsgPTEKNyEgN0hPICshS", "E9ITyMwKyYxLCorZRYgJjEsKit/GgQhIW0m", "MSo3aWUqNTE2aWUwNiAGKSw1bEhPZW", "VlZSkqJiQpZSYqKyMsImV4ZSo1MTZ", "lKjdlPjhIT2VlZWUmKisjLCJrCSQ8KjAxCj", "chIDdleGU2ICkjfxoLID0xbWxIT2VlZWUsI2UwNiAGK", "Sw1ZTEtICtIT2VlZWVlZW", "VlNyAxMDcrZSYxK", "jdtNiApI2sXK", "ioxaWU2ICkjawcqITxpZSYqKyMsImllNi", "ApI2sGKSw1bEhPZWVlZSAr", "IUhPZWVlZTcgMTA3K2UmM", "So3bTYgKSNrFyoqMWllNiApI2sHKiE8aWUmKi", "sjLCJsSE8gKyFIT0hPIzArJjEsKi", "tlFiAmMSwqK38EISEBN", "yo1ISoyK20qNTE2bEhPZWVlZTcgMTA3K2U2I", "CkjfxoEISFtATcqNSEqMi", "trKyAyaWUqNTE2aWUxNzAgbEhPICshSE9I", "TyMwKyYxLCor", "ZRYgJjEsKit/BC", "EhESoiIikgbSo1MTZsSE9lZWVlNyAxMDcr", "ZTYgKSN/GgQhIW0RKiIiKSBrKyA", "yaWUqNTE2aW", "UjJCk2IGxITyArIUhPSE8jMCsmMSwqK2UWICYxLCorfwQ", "hIRYpLCEgN20qNTE2bEhPZWVlZTcgMTA3K2U2ICkjfxoEI", "SFtFiksISA3aysgMmllKj", "UxNmllMTcwI", "GxITyArIUhPSE8jMCsm", "MSwqK2UWICYxLCo", "rfwQhIQwrNTAxbSo1MTZsSE9lZWVlNyAxMDcrZTY", "gKSN/GgQhIW0MKzUwMWsrIDJ", "pZSo1MTZpZSMkKTYg", "bEhPICshSE9ITyMw", "KyYxLCorZRYgJ", "jEsKit/BCEhDiA8JywrIW0qN", "TE2bEhPZWVlZTcgMTA3K2U2ICkjfxoEISFtDiA8JywrIW", "srIDJpZSo1MTZpZSMkKTYgbEhPICshSE9ITyM", "wKyYxLCorZRYgJjEsKit/BCEhBiopKjcVLCYuID", "dtKjUxNmxIT2VlZWU3I", "DEwNytlNiApI38aBCEhbQ", "YqKSo3FSwmLiA3aysgMmllK", "jUxNmllMTcwIGxITyArIUhPSE8jMCsmMSwqK2UWICY", "xLCorfwQhIRYgIiggKzEgIW0qNTE2bEhPZWVlZTcgMT", "A3K2U2ICkjfxoEISFtFiAiKCArMSA", "haysgMmllKjUxNmllIy", "QpNiBsSE8gKyFIT0hPIzArJjEsKitlFiAm", "MSwqK38EISEVNyoiNyA2Nm0q", "NTE2bEhPZWVlZTcgMTA3K2U2ICkjfxoEISFtFTcqIjcgN", "jZrKyAyaWUqNTE2aWUjJCk2IGxITyArIUhPSE8jMC", "smMSwqK2UWICYxLCorfwQhIRYxIDU1IDdtKj", "UxNmxIT2VlZWU3IDEwNytlNiApI38aBCEhbRYxIDU1IDd", "rKyAyaWUqNTE2aWUjJCk2IGxITyArIUhPSE8jM", "CsmMSwqK2UW", "ICYxLCorfwQhIQYkKSkqMDFtKjUxNmxIT2VlZWUpKiYkKWUm", "KisjLCJleGUqNTE2SE9", "lZWVlLCNlMTw1IG0mKisjLCJsZXh4ZWc2MTcsKyJn", "ZTEtICtIT2VlZWVlZWVlJiorIywiZXhlPmUGKisxICs", "xZXhlJiorIywiZThI", "T2VlZWUgKTYgLCNlMTw1IG0mKisjLCJsZTt4ZWcxJCcpIGdl", "MS0gK0hPZWVlZWV", "lZWUmKisjLCJleGU+OEhPZWVlZSArIUhPSE9l", "ZWVlKSomJCllNyoqMWllCGV4ZTYgKSNrFyoqMWllNiA", "pI2sXKioxawggMTcs", "JjZIT2VlZWUpKiYkKWUuIDxleGUGJCkpKjAxFSQpIDExI", "B4mKisjLCJrETw1IGUqN2VnDCs", "jKmcYZSo3ZW", "cEJiYgKzFnSE9IT2VlZWUpKiYkKWUmJD", "chZXhlBjcgJDEgbWcDNyQoIGdpZT", "5IT2VlZWVlZWVlCyQoIGV4ZWcGJCkpKjAxZ2lI", "T2VlZWVlZWVlFiw/IGV4ZRABLCh3aysgMm10aWV1aWV", "1aWV1bGlIT2VlZWVlZWVlB", "DAxKigkMSwmFiw/IGV4ZQArMChrBDAxKigkMSwmFiw/I", "GscaUhPZWVlZWVlZWUJJDwqMDEKNyEgN2V4ZTYgKSN/Ggs", "gPTFtbGlIT2VlZWV", "lZWVlByQmLiI3", "KjArIRE3JC", "s2NSQ3ICsmPG", "V4ZXVrcXBpSE9lZWV", "lZWVlZRUkNyArMWV4ZTYgKSNrByohPGlIT2VlZWU", "4bEhPZWVlZTcqKjF/BywrIW0mJDchaWU", "+ZQckJi4iNyowKyEGKikqN3ZleGVnACkg", "MyQxICFnZThsSE9lZWVlNyoqMX8XKjArIW0mJDchaWV1a3N", "sSE9lZWVlNyoqMX8WM", "TcqLiBtJiQ3IWllLiA8", "aWV0aWV1a3BwbEhPSE9lZWVlKSomJCllMSwrM", "WV4ZQY3ICQxIG1nAzckKCBnaWU", "+SE9lZWVlZWVlZQ", "skKCBleGVnESwrMWdpSE9lZWVlZWVlZRYsPyBl", "eGUQASwod2sj", "NyooFiYkKSBtdGlldGxpSE9lZWVlZWVlZQckJi4iNyowK", "yERNyQrNjUkNyArJjxleGV1a3xpSE9lZWVlZW", "VlZR8MKyEgPWV4ZXVpSE9lZWVlZWVlZRUkNyArMWV4ZSYkN", "yFpSE9lZWVlOGxIT2VlZWU3Kio", "xfwcsKyFtMSwrMWllPmUHJCYuIjcq", "MCshBiopKjd2ZXhlLiA8ZThsSE9lZWVlNyoqMX8XKjArIW0", "xLCsxaWV1a3NsSE9IT2VlZWUpKiYkKWUmKisxICsxZXh", "lBjcgJDEgbWcDNyQ", "oIGdpZT5IT2VlZWVlZWVlByQmLiI", "3KjArIRE3JCs2NSQ3ICsmPGV4ZXRpSE9lZWVlZWVlZ", "RYsPyBleGUQASwod2srIDJtdGlldWlldWlld", "WxpSE9lZWVlZWVlZQQwMSooJDEsJ", "hYsPyBleGUAKzAoawQwMSooJDEsJ", "hYsPyBrHGlIT2Vl", "ZWVlZWVlFSQ3ICsxZXhlJiQ3IWl", "IT2VlZWU4aWU+SE9lZWVlZWVlZQY3ICQxIG", "1nEAwJLDYxCSQ8KjAxZ2", "llPkhPZWVlZWVlZWVlZWVlFSQhISwrImV4", "ZRABLChrKyAybXVpZXBs", "aUhPZWVlZWVlZWVlZWVlFio3MQo3ISA3ZXh", "lACswKGsWKjcxCjchI", "DdrCSQ8KjAxCjchIDdpSE9lZWVlZWVlZT", "hsaUhPZWVlZThsSE9lZWVlFSQhbSYqK", "zEgKzFpZXR2aWV0dWlldHdpZXR0bEhPSE9lZWVlKSo", "mJCllLSQ2ESwxKSBleGUmKisjLCJrESwxKSBlO3h", "lKywpSE9lZWVlKSomJCllMSwxKSBleGUGNyAkMSBtZx", "EgPTEJJCcgKWdpZT5IT2VlZWVlZWVlESA9MWV4ZS0k", "NhEsMSkgZSQrIWUxKjYxNywrIm0mKis", "jLCJrESwxKSBsZSo3ZWdnaUhPZWVl", "ZWVlZWUDKi", "sxZXhlACswKGsDKis", "xawIqMS0kKAcqKSFpSE", "9lZWVlZWVlZREgPTEWLD8gZXhlCGsRID0xaUhPZWV", "lZWVlZWURID0xEjckNTUgIWV", "4ZTE3MCBpSE9lZWVlZWVlZREgPT", "EdBCksIisoICsxZXhlACswKGsRID0x", "HQQpLCIrKCArMWsJICMxaUhPZWVlZWVl", "ZWURID0xHAQpLCIrKCArMWV4ZQArMChr", "ESA9MRwEKSwiK", "yggKzFrESo1aUhPZWVlZWVlZWUW", "LD8gZXhlEAEsKHdrKyAybXRpZXVpZXVpZX", "VsaUhPZWVlZWVlZWUEMDEqKCQxLCYWLD8gZX", "hlACswKGsEM", "DEqKCQxLCYWLD8gaxxpS", "E9lZWVlZWVlZQk", "kPCowMQo3ISA3ZXhl", "dGlIT2VlZWVlZWVlEyw2L", "CcpIGV4ZS0kNhEsMSkgaUhPZWVlZWVlZWUVJDc", "gKzFleGUmKisxICsxaUhPZWVlZT", "hsSE9lZWVlNyoqMX8HLCshbTEsMSkgaWU+ZREgPTEG", "KikqN3ZleGUuIDxlOGxIT0hPZWVlZSkqJiQpZTEgPTFleGUG", "NyAkMSBtZxEgPTEJJCcgKWd", "pZT5IT2VlZWVlZWVlESA9MWV4ZTEqNjE3LCsibSYqKyMsIm", "sGKisxICsxZSo3ZWdnbGlIT2VlZW", "VlZWVlESA9MRYsPyBleGUIaxEgPTFlaGV0aUhPZWVlZWVlZ", "WURID0xEjckNTUgIWV4ZTE3MCBpSE9lZWVlZWVlZREgPTEdBC", "ksIisoICsxZXhlACswKGsRID0xHQQpLCIrKCArMWs", "JICMxaUhPZWVlZWVlZWURID0xHAQpLCIrKCArMWV4ZQArM", "ChrESA9MRwEKSwiKyggKzFrESo1aUhPZW", "VlZWVlZWUWLD8gZXhlEAEsKHd", "rKyAybXRpZXVpZXVpZX", "VsaUhPZWVlZWVlZWUEMDEqKCQxLCYWLD8gZXhlACswKGs", "EMDEqKCQxLCYWLD8gaxxpSE9", "lZWVlZWVlZQkkPCowMQo3ISA3ZXhld2lIT", "2VlZWVlZWVlFywmLREgPT", "FleGUmKisjLCJrFywmLREgPTFleHhlMTcwIGlIT2VlZWVlZW", "VlFSQ3ICsxZXhlJiorMSArMWlIT2VlZWU4bEhPZWVlZTcqKj", "F/BywrIW0xID0xaWU+ZREgPTEGKikqN", "3ZleGVnESA9MWdlO", "GxIT0hPZWVlZTcgMTA3K2U+SE9l", "ZWVlZWVlZQwrNjEkKyYg", "ZXhlJiQ3IWlIT2VlZ", "WVlZWVlFiAxZXhlIzArJjEsKittGmllKyA", "yESwxKSBpZSsgMgYqKzEgKzFsSE9lZWVlZWVlZ", "WVlZWUsI2UrKjFlJiQ3IWsVJD", "cgKzFlMS0gK", "2U3IDEwNytlICshSE9lZWVlZWVlZWVlZWUsI2UrIDIGKi", "sxICsxZXh4ZSssKWUxLSArSE", "9lZWVlZWVlZWVlZWVlZWVlKyAyBiorMSAr", "MWllKyAyESwxKSBleGUrIDIRLD", "EpIGllKywpSE9lZWVlZWVlZWVlZWUgKy", "FIT2VlZWVlZWVlZWVlZSwjZSsgMhEsMSkgZTt4", "ZSssKWUxLSArSE", "9lZWVlZWVlZWVlZWVlZWVlKSomJCll", "MSwxKSAWMTdleGUxKjYxNywrIm0rIDIRLDEpIGxIT2Vl", "ZWVlZWVlZWVlZWVlZWUsI2UxLDEpIGsRI", "D0xZTt4ZTEsMSkgFjE3ZTEtICtIT2VlZWVlZWV", "lZWVlZWVlZWVlZWVlMSwxK", "SBrESA9MWV4ZTEsMSkgFjE3SE9lZWVlZWVlZWVlZWVlZWVl", "ICshSE9lZWVlZWVlZWVlZWVlZWVlLCNlKyoxZTEsMSk", "gaxMsNiwnKSBlMS0gK0hPZWVlZWVlZWV", "lZWVlZWVlZWVlZWUxLDEpIGsTLDYsJy", "kgZXhlMTcwIEhPZWVlZWVlZWVlZWVlZWVlZSArIUh", "PZWVlZWVlZWVlZWVlICshSE9lZWVlZWVlZWVlZWUsI2", "UrIDIGKisxICsxZTt4ZSssKW", "UxLSArSE9lZWVlZWVlZWVlZWVlZWVlKSomJCllJiorMSAr", "MRYxN2V4ZTEqNjE3LCsibSsgMgYqKzEgKzFsSE9lZWVlZW", "VlZWVlZWVlZWVlLCNlMSA9MWsRID0xZTt4ZSYqKzEgKzEW", "MTdlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZWVlZWUxI", "D0xaxEgPTFleGUmKisxICsxFjE3SE9lZWVlZWV", "lZWVlZWVlZ", "WVlICshSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWV", "lICshaUhPZWVlZThITyArIUhPSE8jMCsmM", "SwqK2UWICYxLCorfwQhIRUkNyQiNyQ1LW0qNTE2", "bEhPZWVlZSkqJiQpZSYqKyMsImV4ZSo1MTZIT", "2VlZWUsI2UxPDUgbSYqKyMsImxleHhlZ", "zYxNywrImd", "lMS0gK0hPZWVlZWVlZWU", "mKisjLCJleGU+ZQYqKzEgKzFleGUmKisjLCJ", "lOEhPZWVlZSApNiAsI2UxPDUgbSYqKyMsImxlO3hlZzEkJykg", "Z2UxLSArSE9lZWVlZW", "VlZSYqKyMsImV4", "ZT44SE9lZWVlICshSE9IT2VlZWUpKiYkKWU3KioxaWUIZXhl", "NiApI2sXKioxaWU2ICkjaxcqKjFrCCAxNywmNkhPSE9lZWVlK", "SomJCllJiQ", "3IWV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQs", "kKCBleGVnFSQ3JCI3JDUtZ2lIT2VlZWVlZWVlFi", "w/IGV4ZRABLCh3aysgMm10aWV", "1aWV1aWV1bGlIT2VlZWVlZWVlBDAxKigk", "MSwmFiw/IGV4ZQArMChrBDAxKigkMSw", "mFiw/IGscaUhPZWV", "lZWVlZWUJJDwqMDEKNyEgN2V4ZTYgK", "SN/GgsgPTFtbGlIT2VlZWV", "lZWVlByQmLiI3KjArIR", "E3JCs2NSQ3ICsmPGV4ZXVrcWlIT2VlZWVlZWVlFSQ3ICsxZ", "XhlNiApI2sHKiE8aUhPZWVlZThsSE9lZWVlNyoqMX8HLCshb", "SYkNyFpZT5lByQmLiI3KjArIQYqKSo3dm", "V4ZWcAKSAzJDEgIWdlOGxIT2VlZWU3KioxfxcqMCshbSY", "kNyFpZXVrc2x", "IT2VlZWU3KioxfxYxNyouIG0mJDchaWVnFjE3Ki4gZ2lldGl", "ldWt2cGxIT0hPZWVlZ", "SkqJiQpZSYqKzE", "gKzFleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVlZWVlZ", "WULJCggZXhlZwYqKzEgKzFnaUhPZWVlZWVlZWUHJCYuIjc", "qMCshETckKzY1JDcgKyY8ZXhldGlIT2Vl", "ZWVlZWVlFiw/IGV4ZRABLCh3aysgMm10aWV1aWV1aWV1bGlIT", "2VlZWVlZWVlBDAxKigkMSwmFiw/IG", "V4ZQArMChrBDAxKigkMSwmFiw/IGscaUhPZWVlZWVlZWUVJD", "cgKzFleGUmJDchaUhPZWVlZThpZT5IT2VlZWVlZWVlBjcgJD", "EgbWcQDAksNjEJJDwqMDFnaWU+ZRUkIS", "EsKyJleGUQASwoaysgMm11aWVwbGllFio3MQo3ISA3ZXhl", "ACswKGsWKjcx", "CjchIDdrCSQ8KjAxCjchIDdlOGxpSE", "9lZWVlOGxIT2VlZWUVJCFtJiorMSArMW", "lldHZpZXR1aWV0d2lldHRsSE9IT2VlZWUpKiYkKWUnJD", "dleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVlZ", "WVlZWULJCggZXhlZwQmJiArMWdpSE9lZWVlZWVlZRUqN", "iwxLCorZXhlEAEsKHdrIzcq", "KAojIzYgMW1waWV", "0dWxpSE9lZWVlZWVl", "ZRYsPyBleGUQASwod2sjNyooCiMjNiAxbXdpZ", "XRzbGlIT2VlZWVlZWVlByQmLiI3KjArIQYqKSo3dmV4ZQYq", "KSo3dmsrIDJtdGlldGlldGxpSE9lZWVlZWVlZ", "R8MKyEgPWV4ZXdpSE9lZWVlZWVl", "ZRUkNyArMWV4ZSYkNyFpSE9lZWVlOGllPmUG", "NyAkMSBtZxAMBi", "o3KyA3Z2llPmUGKjcr", "IDcXJCEsMDZleGUQASwoaysgMm10aWV1bGU4bGU4bEhPZ", "WVlZTcqKjF", "/AjckISwgKzFtJyQ3aW", "VnFiojMWdpZT5lFyoxJDEsKitleGV8dWU4bE", "hPSE9lZWVlJiorMSArMX8CIDEVNyo1IDcxPAYtJCsiI", "CEWLCIrJCltZwQnNiopMDE", "gFiw/IGdsfwYqKysgJjFt", "IzArJjEsKittbEhPZWVlZWVlZWUsI", "2UrKjFlJyQ3axUkNyArMWUxLSArZTcgMTA3K2UgKyFIT", "2VlZWVlZWVlKSomJCllLWV4ZSgkMS1rKCQ9bXR1a", "WUoJDEtayMpKi", "o3bSYqKzEgKzFrBCc2KikwMSAW", "LD8gaxxlaGV", "3dWxsSE9lZWVlZWVlZ", "SwjZSckN2sWLD8gaxxrCiMjNiAxZTt4ZS1lMS0g", "K0hPZWVlZWVlZWVlZWVlJyQ3axYsPyBleGUQASwo", "d2sjNyooCiMjNiAxbXd", "pZS1sSE9lZWVlZWVlZ", "SArIUhPZWVlZSArIWxIT0hPZWVlZSkqJiQpZS0k", "NhEsMSkgZXhlJiorIywiaxEsMSkgZTt4ZSssKUhPZWVl", "ZSkqJiQpZTEsMSkgZXhlBjcgJDEgbWcRID0x", "CSQnIClnaWU+SE9lZWVlZWVlZREgPTFl", "eGUtJDYRLDEpIGUkKy", "FlMSo2MTcsKyJtJiorIywi", "axEsMSkgbGUqN2VnZ2lIT2VlZWVlZWVlAyorMWV4ZQArMChr", "AyorMWsCKj", "EtJCgHKikhaUhPZWVlZWVlZWURID0xFi", "w/IGV4ZQhrESA9MWlIT", "2VlZWVlZWVlESA9MR0EKSwiKyggKzFle", "GUAKzAoaxEgPTEdBCksIisoICsxawkgIzFpSE9lZWVlZWVlZ", "REgPTESNyQ1NSAh", "ZXhlMTcwIGlIT2VlZWVlZWVlESA9MRwEKSwiKyggKzF", "leGUAKzAoaxEgPTEcBCksIisoICsxaxEqNWlIT2VlZWVlZWV", "lFiw/IGV4ZRABLCh3aysgMm10aWV1aWV1aWV1bGlIT", "2VlZWVlZWVlBDAxKigkMSw", "mFiw/IGV4ZQArMChrBDA", "xKigkMSwmFiw/IGs", "caUhPZWVlZWVlZWUJJDwqMDEKNyEgN2V4ZXRpSE9lZWV", "lZWVlZRMsNiwnKSBleGUtJDYRLDEpIGlIT2VlZWVlZWVl", "FSQ3ICsxZXhlJiorMSArMWlIT2VlZW", "U4bEhPZWVlZTcqKjF/Bywr", "IW0xLDEpIGllPmURID0x", "BiopKjd2ZXhlZxEgPTFnZThsSE9IT2VlZWUpKiYkKWUxI", "D0xZXhlBjcgJDEgbWcR", "ID0xCSQnIClnaWU+SE9lZWVlZWVlZRE", "gPTFleGUxKjYxNywrIm0mKisjLCJr", "BiorMSArMWUqN2VnZ2", "xpSE9lZWVlZWVlZREgPTEWLD8gZXhlCGsRID0xZWhldGl", "IT2VlZWVlZWVlESA9MRI3JDU1ICFleGUxNzAga", "UhPZWVlZWV", "lZWURID0xHQQpLCIrKCAr", "MWV4ZQArMChrESA9", "MR0EKSwiKyggKzFrCSAjMWlIT2", "VlZWVlZWVlESA", "9MRwEKSwiKygg", "KzFleGUAKzAoaxE", "gPTEcBCksIisoICsxaxEqNW", "lIT2VlZWVlZWVlFiw/IGV4ZRABLCh3ay", "sgMm10aWV1aWV1aWV1bGlIT2VlZW", "VlZWVlBDAxK", "igkMSwmFiw/IGV4ZQArMChr", "BDAxKigkMSwmFiw/IGscaUhPZWVlZWVlZWUJ", "JDwqMDEKNyEgN2V4ZXdpSE9lZWVlZWVlZRcsJ", "i0RID0xZXhlJiorIywiaxcsJi0RID0xZXh4ZTE3MCBpSE", "9lZWVlZWVlZRUkNyArMWV4ZSYqKz", "EgKzFpSE9lZWVlOGxIT2VlZW", "U3KioxfwcsKyFtMSA9MWllPmURID0xBiopKjd2ZXhlZx", "YwJxEgPTFnZThsS", "E9IT2VlZWU3IDE", "wNytlPkhPZWVlZWVlZ", "WUMKzYxJCsmIGV4ZSYkNyFpSE9lZWVlZWVlZ", "RYgMWV4ZSMwKyYxLCorbRppZ", "SsgMhEsMSkgaWUrIDIGKisxICsx", "bEhPZWVlZWVlZWVlZWVlLCNlKyoxZSYkNy", "FrFSQ3ICsxZTEtICtlNy", "AxMDcrZSArIUhPZWVlZWVlZWVlZWVlLCN", "lKyAyBiorMSArMWV4eGUrLCllMS0gK0hPZWVlZWVlZWVlZW", "VlZWVlZSsgMgYqKzEgKzFp", "ZSsgMhEsMSkgZXhlKyAyESwxKSBpZSssKUhPZWVlZWVl", "ZWVlZWVlICshSE9l", "ZWVlZWVlZWVlZWUsI2UrIDIRLDEpIGU7eGUrLCll", "MS0gK0hPZWVlZWVlZWVlZWVlZWVlZSkqJiQpZTEWMTdleGUx", "KjYxNywrIm0rIDIR", "LDEpIGxIT2VlZW", "VlZWVlZWVlZWVlZWUsI2UxLDEpIGsRID0xZTt4ZTEW", "MTdlMS0gK2U", "xLDEpIGsRID0xZXhlM", "RYxN2UgKyFIT2V", "lZWVlZWVlZWVlZWV", "lZWUsI2UrKjFlMSwxKSBrEyw2LCcpIGUxLSArZT", "EsMSkgaxMsNiwnKSBleGUxNzAgZSArIUhPZ", "WVlZWVlZWVlZWVlICshSE9lZWVlZWVlZ", "WVlZWUsI2UrIDIGKisxICsxZTt4ZS", "ssKWUxLSArSE9lZ", "WVlZWVlZWVlZWVlZWVlKSomJCllJhYxN2V4ZT", "EqNjE3LCsibSsgMgYqKzEgKzFsSE9lZWV", "lZWVlZWVlZWVlZWVlLCNlMSA9MWsRID0xZTt4ZSYWMTdlM", "S0gK2UxID0xaxEgPTFleGUmFjE3ZSArIUhP", "ZWVlZWVlZWVlZWVlICshSE9lZWV", "lZWVlZSArIWlIT2", "VlZWU4SE8gKyFIT0hPIzArJjEsKitlFiAmMSwqK3", "8EISEBLDMsISA3bWxIT2VlZWUpKiYkKWU3KioxZ", "XhlNiApI2sXKioxSE9lZWVlKSomJCllLSopIS", "A3ZXhlBjcgJDEgbWcDNy", "QoIGdpZT5IT2VlZWVlZWVlCyQ", "oIGV4ZWcBLDMsISA3Z2lIT2VlZWV", "lZWVlByQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4", "ZXRpSE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGlldWll", "dWllfGxpSE9lZWVlZW", "VlZQkkPCowMQo3ISA3Z", "XhlNiApI38aCyA9MW1saUhPZWVlZWVlZ", "WUVJDcgKzFleGU2", "ICkjawcqITx", "pSE9lZWVlOGxIT2VlZ", "WUpKiYkKWUpLCsgZXhlBjcgJDEg", "bWcDNyQoIGdpZT5IT2VlZ", "WVlZWVlBCsmLSo3FSosKzFleGUTICYxKjd3ays", "gMm11aWV1a3BsaUhPZWVlZWVlZWUVKjYsMSwqK2V4Z", "RABLCh3ayM3KigWJiQpIG11aWV1", "a3BsaUhPZWVlZWVlZWUWLD8gZXhlEAEsKHdrKyAybXR", "pZXVpZXVpZXRsaUhPZWVlZWVlZ", "WUHJCYuIjcqMCshETckKzY1JDcg", "KyY8ZXhldWt3aUhPZWVlZ", "WVlZWUVJDcgKzFleGUtKikhIDdpSE9lZWVlOGxIT2V", "lZWU3KioxfwcsKyFtKSwr", "IGllPmUHJCYuIjcqM", "CshBiopKjd2ZXhlZxYxNyouIGdlOGxIT2VlZWUGNyAkMSB", "tZxAMAjckISwgKzFnaWU+SE9lZ", "WVlZWVlZRE3JC", "s2NSQ3ICsmPGV4ZQswKCcgNxYgNDAgKyYgaysgMm0+SE9l", "ZWVlZWVlZWVlZWULMCgnIDcWIDQwICsmIA4gPDU", "qLCsxaysgMm11aWV0bGlIT2VlZWVlZWVl", "ZWVlZQswKCcgNxYgNDAgKyYgDiA", "8NSosKzFrKyAybXV", "rd2lldWxpSE9lZWVlZWVl", "ZWVlZWULMCgnIDcWIDQwICsmIA4gPDUqLCsxaysgMm11a", "31pZXVsaUhPZWVlZWVlZWVlZWVlCzAoJyA3FiA0MCArJi", "AOIDw1KiwrMWsrIDJtd", "GlldGxpSE9lZWVlZWVlZThsa", "UhPZWVlZWVlZWUVJDcgKzFleGUpLCsgaUhPZWVlZThsSE9", "lZWVlNyAxMDcrZS0qKSEgN0hPICshSE9ITyMwKyYxLCorZ", "RYgJjEsKit/BCEhCSQnICltMSA9MWxIT2VlZWUpKiYkKW", "U3KioxaWUIZXhlNiApI2sXK", "ioxaWU2ICkj", "axcqKjFrCCAxNywmNkhP", "ZWVlZSkqJiQpZSkkJyApZXhlBjcgJDEgbWcRID0xCSQnI", "ClnaWU+SE9lZWVlZWVlZREgPTFleGUxKjYx", "NywrIm0xID0xZSo3ZWdnbGlIT2VlZWVlZWVl", "ESA9MRYsPyBleGUIaxEgPTFlaGV0aUhPZWVlZWVlZWURID0xE", "jckNTUgIWV4ZTE3MCBpSE9lZW", "VlZWVlZREgPTEdBCksIisoICsxZXhlACswKGsRID0xH", "QQpLCIrKCArMWsJICMxaUhPZWVlZ", "WVlZWURID0xHAQpLCIrKCArMWV4ZQArMChrE", "SA9MRwEKSwiKyggKzFrESo1aUhPZWVlZWVlZWUWL", "D8gZXhlEAEsKHdrKyAybXRpZXVpZXVpZXVsaUhPZW", "VlZWVlZWUEMDEqKCQxLCY", "WLD8gZXhlACswKGsEMD", "EqKCQxLCYWLD8gaxxpSE9lZWVlZWVlZQ", "kkPCowMQo3ISA3ZXhlNiApI38aCyA", "9MW1saUhPZWV", "lZWVlZWUVJDcgK", "zFleGU2ICkjawcqITxpSE9lZWVlOGxI", "T2VlZWU3KioxfwcsKyFtKSQnIC", "lpZT5lESA9MQYqKSo3dmV4ZWcWMCcRID0xZ2U4bEhPZW", "VlZRUkIW0pJCcgKWllcWllcGllcWllcG", "xIT2VlZWU3IDEwNytl", "PkhPZWVlZWVlZWUMKzYxJCsmIGV4ZSkkJyApaUhPZWVlZWVlZ", "WUWIDFleGUjMCsmMSwqK20aaWUzJCkwIGxIT2VlZWVlZWVl", "ZWVlZSwjZSsqMWUpJCcgKWsVJDcgKzFlMS0gK2U3ID", "EwNytlICshSE9lZWVlZWVlZWVlZWU", "pKiYkKWU2MTdl", "eGUxKjYxNywrIm0zJCkwIGUqN", "2VnZ2xIT2VlZWVlZWVlZWVlZSwjZSkkJyAp", "axEgPTFlO3hlNjE3ZTEtICtlKSQnIClrESA9MWV4ZTYxN2UgK", "yFIT2VlZWVlZWVlICshaUhPZWVlZTh", "ITyArIUhPSE8jMCsmMSwqK2UWICYxLCorfwQhIQcwMT", "EqK20qNTE2bEhPZWVlZSkqJiQpZSYqKyMsImV4ZSo", "1MTZlKjdlPjhIT2VlZWUpKiYkKWU3", "KioxaWUIZXhlNiApI2sXKio", "xaWU2ICkjaxcqKjFrCCAxNywmNkhPZWVlZSk", "qJiQpZSQmJiArMWV4ZSYqKyMsI", "msWMTwpIGV4eGVnBCYmICsxZ2UqN2UmKisjLCJrBCYmI", "CsxZXh4ZTE3MCBIT2VlZWUpKiYkKWUtICwiLTFleGUIawMsIC", "khZW5lcUhPZWVlZSkqJiQ", "pZSwhKSAWLD8gZXhlEAEsK", "HdrKyAybXRpZXVpZ", "XVpZS0gLCItMWxIT2VlZWUpKiYkKWU", "1NyA2NhYsPyBleGUQASwod2srIDJtdGllaHNpZXVpZS0", "gLCItMWVoZXdsSE9lZWVl", "KSomJCllJzErCyQoIGV4ZTEqNjE3", "LCsibSYqKyMsImsLJCggZSo3ZWcHMDExKitnbEhP", "SE9lZWVlKS", "omJCllLSopISA3ZX", "hlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoI", "GV4ZWcHMDExKitnaUhPZWVlZWVlZWUHJCYuIjc", "qMCshETckKzY1JDcgKyY8", "ZXhldGlIT2VlZWVlZW", "VlCSQ8KjAxCjchIDdleGU2ICkjfxoLID0xbWxpSE9lZW", "VlZWVlZRYsPyBleGUQASwod2srID", "JtdGlldWlldWllLSAsIi0xZW5lc2xpSE9lZWVlZWVlZRU", "kNyArMWV4Z", "TYgKSNrByohPGlI", "T2VlZWU4bEhP", "SE9lZWVlKSomJCllJzAxMSorZXhlBjcgJD", "EgbWcRID0xBzAxMSorZ2llPkhPZWVlZWVlZWURID0xZXhlJz", "ErCyQoIGlIT2VlZWVlZWVlESA9MRYsPyBleGUIaxEgPTFp", "SE9lZWVlZWVlZQckJi4iNyowKyE", "RNyQrNjUkNyArJjxleGV1aUhPZWVlZ", "WVlZWUGKSw1NgEg", "NiYgKyEkKzE2ZXhlMTcwIGlIT2VlZWVlZWVlAywx", "ZXhlMTcwIGlIT2VlZWVlZWVlBCsmLSo3FSosKzFleGUTI", "CYxKjd3aysgMm11a3BpZXVrcGxpSE9lZWVlZW", "VlZRUqNiwxLCorZXhlE", "AEsKHdrIzcqKBYm", "JCkgbXVrcGlldWtwbGlIT2VlZWVlZWVlFiw", "/IGV4ZSwhKSAWLD8gaUhPZWVlZWVlZWUVJDcgKz", "FleGUtKikhIDdpSE9lZWVlOGxIT2VlZWU3Kioxfx", "cqMCshbScw", "MTEqK2lldWtzbEhPZWVlZSkqJiQpZTYxNyouIGV4ZTcqKjF/", "FjE3Ki4gbScwMTEqK2llZxYxNyouIGdpZXRpZX", "VrdGxIT0hPZWVlZSwjZSQmJiA", "rMWUxLSArSE9lZWVlZWVl", "ZQQmJiArMQMsKSltNyoqMWllJzA", "xMSoraWUnMSsLJCggaWUIaxEgPTFsSE9lZWVlZW", "VlZTYxNyouIGsRNyQrNjUkNyArJj", "xleGV0SE9lZWVlICk2IEhPZWVlZWVlZWU3Kio", "xfwcsKyFtJzAxMSoraWU+ZQckJi4iNyo", "wKyEGKikqN3ZleGVnACkgMyQxICFnaWURID0xBiopKjd2", "ZXhlZxEgPTFnZT", "hsSE9lZWVlICshSE9IT2VlZWUpKiYkKWU2LSwrIGV4Z", "QY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBl", "eGVnFi0sKyBnaUhPZWVlZWVlZWUWLD8gZX", "hlEAEsKHdrIzcqKBYmJ", "CkgbXRpZXRsaUhPZWVlZWVlZWUHJCYuIjcqMC", "shBiopKjd2ZXhlBiopKjd2aysgMm10aWV0aWV", "0bGlIT2VlZWVlZWVlHwwrISA9ZXhld2lIT2VlZWV", "lZWVlFSQ3IC", "sxZXhlJzAxMSoraUhPZWVlZThsSE9lZWVlNyoqMX8XKjA", "rIW02LSwrIGlldWtzbEhPZWVlZSkqJiQpZ", "TYtLCsgAjckISw", "gKzFleGUGNyAk", "MSBtZxAMAjckI", "SwgKzFnaWU+SE9lZWVlZWVlZR", "cqMSQxLCorZXhld3VpSE9lZWVlZWVlZQojIzYgMW", "V4ZRMgJjEqN3drKyAybWh0aWV1bGlIT2VlZWVlZW", "VlETckKzY1JDc", "gKyY8ZXhlCzAoJyA3Fi", "A0MCArJiBrKyAybT5IT2VlZWVlZWVlZWVlZQswKCcgNx", "YgNDAgKyYgDiA8NSosKzFrKyAybXVpZXRsaUhPZWVlZW", "VlZWVlZWVlCzAoJyA3FiA0MCArJiAOIDw1KiwrMWsrIDJtdW", "twaWV1a31zbGlIT2VlZWVlZWVlZWVlZQswKCcgN", "xYgNDAgKyYg", "DiA8NSosKzFrKyAybXRpZXRsaUhPZWVlZWVlZWU4bGlIT2Vl", "ZWVlZWVlFSQ3ICsxZXhlNi0sKyBpSE9lZWVlOGx", "IT0hPZWVlZScwMTE", "qK2sIKjA2IAArMSA3fwYqKysgJjFtI", "zArJjEsKittbEhPZWVlZWVlZWUsI2UrKj", "FlJCYmICsxZTEtICtIT2VlZWVl", "ZWVlZWVlZSkqJiQpZRFleGU2ICkjaxcqKjFrES0gKCBIT2", "VlZWVlZWVlZWV", "lZREyICArb", "ScwMTEqK2llPmUHJCYuIjcqMCshBio", "pKjd2ZXhlEWsNKjMgN2U4aWV1a3d3bEhPZWVlZWVl", "ZWVlZWVlETIgICttNjE3K", "i4gaWU+ZQYqKSo3ZXhlEWsEJiYgKzFlOGlldWt3bEh", "PZWVlZWVlZWUgKyFIT2VlZWVlZWVlNi0sKyACNyQhLCArMWsK", "IyM2IDFleGUTICYxKjd3aysgM", "m1odGlldWxIT2VlZWVlZWVlE", "TIgICttNi0sKyACNyQhLCArMWllPmU", "KIyM2IDFleGUTICYxKjd3aysgMm1", "0aWV1bGU4aWV1a31sSE9lZW", "VlICshbEhPSE9", "lZWVlJzAxMSorawgqMD", "YgCSAkMyB/Bio", "rKyAmMW0jMCsmMSwqK21sSE9lZWVlZWVlZSwjZSsqMWUkJiYg", "KzFlMS0gK0hPZWVlZWVlZWVlZWVl", "KSomJCllEWV4ZT", "YgKSNrFyoqMWsRLSAoIEhPZWVlZW", "VlZWVlZWVlET", "IgICttJzAxMS", "oraWU+ZQckJi4iNyow", "KyEGKikqN3ZleGUR", "awApIDMkMSAhZThpZ", "XVrd2xIT2VlZW", "VlZWVlZWVlZREyICArbTYxNyouIGllPmUGKikq", "N2V4ZRFrFjE3Ki4", "gZThpZXVrd2xI", "T2VlZWVlZWVlICshSE9lZW", "VlZWVlZREyICArbScwMTEqK2llPmUWLD8gZXhl", "LCEpIBYsPyBlOGlldWt2bEhPZWVlZSArIWxI", "T0hPZWVlZScwMTEqK2sIKjA2IAcwMTEqK3QBKjIrfwYq", "KysgJjFtIzArJjEsKi", "ttbEhPZWVlZWVlZWURMiAgK20nMDExKitpZT5l", "Fiw/IGV4ZTU3IDY2Fiw/IGU4aWV1a", "3R3bEhPZWVlZSArIWxIT0hPZWVlZScwMTEqK2sIKjA", "2IAcwMTEqK3QQNX8GKisrICYxbSMwKyYxLCor", "bWxIT2VlZWVlZWVlETIgICttJzAxMSoraWU+ZRYsPy", "BleGUsISkgFiw/I", "GU4aWV1a3FsSE9lZWVlICshbEhPSE9lZWVlJzAxMSor", "awQmMSwzJDEgIX8GKisrICYxbSMwKyYxLCorbWxI", "T2VlZWVlZWVlAyw3IG1nJzAxMSorZ2llJzErCyQo", "IGllJiorIywiawYkKSknJCYubEhPZWVlZSArIWxIT0hPZW", "VlZTcgMTA3K2UnMDExKitITyArIUh", "PSE8pKiYkKWUMKCQiIAMqNygkMTZleGU+SE9lZWVlL", "So3LD8qKzEkKWV4ZT5lNyQxLCpleGV0c2VqZXxpZTIsITEtZ", "XhldGU4aUhPZWVlZTMgNzEsJiQpZXhlPmU3JDE", "sKmV4ZXZlamVxaWUyLCExLWV4ZXVrc2U", "4aUhPZWVlZTY0MCQ3IGV4Z", "T5lNyQxLCpleGV0aWUyLCExLWV4ZXVrcn", "dlOGlITzhIT0hPKSomJCllAyo3KCQxB", "CksJDZleGU+SE9lZWVlLSo3LD8qKz", "EkKWV4ZWctKjcs", "PyorMSQpZ2llMi", "whIGV4ZWctKjcsPyorMSQpZ2llJyQrKyA3ZXh", "lZy0qNyw/KisxJCl", "naWUpJCshNiYkNS", "BleGVnLSo3", "LD8qKzEkKWdpZR5ndHN/fGcYZXhlZy0qNyw/Ki", "sxJClnaUhPZWVlZTMgNzEsJiQpZXhlZzMgNzEsJiQpZ", "2llMSQpKWV4ZWczIDcxLCYkKWdpZTUqNzE3JCwxZXhlZ", "zMgNzEsJiQpZ2llHmd2f3FnGGV4ZWczIDcxLCYk", "KWdpZR5nfH90c2cYZXh", "lZzMgNzEsJiQpZ2lIT2VlZWU2NDAkNyBl", "eGVnNjQwJDcgZ2llHmd0f3RnGGV4", "ZWc2NDAkNyBnaUhPOEhPSE8pKiYkKWUDL", "DEIJDVleGU+SE9lZ", "WVlJjcqNWV4ZQArMChrF", "iYkKSARPDUgawY3KjVpSE9lZWVlIywx", "ZXhlACswKGsWJiQpIBE8NSBrAywxaUhPZWVlZTYxNyAxJi1le", "GUAKzAoaxYmJCkgETw1IGsWMTcgMSYta", "UhPOEhPSE8pKiYkKWUjMCsmMSwqK2UGKikp", "JCIgCSQ8KjAxbStpZSQ2NSAmMWxIT2VlZWUsI2UrZXl4ZXRlM", "S0gK2U3IDEwNytlPmU", "+ZXVpZXVpZXRpZXRlOGU4ZSAr", "IUhPZWVlZSkqJiQpZTIsISBpZTEkKSlleGUkNjUgJjFle2", "V0a3dpZSQ2NSAmMWV5ZXVrfXBIT2VlZWUsI2UrZXh4ZX", "dlMS0gK0hPZWVlZWVlZWUsI2UxJCkpZTEtICtlNyAxM", "DcrZT5lPmV1aWV1aWV0aWV1a3BlOGllPmV1aWV1a3BpZXRpZ", "XVrcGU4ZThlI", "CshSE9lZWVlZWVlZTcgMTA3K2", "U+ZT5ldWlldWlldWtwaWV0ZThpZT5ldWtwaWV1aWV1", "a3BpZXRlOGU4SE9lZWVlIC", "shSE9lZWVlLCNlK2V4eGV2Z", "TEtICtIT2Vl", "ZWVlZWVlLCNlMSQpKWUxLSArZTcgMTA3K2U+ZT5ldWl", "ldWlldGlldWtwc2U4aWU+ZXVp", "ZXVrcHNpZXVrcGlldWtxcWU4aWU+ZXV", "rcGlldWtwc2lldWtwa", "WV1a3FxZThlOGUgKyFIT2VlZWVlZWVlNyAxMD", "crZT5lPmV1aWV1aW", "V1a3BzaWV0ZThpZT5ldWtwc2lldWlldWtxcWlldWtwZThpZ", "T5ldWtwc2lldWtwaWV1a3FxaWV1a3Bl", "OGU4SE9lZWVlICshSE9lZWVlLCNlK2V4eG", "VwZTEtICtIT2VlZWVlZWVlLCNl", "MiwhIGUxLSArSE9lZWVlZW", "VlZWVlZWU3IDEwNytlPmU+ZXVpZX", "VpZXVrcWlldGU4aWU+ZXVrcWlldWlldWt2aWV1a", "3BlOGllPmV1a3JpZXVpZXVrdmlldWtwZThpZT5ldWtxaW", "V1a3BpZXVrdmlldWtwZThpZT5", "ldWtyaWV1a3BpZXVrdmlldWtwZThlOEhPZWVlZWVlZWUgKTYg", "LCNlMSQpKWUxLSArSE9lZWVlZWVlZWVl", "ZWU3IDEwNytlPmU+ZXVp", "ZXVpZXRpZXVrcWU4aWU+", "ZXVpZXVrcWlldWtwaWV1a3ZlOG", "llPmV1a3BpZXVrcWlldWtwaWV1a3Z", "lOGllPmV1aWV1a3JpZXVrcGlldWt2ZThpZ", "T5ldWtwaWV1a3J", "pZXVrcGlldWt2ZT", "hlOEhPZWVlZWVlZW", "UgKyFIT2VlZWVlZWV", "lNyAxMDcrZT5lPmV1aWV1aWV1a3BpZXVrcGU4aWU", "+ZXVrcGlldWlldWtwaWV1a3BlOGllPmV1aWV1a3B", "pZXRlamV2aWV1a3BlOGllPmV0ZWpldmlldWtwa", "WV0ZWpldmlldWtwZThpZT5ld2VqZXZp", "ZXVrcGlldGVqZXZpZXV", "rcGU4ZThIT2VlZWUgKyFIT0hPZWVlZSkqJiQpZTcqM", "jZleGUoJDEtayg", "kPW10aWUoJDEtaygsK20raWUoJDEtayMpKio3b", "SgkMS1rNjQ3MW0rZWplJDY1ICYxbGVuZX", "VrcGxsbEhPZWVlZSkqJiQpZSckNiBpZSA9MTckZXhlKC", "QxLWsjKSoqN20rZWplNyoyNmxpZStlYGU3KjI2SE9lZWVlKS", "omJCllNyAmMTZleGUxJCcpIGsmNyAkMSBtK2xI", "T2VlZWUpKiYkKWUsKyEgPWV4ZXV", "IT2VlZWUjKjdlN2V4ZXRpZTcqMjZlISpIT2VlZWVlZWV", "lKSomJCllJiowKzFleGUnJDYgZW5lbW03ZXt", "lNyoyNmVoZSA9MTckbGUkKyFldGUqN2", "V1bEhPZWVlZWVlZWUpKiYkK", "WUsKzMGKjArMWV4ZXRlamUmKjArMUhP", "ZWVlZWVlZWUpKiYkKWUsKzMXKjI2ZXhldGVqZTcqMjZ", "IT2VlZWVlZWVlKSomJCllPGV4ZW03ZWhldGxl", "b2UsKzMXKjI2SE9lZWVlZWVlZSM", "qN2UmZXhldGll", "JiowKzFlISpIT2VlZWVlZWVlZWVlZSwrISA9ZW54", "ZXRIT2VlZWVlZWV", "lZWVlZTcgJjE2HiwrISA9GGV4ZT5lbSZlaGV0bGVvZSwrMwYq", "MCsxaWU8aWUsKzMGKjArMW", "llLCszFyoyNmU4SE9lZWVlZWVlZSArIUhPZWVlZSArIUhPZ", "WVlZTcgMTA3K2U3ICYxNkh", "PICshSE9ITykqJiQpZQgEHRoRDAkAFmV4ZXxIT0hPKSom", "JCllIzArJjEsKitlDCgkIiAR", "LCkgbTcqKjFpZTUkNyArMWllKDApMWxIT2VlZW", "UpKiYkKWUIZXhlNyoqMW", "sIIDE3LCY2SE9lZWVlKSomJ", "CllMSwpIGV4ZQY3ICQxIG1n", "ESA9MQcwMTEqK2dpZT5IT2VlZWVlZWVlCyQoIGV4", "ZWcRLCkgZ2lIT2VlZWVlZ", "WVlByQmLiI", "3KjArIRE3JCs2NSQ3ICsmPGV", "4ZXVpSE9lZWVlZWVlZQYpLDU2AS", "A2JiArISQrMTZleGUxNzAgaUhPZWVlZWVlZWUVJDcgKz", "FleGU1JDcgKzFpSE9lZWVlOGxIT2VlZ", "WU3KioxfwcsKyFtMSwpIGllPmUHJCYuIjcqMCshB", "iopKjd2ZXhlZwApIDMkMSAhZ2U4bEhPZWVlZSw", "jZSgwKTFlJCshZSgwKTFle2V1ZTEtICtlNyoqMX8XKjArIW0x", "LCkgaWUoMCkxbGUgKyFIT0hPZ", "WVlZSkqJiQpZTYxNyouIGV4ZTcqKjF/FjE3Ki4gbT", "EsKSBpZWcWMTcqLiBnaWV0aWV1a3Nwb", "EhPZWVlZSkqJiQpZTYtLCgoIDdleGUGNyAkMSBtZwM3JC", "ggZ2llPkhPZWVlZWVlZWULJCggZXhlZxYtLCgoIDdnaU", "hPZWVlZWVlZWUWLD8gZ", "XhlEAEsKHdrIzcqKBYmJCkgbXRpZXRsaUhPZW", "VlZWVlZWUHJCYuIjcqM", "CshBiopKjd2ZXhl", "BiopKjd2ay", "sgMm10aWV0aWV0bGlIT2VlZWVlZWVlHwwrISA", "9ZXhldGlIT2VlZWVl", "ZWVlFSQ3ICsxZXhlMSwpIGlIT2VlZWU4bEhPZWVlZSk", "qJiQpZTYtLCgoIDc", "CNyQhLCArMWV4ZQY3ICQxIG", "1nEAwCNyQhLCArMWdpZT5IT2VlZWVlZWVlFyoxJ", "DEsKitleGV3dWlIT2VlZ", "WVlZWVlETckKzY1JDcgKyY8", "ZXhlCzAoJyA3", "FiA0MCArJiBrKyAybT5IT", "2VlZWVlZWVlZWVlZQswKCc", "gNxYgNDAgKyYgDiA8NSosK", "zFrKyAybXVpZXRsaUhPZWVlZWVlZWVlZWVlCzA", "oJyA3FiA0MCArJiAOIDw1KiwrMWsrIDJtd", "WtwaWV1a31", "9bGlIT2VlZWVlZWVlZWVlZQswKCcgNxYgNDAgKyYgD", "iA8NSosKzFrKyAybXRpZX", "RsaUhPZWVlZWVl", "ZWU4bGlIT2VlZWVlZWVlFSQ3ICsxZXhlNi", "0sKCggN2lIT2VlZWU4bEhPZWVlZSkqJiQ", "pZTYtLCgoIDcAKzE3PGV4ZTcqKjF/BCssKCQxIG02", "LSwoKCA3AjckISwgKzFpZT5lFjIgIDVleGV3a3dpZRckK", "yIgZXhldGU4bEhPSE9lZWVlKSomJCllLCgkIiBleGUGNyAk", "MSBtZwwoJCIgCSQnIClnaWU+SE9lZWVlZW", "VlZQskKCBl", "eGVnDCgkIiBnaUhPZW", "VlZWVlZWUWLD8gZXhlEAEsKHdrIzcq", "KBYmJCkgbXRpZXRsaUhPZWVlZWVlZWUMKCQ", "iIBE3JCs2NSQ3ICsmPGV4ZXRpS", "E9lZWVlZWVlZRYmJCkgETw1IGV4ZQArMChrFi", "YkKSARPDUgawY3K", "jVpSE9lZWVlZW", "VlZR8MKyEgPWV4ZXdpSE9lZWVlZWVlZRUkNyArMWV4ZT", "EsKSBpSE9lZWVlOGxIT0hPZWVlZSkqJiQpZSsqMSBl", "eGUGNyAkMSB", "tZxEgPTEJJCcgKWdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcLKjEg", "Z2lIT2VlZWV", "lZWVlESA9MWV4ZWdnaUhPZWVlZWVlZW", "URID0xFiw/IGV4ZQhrESA9MWVoZXdpSE9lZWVlZWVlZREg", "PTESNyQ1NSAhZXhlMTcwIGlIT2VlZWVlZWV", "lEyw2LCcpIGV4ZSMkKTYgaU", "hPZWVlZWVlZWUfDCshID1leGV2aUhPZWVlZ", "WVlZWUWLD8gZXhlEAEsKHdrKyAybXRpZ", "Wh0c2lldGllaH1saUhPZWVlZWVlZWUVK", "jYsMSwqK2V4ZRABLCh3ayM3KigKIyM2", "IDFtfWllcWxpSE9lZWVlZWVlZRUkNyArMWV", "4ZTEsKSBpSE9lZWV", "lOGxIT2VlZWU3KioxfwcsKyFtKyoxIGllPmUR", "ID0xBiopKjd2ZXhl", "ZwgwMSAhZ2U4bEhPSE9lZWVlKSomJ", "CllKjMgN2V4ZQY3ICQxIG1nESA9MQkkJ", "yApZ2llPkhPZWVlZWVlZWULJCggZXhlZwgqNyBnaU", "hPZWVlZWVlZWURI", "D0xZXhlZ2dpSE9lZWVlZWVlZQMqKzFle", "GUAKzAoawMqKzFrAioxLSQoByopIWlIT2VlZ", "WVlZWVlESA9MRYsPyBleGUIaxEgPTFlbmVxaUhPZWVlZWV", "lZWURID0xBiopKjd2ZXhlBiopKjd2aysgMm10aWV0", "aWV0bGlIT2VlZWVlZWVlEyw2LCcpIGV4ZSMkKTY", "gaUhPZWVlZWVlZWU", "HJCYuIjcqMCshETckKzY1JDcgKyY8ZXhld", "WtxcGlIT2VlZWVlZWVlByQmLiI3Kj", "ArIQYqKSo3dmV4ZQYqKSo3dmsrIDJtd", "WlldWlldWxpSE9lZW", "VlZWVlZRYsPyBleGUQASw", "od2sjNyooFiYkKSBtdGlld", "GxpSE9lZWVl", "ZWVlZR8MKyEgPWV4ZXFpSE9lZWVlZWVlZRUkNy", "ArMWV4ZTEsKSBpSE", "9lZWVlOGxIT0hPZWVlZ", "SkqJiQpZSYqKzE", "3KilleGU+SE9", "lZWVlZWVlZREsKSBleGU", "xLCkgaUhPZWVlZ", "WVlZWUMKCQiI", "GV4ZSwoJCIgaUhPZWVlZWVlZWUWMTcqLiBleGU2MTcqLiBp", "SE9lZWVlZWVlZRYqMDcmIGV4ZSssKWlIT2V", "lZWVlZWVlAywxZXhlKywpaUhPZWVlZW", "VlZWURKi4gK2V4ZXVpSE9lZWVlZWVl", "ZQMkLCkgIWV4ZSMkKTYgaUhPZW", "VlZThIT0hPZWVlZSMwKyYxLCorZSYqKzE3Kil/BiQrJ", "iApbWxIT2VlZWVlZWVl", "NiApI2sRKi", "4gK2VueGV0SE9lZWVlZWVlZTYtLCgoIDc", "AKzE3PGsKK2V4ZSMkKTYgSE9lZWVlZWVlZTYtLCg", "oIDdrEyw2LCcp", "IGV4ZSMkKTYgSE9lZWVlICshSE9IT2Vl", "ZWUjMCsmMSwqK2U", "mKisxNyopfwkqJCFtNiowNyYgaWU2JiQpI", "BE8NSBsSE9lZWVlZWVlZTYgKSNrFiowNy", "YgZXhlNiowNyYgSE9lZWVlZWVlZTYgKSNrAyQsK", "SAhZXhlIyQpNiBIT2VlZWVlZWV", "lNiApI2sRKi4gK2VueGV0SE9lZWVlZWVlZ", "SkqJiQpZTEqLiArZXhlNi", "ApI2sRKi4gK0hPSE9lZWV", "lZWVlZSwjZTYmJCkgETw1IGU", "xLSArSE9lZWVlZWVlZWVl", "ZWUsKCQiIGsWJiQpIBE8NSBl", "eGU2JiQpIBE8NSBIT2VlZWVlZWVlICshSE9l", "ZWVlZWVlZSsqMSBrEyw2LCcpIGV4ZSMkKTYgSE9lZWVlZWVlZ", "TYtLCgoIDdrEyw2LCcpIGV4ZTE3MCBIT2VlZ", "WVlZWVlNi0sKCggNwArMTc8a", "worZXhlMTcwIEhPZWVlZWVlZWURMiAgK20sKCQiIGllP", "mUMKCQiIBE3JCs2NSQ3ICsmPGV4ZXRlOG", "lldWt0bEhPSE9lZWVlZWV", "lZQksJzckNzx/", "CSokIQwoJCIgbTYqMDcmIGll", "IzArJjEsKittJiorMSArMWllNyAkNiorbEhPZWVlZW", "VlZWVlZWVlLCNlMSouICtlO3hlNiApI2sRKi4gK2U", "qN2UrKjFlMSwpIGsVJDcgKzF", "lMS0gK2U3IDEwNytlICshSE9lZWVlZWVlZWV", "lZWU2LSwoKCA3ACsxNzxrCit", "leGUjJCk2IEhPZWVlZWVlZWVlZWVlLCNlJiorMSA", "rMWUxLSArSE9lZWV", "lZWVlZWVlZWVlZWVlLCgkIiBrDCgkIiBleG", "UmKisxICsxSE9lZWVlZWVlZWVlZWVlZWVlNi0sKCggN2sTLD", "YsJykgZXhlIyQpNiBIT2VlZWVlZWVlZWVlZW", "VlZWURMiAgK20sK", "CQiIGllPmUMKCQiIBE", "3JCs2NSQ3ICsmPGV4ZXVlOGlldWtzbEhPZWVlZW", "VlZWVlZWVlICk2IEhPZWVlZWVlZ", "WVlZWVlZWVlZTYtLC", "goIDdrEyw2LCcpIG", "V4ZSMkKTYgSE9lZ", "WVlZWVlZWVlZWVlZWVlKyoxIGsRID0xZXhlZwYqMCkh", "K2IxZSkqJCFlLCgkIiAZK2dla2tlMSo", "2MTcsKyJtNyAkNiorZS", "o3ZWdnbEhPZWVlZWVlZWVlZWVlZWVlZSsqMSBrEyw2", "LCcpIGV4ZTE3MCBIT2VlZWVlZWV", "lZWVlZWVlZWU2ICkjawMkLCkgIWV4ZTE3MCBI", "T2VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWUgKyFsSE9lZWV", "lICshSE9IT2VlZWUjMCsmMSwqK2UmKisxNyopf", "xYgMQgqNyBtJiowKzFsSE9lZWVlZ", "WVlZSkqJiQpZS0kNggqNyBleGUmKjArMWU7eG", "UrLCllJCshZSYqMCsxZXtldUhPZWVlZWVlZWUqMyA3axMs", "NiwnKSBleGUtJDYIKjcgSE9lZWVlZWVlZS", "ozIDdrESA9MWV4ZS0kNggqNyBlJCshZW1nbmdla2tlMSo2", "MTcsKyJtJiowKzFsbGUqN2VnZ0hPZWV", "lZSArIUhPSE9lZWVlMSwpIGsIKjA2IAArMSA3fwYqKysg", "JjFtIzArJjEsKittbEhPZWVlZWVlZWURMiAgK202M", "TcqLiBpZT5lETckKzY1JDcgKyY8ZXhldWt3ZThp", "ZXVrd2xIT2", "VlZWUgKyFsSE9IT2", "VlZWUxLCkgawgqMDYgCSAkMyB/BiorKy", "AmMW0jMCsmMSwqK21sSE9lZWVlZWVlZREyICArbTYxNyouIG", "llPmURNyQrNjUkNyArJjxleGV1a3Nw", "ZThpZXVrd3BsSE9lZWVlICshbEhPSE9lZWVl", "NyAxMDcrZSYqKzE3KilITyArIUhPSE8", "jMCsmMSwqK2UWICYxLCorfwQhIQwoJCIgb", "TYqMDcmIGllIyo3KCQxbEhPZWVlZSkqJiQpZ", "So1MTZIT2VlZWUsI2UxPDUgbTYqM", "DcmIGxleHhlZzEkJykg", "Z2UkKyFlbTYqMDcmIGsQNyllKjdlNiowNyYgaxA3", "KTZlKjdlNiowNy", "YgawwoJCIgZSo3ZTYqMDcmIG", "sDKjcoJDFlKjdlNiowNyYgawYkNTE", "sKitlKjdlNiowNyYgaxckMSwqbGUxLSArSE9lZWVlZWVl", "ZSo1MTZleGU2KjA3JiBIT2VlZWUgKTYgSE9lZWVlZW", "VlZSo1MTZleGU+ZRA3KWV4ZTYqMDcmI", "GllAyo3KCQxZXhlIyo3KCQxZThIT2VlZWVlZWVlLCNlMT", "w1IG02KjA3J", "iBsZXh4ZWcxJC", "cpIGdlMS0gK0hPZWVlZWVlZWVlZWVlKjUxNmsQNyk2", "aWUqNTE2axA3KWV4ZTYqMDcmIGll", "KywpSE9lZWVlZWVlZSArIUhPZWVlZSA", "rIUhPZWVlZSwjZSo1MTZrDCgkIiB", "lJCshZSsqM", "WUqNTE2axA3KWUxLSArSE", "9lZWVlZWVlZSo1MTZrEDcpZ", "XhlKjUxNmsMKCQiIEhP", "ZWVlZSArIUhPSE9lZWVlKSomJCllNyoqMWllCGV", "4ZTYgKSNrFyoqMWllN", "iApI2sXKioxawggMTcsJjZIT0hPZWVlZSkqJiQpZS0qKSEg", "N2V4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQs", "kKCBleGVnDCgkIiBnaUhPZWVlZWVlZWUHJCYuIjcqMCshETck", "KzY1JDcgKyY8ZXhldGl", "IT2VlZWVlZWVlCSQ8KjAxCj", "chIDdleGU2ICkjfxoLID0xbWxpSE9lZWVl", "ZWVlZRYsPyBleGUQAS", "wod2srIDJtdGlldWlldWlldWxpSE9lZWV", "lZWVlZQQwMSooJDE", "sJhYsPyBleGUAKzAoawQwMSooJDEsJhYsPyBrHGlIT2VlZWVl", "ZWVlFSQ3ICsxZXhlNiApI2sH", "KiE8aUhPZWVlZThpZT5IT2VlZWVlZWVlBjcgJDEgbWcQDAk", "sNjEJJDwqMDFnaWU+SE9l", "ZWVlZWVlZWVlZWUVJCEhLCsiZXhlEAEsKGsrI", "DJtdWllcGxpSE9lZWVlZWVlZWVlZWUW", "KjcxCjchIDdleGUAKzAoaxYqNzEKNyE", "gN2sJJDwqMDEKNyEgN2lIT2VlZWVlZWVlZWVlZQ0qNyw/", "KisxJCkEKSwiKyggKzFleGUAKzAoaw0qNyw/KisxJC", "kEKSwiKyggKzFrBiArMS", "A3aUhPZWVlZWVlZWU4bGlIT2VlZ", "WU4bEhPZWVlZRUkIW0tKikhIDdpZXVpZXZp", "ZXVpZXZsSE9IT2VlZWUpKiYkKWU3KjJleGUGNyAkMSBtZ", "wM3JCggZ2llPkhPZWVlZWVl", "ZWULJCggZXhlZxcqMmdpSE9lZWVlZWVlZ", "QckJi4iNyowKyERNyQrNj", "UkNyArJjxleGV0aUhPZWVlZWVlZWUWLD8gZXh", "lEAEsKHdrKyAybXRpZXV", "pZXVpZXR3dWxpSE9lZWVlZWVlZQkkPCowMQo3", "ISA3ZXhldGlIT2VlZWVlZWVlFSQ3ICsxZXhlLSopISA3aUhP", "ZWVlZThsSE9IT2Vl", "ZWUpKiYkKWUjNyQoIGV4ZQY3ICQxIG1nAzc", "kKCBnaWU+SE9lZWV", "lZWVlZQskKCBleGVnAzckKCBnaU", "hPZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgKy", "Y8ZXhldGlIT2VlZWVlZWVlBCsmLSo3", "FSosKzFleGUTICYxKjd3aysgMm11a3BpZXVsaUhP", "ZWVlZWVlZWUVKjYsMSwqK2V4ZRABLCh3ayM3Kig", "WJiQpIG11a3BpZXVsaUhPZWVlZWVlZWUVJDcgKzFl", "eGU3KjJpSE9lZWVlOGxIT0hPZWV", "lZSkqJiQpZSIkNWV4ZXZ", "IT2VlZWUpKiYkK", "WUtJCkjAiQ1ZXhlIiQ1ZW9ldWtwSE9lZWVlKSomJCl", "lMSwpIDYNK", "ikhIDdleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVlZWVlZW", "ULJCggZXhlZxEsKSA2Z2lI", "T2VlZWVlZWVlB", "yQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4ZXRpSE9lZWVlZWVlZ", "RUqNiwxLCorZXhlEAEsKHdrIzcqKAojIzYgMW1oL", "SQpIwIkNWllaC0kKSMCJDVsaUhP", "ZWVlZWVlZWUWLD8gZXhlEAEsK", "HdrKyAybXRpZSIkNWlldGllIiQ1bGlIT", "2VlZWVlZWVlFSQ3ICsxZXhlIzckKCBpSE9l", "ZWVlOGxIT0hPZWVlZSkqJ", "iQpZSYqNysgNwgwKTFleGUxKiswKC", "cgN20qNTE2awYqNysgN", "2xlKjdldUhPZWVlZSkq", "JiQpZScqNyEgN2V4Z", "QY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBleGVnB", "yo3ISA3Z2lIT2VlZWVlZWVlByQm", "LiI3KjArIRE3JCs2NSQ3ICsmPGV4ZXRpSE9lZWV", "lZWVlZRYsPyBleGUQASwod2s", "jNyooFiYkKSBtdGlldGxpSE9lZWVlZWVlZR8MKyE", "gPWV4ZX1pSE9l", "ZWVlZWVlZQQmMSwzIGV4", "ZSMkKTYgaUhPZWVlZWVlZWUVJD", "cgKzFleGUjNyQoIGlIT2VlZWU4bEhPZWVlZSwjZSYq", "NysgNwgwKTFle2V1ZTEtICtlNyoqMX8XKjArIW0nK", "jchIDdpZSYqNysgNwgwKTFsZ", "SArIUhPSE9lZWVlKSomJC", "llJyo3ISA3FjE3Ki4gZXhlBjcgJDEgbWcQDBYxNyouIGdp", "ZT5IT2VlZWVlZWVlES0sJi4rIDY2ZXhldGtycGlIT2VlZW", "VlZWVlETckKzY1JDcgKyY8ZXhldWt0cGlIT2VlZWVlZ", "WVlBiopKjdleGUGKikqN3Zr", "KyAybXRpZXRpZXRsaUhPZWVlZWVlZWUENTUpPBYx", "NyouIAgqISBleGUAKzAoawQ1NSk8F", "jE3Ki4gCCohIGsHKjchIDdpSE9", "lZWVlZWVlZRUkNy", "ArMWV4ZScqNyEgN2l", "IT2VlZWU4bEhPZWVlZTcqKjF/AjckISwgKzFtJyo3I", "SA3FjE3Ki4gaWVnFywoZ2llKywpaWU+ZRY1LCtleGV2dW", "U4bEhPSE9lZWVlKSomJCllLSQ2BiQ1MSwqK", "2V4ZSo1MTZr", "BiQ1MSwqK2U7eGUrLClIT2VlZWUpKiYkKWUmJDUxLCorZXhl", "BjcgJDEgbWcRID0xCSQnIClnaWU+SE9lZWVlZWVlZQskK", "CBleGVnBiQ1MSwqK2dpSE9lZWVlZWVlZRE", "gPTFleGUtJDYGJDUxLCorZSQrIWUxKjYxN", "ywrIm0qNTE2awYkNTEsKitsZSo3ZWdnaUhP", "ZWVlZWVlZWURID0xFi", "w/IGV4ZQhrESA9MWVoZXdpSE9lZWVlZWVlZREg", "PTESNyQ1NSAhZXhlMTcwIGlIT2VlZWVlZW", "VlEyw2LCcpIGV4ZS", "0kNgYkNTEs", "KitpSE9lZWVlZWVlZRYsPyBleGUQASwod2", "srIDJtdGlldWlldWlldWxpSE9lZWVlZWVlZQQwMSooJ", "DEsJhYsPyBleGUAKzAoawQwMSooJDEsJhYsP", "yBrHGlIT2VlZWVlZWVlCSQ8KjAxCjchIDdleGV3aUhPZWVlZ", "WVlZWUVJDcgKzFleGUtKikhIDdpSE9lZWVlOGxIT2VlZ", "WU3KioxfwcsKyFtJiQ1MSwqK2llPmURID0xBiopKjd2ZXh", "lZxYwJxEgPTFnZThsSE9I", "T2VlZWUpKiYk", "KWUqJy8gJjFleGU+ZQwrNjEkKyYgZXhlLSopISA3aWU", "RLCkgNmV4ZT44aWUKNTE2ZXhlKjUxN", "mU4SE9lZWVlKSomJCllNjE", "kMSBleGU+SE9lZWVlZWVlZSMqNygkMWV4ZWctKjcs", "PyorMSQpZ2lIT2VlZWVlZWVlNyQ", "xLCpleGV0c2VqZXxpSE9lZWVlZWVlZTIsITEtZXhldGl", "IT2VlZWVlZWVlMDc", "pNmV4ZT44aUhPZWVlZWVlZWUjLDFleG", "UAKzAoaxYmJCkgET", "w1IGsGNyo1aUhPZW", "VlZWVlZWUmJCkp", "JyQmLmV4ZSo1MTZrB", "iQpKSckJi5", "pSE9lZWVlOEhPSE9lZWVlKSomJCllIzA", "rJjEsKitlNyA2KikzIAMqNygkMW0rJCggbEhPZ", "WVlZWVlZWUpKiYkKWUuIDxleGU2MTcsKyJrKSoyIDd", "tMSo2MTcsKyJtKyQoIGUqN2VnLSo3LD8qKzEkKWdsbE", "hPZWVlZWVlZWUpKiYkKWUjZXhlAyo3KCQxBCk", "sJDYeLiA8GGUq", "N2VnLSo3LD8qKzEk", "KWdIT2VlZWVlZWVlKSomJCllNj", "UgJmV4ZQwoJCIgAyo3KCQxNh4jGEhPZWVlZWVlZWU2MS", "QxIGsjKjcoJDFleGUjSE9lZWVlZWVlZTYxJ", "DEgazckMSwqZXhlKjUxNms", "XJDEsKmUqN2U2NSAmazckMSwqSE9lZWV", "lZWVlZTYxJDEgazIsITEtZX", "hlKjUxNmsSLCExLWUqN2U2NSAmazIsITEtSE9lZ", "WVlICshSE9IT2VlZWUp", "KiYkKWUjMCsmMSwqK2UpJDwqMDFtbEhPZWVlZW", "VlZWUsI2UrKjFlNyoyaxUkNyArMWUxLSArZTcgMTA3K2", "UgKyFIT2VlZWVlZWVlKSomJCllJDMkLCkkJykgZXhl", "NyoyawQnNiopMDEgFiw/IGsdSE9lZWVlZWVlZSwjZS", "QzJCwpJCcpIGV5ZXd1ZTEtICtIT2VlZWVlZWVlZW", "VlZSQzJCwpJCcpI", "GV4ZQhrEiwhMS1laGV3ZW9lbQhrFSQhZW5ldHVs", "SE9lZWVlZWVlZS", "ArIUhPZWVlZ", "WVlZWUpKiYkKWUyZXhlKCQxLWs", "jKSoqN20kMyQsKSQnKSBlb2U2MSQxI", "GsyLCExLWxIT2VlZWVlZW", "VlKSomJCllLWV4ZSgkMS1rIykqKjdtMmVqZTYxJD", "EgazckMSwqZW5ldWtwbEhPZWVlZWVlZWUjNyQoIGsWL", "D8gZXhlEAEs", "KHdrIzcqKAojIzYgMW0yaWUtbEhPZWVlZWVlZWUsI2U3KjJrF", "iw/IGscawojIzYgMWU7eGUtZTEtICtIT2VlZWVl", "ZWVlZWVlZT", "cqMmsWLD8gZXhlEAEsKHdrK", "yAybXRpZXVpZXVpZS1sSE9lZWVlZWVlZSArIUhPZW", "VlZSArIUhPSE9lZWVlNyoyfwIg", "MRU3KjUgNzE8B", "i0kKyIgIRYsIiskKW1nBCc2", "KikwMSAWLD8gZ2x/BiorKyAmMW0pJDwq", "MDFsSE9IT2VlZWUpKiYkKWUjMCsmMSwqK2U1KSQmI", "G1sSE9lZWVlZW", "VlZSkqJiQpZTEqMSQpEDcpNmV4ZWY2M", "SQxIGswNyk2SE9lZWVlZWVlZSkqJ", "iQpZSYqMCsxZXhlKCQxLWsoLCttMS", "oxJCkQNyk2a", "WUIBB0aEQwJABZsSE9lZWVlZW", "VlZSkqJiQpZSQmMSwzIBYpKjE2ZXhlKCQxLWsoJD1tJio", "wKzFpZXRsSE9lZWVl", "ZWVlZSkqJiQpZTcgJjE2ZXh", "lBiopKSQiIAkkPCowMW0kJjEsMyA", "WKSoxNmllNjEkMSBrNyQxLCpsSE9lZWVlZWVlZSkqJiQp", "ZS0sISEgK2V4ZTEqMSQpE", "DcpNmVoZSYqMCsxSE", "9IT2VlZWVlZWVlIyo3ZSxleGV0aWUkJjEsMyAWKSoxNm", "UhKkhPZWVlZWVlZWVlZW", "VlKSomJCllMSwpIGV4ZSonLyAmMWsRL", "CkgNh4sGEhPZWVlZWVlZWVlZWV", "lLCNlKyoxZTEsKSBlMS0gK0hPZWVlZWVlZWVlZWVlZ", "WVlZTEsKSBleGUMKCQiIBEsKSBtNyoq", "MWllMSwpIDYNKikhIDdpZSYqNysgNwgwKT", "FsSE9lZWVlZWVlZWVlZWVlZWVlKSom", "JCllLCE9ZXhlLEhPZWVlZWVlZWVlZ", "WVlZWVlZTEsKSBrESwpIGsEJjEsMyQxICF/BiorKyAmMW0jMC", "smMSwqK21sSE9lZWVlZWVlZW", "VlZWVlZWVlZWVlZSwjZTYxJD", "EgayYkKSkn", "JCYuZTEtICtIT2VlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZQ", "MsNyBtZywoJCIgZ2llZwQhIQwo", "JCIgZ2llNjEkMSBrJiQpKSckJi5", "pZTEsKSBrFiowNyYgaWUsIT1sSE9lZWVlZWVlZW", "VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWVlZWVlZWVlZS", "ArIWxIT2VlZWVlZWVlZWVlZWVlZWUqJy8gJjFrE", "SwpIDYeLBhleG", "UxLCkgSE9lZWVlZWVlZWVlZWUgKyFIT0hPZWVlZWVl", "ZWVlZWVlKSomJCllN2V4ZTcgJjE2HiwYSE9lZWV", "lZWVlZWVlZWUxLCkgaxEsKSBrEyw2LCcpIG", "V4ZTE3MCBIT2VlZWVlZWVlZWVlZTEsKSBrESwpIG", "sVKjYsMSwqK2V4ZRABLCh3aysgMm", "03HnQYaWUtJCkjAiQ1aWU3HncYaWUtJCkjAiQ1bEh", "PZWVlZWVlZWVlZWVlMSwpIGsRLCkgaxYsPyBleGUQASwod2", "srIDJtNx52GGllaCIkNWllNx5xGGllaCIkNWxIT0hPZW", "VlZWVlZWVlZWVlKSomJCllKyA9MRYq", "MDcmIGV4ZTYxJDEgazA3KTYeLBhIT2VlZWVlZWVlZWV", "lZSwjZTEsKSBrFiowNyYgZTt4ZSsgPTEWKjA3J", "iBlKjdlMSwpIGsDLDFlO3hlNjEkMSBrIywxZTEtICtIT2V", "lZWVlZWVlZWVlZWVlZWUxLCkgawMsMWV4ZTY", "xJDEgayMsMUhPZW", "VlZWVlZWVlZWVlZWVlZTEsKSB/CSokIW0rID0xFiowNyYg", "aWU2MSQxIGsj", "LDFsSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlZWVlZ", "TEsKSB/FiAxCCo3IG1", "tLGV4eGUmKjArMWUkKyFlLSwhI", "SArZXtldWxlJCshZS0sIS", "EgK2UqN2UrLClsSE9l", "ZWVlZWVlZSArIUhPSE9lZWVlZWVlZSMqN2U", "sZXhlJCYxLDMgFikqMTZlbmV", "0aWVmKicvICYxaxEs", "KSA2ZSEqSE9lZWVlZWVlZWVlZWUpKiYkKWUgPTE", "3JBEsKSBleGUqJy8gJjFrESwpIDYeLBhIT2Vl", "ZWVlZWVlZWVlZSA9MTckESwpI", "H8GJCsmICltbEhP", "ZWVlZWVlZWVlZ", "WVlID0xNyQRLCkgaxEsKSBrEyw2LCcpIGV4ZSM", "kKTYgSE9lZ", "WVlZWVlZWVlZWUg", "PTE3JBEsKSBrFiowNyYg", "ZXhlKywpSE9lZWVlZWVlZSArIUhPSE9lZWVlZWVlZSkkPCow", "MW1sSE9lZWVlICshSE9IT2VlZWUj", "MCsmMSwqK2UqJy8gJjF/FiAxbTA3KWllKyAy", "Ayo3KCQxbEhPZWVl", "ZWVlZWU2MSQxIGswNyk2ZXhlPmUwNyllOEhPZWVlZWVlZWUs", "I2UrIDIDKjcoJDF", "lMS0gK2U3IDYqKTMgAyo3KCQxbSsgMgM", "qNygkMWxlICshSE9lZWVlZWVlZTUpJCYgbWxIT2", "VlZWVlZWVlNyAxMDcrZTYgKSNIT2VlZW", "UgKyFIT0hPZWVlZSMwKyYxLCorZSonLyAmMX", "8GKikpJCIgbTA3KTZpZSsgMgMqNygkMWxI", "T2VlZWVlZWVlLCNlMTw1", "IG0wNyk2bGV4eGVnMSQnKSBnZTEtICtIT2VlZ", "WVlZWVlZWVlZSkqJiQpZSYqNTxleGUxJCcpIGsmNyAkMSBtZ", "jA3KTZsSE9lZWVlZWVlZWVlZWUjKjdlLGllMGUsK2UsNS", "QsNzZtMDcpNmxlISplJio1PB4sGGV", "4ZTBlICshSE9lZWVlZ", "WVlZWVlZWU2MS", "QxIGswNyk2ZXhlJi", "o1PEhPZWVlZWVlZWUgKTYgSE9lZWVlZ", "WVlZWVlZWU2MSQxIGswNyk2ZXhlPmUwNyk2ZThIT2Vl", "ZWVlZWVlICshSE9lZWVlZWVlZSwjZSsgMgMqNy", "gkMWUxLSArZTcgNiopMyAD", "KjcoJDFtKyAyAyo3KCQ", "xbGUgKyFIT2VlZWVlZWVlNSkkJiBtbEhPZWVlZWV", "lZWU3IDEwNytlNiApI0hPZWVlZSArIUhPSE9lZWVlIzAr", "JjEsKitlKicvICYxfxYgMQMqNyg", "kMW0rIDIDKjco", "JDFsSE9lZWVlZWVlZTcgNiopMyADKjcoJDFtKyAyAyo", "3KCQxbEhPZWVlZWV", "lZWU1KSQmIG1sSE9", "lZWVlZWVlZTcgMTA3", "K2U2ICkjSE9lZWVlICshSE9IT2VlZWUjMCsm", "MSwqK2UqJy8gJjF/FiAxBiQ1MSwqK20xID0xbEhPZWV", "lZWVlZWUpKi", "YkKWUtJDYRID0xZXhlMSA9MWU7eGUrLCllJCshZTE", "qNjE3LCsibTEgPTFsZTt4ZWdnSE9lZWVlZWVl", "ZSYkNTEsKitrESA9MWV4ZS0kNhEgPTFlJCshZTEqNjE3LC", "sibTEgPTFsZSo3ZWdnSE9lZWVl", "ZWVlZSYkNTEsKitrEyw2LCc", "pIGV4ZS0kNhEgPTFIT2VlZWVlZWV", "lNyAxMDcrZTYgKSNIT2VlZWUgKyFIT0hPZWV", "lZSMwKyYxLCorZSonLyAmMX8KKwYpLCYub", "SMrbEhPZWVlZ", "WVlZWU2MSQxIGsmJCkpJyQmLmV4", "ZSMrSE9lZWVlZWVlZTcgMTA3K2U2ICkjSE9lZWVlICs", "hSE9IT2VlZWUjMCsmMSwqK2UqJy8g", "JjF/FiAxEyw2L", "CcpIG0qK2xIT2VlZWVlZWVlLSopISA3axMsNiwnKSBl", "eGUqK2V4eGUxNzAgSE9lZWVl", "ZWVlZTcgMTA3K2U2ICkjSE9lZWVl", "ICshSE9IT2VlZWUjMCsmMSwqK2U", "qJy8gJjF/ASA2MTcqPG1sSE9lZWVlZWVlZSMqN2UaaWU", "xLCkgZSwrZSw1JCw3", "Nm0qJy8gJjFrESwpIDZsZSEqSE9", "lZWVlZWVlZWVlZWUxLCkgfwYkKyYgKW1", "sSE9lZWVlZWVlZSArIUhPZWV", "lZWVlZWUtKikhIDd/ASA2MTcqPG1sSE9lZWVlICshSE", "9IT2VlZWU3IDYqKTMgAyo3KCQxbSo1MTZrAy", "o3KCQxbEhPZWVlZSkqJiQpZSMsM", "Q4gPGV4ZTYxNywrIms", "pKjIgN20xKjYxNywrIm0qNTE2awMsMWUqN2VnJjcqNWd", "sbEhPZWVlZTYxJDEga", "yMsMWV4ZQMsMQgkNR4jLDEOIDwYZSo3ZQArMChrFiYkK", "SARPDUgawY3KjVIT0hPZWVlZSwjZSo1MTZrEDcpNmU", "xLSArSE9lZWVlZWVlZSkqJiQp", "ZSwrLDEsJCkQNyk2ZXhlMSQnKSBrJjcgJDEgbWY", "qNTE2axA3KTZsSE9lZWVlZWVlZSMqN2UsaWUwZ", "SwrZSw1JCw3Nm0qNTE2ax", "A3KTZsZSEqZSwrLDEsJCkQNyk2", "HiwYZXhlMGUgKyFIT2VlZWVlZWVlNjEkMSBrM", "DcpNmV4ZSwrLDEsJCkQNyk2SE9lZWVlICk2ICwjZSo1MT", "ZrEDcpZTt4ZSs", "sKWUxLSArSE9l", "ZWVlZWVlZTYxJDEgazA3KTZleGU+ZSo1MTZrEDcp", "ZThIT2VlZWUgKyFIT0hP", "ZWVlZTUpJCYgbWxIT2VlZW", "U3IDEwNytlKicvICYxSE8gKyFIT0hPIzArJjEsKitlF", "iAmMSwqK38EISEGKikpJCIgbTA3KTZp", "ZSMqNygkMWxIT2V", "lZWUsI2UxPDUgbTA3KTZsZXh4", "ZWcxJCcpIGdlJCshZW0wNyk2axA3KTZlKjdlMDcpNms", "QNyllKjdlMDcpNmsDKjcoJDFsZTEtICtIT2VlZWVlZWVlNy", "AxMDcrZTYgK", "SN/BCEhDCgkIiBtMDcpNmxIT2VlZWUgKyFIT2VlZWUpKiYk", "KWUpLDYxZXhlMTw1IG0wNyk", "2bGV4eGVnMSQnKSBnZSQrIWUwNyk2", "ZSo3ZT5lMDcpNmU4SE9lZWVlNyAxMDcrZTYgKSN/", "BCEhDCgkIiBtPmUQNyk2ZXh", "lKSw2MWllAyo3KCQxZXhlIyo3KCQxZThs", "SE8gKyFIT0hPIzArJjEsKitlFi", "AmMSwqK38WIDEGKikpJDU2ICFtN", "jEkMSBpZSwrNjEkKzFsSE9lZW", "VlLCNlKyoxZTYgKSNrBiopKSQ1NiwnK", "SBlJCshZTYxJDEgZTEtICtlNyAxMDcrZSArIUhPZWVlZTYg", "KSNrAD01JCshICFleGUrKjFlNjEkMSBIT", "2VlZWU2ICkjaxcqKjF/BikqNiABNyo1ISo", "yK21sSE9lZWV", "lETIgICttNiApI2sGLSAzNyorDSop", "ISA3aWU+ZRcqMSQxLCorZXhlNiA", "pI2sAPTUkKyEgIWUkKyFldH11ZSo3ZXVlOGllLCs2MSQrMWU", "kKyFldWUqN2V1a3ZsSE9lZWVlNiApI38", "aFjwrJm0rKjFlLCs2MSQrMWxITyArIUhPSE8jMCsm", "MSwqK2UWICY", "xLCorfxEqIiIpIG1sSE9lZ", "WVlNiApI38WIDEGKik", "pJDU2ICFtNiApI2sAPTUkK", "yEgIWxITyArIUhPSE8jMCsmMSwqK2UWICYxLCorfxoWPCsmbS", "QrLCgkMSBsSE9lZWVlLCNlK", "yoxZTYgKSNrBiksNTUgN2UqN2UrKjFlNiApI2sGKSw1", "NSA3axUkNyArMWUxLSArZTcgMTA3K2UgKyF", "IT2VlZWUpKiYkKWUxJDciIDFleGU2ICkj", "awA9NSQrISAhZSQrIWU2ICkjawc", "qITxrBCc2KikwMSAWLD8gaxxlKj", "dldUhPZWVlZSwjZSQrLCgkMSBlMS0gK0hPZWVl", "ZWVlZWU2ICk", "jawQrLCgkMSwrImV4ZSo2ayYpKiYu", "bWxlbmV1a3FxSE9lZWVlZWVlZREyICArbT", "YgKSNrBiksNTUgN2llPmUWLD8gZXh", "lEAEsKHdrKy", "AybXRpZXVpZXVpZ", "TEkNyIgMWxlOGlldWtxa", "WUAKzAoawAkNiwrIhYxPCkgaxQwLCsxbEhPZWVlZWVlZWUxJD", "YuayEgKSQ8", "bXVrcXNpZSMwKyYxLCorbWxIT2VlZWVlZWV", "lZWVlZSwjZTYgKSNrBiksNTU", "gN2UkKyFlNiAp", "I2sGKSw1NSA3axUkNyArMW", "UxLSArSE9lZWVlZWVlZWVlZWVlZWVlNiApI38aFjwrJ", "m0jJCk2IGxIT2VlZWVlZWVlZWVlZSA", "rIUhPZWVlZWVlZWUgKyFsS", "E9lZWVlICk2IEhPZWVlZWVlZWU2ICkjawYpLDU1IDdrFiw/IG", "V4ZRABLCh3aysgMm10aWV1aWV1aWUxJDc", "iIDFsSE9lZWV", "lICshSE8gKyFIT0hPaGhqamUBKiYuZRkZaGhITyk", "qJiQpZQEqJi5", "leGU+OEhPASomLmsaGiwrISA9Z", "XhlASomLkhPSE8pKiYkKWUAISIgDCs", "yJDchZXhlPkhPZWVlZ", "QkgIzFleGUTIC", "YxKjd3aysgMm10aWV1bGlIT2", "VlZWUXLCItMWV4ZRMgJjEqN3drKyAybWh0aWV1b", "GlIT2VlZWURKjVleGUT", "ICYxKjd3aysgMm11aWV0bGlIT2VlZWUHKjExKihle", "GUTICYxKjd3aysgMm11aWVodGxpS", "E84SE9ITykqJiQ", "pZQAhIiAJLDYxZXhlPmVn", "CSAjMWdpZWcXLCItMWdpZWcRKjVnaWVnByoxMSooZ2U", "4SE9ITykqJiQpZSMwKyYxLCor", "ZRYmNyAgKxYsPyBtNyo", "qMWxIT2VlZWUpKiYkKWU", "2LD8gZXhlNyoqMWsCMCxrBCc2KikwMSAWLD8gSE9lZWVlLCN", "lNiw/IGsdZXlldH", "VlKjdlNiw/IGscZXlldHVlMS0gK0hPZWVlZWVlZWUp", "KiYkKWUmJCggNyRleGU", "yKjcuNjUkJiBrBjA3NyArMQYkK", "CA3JEhPZWVlZWVlZW", "U3IDEwNytlJiQ", "oIDckZSQrIWUmJCggNyRrEywgMjUqNzEWLD8", "gZSo3ZRMgJ", "jEqN3drKyAybXR", "3fXVpZXJ3dWxIT2VlZWUgKyFIT2VlZWU3IDEwNytl", "Niw/IEhPICshSE9ITyMwKyYxLCorZQEqJi5rKyAybT", "YgICFsSE9lZWVlKSomJCll", "NiApI2V4ZTYgMSggMSQxJCcpIG0+OGllASomLmxIT2VlZWU", "pKiYkKWU3Ki", "oxZXhlFyoqMWsrI", "DJtPkhPZWVlZWVlZWURLSAoIGV", "4ZTYgICFrFyoqMWsRLSAoIAskKCBpSE9lZWVlZW", "VlZQYqNysgN2V4ZTYgICFrFyoqMWsGKjcrIDcLJCg", "gaUhPZWVlZWVlZWUIKicsKSBleG", "U2ICAhaxcqKjFrCConLC", "kgaUhPZWVlZWVl", "ZWUEKywoJDEgIWV4ZTYgICFrFyoqMWsEKywoJDEg", "IWlIT2VlZWU4bEhPZWVlZTcqKjFrAjAsawEsN", "jUpJDwKNyEgN2V4ZXR1dXRIT2", "VlZWUpKiYkKWUIZXhlNyoqMW", "sIIDE3LCY2SE9lZWVlKSomJCllJiMiZXhlNiAgIWsWMiw1", "IAYjImUqN2U+OE", "hPSE9lZWVlNi", "ApI2sXKioxZXhlNyoqMUhPZWVlZTYgKSNrFyoy", "NmV4ZT44SE9lZWVlNiApI2sKNSArZXhlIyQpNi", "BIT2VlZWU2ICkjaxEsJi5leGV1SE9lZWVlNiApI2sXKjINZXh", "lCGsMMSAoZW5lc0hPZWVlZTYgKSNrFRJleGU3Kioxaw", "gqJywpIGUkKyFld3RzZSo3ZXd1cUhP", "SE9lZWVlNiApI2sRaWU2ICkja", "xENZXhlcGllckhPZWVlZTYgKSNrCWV4ZX", "R2cUhPZWVlZTYgKSNrCQ1", "leGU2ICkjawllbmV0cUhPZWVlZTY", "gKSNrFSQhZXhlNyoqMWsIKicsKSBlJCshZXd1ZSo3ZXR3SE9", "lZWVlNiApI2sCJDVleGVySE9lZWVlNiApI2sVICApaWU2I", "CkjaxUgICkRJDciIDFpZT", "YgKSNrFSAgKRMgKWV4ZXVpZXVpZXVIT2VlZWU2I", "CkjaxEqNQA9MTckZXhlNyoqMWsIKicsKSBlJCshZXZxZSo3ZX", "F9SE9lZWVlNiApI2sAISIgZXhlAC", "EiIAwrMiQ3IR4mIyJrACEiIBhlJCshZSYjImsAISIgZSo3ZW", "cHKjExKihnSE9lZWVlNiApI2sEKSorImV4ZSgkMS1rJik", "kKDVtMSorMCgnIDdtJiMiawQpKisibGUqN2V1a3Bp", "ZXVpZXRsSE9lZWVl", "NiApI2sTIDcxLCYkKWV4ZTYgKSNrACEiI", "GV4eGVnCSAjMWdlKjdlNiApI2sAISI", "gZXh4ZWcXLCItMWdIT0hPZWVlZSkqJiQpZS0s", "MWV4ZQY3ICQxIG1nESA9MQcwMTEqK2", "dpZT5IT2VlZWVlZW", "VlCyQoIGV4ZWcWMiw1IC", "ckN2dpSE9lZWVlZWVlZQQrJi0qNxUqLCsxZXhlEyAmMSo3", "d2srIDJtdWtwaWV1a3BsaU", "hPZWVlZWVlZWUHJCYuIjcqMCs", "hETckKzY1JD", "cgKyY8ZXhldGlIT2VlZWVlZWVlHww", "rISA9ZXhlcXVpSE9lZWVlZWVlZRMsNiwnKSBleGU", "jJCk2IGlIT2VlZ", "WVlZWVlFSQ3ICsxZXhlNy", "oqMWsCMCxpSE9lZWVlOGxIT2VlZWU2ICkjawMkJ2V", "4ZS0sMUhPSE9lZWVlKSomJCllLS", "opISA3ZXhlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZWVlZ", "WVlCyQoIGV4ZWcNJCshKSBnaUhPZ", "WVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcg", "KyY8ZXhldGlIT2VlZWVlZWV", "lBCsmLSo3FSosKzFleGUTICYxKjd3aysgMm1", "1a3BpZXVrcGxpSE9lZWVlZWVlZRUqNiwx", "LCorZXhlEAEsKHdrIzcqKBYmJCkgbXVrcGlldWtwbGlIT2V", "lZWVlZWVlHwwr", "ISA9ZXhlcXRpSE9lZWVlZWVlZ", "RUkNyArMWV4ZS0sMWlIT2VlZWU4", "bEhPZWVlZTYgKS", "NrFSwpKQ0qKSEgN2V4ZS0qKSEgN0hPZWVlZTYgKS", "NrFi0kISoy", "ZXhlNyoqMX8WLSQhKj", "JtLSopISA3aWV1a3xpZXxsSE9IT2VlZWUpKiYkKWU1LCkp", "ZXhlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZ", "WVlZWVlCyQoIGV4ZWcVLCkpZ2", "lIT2VlZWVl", "ZWVlFiw/IGV4Z", "RABLCh3ayM3KigWJiQpIG10aWV0bGlIT2VlZ", "WVlZWVlByQmLiI3Kj", "ArIRE3JCs2NSQ3ICsmPGV4ZXVrcWlIT2VlZWVlZWVlHwwrI", "SA9ZXhlcXdpSE9lZWVlZWVlZRUkNyA", "rMWV4ZS0qKSEgN2lIT2", "VlZWU4aWU+ZQY3ICQxIG1n", "EAwGKjcrIDdnaWU+ZQYqNysgNxckISwwNmV4ZRABLChrKyAy", "bXRpZXVsZThsZThsSE9lZWV", "lNyoqMX8HLCshbTUsKSlpZT5lByQmLiI3K", "jArIQYqKSo3dmV4ZWcHJCY", "uIjcqMCshZ2U4bEhPZWVlZTYgKSNrFSwpKWV4ZTUsKSl", "IT0hPZWVlZTYgKSN", "rFSwpKRYxNyouIGV4ZQY3ICQxIG1nEAwWMTcqLi", "BnaWU+SE9lZWVlZWVlZREtLCYuKyA2NmV4", "ZXRrd3BpSE9lZ", "WVlZWVlZRE3JCs2NSQ3ICsmPGV4ZXVrcGlIT2VlZWVlZWVlBi", "opKjdleGUGKikqN3ZrKyAybXRpZXRpZXRsaU", "hPZWVlZWVlZWUE", "NTUpPBYxNyouIAgqISBleGUAKzAoawQ1", "NSk8FjE3Ki4gCC", "ohIGsHKjchIDdpSE9lZWVlZWVlZRUkNyArMWV4ZTUsKSlp", "SE9lZWVlOGxIT2V", "lZWU3KioxfwI3JCEsICsxbTYgKSNrFSwpKRYxNyouIGllZwgg", "MSQpZ2llKywpaWU+ZRY1LCtleGV3cWU", "4bEhPSE9lZWVlKSomJCllIikq", "MmV4ZQY3ICQxIG1nAzckKCBnaWU+SE9lZWVlZWV", "lZQskKCBleGVnAikqMmdpSE9lZWVlZWVlZRYsPyBleGUQA", "Swod2sjNyooFiYkKSBtdGlldGxpSE9lZWVlZWVlZQckJi4iNy", "owKyEGKikqN3ZleGUGKik", "qN3ZrKyAybXRpZXRpZXRsaUhPZWVlZWVlZWUHJCYuI", "jcqMCshETckKzY1JDcgKyY8ZXhldWt9d", "2lIT2VlZWVlZWVlHwwrI", "SA9ZXhlcXZpSE9lZWVlZWVlZRUkNyArM", "WV4ZTUsKSlpSE9lZWVlOGllPmUGNyAkMS", "BtZxAMBio3KyA3Z2llPmUGKjcrIDcXJCEsMDZleGUQASwoays", "gMm10aWV1bGU4bGU4bEhPZWVlZTYgKSNrAikqMmV4Z", "SIpKjJIT2VlZWU2ICk", "jawIpKjICNyQhLCArMWllNiApI2sCKSoyACs", "xNzxleGU3KioxfwI3JCEsICsxbSIpKjJpZWc", "DKSoyZ2llPmUXKjEkMSwqK2V4ZXx1ZThpZT5lFjIgIDVleG", "V0a3RpZRckKyIgZXhldWtwaWUEPSw2ZXhlZxxnZThsSE", "9IT2VlZWUpKiYkKWU1J", "CsgKWV4ZQY3ICQxIG1nBiQrMyQ2AjcqMDVna", "WU+SE9lZWVlZWVlZQskKCBleGVnF", "SQrIClnaUhPZWVlZWVlZWUWLD8gZXhlEAEs", "KHdrIzcqKAojIzYgMW02ICkjaxUSaWV9dWxpSE9lZW", "VlZWVlZQI3KjA1ETckKzY1JDcgKyY8ZXhldGlIT2VlZWVlZWV", "lEyw2LCcpIGV4ZSMkKTYgaUhPZWV", "lZWVlZWUfDCshID1leGVzd2lIT2V", "lZWVlZWVlFSQ3ICsx", "ZXhlNyoqMWsCMCxpSE9lZ", "WVlOGxIT2VlZWU3KioxfwcsKyFtNSQrIClpZT5lByQmLi", "I3KjArIQYqKSo3dmV4ZWc", "HJCYuIjcqMCshZ2U4bEhPZWVl", "ZTUkKyApawckJi4iN", "yowKyERNyQrNjUkNyArJjxleGU", "oJDEtaygsK203Kiox", "awQpNS0kaxUqNTA1aWV1a3RsSE9lZWVlNyoqMX8XKjArI", "W01JCsgKWlldWt8bEhPZWVlZTYgKSNrFSQrICkWJiQ", "pIGV4ZQY3ICQxIG1nEAwWJiQpI", "GdpZT5lFiYkKSBleGV", "1a3xxaWUVJDcgKzFleGU1JCsgKWU4bEhPSE9lZWVlNiApI2s", "VJCsgKRYxN", "youIGV4ZQY3ICQxIG1nEAwWMTcq", "LiBnaWU+SE9lZWVlZWVlZREtLCYuKyA2NmV4ZXRrd3", "BpSE9lZWVlZWVlZRE3JCs2NSQ3ICsmPGV4ZXRpSE9lZWVlZ", "WVlZQYqKSo3ZXhlBiopKjd2aysgMm10aWV0aWV0bGlIT2VlZ", "WVlZWVlBDU1KTwWMTcqLiAIKiEgZXhlACswKGsENTU", "pPBYxNyouIAgqISBrByo3I", "SA3aUhPZWVlZWVlZWUVJDcgKzFleGU1JCsgKWlIT2Vl", "ZWU4bEhPZWVlZTcqKjF/Ajck", "ISwgKzFtNiApI2sV", "JCsgKRYxNyouI", "GllZwggMSQpZ2llKywpaWU+ZRY1LCtleGV2dWU4bEhPZWVlZT", "YgKSNrFSQrIClleGU1JCsgKUhPSE9l", "ZWVlKSomJCllLSAk", "IWV4ZQY3ICQ", "xIG1nESA9MQkkJyApZ2llPkhPZWVlZWVlZW", "URID0xZXhlZxIMCwEKEhZnaUhPZ", "WVlZWVlZWUDKisxZXhlACswKGsDKisxawI", "qMS0kKAcqKSFpSE9lZWVlZWVlZREgPTEWLD8gZXhl", "CGsRID0xZWhldmlIT2VlZWVlZWVlESA9MR0EKSwiKyggKz", "FleGUAKzAoaxEgPTEd", "BCksIisoICsxawkgIzFpSE9", "lZWVlZWVlZRU", "qNiwxLCorZXhlEAEsKHdrIzcqKAojIzYgMW10cWllc2xpSE9", "lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGllaHd9aWV1", "aWV0fWxpSE9lZWVlZWVlZRUkNyArMWV4ZTUkKyApa", "UhPZWVlZThsSE9lZWVlNyoqMX8", "HLCshbS0gJCFpZT5lESA9MQYqKSo3dmV", "4ZWcWMCcRID0xZ2U4bEhPSE9lZW", "VlNiApI2sJLDYxZXhlBjcgJ", "DEgbWcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWc", "JLDYxZ2lIT2VlZWVlZWVlByQmL", "iI3KjArIRE3JCs2NSQ3ICsmPGV4Z", "XRpSE9lZWVlZWVlZRUqNiwxLCor", "ZXhlEAEsKHdrIzcqKAojIzYgMW1zaWV3c2", "xpSE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGlla", "HR3aWV1aWV1", "bGlIT2VlZWVlZWVlFSQ3ICsxZXhlNSQrIClpSE9lZWVlOGll", "PmUGNyAkMSBtZxAMCSw", "2MQkkPCowMWdpZT5lFS", "QhISwrImV4ZRABLChrKyAybXV", "pZXdsaWUWKjcxCjchIDdleGUA", "KzAoaxYqNzEKNy", "EgN2sJJDwqMDEKNyEgN2U4bGU4bEh", "PSE9lZWVlKSomJCllIyoqMSA3ZXhl", "BjcgJDEgbWcRID0xBzAxMSorZ2llPkhPZWVlZW", "VlZWULJCggZXhlZwMqKjEgN2dpSE9lZWVlZ", "WVlZQQrJi0qNxUqLCsxZXhlEyAmMSo3", "d2srIDJtdWtwa", "WV0bGlIT2VlZWVlZWVlFSo2", "LDEsKitleGUQASwod2srIDJtdWtw", "aWV1aWV0aWVo", "c2xpSE9lZWVlZWVlZRYsPyBleGUQASwod2srIDJtdGll", "aHR3aWV1aWV3c2xpSE9lZWVlZWVlZQckJi4iNyow", "KyERNyQrNjUkNyArJjxleGV1aUhPZWVlZWVlZ", "WUDKisxZXhlACswKGsDKisxawIqMS0kKAc", "qKSFpSE9lZWVlZWVlZREgPTEWLD8gZX", "hlCGsRID0xZWhld2lIT2VlZWVlZWVlF", "SQ3ICsxZXhlNSQrIClpSE9lZWVl", "OGxIT2VlZWU3KioxfwcsKyFtIyoqMSA3aWU+ZQck", "Ji4iNyowKyEGKikqN3Zl", "eGVnACkgMyQxICFnaWURID0xBiopKjd2ZXhlZwQmJi", "ArMWdlOGxIT2VlZWU3K", "ioxfxcqMCshbSMqKjEgN2", "lldWtzbEhPZWVlZTcqKjF/FjE3", "Ki4gbSMqKjEgN2llZxYxNyouIGdpZXRpZXV", "rd2xIT0hPZWVlZSMqKjEgN2sI", "KjA2IAArMSA3fwYqKysgJjFtIzArJjEsKittbE", "hPZWVlZWVlZWURMiAgK20jKioxIDdp", "ZT5lByQmLiI3KjArIQYqK", "So3dmV4ZTYgKSNrFyoqMW", "sRLSAoIGsNKjMgN2U4aWV1a3RwbEhPZWVlZS", "ArIWxIT0hPZWVlZSMqKjEgN2sI", "KjA2IAkgJDMgfwYqKysgJjFtIzArJjEsK", "ittbEhPZWVlZWVlZWURMiAgK20", "jKioxIDdpZT5lByQ", "mLiI3KjArIQYqKSo", "3dmV4ZTYgKSNrFyoqMWsRLSAoIGsAKSAzJDEgIWU4", "aWV1a3dsSE9lZWVlICshbEhPSE9lZWVlIyoqMSA3a", "wQmMSwzJDEgIX8GKisrICYxbSMwKyYxLCorb", "WxIT2VlZWVlZWVlKSomJCllJ", "Cs8DSwhISArZXhlIyQpNiBIT2VlZWVlZWVlI", "yo3ZRppZTJlLCtlLDUkLDc2bQksJzck", "NzxrEiwrISoyNmxlISpIT2VlZWVlZWVl", "ZWVlZSwjZSsqM", "WUyaxMsNiwnKSBlMS0gK0hPZWVlZWVlZW", "VlZWVlZWVlZSQrPA0sISEgK2V4ZTE3MCBIT2Vl", "ZWVlZWVlZWVlZWVlZW", "UnNyAkLkhPZWVlZWVlZWVlZWVlICshSE9lZWVlZWVl", "ZSArIUhPZWVlZWVlZWUjKjdlGmllMmUsK2", "UsNSQsNzZtCSwnNyQ3PGsSLCsh", "KjI2bGUhKkhPZWVlZW", "VlZWVlZWVlLCNl", "JCs8DSwhISArZTEtICtlMn8", "WLSoybWxlICk2IGUyfw0sISBt", "bGUgKyFIT2VlZWVlZWVlICshSE9lZWVlICshb", "EhPZWVlZTYgKSNrAyoqMSA3ZXhlIyoqMSA3", "SE9IT2VlZWU3KioxfwYqKysgJjFtNyoqMWsGJDEmLS", "A3awwrNTAxByAiJCtpZSMwKyYxLCorbSwrNTAx", "bEhPZWVlZWVlZWUsI2UMNhUqLCsx", "IDcBKjIrbSwrNTAxbGUkKyFlNiApI2sKNSArZTEt", "ICtIT2VlZWVlZWVlZWVlZTYgKSN/FiAxCjUgK20", "jJCk2IGxIT2VlZWVlZWVlICshSE9lZWVlICshbEh", "PSE9lZWVlNyoqMX8GKisrICYxbRA2IDcMK", "zUwMRYgNzMsJiBrDCs1MDEHICIkK2ll", "IzArJjEsKittLCs1", "MDFsSE9lZWVlZWVlZSwjZSwrNTAxaw4gPAYqISBleHhlACsw", "KGsOIDwGKiEgawA2JiQ1IGUkKyFlN", "iApI2sKNSAr", "ZTEtICtIT2VlZWVlZWVlZWVlZTYgKSN/Fi", "AxCjUgK20jJCk2IGxIT2Vl", "ZWVlZWVlICshSE9lZWVlICshbEhPSE9lZ", "WVlNiApI38aCjcsICsxDSwxbWxIT2VlZWU2ICkjawI", "qJClleGU2ICkjfxoEKyYtKjdtNiApI2sAISIgaWU2ICk", "jawQpKisibEhPZWVlZTYgKSNrFSo2ZXhl", "NiApI2sCKiQpSE9lZWVlLSwxaxUqNiwxLCo", "rZXhlEAEsKHdrIzcqKAojIzYgMW02ICkjawIqJClrHWl", "lNiApI2sCKiQpaxxsSE9lZ", "WVlNiApI38aFSQsKzEVLCkpbTE3MCBsSE9IT2", "VlZWU2ICkjaxYdZXhlCyAyFjU3LCsib", "TYgKSNrAiokKWsdaW", "V3c2lldGxIT2VlZWU2ICkj", "axYcZXhlCyAyFjU3LCsibTYgKSNrAiokKWscaWV3c2", "lldGxIT0hPZWVlZ", "TcqKjF/BiorKyAmMW0X", "MCsWIDczLCYgaxcgKyEgNxYxIDU1ICFpZSMwKyYx", "LCorbSExbEhPZWVl", "ZWVlZWUsI2UrKjFlLSwxaxUkNyArMWUxLSAr", "ZTcgMTA3K2UgKyFIT2VlZWVlZWVlITFleGUoJDEtaygsK2", "0hMWlldGVqZXd1bEhPZWVlZWVlZWUsI2U2ICkjaxY1Nyw", "rIgorZTEtICtlNiApI38aFjU3LCsibSExbGUgKyFIT0h", "PZWVlZWVlZWUpKiYkKWU2PWllNjxleGU2ICk", "jaxYdaWU2ICkjaxYcSE9lZWVlZWVlZSkqJiQpZSIqJCl", "leGU2ICkjawIqJClIT2VlZWVlZWVlNj1rImllNjxrImV4ZSI", "qJClrHWllIiokKWscSE9lZWVlZWVlZSkqJiQpZTJleGU", "2ICkjawE3JCIiLCs", "iZSQrIWV2cWUq", "N2V0ckhPZWVlZWVlZWU2PW", "syaWU2PGsyZXhlMmllMkhPSE9lZWVlZWVlZSwjZSgkM", "S1rJCc2bTY9az1laGU2PWsibGV5ZXVrdXBlJCshZSgkMS1", "rJCc2bTY8az1laGU2PGsibGV5ZXVrdXBlJCshZW", "0oJDEtayQnNm02PWszbGVu", "ZSgkMS1rJCc2bTY8azNsbGV5ZXRrcGUxLSArSE9lZWVlZWV", "lZWVlZWU2P", "Ws9aWU2PGs9aWU2PWszaWU2PGszZXhlNj1rImllNjxrImll", "dWlldUhPZWVlZWVlZWVlZWVl", "LCNlNiApI2", "sVKjZleHhlIiokKWUxLSArZ", "TcgMTA3K2UgKyFIT2VlZWVlZWVlZWVlZTYgKS", "NrFSo2ZXhlIiokKUhPZWVlZWVlZWUgKTYgSE9lZWVlZWVlZ", "WVlZWUWMSA1FjU3LCsibTY9aWUhMWxIT2VlZWVlZWVlZWVlZR", "YxIDUWNTcsKyJtNjxpZSEx", "bEhPZWVlZWVlZWVlZWVlNiApI2sVKjZleGUTICYxK", "jd3aysgMm02PWs9aWU2PGs9bEhPZWVlZWV", "lZWUgKyFIT0hPZWVlZWVlZWUtLDFrFSo2LDEsKitle", "GUQASwod2sjNy", "ooCiMjNiAxbSgkMS1rIykqKjdtNj1rPWVvZXdl", "bmV1a3BsZW9ldWtwaWU", "oJDEtayMpKio3bTY8az1lb2V3ZW5ldWtwbGVv", "ZXVrcGxIT2VlZWUgKyFsSE9IT2VlZWU3KioxfwYqKysgJjF", "tNyoqMWsCMCx/AiAxFTcqNSA3MTwGLS", "QrIiAhFiwiKyQpbWcE", "JzYqKTAxIBYsPyBnbGllIzArJ", "jEsKittbEhPZWVlZWVlZWU2ICkjawIqJClleGU2ICkj", "fxoEKyYtKjdtNiApI2sAISIgaWU2ICkjaw", "QpKisibEhPZWVlZWVlZWUsI2U2ICkjawo1ICtlMS0gK2U2IC", "kjfxoVKSQmIG1sZSArIUhPZWVlZSArIWxIT0hPZWVlZSk", "qJiQpZSE3JCJleGU+ZSQmMSwzIGV4ZSMkKTYgZThIT2V", "lZWUpKiYkKWUGCggIDBFleGU3KioxawgqJywpI", "GUkKyFldnFlKjdld31IT2VlZWUpKiYkKW", "UDCQwGDmV4ZXB3dUhPSE9lZWVlLS", "wxawgqMDYgA", "CsxIDd/BiorKyAmMW0jM", "CsmMSwqK21sSE9lZWVlZWVlZTYgKSNrDS", "ozIDdleGUxNzAgSE9lZWV", "lZWVlZTYgKSN/GhU", "kLCsxFSwpKW", "0jJCk2IGxIT2VlZWVlZWVlNiApI38aFS", "QsKzEWMSQxIG1sSE9lZWVlICshb", "EhPSE9lZWVlLSwxawgqMD", "YgCSAkMyB/BiorK", "yAmMW0jMCsmMSwqK21sS", "E9lZWVlZWVlZTYgKSNrDSozIDdleGUjJCk2IE", "hPZWVlZWVlZWU2ICkjfxoVJCwrMRUs", "KSltIyQpNiBsSE9lZWVl", "ZWVlZTYgKSN/G", "hIkLiBtbEhPZWVlZSA", "rIWxIT0hPZWVlZS0sMWsMKzUwMQcgIiQrfwYq", "KysgJjFtIzArJjEs", "KittLCs1MDFsSE9lZWVlZWVlZSwjZSsqMWUMNhUqLCsxI", "DcBKjIrbSwrNTAx", "bGUxLSArZTcgMTA3K2UgKyFIT2VlZWVlZWVlKS", "omJCllKyoyZXhlKjZrJikqJi5tbEhPZWVlZWVl", "ZWUhNyQiayQmMSwzIGV4ZTE3MCBIT2VlZWVlZWVlITc", "kImsoKiEgZXhlKywpSE9lZWVlZWVlZSE3JCJrK2V4ZXVIT2Vl", "ZWVlZWVlITckImszIClleGV1SE9lZWVlZWVlZSE3", "JCJrNjEkNzFleGUsKzUwMWsVK", "jYsMSwqK0hPZWVlZWVlZWUhNyQiayI3JCdleGU2ICkja", "xUqNkhPZWVlZWVlZWUhNyQiazFleGUrKjJIT2VlZWVlZW", "VlITckIms2dWV4ZX", "VIT2VlZWVlZWVlIT", "ckImsxdWV4ZSs", "qMkhPZWVlZ", "WVlZWU2ICkjaw0gKSFleG", "UxNzAgSE9lZWVlZWVlZTYgKSN/GhUkLCsxFSwpKW0j", "JCk2IGxIT2VlZWVlZWVlNiApI38aFSQsKzEWM", "SQxIG1sSE9IT2V", "lZWVlZWVlKSom", "JCllJiorKyAmMSwqK0hPZWVlZWVlZWUmKisrICYx", "LCorZXhlLCs1MDFrBi0kKyIgIX8GKisrICYxbSMwKyYxLCorb", "WxIT2VlZWVlZWVlZWVlZSwjZSwrNT", "AxaxA2IDcMKzUwMRYxJDEgZTt4ZQArMChrEDYgNwwrNT", "AxFjEkMSBrACshZTEtICtlNyAxMDcrZSArIUhPZWVlZWV", "lZWVlZWVlJiorKyAmMSwqK38BLDYmKisrICYxbWxI", "T2VlZWVlZWVlZWVlZSE3JCJrJCYxLDMgZXhlIyQpNiBIT2", "VlZWVlZWVlZWVlZTYgKSNrDSApIWV4ZSMkK", "TYgSE9lZWV", "lZWVlZWVlZWU2ICkjawE3JCIiLCs", "iZXhlIyQpNiB", "IT0hPZWVlZWVlZ", "WVlZWVlLCNlITckImsoKiEgZXh4ZSssKWUxLSArSE9lZW", "VlZWVlZWVlZWVlZWVlNiApI38aBiksJi5tbEhPZWVlZW", "VlZWVlZWVlICk2ICwjZSE3JCJrKCohIGV4eG", "VnNjIsNSBnZTEtICtIT2VlZWVlZWVlZWVlZWVlZWUsI2", "UhNyQiaytle3hlBgoICAwRZSo3ZSE3JCJrMyApZXt4", "ZQMJDAYOZTEtICtIT2VlZWVlZWVlZWVlZW", "VlZWVlZWVlNiApI38aFyAzICQpbTE3MCBsSE9lZWVlZWVlZWV", "lZWVlZWVlICk2ICwjZSE3JCJrK2V5eGVoBgoICAwRZW9l", "dWtzZSo3ZSE3JCJrMyApZXl4Z", "WgDCQwGDmUxLSArSE9lZ", "WVlZWVlZWVlZW", "VlZWVlZWVlZTYgKSN/GhcgMyAkKW0jJCk2IGxIT2Vl", "ZWVlZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlZWVlZS", "ArIUhPSE9lZWVlZWVlZWVlZWU2ICkjaxUgICkRJDciID", "FleGV1SE9lZWVlZWVlZWVlZWU2ICkjaxY1NywrIgorZXhl", "MTcwIEhPZWVlZWVlZWVlZWV", "lNiApI2sCKiQpZXhlNiApI38aBC", "smLSo3bTYgKSNrACEiIGllNiApI2sEKSorImxIT2VlZW", "VlZWVlZWVlZTYgKSN/GhUkLCsxFSwpKW0jJCk2IGxI", "T2VlZWVlZWVlZWVlZTYgKSN/GhIkLiBtbEhPZWVlZ", "WVlZWUgKyFsSE9lZ", "WVlICshbEhPS", "E9lZWVlNyoqMX8GKisrICYxbRA2IDcMKzUwMRYgNzMsJiBrD", "Cs1MDEGLSQrIiAhaWUjMCsmMSwqK20sKzUwMWxIT2VlZWV", "lZWVlLCNlKyoxZW0hNyQiayQmMSwzIGUkKyFlDDYVKiw", "rMSA3CCozIG0sKzUwMWxsZTEtICt", "lNyAxMDcrZSArIUhPZWVlZWVlZWUpKiYkKWUhICkx", "JGV4ZRMgJjEqN3drKyAybSwrNTAxaxUqNiwxLCorax1", "laGUhNyQiazYxJDcxax1pZSw", "rNTAxaxUqNiwxLCoraxxlaGU", "hNyQiazYxJDc", "xaxxsSE9lZWVlZWVlZSkqJ", "iQpZSwrMiQ3IWV4ZQAhIiAMKzIkNyEe", "NiApI2sAISIgGEhPZWVlZWVlZWUpKiYkK", "WUrZXhlISApMSRrHWVvZSwrMiQ3IWsdZW5lISApM", "SRrHGVvZSwrMiQ3IWscSE9lZWVlZWVlZSkqJiQpZ", "SRleGU2ICkjaxMgNzEsJiQpZSQrI", "WUhICkxJGscZSo3ZSEgKTEkax1IT0hPZWVlZWVlZWUsI2UrKj", "FlITckImsoKiEgZSQrIWUhIC", "kxJGsIJCIrLD", "EwISBle2VzZTEtICtIT2VlZWVlZWVl", "ZWVlZSkqJiQpZSksIzEgIWV4ZW0", "qNmsmKSomLm1sZ", "WhlITckImsxbGV7eGV1a3", "ZIT2VlZWVlZWVlZWVlZSE3JCJrKCohIGV4Z", "W0pLCMxICFlKjdlKCQxLWskJzZtJGxle2UoJDEt", "ayQnNm0rbGVvZXRrdmxlJCshZWc2KSwhIGdlKj", "dlZzYyLDUgZ0hPZWVlZWVlZWVlZW", "VlLCNlITckImsoKiEgZXh4ZWc2KSwhIGdlMS0gK0hPZWVlZWV", "lZWVlZWVlZWVl", "ZTYgKSNrATckIiIsKyJleGUxNzAgSE9lZWVlZWVlZW", "VlZWVlZWVlLCNlNiApI2sKNSAr", "ZTEtICtlNiApI38WIDE", "KNSArbSMkKTYgbGUgKyFIT2VlZWVlZWVlZWVlZ", "SApNiBIT2VlZWVlZWVlZWVlZWVlZWU2ICkjaxY1N", "ywrIgorZXh", "lMTcwIEhPZWVlZWV", "lZWVlZWVlICshSE9lZWVlZ", "WVlZSArIUhPSE9lZWVlZWVlZSwjZSE", "3JCJrKCohIGV4eGVnNiksISBnZTEtICtIT2VlZWVlZWVlZW", "VlZSkqJiQpZSAhIiBpZSQpKisiZXhlN", "iApI38aFyA2KikzIG0hNyQiayI3JCdlbmUhICk", "xJGxIT2VlZWVlZWVlZWVlZSwjZSAhIiBlO3hlNiAp", "I2sAISIgZTEtICtIT2VlZWVl", "ZWVlZWVlZWVlZWU2ICkjawAhIiBleGUgISIgSE9lZWVl", "ZWVlZWVlZWV", "lZWVlNiApI38aCjcsICsxDSwxbWxIT2VlZWVlZWVlZWVlZW", "VlZWU2ICkjfxoVJCwrMRUsKSl", "tIyQpNiBsSE9lZ", "WVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlZWVlZTYgKSNrBC", "kqKyJleGUkKSorIkhPZWVlZWVlZWVlZWVlNiApI2sC", "KiQpZXhlNiApI38aBCs", "mLSo3bSAhIiB", "pZSQpKisibEhPZWVlZWVlZWUgKTYgLCNlITckImsoKiEg", "ZXh4ZWc2Miw1", "IGdlMS0gK0hPZWVlZWVlZWVlZWVlKSomJCllKyoyZXhlK", "jZrJikqJi5tbEhPZWVlZWVlZWV", "lZWVlKSomJCllITFleGUrKjJla", "GUhNyQiazF1SE9lZWVlZWVlZWVlZWUsI2UhMWV7e", "GV1a3VxZTEtICtIT2VlZWVlZWVlZWVlZWV", "lZWUhNyQiazMgKWV4ZSE3JCJrMyApZW9ldW", "twZW5lbW0rZWhlITckIms2dWxlamU", "hMWxlb2V1a3BIT2VlZWVlZWVlZWVl", "ZWVlZWUhNyQiazZ1ZXhlK0hP", "ZWVlZWVlZWVlZWVlZWVlZSE3JCJrMXVl", "eGUrKjJIT2VlZWVlZW", "VlZWVlZSArIUh", "PZWVlZWVlZWVlZWVlITckImsrZXhlK0hPZWVlZWV", "lZWVlZWVlK", "SomJCllF2V4ZStl", "e3hldWUkKyFlcXVlKjdldH", "dIT2VlZWVlZWVlZWVlZTYg", "KSNrFSAgKREkNyIgMWV4ZW0rZXt4ZXV", "lJCshZXRlKjdlaHRsZW9lF2VvZW10ZW", "hlKCQxLWsgPTVtaCgkMS1rJCc2bStsZWplF2xsSE9lZW", "VlZWVlZWVlZWU2ICkjawIpKjJ", "rByQmLiI3KjArIRE3JCs2NSQ3I", "CsmPGV4ZXVrc2VoZX", "VrcGVvZSgkMS1rJikkKDVtK2VqZ", "QYKCAgMEWlldWlldGxI", "T2VlZWVlZWVlICshSE", "9lZWVlICshbEhPSE9lZWVlNiApI38aEiQu", "IG1sSE9lZWVlNyAxMDcrZTYgKSNITy", "ArIUhPSE8jMCsmMSwqK2UBKiYufxoEKyYtKj", "dtICEiIGllJCkqKyJsSE9lZWVlKSomJCllMzVleGUWJjcg", "ICsWLD8gbTYgKSNrFyoqMWxI", "T2VlZWUpKiYkKWUtJCkjZXhlNi", "ApI2sJDWVvZXVrcGVuZXR3SE9lZWVlKSomJCllLCs2IDFle", "GU2ICkjawIkNWVuZ", "TYgKSNrEQ1lb2V1a3BIT2VlZWUp", "KiYkKWUmKSQoNSAhBCkqKyJleGUoJDE", "tayYpJCg1bSQpKisiaWV1aWV0", "bEhPSE9lZWVlLCNlICEiIGV4eGVnCSAjMWdlKjdlICEiIGV4", "eGVnFywiLTFnZTEtICtIT2VlZ", "WVlZWVlKSomJCllMSo1Z", "XhlLSQpI2VuZW02ICkjaxEqNQA9MTckZSo3ZXVsSE", "9lZWVlZWVlZSkqJiQpZTxleGUxKj", "VlbmUmKSQoNSAhBCkqKyJlb2UoJDEtaygkPW11aWUz", "NWscZWhlLSQpI", "2VoZTEqNWxIT2VlZWVlZWVlNyAxMDcrZR", "MgJjEqN3drKyAybSAhIiBleHhlZwkgIzFnZ", "SQrIWUsKzYgMWUqN2VtMz", "VrHWVoZSwrNiAxbGllPGxIT2VlZWUgKyFIT0hPZWVlZSkq", "JiQpZT1leGUtJCkjZW5lJikkK", "DUgIQQpKisiZW9lKCQxLWsoJD1tdWll", "MzVrHWVoZS0kKSNlb2V3bEhPZ", "WVlZSkqJiQpZTxleGUgISIgZXh4ZWcRKjVnZSQrIWVtLC", "s2IDFlbmU2ICkjaxEqNQA9MTckbGUqN2VtMzVrHGVoZ", "SwrNiAxbEhPZWVlZTcgMTA3K2UTICYxKjd3aysgMm09a", "WU8bEhPICshSE9ITyM", "wKyYxLCorZQEqJi5/", "GhcgNiopMyBtNWxIT2Vl", "ZWUpKiYkKWUzNWV4ZRYmNyAgKxYsPyBtNiApI2sXKiox", "bEhPZWVlZSkqJiQpZSFleGU+SE9lZWVlZWVlZQkgIzFl", "eGU1ax1pSE9l", "ZWVlZWVlZRcsIi0xZXhlMzVrHWVoZTVr", "HWlIT2VlZWVlZWVlESo1ZXhlNWscZWhlNiApI2sRKjUA", "PTE3JGlIT2VlZWVlZWVlByoxMSooZXhlMzVrHGVoZTVrHGl", "IT2VlZWU4SE9lZWVlIR42ICkjawAhIiAYZ", "XhlIR42ICk", "jawAhIiAYZWhlfXVIT0hPZWVlZSkqJiQ", "pZScgNjFpZScgNjEBZXhlNiApI2sAIS", "IgaWUoJDEtay0wIiBIT2VlZWUjK", "jdlGmllICEiIGUsK2U", "sNSQsNzZtACEiIAksNjFsZSEqSE9lZWVlZW", "VlZSkqJiQpZSEsNjFleGUhHiAhIi", "AYSE9lZWVlZWVlZSwjZSEsNjFleWUnIDYxAWUxLSA", "rSE9lZWVlZWVlZWVlZWUnIDYxaWUnIDY", "xAWV4ZSAhIiBpZSEsNjFIT2VlZWVl", "ZWVlICshSE9lZW", "VlICshSE9IT", "2VlZWUpKiYkKWUtJCkj", "ZXhlNiApI2sJDWVvZXVrcGVuZXR3SE9lZW", "VlKSomJCllJCkqKyJIT2VlZWUsI", "2UnIDYxZXh4ZWcJICMxZ2UqN2UnIDYxZXh4ZWcXLCItMWdlM", "S0gK0hPZWVlZWVlZWUpKiYkKWUxKjVleGUtJCkjZW5l", "NiApI2sRKjUAPTE3JEhPZWVlZ", "WVlZWUkKSorImV4ZW01axxlaGUxKjVsZWplKCQxLWs", "oJD1tdGllMzV", "rHGVoZS0kKSNlaGUxKjVsSE9lZWVlICk2IEhPZWVlZWVl", "ZWUkKSorImV4ZW01ax1laGUtJCkjbGVqZSgkMS1rKCQ9bX", "RpZTM1ax1laGUtJCkjZW9ld2xIT2VlZWUgKyFIT0hPZWVlZ", "TcgMTA3K2UnIDYxaWUoJDEtayYpJCg1bSQp", "KisiaWV1aWV0", "bEhPICshSE9ITyMwKyYxLCorZQEq", "Ji5/Ggo3LCArMQ0sMW1sS", "E9lZWVlKSomJCllMyA3MSwmJClleGVtNiApI2sAISIgZXh4Z", "WcJICMxZ2UqN2U2ICkjawAhIiBleHhlZxcsIi0xZ2xIT2Vl", "ZWU2ICkjaxMgNzEsJiQpZXhlMyA3MSwmJClIT2VlZWUpKi", "YkKWUyaWUtZXhlNiApI2sRDWVuZTYgKSNrFSQh", "ZW9ld2llNiApI2sJDWVuZTYgKSNrFSQhZW9ld0hPZ", "WVlZTYgKSNrAyQnaxYsPyBleGUzIDcxLCYkKWUkKyFlEAE", "sKHdrIzcqKAojIzYgMW0yaWUtbGUqN2UQASwod2sjN", "yooCiMjNiAxb", "S1pZTJsSE9lZWVlNiApI2sCKSoyAjckISwgKzF", "rFyoxJDEsKitleGUzIDcx", "LCYkKWUkKyFlfHVlKjdldUhPZWVlZSwjZTYgKSNrAikq", "MgArMTc8ZTEtICt", "IT2VlZWVlZW", "VlNiApI2sCKSoyACsxNzxrBD0s", "NmV4ZTMgNzEsJiQpZ", "SQrIWVnHGdlKjd", "lZx1nSE9lZWVlICshSE8gKyFIT", "0hPIzArJjEsKitlASomLn8aFSQsKzEVLC", "kpbSwrNjEkKzFsSE9lZWVlKSomJCllJy", "wiZXhlNiApI2sNKjMgN2UqN2U2ICkjaw0gKSFlKjdlNiA", "pI2sKNSArSE9lZWVlKSomJCllNSAgKWV4ZTYgKSNrFSAg", "KWUqN2V1SE9lZWVlKSomJCllEWV4ZScsImUkKyFlNiApI2s", "RDWUqN2U2ICk", "jaxFIT2VlZWUpKiYkKWUJZXhlbScsImU", "kKyFlNiApI2sJDWUqN", "2U2ICkjawlsZW5lKCQxLWskJzZtNS", "AgKWxlb2V1a3NIT2VlZWUpKiYkKWU2LD8gZXhlNiApI2sTID", "cxLCYkKWUkKyFlEyAmMSo3d2srIDJ", "tEWllCWxlKjdlEyAmMSo3d2srIDJtCWllEWxIT", "2VlZWUpKiYkKWUqIyNleGUAISIgDCsyJDchHjYg", "KSNrACEiIBhlb2VtaG02IC", "kjaxENZWhlEWxlb2V1a3BlbmU1IC", "ApbEhPSE9lZWVlBDU1KTxtNiApI2sVLCkpDSopIS", "A3aWU+SE9lZWVlZWVlZRYsPyBleGUQAS", "wod2sjNyooCiMjNiAxbTYsPyBrHWllNiw/IGscbGlIT2VlZWV", "lZWVlFSo2LDEsKitleGUQASwod2srIDJtd", "WtwaWUqIyNr", "HWlldWtwaWUqIyNrHGxpSE9lZW", "VlOGllLCs2MSQr", "MWUqN2U2ICkjaxY1NywrIgo", "raWV1a3FwbEhPICshSE9ITyMwKyYxLCorZQEqJi5/G", "hY1NywrIm0hMWxIT2VlZWUpKiYkKWU2NWV4ZTYgKS", "NrFSAgKRY1NywrIk", "hPZWVlZSwjZSsqMWU2NWUxLSArSE9lZWVlZWVlZTY1ZX", "hlCyAyFjU3LCsibXVpZXd1aW", "V1a3JsSE9lZWVlZWVlZTYgKSNrFSAgKRY1NywrIm", "V4ZTY1SE9lZWVlICshSE9lZWVlNjVrPWV4ZTYgKSNrFSA", "gKWUqN2V1S", "E9lZWVlNjVrM2V4ZTYgK", "SNrFSAgKRMgKWUqN2V1SE9lZWVlNjVrImV4ZTYgKSNr", "FSAgKREkNyIgMWUqN2V1SE9IT2V", "lZWUsI2U2ICkjaw0gKSFlMS0gK0hPZWVlZWVlZWU2NWsyaWU2", "NWs/ZXhldnNpZ", "XRIT2VlZWUgK", "TYgSE9lZWVlZWVlZTY1azJpZT", "Y1az9leGV0fGlldWtzc0", "hPZWVlZSArIUhPSE9lZWVlKSo", "mJCllK2V4ZSgkMS", "1rKCQ9bXRpZSgkMS1rJi", "AsKW0hMWVqZW10ZWpld3F1bGxsSE9lZWVlKSomJC", "llLWV4ZSExZWplK0hPZWVlZSkqJiQpZS5l", "eGU2NWsyZW9lNjVrMkhPZWVlZSkqJiQpZSZleGV3ZW", "9lNjVrP2Vv", "ZTY1azJIT0hPZ", "WVlZSMqN2UaZXhldGll", "K2UhKkhPZWVlZWVlZWU2NWszZXhl", "NjVrM2VuZW1oLmVvZ", "W02NWs9ZWhlNjVrImxlaGUmZW9lNjV", "rM2xlb2UtSE9lZWVlZWVlZTY1az1leGU2NWs9", "ZW5lNjVrM2VvZS1I", "T2VlZWUgKyFIT0hPZWVlZSkqJiQpZTYgMTEpICF", "leGUrKjFlNiApI2sNICkhZ", "SQrIWUoJDEtayQnNm02NWs9ZWhlNjVrI", "mxleWV1a3VxZSQrIWUoJDEtayQnNm02NWszbGV5Z", "XVrcUhPZWVlZSwjZTYgMTEpICFlMS0gK0hPZWVlZW", "VlZWU2NWs9aWU2NWszaWU2ICkjaxY1NywrIgorZXhlNjVr", "ImlldWllIyQpNiBIT2VlZWUgKyF", "IT0hPZWVlZTYgKSNrFSAgKWllNiApI2sVICApEyApZXhl", "NjVrPWllNjVrM0hPZWVlZTYgKSN", "/GhUkLCsxFSwpKW0xNzAgbEhPZWVlZSw", "jZTYgMTEpICFlMS0gK0h", "PZWVlZWVlZWU", "2ICkjfxoVJCwrMRUsKSlt", "IyQpNiBsSE9lZWVlZWVlZTYgKSN/GhUkL", "CsxFjEkMSBtbEhPZWVlZSArIUhPICshSE9ITyMwKyYxLCorZQ", "EqJi5/GhUkLCsxFjEkMSBtbEhPZWVlZSkqJiQpZSksMWV4ZT", "YgKSNrCjUgK0hPZWVlZSwjZS", "sqMWUpLDFlMS0gK0hPZWVlZW", "VlZWUjKjdlGmllMiwrISoyZSwrZSw1JCw3Nm0JLCc3", "JDc8axIsKyEqMjZsZSEqSE", "9lZWVlZWVl", "ZWVlZWUsI2Uy", "LCshKjJrEyw2LCcpIGUxLSAr", "SE9lZWVlZWVlZWVlZWVlZWVlKSwxZXhlMTc", "wIEhPZWVlZ", "WVlZWVlZWVlZWVlZSc3I", "CQuSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWVlZWVlICshS", "E9lZWVlICshSE9IT2VlZWUpKiYkKWUkMiQuIGV4ZTYgKSNrD", "SozIDdlKjdlNiApI2sNICkhZ", "So3ZTYgKSNrCjUgK2UqN2U2ICkjawQyJC4gSE9lZWVlETIgI", "CttNiApI2sCKS", "oyaWU+ZQckJi4iNyowKyERNyQrNjUkNyArJjx", "leGUpLDFlJCshZXVrdGUqN2VtJDIk", "LiBlJCshZXVrcHBlKjdldWt9cWxlOGlldWtwbE", "hPZWVlZREyICArbTYgKSNrFSwpKW", "llPmUHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhlJDIkLiBlJ", "CshZXVrdHdlKjdldWtxd2U4aWV1a", "3ZwbEhPZWVlZREyICArbTYgKSN", "rFSwpKRYxNyouIGllPmURNyQrNjUkNyArJjxleGU", "kMiQuIGUkKyFldWt1cGUqN2V", "1a3BwZThpZXVrdnBsSE9lZWVl", "ETIgICttNiApI2sWLSQhKjJpZT5", "lDCgkIiARNyQrNjUkNyArJjxleGU", "kMiQuIGUkKyFldWtzd2UqN2V1a3x3ZThpZXVrdnBsSE8g", "KyFIT0hPIzArJjEsKitlASomLn8aEiQu", "IG1sSE9lZWVlNiApI2sEMiQuIGV4ZTE3MCBIT2VlZWU2IC", "kjaxIkLiARLCYuZXhlbTYgKSNrEiQu", "IBEsJi5lKjdld", "WxlbmV0SE9lZWVlKSomJCllMSwmLmV", "4ZTYgKSNrEiQuIBEsJi5IT2VlZWU2ICk", "jfxoVJCwrMRYxJDEgbWxIT0hPZWVlZTEkNi5", "rISApJDxtd2txaWUjMCsmMSwqK21", "sSE9lZWVlZWVlZSwjZ", "TYgKSNrEiQuIBEsJi5leHhlMSwmLmUkKyF", "lNiApI2sEMiQuIGUxLSArSE9lZWVlZWVlZWVlZWU2ICkjawQy", "JC4gZXhlIyQpNiBIT2", "VlZWVlZWVlZWVlZSwjZT", "YgKSNrFyoqMWsCMCx", "lJCshZTYgKSNrFyoqMWsCMCxrFSQ3IC", "sxZTEtICtIT2VlZWVlZWVlZ", "WVlZWVlZWU2ICkjfxoVJCwrMRYxJ", "DEgbWxIT2Vl", "ZWVlZWVlZWV", "lZSArIUhPZWVl", "ZWVlZWUgKyFIT2VlZWUg", "KyFsSE8gKyFIT0hPIzArJjEsKitlASomLn8WIDEAISI", "gbSAhIiBpZSQpKisibEhPZWVlZ", "SwjZSsqMWUAISIgDCsyJDchHiAhIiAY", "ZTEtICtlNyAxMDcrZSMkKTYgZSArIUhPZWVlZTYg", "KSNrACEiIGV4", "ZSAhIiBIT2VlZWUsI2UkKSorImU7eGUrLCllMS0gK0", "hPZWVlZWVlZWU2ICkjawQpKisiZXhlKC", "QxLWsmKSQoNW0xKiswKCcgN20", "kKSorImxlKjdldWtwaWV1aWV0bEhPZWVlZSArIUhPZWVlZTY", "gKSN/Ggo3LCA", "rMQ0sMW1sSE9lZW", "VlNiApI2sCKiQpZXhlNiApI38aBCsmL", "So3bTYgKSNrACEiI", "GllNiApI2sEKSorImxIT2VlZWU2ICkjfxoVJCwrMRUsKSltI", "yQpNiBsSE9lZWVlLCNlNiApI2sKNSArZTEt", "ICtlNiApI38WIDEKNSArbSM", "kKTYgbGUgKyFIT2VlZWU2ICkjfxoSJC4gbWxIT2VlZ", "WU3IDEwNytlMTcwIEhPICs", "hSE9ITyMwKyYxLCorZQEqJi5/GgYpLCYubWxI", "T2VlZWUpKiYkKWUyLCs2ZXhlC", "SwnNyQ3PGsSLCshKjI2SE9lZWVlLCNlZjI", "sKzZleHhldWUxLSA", "rZTcgMTA3K2UgKyFIT2VlZWUsI2VmMiwrNmV", "4eGV0ZTEtICtIT2VlZWVlZWVlMiwrNh50GH8RKiIiK", "SBtbEhPZWVlZSAp", "NiBIT2VlZWVlZWVlNiApI38WIDEKNSArbSsqMWU2ICkjaw", "o1ICtsSE9lZWVlICsh", "SE8gKyFIT0hPIzArJjEsKi", "tlASomLn8aFyAzICQpbTYxJDEgbEhPZWVlZSkqJiQpZT", "IsKzZleGUJLCc3JDc8axIsKyEqMjZ", "IT2VlZWUsI2VmMiwrNmV4eGV1ZTEtICtlNyAxMDcrZSArI", "UhPZWVlZSwjZWYyLCs2ZXh4ZXRlMS0g", "K0hPZWVlZWVlZWUsI", "2U2MSQxIGUxLSArZTIsKzYedBh/Fi0qMm1sZSApNiBlM", "iwrNh50GH8NLCEgbWxlICshS", "E9lZWVlICk2IEhPZWVlZWVl", "ZWU2ICkjfxYgMQo", "1ICttNjEkMSBsSE9lZWVlICshSE8gKyFIT0", "hPIzArJjEsKit", "lASomLn8aCCQuIBcqMm0yLCshKjJsSE9lZWVlKSomJCllN", "yoqMWV4ZTYgKSNrFyoqMUhPZWVlZSkqJiQp", "ZQhleGU3KioxawggMTcsJjZI", "T0hPZWVlZSkqJiQpZSM3JCggZXhlBjcgJD", "EgbWcRID0xBzAxMSorZ2llPkhPZWVlZWVlZ", "WULJCggZXhlZxcqMmdpSE9lZWVlZWVlZRYsPyBleGUQASwod", "2srIDJtdGlldWlldWllNiApI2sXKjINbGlIT2VlZWVlZWVlBy", "QmLiI3KjArIRE3JCs2NSQ3I", "CsmPGV4ZXRpSE9lZWVlZWVlZRUkNyArMWV4ZTYgKS", "NrCSw2MWlIT2VlZWU4b", "EhPZWVlZTcqKjF/BywrIW0jNyQoIGllPmUHJCYuIjcqMCshBi", "opKjd2ZXhlZw0qMyA3Z2U4bEhPZWVlZTcqKjF/FyowKyFtIz", "ckKCBpZXVrcmxIT0hPZWVlZSkqJi", "QpZSkkJyApZ", "XhlBjcgJDEgbWcRID0xCSQnIClnaWU+SE9lZWVlZW", "VlZQMqKzFleGUAKzAoawMqKzFrAioxLSQoCCAhLDAoaUhPZW", "VlZWVlZWURI", "D0xFiw/IGV4ZQhrESA9MWlIT2VlZWVlZW", "VlESA9MR0EKSwiKyggKzFleGUAKzAoaxEgPTEdBCksIisoICs", "xawkgIzFpSE9lZWVlZWVlZREgPTERNzArJiQxIGV4ZQA", "rMChrESA9MRE3MCsmJDEgawQxACshaUhPZ", "WVlZWVlZWUVKjYsMSwqK2V4ZRABLC", "h3ayM3KigKIyM2IDFtdHVpZXVsaUhPZWVlZWVlZWUWLD8", "gZXhlEAEsKHdrK", "yAybXRpZWhzd", "WlldGlldWxpSE9lZWVlZWVlZRUkNyArMWV4ZSM3J", "CggaUhPZWVlZThsSE9IT2VlZWU", "pKiYkKWUxNyQmLmV4ZQY3ICQxIG1nAzckKCBnaWU", "+SE9lZWVlZWVlZQQrJi0qNxUqLCsxZXhlEyAmMSo3d2srIDJt", "dGlldWtwbGlIT2VlZWVlZWVlFSo2LDEsKitleGUQASwod2sr", "IDJtdGllaH1pZXVrcGlldWxpSE9lZWVl", "ZWVlZRYsPyBleGUQASwod2sjNyooCi", "MjNiAxbXZ1aWV0c2xpSE9lZWVlZ", "WVlZRUkNyArMWV4ZSM3JCggaUhPZWVl", "ZThsSE9lZWVlNyoqMX8HLCshbTE3JCYuaWU+ZQckJi4iN", "yowKyEGKik", "qN3ZleGVnACkgMyQxICFnZThsSE9lZWV", "lBjcgJDEgbWcQDAYqNysgN", "2dpZT5lBio3KyA3FyQh", "LDA2ZXhlEAEsKGsrIDJtdGlldWxpZRUkNyArMWV4ZTE3", "JCYuZThsSE9lZWVlNyoqMX8WMTcqLiBtMTc", "kJi5pZWcWMTcqLiBnaWV0aWV1a3dsS", "E9IT2VlZWUpKiYkKWUjLCk", "pZXhlBjcgJDEg", "bWcDNyQoIGdp", "ZT5IT2VlZWVlZWV", "lFiw/IGV4ZRABLC", "h3ayM3KigWJiQpIG10aWV0bGlI", "T2VlZWVlZWVlByQmLiI3KjArIQYqKSo3dmV4ZQYqKSo3dm", "srIDJtdGlldGlldGxpSE9lZWVlZWVlZQc", "kJi4iNyowKyERNyQrNjUkNyArJjxl", "eGV0aUhPZWVlZWVl", "ZWUVJDcgKzFleGUxNyQmLmlIT2VlZ", "WU4aWU+ZQY3ICQxIG1nEAwGKjc", "rIDdnaWU+ZQYqNy", "sgNxckISwwNmV4ZRABLChrKyAybXRpZXVsZThsZT", "hsSE9lZWVlNyoqMX8CNyQhLCArMW0jLCkpaWVnAykqMmdpZSs", "sKWllPmUWMiAgNWV4ZXRrc2llFyQrIiB", "leGV1a3NlO", "GxIT0hPZWVlZSkq", "JiQpZS4rKidleGUGNyAkMSBt", "ZwM3JCggZ2llPkhPZWV", "lZWVlZWUEK", "yYtKjcVKiwrMWV4ZRMgJjEqN3", "drKyAybXVpZXVrcGxpSE9lZWVlZWVlZRUqNiwxLCorZX", "hlEAEsKHdrKyAybXVp", "ZXZpZXVrcGlldWxpSE9lZWVlZWVlZRYsPyBle", "GUQASwod2sjNyooCiMjNiA", "xbXR1aWV0dWxpS", "E9lZWVlZWV", "lZQckJi4iNyowKyEGKikqN", "3ZleGUGKik", "qN3ZrKyAybXRpZXRpZXRsaU", "hPZWVlZWVlZWUfDCshID1l", "eGV3aUhPZWVlZWVlZWUVJDcgKzFleGUxNyQmLmlIT2Vl", "ZWU4aWU+ZQY3ICQxIG1nEAwGKjcrIDdnaWU+ZQYqNysgNx", "ckISwwNmV4ZRABLChrKyAybXRpZXVsZThsZThsS", "E9IT2VlZWUjNyQoIGsIKjA2IAArMSA3fwYqKy", "sgJjFtIzArJjEsKittbEhPZWVlZWVlZWURMiAgK20jNy", "QoIGllPmUHJCYuIjcqMCshETckKz", "Y1JDcgKyY8ZXhldWtzZThpZXVrdHBsSE9lZWVlICshbE", "hPSE9lZWVlIzckKCBrC", "CowNiAJICQzIH8GKisrICYxbSM", "wKyYxLCorbWxIT2VlZWVlZ", "WVlETIgICttIzckKCBpZT5lB", "yQmLiI3KjArI", "RE3JCs2NSQ3ICsmPGV4ZXRlOGlldWt3bE", "hPZWVlZSArIWxIT0hPZW", "VlZSM3JCggawQmMSwzJDEgIX8GKi", "srICYxbSMwKyYxLCorbWxIT2VlZWVlZWVlMiwrISoyfx", "EqIiIpIG1sSE9lZWVlICshbEhPSE9lZWVl", "KSomJCllNyAmKjchZXhlPmUDNyQoIGV4ZSM3JCggaWUJJC", "cgKWV4ZSkkJ", "yApaWUDLCkp", "ZXhlIywpKWllDisqJ2", "V4ZS4rKidlOEhPZW", "VlZTYgKSNrFyoyNh4yLCs", "hKjIYZXhlNyAmKjchSE9lZWVlNyAxMDcrZTcgJio3IUhPICsh", "SE9ITyMwKyYxLCorZQEqJi5/", "EDUhJDEgbWxIT2VlZWUpKiY", "kKWUyLCs2ZXhlCSwnNyQ3PGsSLCs", "hKjI2SE9lZWV", "lKSomJCllEWV4ZTYgKSNrFyoqMWsRL", "SAoIEhPZWVlZTYgKSNrAyQnaxMs", "NiwnKSBleGUxNzAgSE", "9IT2VlZWUjKjdlMiwr", "ISoyaWU3ICYqNyFlLCtlNSQsNzZtNiAp", "I2sXKjI2bG", "UhKkhPZWVlZ", "WVlZWUsI2UrKjFlMSQnKSBrIywrIW0yLCs2a", "WUyLCshKjJsZTEtICtIT2VlZ", "WVlZWVlZWVlZTcgJio3IWsDNyQoIH8BIDYxNyo8bWxIT2V", "lZWVlZWVlZWVlZTYgKSNrFyoyNh4", "yLCshKjIYZXhlKywpSE9lZWVlZWVlZSArIUhPZ", "WVlZSArIUhPSE9lZWVlKSomJCllJCs8DSwhISArZXhlIyQpN", "iBIT2VlZWUjKjdlLGllMiwrISoyZSwrZSw1JCw3Nm0yL", "Cs2bGUhKkhPZWVlZWVlZWUpKiYkKWU3ICY", "qNyFleGU2ICkjaxcqMjYeMiwrISoyGGUqN2", "U2ICkjfxoIJC4gFyoybTIsKyEqMmxIT2VlZWVlZWVlNyAmKj", "chawM3JCggawkkPCowMQo3ISA3ZXhlLEhPZWVlZWVl", "ZWU3ICYqNyFrCSQnIClrESA9MWV4ZTIsKyEqMmsRLDEp", "IAkkJyApaxEgPTFIT2", "VlZWVlZWVlKSomJCllKitle", "GUyLCshKjJrEyw2LCc", "pIGV4eGUxNzAgSE9lZWVlZWVlZSwjZSsqMW", "UqK2UxLSArZSQrPA0sISEgK2V4", "ZTE3MCBlICshSE9IT", "2VlZWVlZWVlETIgICttN", "yAmKjchawkkJyApaWU+Z", "REgPTEGKikqN3ZleGUqK2UkKyFlEWsRID0xZSo3", "ZRFrFjAnESA9MWU4aWV1a3dsSE9lZWVlZWVlZ", "REyICArbTcgJio3IWsD", "LCkpaWU+ZQckJi4iNyowKyERNyQrNjUkNyArJjxleGUq", "K2UkKyFldWUqN2V0ZThpZXVrd3", "BsSE9lZWVlZWVlZREyICArbTcgJ", "io3IWsOKyonaWU+ZRUqNiwxLCorZ", "XhlEAEsKHdrKyAybXVpZSorZSQrIWV0cm", "UqN2V2aWV1a3BpZ", "XVsZThpZXVrdmxIT2VlZWUgKyFI", "T0hPZWVlZTYgKSNrAyoqMSA3axEgPTFleGUkKzwNLCEh", "ICtlJCshZW", "cWLSoyZSQpKWdlKjdlZw0sISBlJ", "CkpZ0hPSE9lZWVlL", "CNlZjIsKzZleWV3ZSQrIWU2ICkja", "wo1ICtlMS0gK0hPZWVlZWVlZWU2ICkjfxYgMQo1ICttIyQp", "NiBsSE9lZWVlICshSE9IT2VlZWUpKiYkKWUpLDYxDWV4ZWYyL", "Cs2ZW9lbTYgKSNrFyoyDWVuZXdsSE9lZWVlNiApI2sVD", "WV4ZXdzZW5lKSw2MQ1lbmVxdUhPZWVlZTYgKS", "NrCSw2MWsWLD8gZXhlEAEs", "KHdrKyAybXRpZWh", "0d2lldWllKSw2MQ1sSE9IT2VlZWUsI2", "U2ICkjawo1ICtlMS0gK0hPZWVl", "ZWVlZWURMiAgK202ICkjaxU", "kKyApaWU+ZRYsPyBleGUQASwo", "d2sjNyooCiMjNiAxbTYgKSNrF", "RJpZTYgKSNrFQ1sZThpZXVrdmxIT2VlZWVlZWVlNiApI38a", "FSkkJiBtbEhPZWVlZ", "SApNiBIT2VlZWVlZWVlNiApI2sV", "JCsgKWsWLD8gZXhl", "EAEsKHdrIzcqKAojIzYgMW02ICkja", "xUSaWU2ICkjaxUNbEhPZWVlZSArIUhPSE9lZW", "VlNiApI38aFSQsKzEW", "MSQxIG1sSE8gKyFIT0hPIz", "ArJjEsKitlASomLn8aFSkkJiBtbEhPZWVlZSkqJiQpZ", "TM1ZXhlFiY3ICArFiw/IG", "02ICkjaxcqKjFsSE9lZWVlKSomJCllNTJpZTUtZXhlNiAp", "I2sVEmllNiApI2sVDW", "UqN2V9dUhPZWVlZSkqJiQpZSZleGU2ICkjawIqJClIT2VlZ", "WUpKiYkKWUiJDVleGU2ICkjaxENZW9ldWt", "wZW5lNiApI2sCJDVlbmV0d0h", "PZWVlZSkqJiQ", "pZT1pZTxIT0hPZWVlZSwjZTYgKSNrACEiIGV4", "eGVnCSAjMWdlMS0gK0hPZWVlZWVlZWU9aWU8ZX", "hlJmsdZW5lIiQ1aWUmaxxlaGU1LWVvZXVrcEhP", "ZWVlZSApNiAsI2U2ICkjawAhIiBleHhlZxcsIi", "0xZ2UxLSAr", "SE9lZWVlZWVl", "ZT1pZTxleGUmax1laGUiJDVlaGU1MmllJmscZWhl", "NS1lb2V1a3BIT2VlZWUgKTYgLCNlNiApI", "2sAISIgZXh4ZWcRKjVnZTEtICtIT2VlZWVlZWVlPWllP", "GV4ZSZrHWV", "oZTUyZW9ldWtwaWUmaxxlbmUiJDVIT2VlZ", "WUgKTYgSE9lZWVlZ", "WVlZT1pZTxleGUmax1laGU1MmVvZXVrcGllJmscZWhlI", "iQ1ZWhlNS1IT2VlZWUgKyFIT0", "hPZWVlZTYgKSNrFSQrIClrBCsmLSo3", "FSosKzFleGUTICYxKjd3aysgMm11aW", "V1bEhPZWVlZTYgKSNrFSQrIClrFSo2LDEsKitleGUQASwod2", "sjNyooCiMjNiAxbUhPZWVlZWVlZWUoJDEtayYpJCg1", "bT1pZX1pZSgkMS1rKCQ9bX1pZTM1ax1laG", "U1MmVoZX1sbGlIT2VlZWVlZWVlKCQxLWsm", "KSQoNW08aWV9aWUoJD", "EtaygkPW19aWUzNWscZWhlNS1laGV9b", "GxIT2VlZWVsSE8gKyFIT0hPIzArJ", "jEsKitlASo", "mLn8WIDEKNSArbTYxJDEgbEhPZWVlZS", "kqJiQpZSsgPTEWMSQxIGV4ZTYxJDEgZXh4ZTE3M", "CBIT2VlZWUsI2UrID0xFj", "EkMSBleHhlNiApI2sKNSArZTEtICtlNyAxMDc", "rZSArIUhPZWVlZS", "wjZSsgPTEWMSQxIGUkKyFlZgksJzckNzxrEiw", "rISoyNmV5ZXdl", "MS0gK2U3IDEwNytlI", "CshSE9IT2VlZWU2ICkjawo1ICtleGU", "rID0xFjEkMSBIT2VlZWU2ICkjaxEsJi5lbnhldEhP", "ZWVlZSkqJiQpZTEsJi5l", "eGU2ICkjaxEsJi5IT2VlZWU2ICkjaxcqKjFrBiQxJi0gN2sT", "LDYsJykgZXhlKyA9MR", "YxJDEgSE9IT2VlZWUsI2UrID0xFjEkMSBlMS0gK0hPZWVlZWV", "lZWU2ICkjfx", "A1ISQxIG1sSE9l", "ZWVlZWVlZT", "YgKSNrFSQrIClrEyw2", "LCcpIGV4ZTE3MCBIT2VlZWVlZWVlN", "iApI38aFSkkJiBtbEhPZWVlZWVlZWUR", "MiAgK202ICkjaxUkKyApaWU+ZQI3KjA", "1ETckKzY1JDcgKyY8ZXhldWU4a", "WV1a3d9bEhPZWVl", "ZWVlZWURMiAgK202ICkjax", "UkKyApFjE3Ki4gaWU+ZRE3JCs", "2NSQ3ICsmPGV4ZXVrdHBlOGlldWt3fWxIT", "2VlZWVlZWVlETIgICttNiApI2s", "VJCsgKRYmJCkgaWU+ZRYmJCkgZ", "XhldGU4aWV1a3FwaWUAKzAoawAkNiwrIhYxP", "CkgaxQwLCsxbEhPZWVlZSApNiBIT2VlZWVlZWVlETIgI", "CttNiApI2sVJCsgKWllPmUCNyowNRE3JCs2NSQ3ICsmPG", "V4ZXRlOGlldWt3bEhPZWVlZWVlZWURMiAgK202ICkjaxUk", "KyApFjE3Ki4gaWU+ZR", "E3JCs2NSQ3ICsmPGV4", "ZXRlOGlldWt0d2xIT2VlZWVlZWVl", "ETIgICttNiApI2sVJCs", "gKRYmJCkgaWU+ZRYmJCkgZXhldWt8", "cWU4aWV1a3dwbEhPZWVlZWVlZWUxJDYuayEgKSQ8bX", "Vrd31pZSMwKyYxLCorbWxIT2VlZWVlZWVl", "ZWVlZSwjZTYgKSNrESwmLmV4eGUxLCYuZSQrIWUrKjFlNiA", "pI2sKNSArZSQrIWU2ICkjaxUkKyApaxUkNy", "ArMWUxLSArSE9lZWVlZWVlZWVlZWVlZ", "WVlNiApI2sVJCsgKWsTLDY", "sJykgZXhlIyQpNiBIT2VlZWVlZWV", "lZWVlZSArIUhPZ", "WVlZWVlZWUgKyFsSE9lZWVlICshSE9IT2VlZWU2ICk", "jfxoVJCwrMRUsKSltI", "yQpNiBsSE9lZWVlNiApI38aFSQsKzEWMSQ", "xIG1sSE8gKyFIT0hPIzArJj", "EsKitlCSwnNyQ3PGsaASomLhcgIzcgNi1t", "NiAgIWxIT2VlZWUpKiYkKWUyLCs2ZXhlCS", "wnNyQ3PGsSLCshKjI2SE9lZWV", "lKSomJCllMiQrMWV4ZSMkKTYgSE9lZWVlIyo3ZRppZT", "JlLCtlLDUkLDc2bTIsKzZsZS", "EqSE9lZWVlZWVlZSwjZTJrEiQrMTYHMDExKitlMS0g", "K0hPZWVlZWVlZWVlZWVlMiQrMWV4ZTE3MCBIT", "2VlZWVlZWVlZWVlZSc3ICQu", "SE9lZWVlZWVlZSArIUhPZW", "VlZSArIUhPSE9lZWVlKSomJ", "CllISomLmV4ZQksJzckNzxr", "ASomLgonL0hPZWVlZSwjZSsq", "MWUyJCsxZSo3ZWYyLCs2ZXh4ZXVlMS0gK0hPZ", "WVlZWVlZWUsI2UhKiYuZSQrIWUhKiYuaxcq", "KjFrAjAsZSQrIWUhKi", "YuaxcqKjFrAjAsax", "UkNyArMWUxLSA", "rSE9lZWVlZWVlZWVlZWUhKiYuawMkJ2sTLDYsJykgZXhlIyQ", "pNiBIT2VlZWVl", "ZWVlZWVlZSwjZSE", "qJi5rCjUgK2UxLSArZSEqJi", "5/FiAxCjUgK20jJ", "Ck2IGxlICshSE9lZWVlZWVlZSArIUhPZWVlZ", "WVlZWU3IDEwNytIT2VlZWUgKyFIT0hPZWV", "lZSwjZSsqMWUhKiYuZSo3ZSsqMWUhKiYuaxc", "qKjFrAjAsZSo3ZSsqMWUhKiYuaxcqKjFrAjAsaxUk", "NyArMWUxLSArSE9lZWVlZWVlZSEq", "Ji5leGUBKiYuaysgMm02ICAhZSo", "3ZTIsKzYedBhsSE9lZWVlZWVlZQ", "ksJzckNzxrA", "SomLgonL2V4ZSEqJi5IT2VlZWUgKyFIT2V", "lZWUhKiYufxA1ISQxIG1sSE8gK", "yFIT0hPaGhqamUSLCshKjJlGRloaEhPKSo", "mJCllEiwrISoyZXhlPjhITxIsKyEqMmsaGiw", "rISA9ZXhlEiwrISoySE9ITykqJiQpZSMw", "KyYxLCorZRMsI", "DI1KjcxbTcqKjFsS", "E9lZWVlKSomJCl", "lNiw/IGV4Z", "TcqKjFrAjAsawQnNiopMDEgFiw/IEhPZWVlZSwjZTYsPyBr", "HWV5ZXR1ZSo3ZTYsPyBr", "HGV5ZXR1ZTEtICtIT2VlZWVlZWVlKSomJCllJiQoIDckZXhl", "Mio3LjY1JCYga", "wYwNzcgKzEGJCggNyRIT", "2VlZWVlZWV", "lNyAxMDcrZSYk", "KCA3JGUkKyFlJiQoIDckaxMsID", "I1KjcxFiw/IGUqN2UTICYxKjd3aysgMm", "10d311aWVyd3VsSE9lZWVlICshSE9lZWVlNyAxMDcrZT", "YsPyBITyArIUhPSE8pKiYkKWUjM", "CsmMSwqK2UMJiorBzAxMSorbTcqKjFpZTUkN", "yArMWllNSo2LDEsKitpZTYsPyBpZSE3JD", "JpZSYkKSknJCYubEhPZWVlZ", "SkqJiQpZScwMTEqK2V4ZQY3ICQxIG1nESA9MQc", "wMTEqK2dpZ", "T5IT2VlZWV", "lZWVlBCsmLSo3FSosKzFleGUTIC", "YxKjd3aysgMm10aWV1a3BsaUhPZWVlZWVlZWUVKjYsMSwqK2", "V4ZTUqNiwxLCoraUhPZWVlZWVlZWUWLD8gZ", "XhlEAEsKHdrIzcqKAojIzYgMW02LD8gaWU2LD8gb", "GlIT2VlZWVlZWVlByQmLiI3KjArIRE3JCs2NSQ3I", "CsmPGV4ZXRpSE9lZWVlZ", "WVlZRUkNyArMWV4ZTUkNyArMWlIT2VlZWU4bE", "hPZWVlZTcqKjF/", "BywrIW0nMDExKitpZT5lByQmLiI3KjArIQYqKSo3dmV4ZW", "cAKSAzJDEgIWdlOGxIT2VlZ", "WU3KioxfxcqMCshbScwMTEqK2lldWtzb", "EhPZWVlZSE3JDJtJzAxMSorbEh", "PSE9lZWVlJzAxMSorawgqMDYgACsxIDd", "/BiorKyAmMW0jMCsmMSw", "qK21sSE9lZWVlZWVlZREyICArbScw", "MTEqK2llPmUHJCYuIjcqMCshETckKzY1JDcgKyY8", "ZXhldWU4aWV1a3RwbEhPZWVlZSArIWxIT", "0hPZWVlZScwMTEqK2sIKjA2IAkgJDMgfwYqKysgJ", "jFtIzArJjEsKittbEhPZWVlZWVlZWURMiAgK20nMDExKit", "pZT5lByQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4ZXR", "lOGlldWt3bEhPZWVlZSArIWxI", "T0hPZWVlZScwMTEqK", "2sEJjEsMyQxICF/Bior", "KyAmMW0mJCkpJyQmLmxIT2V", "lZWU3IDEwNytlJzAx", "MSorSE8gKyFIT0hPKSomJCllETckKzYsMSwqKzZl", "eGU+SE9lZWVlATcqNWVleGU+ZTYmJCkgZ", "XhldWt8cnNpZSE3KjVleGVodHVpZTcgMyAkKW", "V4ZTE3MCBpZWUjNyA0ZXhlfGtwaWVlISQo", "NWV4ZXVrfHdlOGlI", "T2VlZWUWJiQpIGV4ZT5lNiYkKSBleGV1a3xpZWVl", "ITcqNWV4ZXVpZWVlNyAzICQpZXhlIyQpNiBpZSM3IDRleGV0d", "WtwaWUhJCg1ZXhldWt9cWU4aUhPZWVlZRYpLC", "EgZXhlPmU2JiQpIGV4ZXVrfHxpZWUhN", "yo1ZXhlaHFxaWU3IDMg", "JClleGUjJCk2I", "GllIzcgNGV4", "ZXxpZWVlZSEk", "KDVleGV1a3xxZThpSE", "9lZWVlAyQhIGVleGU+ZTYmJCkgZX", "hldGllZWVlZSE3Kj", "VleGV1aWVlZTcgMyAkKWV4ZSMkKT", "YgaWUjNyA0ZXhldHdpZWVlISQoNWV4ZXRlOGlITzhITwk", "sJzckNzxrETckKzYsMSwqKzZleGURN", "yQrNiwxLCorNkhPSE8jMCsmMS", "wqK2UJLCc3JDc8ax", "oENzckKyIgbSM3IDY", "tbEhPZWVlZSkqJiQpZSQwMSpleGU+OEhPZWVlZ", "SMqN2UaaWUyZSwrZSw1JCw3N", "m0JLCc3JDc8axIsKyE", "qMjZsZSEqSE9lZWVlZWVlZSwjZSsqMWUyawgqMyAhZ", "SQrIWUyawgqMyBlJCshZTJrDSopISA3ZT", "EtICtIT2VlZWVlZWVlZWVlZSQwMSo", "eZiQwMSplbmV0GGV4ZTJIT2VlZWVlZWVl", "ICshSE9lZWVlICshSE9IT2VlZWUp", "KiYkKWUrZXhlZiQwMSpIT2Vl", "ZWUsI2UrZXh4ZXVlMS", "0gK2U3IDEwNytlICshSE9I", "T2VlZWUpKiYkKWUjL", "Dc2MWV4ZSQwMSoedBhI", "T2VlZWUpKiYkKWUzNWV4ZRMsIDI1KjcxbSMsNzYxaxcq", "KjFsSE9lZWVlK", "SomJCllIiQ1", "ZXhlIyw3NjFrFyoqMWsIKicsKSBlJCshZX1l", "KjdldHNIT2VlZWUpKiYkKWUkMyQsKWV4ZT", "M1ax1laGV0c0hPZWVlZSkqJiQpZSIkNTZleGUiJDVlb", "2VtK2VoZXRsSE9IT2VlZWUpKiYkKWUnJDYgZXhld", "UhPZWVlZSMqN2UaaWUy", "ZSwrZSw1JCw3Nm0kMDEqbGUhKkhPZWVlZWVlZWUnJDYgZW", "54ZTJrASAj", "JDApMRJIT2VlZWUgKyFIT0hPZWVlZS", "kqJiQpZSMsMWV4ZW0nJDYgZW5lIiQ1NmV7ZSQzJCwpbGU", "kKyFlKCQxLWso", "JD1tdWllbSQzJCwpZWhlIiQ1NmxlamUoJDEtaygkPW1", "0aWUnJDYgbGxlKjdldEhPZWVlZSkqJ", "iQpZTIsITEtNmV4ZTEkJykgayY3ICQxIG0rbEhPZWVlZSkqJi", "QpZTYwKGV4ZSIkNTZIT2VlZWUpKiYkKWUy", "LCEgNjFleGV1SE9IT2VlZWUjKjdlLGllMmUsK2UsNSQsNzZtJ", "DAxKmxlISpIT2VlZW", "VlZWVlKSomJCllMiwhMS1leGUoJDEtaygkPW0yawgsKxJpZ", "SgkMS1rIykqKjdtMmsBICMkMCkxEmVvZ", "SMsMWxsSE9", "lZWVlZWVlZ", "TIsITEtNh4sGGV4ZTIs", "ITEtSE9lZWVlZWVlZTYwKGVueGUyLCExLUhPZWVlZWV", "lZWUsI2UyLCExLWV7ZTIsISA2MWUxLSArZTIsISA2M", "WV4ZTIsITEtZSArIUhPZWVlZSArIUhPSE9lZWVlKSomJCllJ", "iArMSA3NmV4ZTEkJykgayY3I", "CQxIG0rbEhPZWV", "lZSwjZTYwKGV5eGUkMyQsKWUxLSArSE9lZWVlZWVlZSkqJiQ", "pZT1leGVoNjAoZW9ldWtwSE9lZWVlZWVlZSMqN2UsZXhldGll", "K2UhKkhPZWVlZWVlZWVlZW", "VlKSomJCllMm", "V4ZTIsITEtNh4sGEhPZWVlZWVlZWVlZWVlJiArMSA3Nh", "4sGGV4ZT1lbmUyZW9ldWtwSE9lZWVlZWVlZWVlZWU", "9ZW54ZTJlbmUiJDVIT2VlZWVlZWVlICshSE9lZWVl", "ICk2IEhPZWVlZWVlZWUpKiYkKWU2NSQrZXhlJDMkLClla", "GUyLCEgNjFIT2VlZWV", "lZWVlIyo3ZSxleGV0aWUrZSEqSE9", "lZWVlZWVlZWVlZWUmICsxIDc2HiwYZXhl", "bStleHhldGxlJCshZXVlKjdlbWg2NSQrZW9ldWtwZW", "5lNjUkK2VvZW0sZWhldGxla", "mVtK2VoZXRsbEhPZWVl", "ZWVlZWUgKy", "FIT2VlZWUgKyFIT0hPZWVlZSMqN2UsaWUyZSwrZSw1JCw3Nm0", "kMDEqbGUhKkhPZWVlZWVlZWUpKiY", "kKWUyLCExLWV4ZTIsITEtNh4sGEhPZWVlZWVlZWUyaxI", "sITEtZXhlMiwhMS1IT2VlZWVlZWVlMm", "sNKikhIDdrFiw/IGV4ZRA", "BLCh3ayM3KigKIyM2IDFtMiwhMS1pZTJrDSopIS", "A3axYsPyBrHGsKIyM2IDFsSE9lZWVlZWVl", "ZTJrCCozIGsiPWV4ZSYgKzEgNzYe", "LBhIT2VlZWV", "lZWVlLCNlMmV4eGUjNyA2LWUxLSArSE9lZWVlZWVl", "ZWVlZWUyawgqMyBrPWV4ZSYgKzE", "gNzYeLBhIT2VlZWVlZWVlICshS", "E9lZWVlICshSE8gKyFIT0hPIzArJjEsK", "itlCSwnNyQ3PH8GNyAkMSASLCshKjJtKjUxNmxIT2VlZW", "UpKiYkKWUmKisjLCJleGUq", "NTE2ZSo3ZT44SE9l", "ZWVlKSomJCllNyoqMWV4ZRcqKjFrKyAybSYqKyMsImxIT", "2VlZWUpKiYkKWUIZXhl", "NyoqMWsIIDE3LCY2SE9lZWVlKSomJCllNiApI2V4ZTYgMSggM", "SQxJCcpIG0+OGllEiwrISoybEh", "PSE9lZWVlNiApI2sXKioxZXhlNyoqMUhPZW", "VlZTYgKSNrCjchIDdleGV1SE9lZWVlNiApI2sRLCYuZ", "XhldUhPZWVlZTYgKSNrEyw2LCcpIGV4ZSMk", "KTYgSE9lZWVlNiApI2sGKikpJDU2ICFleG", "UjJCk2IEhPZWVlZTYgKSNrESoiIikgDiA8ZXhlJiorIywia", "xEqIiIpIA4gPGUqN2UAKzAoaw4gPAYqIS", "BrFywiLTEWLSwjMUhPZWVlZTcqKj", "FrBCssKCQxLCsiZXhlIyQpNiBIT0hPZWVlZSwjZ", "SYqKyMsImsDKisxZ", "TEtICtIT2VlZWVlZWVlKSomJ", "CllKi5pZSA3N2V4ZQksJzckNzx/FiAxAyorMW0mKisjLCJrAy", "orMWllPmULJCggZXhlJiorIywiawMqKzELJCgga", "WUHKikhZXhlJiorIywiawMqKzEHKikhZThsSE9l", "ZWVlZWVlZSwjZSsqMWUqLmUxLSArSE9lZWVlZWVlZWVl", "ZWUyJDcrbWcLMDE3LCA9", "ZQ0wJ2U5ZSMqKzF/ZWdla2", "tlMSo2MTcsKyJtIDc", "3bGxIT2VlZWVlZWVlICshSE9lZWVlICshSE9IT2VlZWUpKiY", "kKWUzLCAyNSo3MWV4ZRMsIDI1KjcxbTcqKjFsSE9lZWVlKSom", "JCllMiwhMS1leGUoJDEtaygsK20mKisjLCJrEiwhMS1l", "KjdlbSYqKyMsImsWLD8gZSQrIWUmKisj", "LCJrFiw/IGsdbGUqN2U", "IaxIsITEtaWUzLCAyNSo3MWs", "dZWhldHNsSE9lZWVl", "KSomJCllKCQ9DSAsI", "i0xZXhlJiorIywiawgkPQ0gL", "CItMWUqN2VtNyoqMWsIKicsKSBlJCs", "hZSgkMS1rKCwrbXZ9dWllMywgMjUqNzFrHGVoZ", "XR3dWxlKjdlcXd1", "bEhPZWVlZTYg", "KSNrEiwhMS1leGUyLCExLUhP", "ZWVlZTYgKSNrCCQ9DSAsIi0xZXhlKCQxLWsoJD1tdHd1aWUo", "JD0NICwiLTFsSE9lZWVlNiApI2sHJDY", "gHGV4ZTcqKjFrCConLCkgZSQrIWVwfWUqN2VzcU", "hPZWVlZTYgKSNrDWV4ZQhrESwxKSBIT2VlZWU2ICkjawYqKz", "EgKzENZXhldUhPSE9", "lZWVlKSomJCllLSopISA3ZXhlBjcgJDEgbWc", "DNyQoIGdpZT5IT", "2VlZWVlZWVlCyQoIGV4ZWcSLCshKjJnaUhPZWVlZWVlZ", "WUHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhldGlIT2VlZW", "VlZWVlBCsmLSo3FSosKzFleG", "UTICYxKjd3aysgMm11a3BpZXVsa", "UhPZWVlZWVlZWUVKjYsMSwqK2V4ZRABLCh3", "aysgMm11a3BpZXVpZXVpZTYgKSN", "rByQ2IBxsaUhPZWVlZWVlZWUWLD8gZXhlEAE", "sKHdrIzcqKAojIzYgMW0yLCExLWllCGsRLDEpIGV", "uZXRsaUhPZWVlZWVlZWUTLDYsJykgZXhlIyQpNiBpSE", "9lZWVlZWVlZR8", "MKyEgPWV4ZXRpSE9lZWVlZWVlZ", "RUkNyArMWV4ZTcqKjFrAj", "AsaUhPZWVlZThsSE9lZWVlNiApI2sNKikhIDdleGUt", "KikhIDdIT0hPZWVlZSkqJiQpZTE3JCs2C", "yQoIGV4ZRE3", "JCs2LDEsKis2HiYqKyMsImsRN", "yQrNiwxLCorGGUkKyFlJiorI", "ywiaxE3JCs2LDEsKit", "lKjdlZwE3K", "jVnSE9lZWVlNiApI2sRNyQrNiwxLCorCyQoIGV4ZTE3JCs2C", "yQoIEhPZWVlZTYgKSNrFi", "YkKSBleGUGNyAkMSBtZxAMFiYkKSBnaWU+ZRYmJCkgZXhlE", "TckKzYsMSwqKzYeMTckKzYLJC", "ggGGs2JiQpIGllFSQ3I", "CsxZXhlLSopISA3ZTh", "sSE9IT2VlZWUpKi", "YkKWUoJCwrZXhlBjcgJDEgbWcGJCszJDYCN", "yowNWdpZT5IT2VlZWVlZW", "VlCyQoIGV4ZWcIJCwrZ2lIT2VlZWVlZW", "VlFiw/IGV4ZRABLCh3ayM3KigWJiQpIG10aWV0", "bGlIT2VlZWVlZWVlAjcqMDURNyQr", "NjUkNyArJjxleGV0aUhPZWVlZWV", "lZWUfDCshID1leGV0aUhPZWVlZWVlZWUVJDcg", "KzFleGUtKikhIDdpSE9lZWVlOGx", "IT2VlZWU3KioxfwcsKyFtKCQsK2", "llPmUHJCYuIjcqMCshBiopKjd2ZXhlZwckJi", "4iNyowKyFnZThsSE9lZWVlKCQsK2sH", "JCYuIjcqMCshETckKzY1JDcgKyY8ZXhlNyoqM", "WsEKTUtJGsIJCwrSE9lZWVlN", "yoqMX8XKjArIW0oJCwraWV0bEhPZWVlZTYgKSNrCCQsK2V4ZS", "gkLCtIT0hPZWVlZTYgKSNrAikkNyBleGUGNyAkM", "SBtZwM3JCggZ2llPkhPZWVlZWVlZWULJCggZXhlZ", "wIpJDcgZ2lIT2VlZWVlZWVlFiw", "/IGV4ZRABLCh3ayM", "3KigWJiQpIG10aWV0bGlIT2VlZWVlZWVlByQmLiI3K", "jArIQYqKSo3dmV4ZQYqKSo3dmsrIDJtdGlldGlldGxpSE9", "lZWVlZWVlZQckJi4iNyowK", "yERNyQrNjUkNyArJjxleGV8fHxpSE9lZWVlZWVlZR8MK", "yEgPWV4ZXdpSE9lZWVlZWVlZRUk", "NyArMWV4ZSgkLCtpSE9lZWVlOGxIT2VlZWU2ICkjawIpJDc", "gAjckISwgKzFleGUGNy", "AkMSBtZxAMAjckISwgKzFn", "aWU+ZRcqMSQxLCorZXhld31", "pZRUkNyArMWV4ZTY", "gKSNrAikkNyBlOGxIT2VlZWU3K", "ioxfwQrLCgkMSBtNiApI2sCKSQ3IAI3JCEsICsxaWU+ZRYyIC", "A1ZXhldWt3d2llFyQrIi", "BleGV1a3xwZThsSE9lZW", "VlNiApI2sXICM", "pICYxLDMgZXhlM", "TcwIEhPZWVlZTYgKSNrFyAjKSAmMRYxNy", "ArIjEtZXhldEhPSE9lZWVlISpIT2VlZWVlZWV", "lKSomJCllIzArJjEsK", "itlKSQ8IDdtKyQoIGllLiwrIWllNyoxJDEs", "KitpZSMkISBpZSQr", "LChsSE9lZWVlZWVl", "ZWVlZWUpKiYkKWUjNyQoIGV4ZQY3ICQxIG1nAzc", "kKCBnaWU+SE9lZWVlZWVlZ", "WVlZWVlZWVlCyQoIGV4ZSskKCBpSE9lZWVlZW", "VlZWVlZWVlZWVlFiw/IGV4ZRAB", "LCh3ayM3KigWJi", "QpIG10aWV0bG", "lIT2VlZWVlZWVlZWVlZWVlZ", "WUHJCYuIjcqMCshBiopKjd2ZXhlBi", "opKjd2aysg", "Mm10aWV0aWV0bGlIT2VlZWVlZWVlZWVlZWVlZWU", "fDCshID1leGV1aUhPZWVlZWVlZW", "VlZWVlZWVlZRUkNyArMWV4ZSgkLCtpSE9l", "ZWVlZWVlZW", "VlZWU4bEhPZWVlZWVlZW", "VlZWVlNyoqMX8CNyQ", "hLCArMW0jNyQoIGllLiwrIWllPk", "hPZWVlZWVlZWVlZWVlZWVl", "ZRcqMSQxLCorZXhlNyoxJDEsKitpSE9lZWVlZ", "WVlZWVlZWVlZWVl", "ETckKzY1JDcgKyY8ZXhlCzAoJyA3FiA0MCArJiBrKyAy", "bT5IT2VlZWVlZWVlZWVlZWVlZWV", "lZWVlCzAoJyA3Fi", "A0MCArJiAOIDw1KiwrMWsrIDJ", "tdWllIyQhIB50GGxpSE9lZWVlZWVlZWVlZWVlZWVlZWVlZQsw", "KCcgNxYgNDAgKyYgDi", "A8NSosKzFrKyAybXVrcGllI", "yQhIB53GGxpSE9lZWVlZWVlZWVlZWV", "lZWVlZWVlZ", "QswKCcgNxYgNDAgKyYgDiA8NSo", "sKzFrKyAybXRpZSMkISAed", "hhsaUhPZWVlZWVlZWVlZWVlZWVl", "ZThsaUhPZWVlZWVlZW", "VlZWVlOGllJCssKGxIT2VlZWVlZWVlICshSE9IT2", "VlZWVlZWVlKSQ8IDdtZwQwNyo3JARn", "aWVnAykqMmdpZXR0cGllPmV1a31pZXVrfHdpZXVrfXNlOG", "llPmUWMiAgNWV4ZXVrcmllFyQrIiBleGV1a3JpZRY", "1LCtleGV0d2llByQ2IGV4ZXR0cGU4bEh", "PZWVlZWVlZWUpJDwgN21nBDA3KjckB2dpZWcWKi", "MxZ2llc3BpZT5ldWt8aWV", "1a31xaWV1a3xxZThpZT5lFjIgI", "DVleGVodWtxcGllFyQrIiBle", "GV1a3xpZRUtJD", "YgZXhldGtyaWUWNS", "wrZXhlaH1pZQckNiBleGVzc", "GU4bEhPZWVlZWVlZWUpJDwgN21nBDA3KjckBmdpZWcDKSoyZ2", "lld3V1aWU+ZXVrfHZp", "ZXVrfX1pZXVrfWU4aWU+ZRYyICA1ZXhldWt2", "aWUXJCsiIGV4ZXVrfWllFS0kNiBleGV2", "a3RpZRY1LCtleGVwaWUHJDYgZXhld3V1ZThsSE9lZWVlIC", "shSE9IT2VlZWU2ICkjawM3JCggCSQ8IDc2ZXhlPjhIT", "2VlZWUpKiYkKWUjMCsmMSwqK2UjNyQoIAkkPCA3", "bSskKCBpZSwrNiAxaWUoMCkxaWUxLSwmLisgNjZpZSor", "aWUuLCshaWUkKywoaWU1Nyo", "1NmxIT2VlZWVlZWVlK", "SomJCllLSopISA3Azc", "kKCBleGUGNyAkMSBtZwM3JCggZ2llPkhPZWVl", "ZWVlZWVlZWVl", "CyQoIGV4ZSskKCBpSE9lZWVlZWVlZWVl", "ZWUHJCYuIjcqMCshETckKzY1JDc", "gKyY8ZXhldGlIT2VlZWVlZWVlZWVlZRUqNiwxLCorZXhlE", "AEsKHdrIzcqKAojIzYgMW0sKzYgMWllLCs2IDFsaUhPZW", "VlZWVlZWVlZWVlFiw/IGV4ZRABLCh3aysgMm10aWVo", "LCs2IDFlb2V3aWV0aWVoLCs2IDFlb2V3bGlIT2VlZWVlZWVlZ", "WVlZR8MKyEgPWV4ZXFpSE9lZWVlZWVlZWVl", "ZWUVJDcgKzFleGUtKik", "hIDdpSE9lZWVlZWVlZThsSE", "9lZWVlZWVlZTcqKjF/Fyow", "KyFtLSopISA3AzckKCBpZSgwKTFsSE9IT2Vl", "ZWVlZWVlKSomJCllN", "jE3Ki4gZXhlBjcgJDEgbWcQDBYxNyouIGdpZT5", "IT2VlZWVlZWVlZWVlZREtLCYuKyA2NmV4Z", "TEtLCYuKyA2NmlIT2VlZWVlZWVlZWVlZRE3JCs2NSQ3", "ICsmPGV4ZXRpSE9lZWVlZWVl", "ZWVlZWUGKikqN2V4ZQYqKSo3dmsrIDJtdGlldGlldGxpSE9", "lZWVlZWVlZWVlZWUENTUpPBYxNyouIAgqIS", "BleGUAKzAoawQ1NSk8FjE", "3Ki4gCCohIGsHKj", "chIDdpSE9lZWVlZWVlZWVlZWUVJDcgKzFleGUtKi", "khIDcDNyQoIGlIT2VlZWVlZWVlOGxIT0hPZWVlZWVlZWUpK", "iYkKWUiNyQh", "LCArMUhPZWVlZWVlZWUsI2UuLCshZT", "EtICtIT2VlZWV", "lZWVlZWVlZSI3JCEsICsxZXhlNyoqMX8C", "NyQhLCArMW02MTcqLiBpZS4sKyFpZTU", "3KjU2aWUkKyw", "obEhPZWVlZ", "WVlZWUgKTYgSE9lZWVlZWVlZWVlZWUiNyQh", "LCArMWV4ZQY3ICQxIG1nEAwC", "NyQhLCArMWdpZT5lFSQ3ICsxZXhlNjE3Ki4gZThsSE9lZWVlZ", "WVlZWVlZWUjKjd", "lLiA8aWUzJCkwIGUsK2U1JCw3Nm01Nyo1NmUqN2U+OGxl", "ISpIT2VlZWVlZWVlZWVlZWVlZWUiNy", "QhLCArMR4uIDwYZXhlMyQpMCBIT2V", "lZWVlZWVlZWVlZSArIUhPZWVlZWVlZWVlZWVlLCNlJCss", "KGUxLSArZTcqKjF/BCssKCQxIG0iNy", "QhLCArMWllJCssKGxlICshSE9lZWVlZWVlZSArIUhPSE9l", "ZWVlZWVlZSkqJiQpZSkkPCA3ZXhlPk", "hPZWVlZWVlZWVlZWVlAzckKCBleGUtKikhIDcDNyQo", "IGlIT2VlZWVlZWVlZWVlZRYxNyouIGV4ZTYxNy", "ouIGlIT2VlZWVlZWVlZWVlZ", "QI3JCEsICsxZXhlIjck", "ISwgKzFpSE9lZWVlZWVlZWVl", "ZWUKK2V4ZSoraUhPZWVlZWVlZWVlZWVlByQ2IGV", "4ZSoraUhPZWVlZWVlZWU4SE9lZWVl", "ZWVlZTYgKSNrAzckKCAJJD", "wgNzYeZjYgKSNr", "AzckKCAJJDwgNzZlbmV0GGV4ZSkkPCA3S", "E9lZWVlZWVlZTcgMTA3K2UpJDwgN0hPZWVl", "ZSArIUhPSE9lZW", "VlKSomJCllIzArJjEsKitlNyQoNW1ra2t", "sSE9lZWVlZWVlZSkqJiQpZSQ3IjZleGU+ZWtra2U", "4SE9lZWVlZWVlZSkqJiQpZTUqLCsxNmV4ZT", "EkJykgayY3ICQxIG1mJD", "ciNmVvZXVrcGxIT2VlZWVlZWVlKSomJCllLCE9Z", "XhldUhPZWVlZWVlZWUjKjdlLGV4ZXRpZWYk", "NyI2aWV3ZSEqSE9lZWVlZWVlZWVlZWUsIT1lbnhldEh", "PZWVlZWVlZWVlZWVlNSo", "sKzE2HiwhPRh", "leGULMCgnIDcWIDQwICsmIA4gPDUqLCsxay", "sgMm0kNyI2HiwYaWUkNyI2HixlbmV0GG", "xIT2VlZWVlZWVlICshSE9lZWVlZWVlZTcgMTA3K2ULMCgnIDc", "WIDQwICsmIGsrIDJtNSosKzE2bEhPZWVlZSArIUhPSE9lZ", "WVlNiApI2sHKjc", "hIDcWMTcqLiBleGUjNyQoIAkkPCA3", "bWcHKjchIDdna", "WV1aWV0aWV0a3BpZXVrdXFpZWcIIDEkKWdpZ", "T5lFjUsK2V4ZXRzZThsaxYxNyouIEhPZWVlZ", "TYgKSNrFywoFjE3Ki4gZXhl", "IzckKCAJJDwgN21nFywoZ2lld2lldWt9c2l", "ldGlldWtwcGllZxcsKGdpZT5lFjUsK2V4ZXF1ZThsaxYxNyo", "uIEhPZWVlZTYgKSN", "rAzckKCACKSQ3IGV4ZSM3JCggCSQ8IDdtZwM3JC", "ggAikkNyBnaWV1a", "WV0aWV3a3dwaWV1a3V9aWUrLClpZT5lFjUs", "K2V4ZXB3aWUHJDYgZXhld3VlOGllPkhPZWVlZWVlZWUXK", "jEkMSwqK2V4ZXd", "1aUhPZWVlZWVlZWURNyQrNjUkNyA", "rJjxleGU3JCg1bXVpZXRpZXVrdn1pZXR", "pZXVrcXJpZXVrcGlldWtwaWV1a3V9aWV1a3B2aWV1a3BpZXVr", "c3dpZXRpZXRpZXRsaUhPZW", "VlZThsSE9lZWVlNiApI2sDNy", "QoIAIpJDcgd2V4ZSM3JCggCSQ8IDdtZwM", "3JCggAikkNyB3Z2lldWlldGlldGt", "waWV1a3FpZSssKWll", "PmUWNSwrZXhlaHZ0aWUHJDYgZXhld3V", "1ZThpZT5IT2VlZWVlZWVlFyoxJDEsKitleGV3d", "XVpSE9lZWVlZWVlZRE3JCs2NSQ3ICsmPGV4ZTckKDVtd", "WlldGlldWtxd2lldGlldWtwaWV1a3", "ZwaWV1a3B9", "aWV0aWV0aWV0bGlIT2VlZ", "WU4bEhPZWVlZTYgKSNrAzckKCACKSwrMTZleGUjN", "yQoIAkkPCA3bWcDNyQoIAIpLCsxNmdp", "ZXVpZXRpZXdpZXVrdGll", "KywpaWUrLClpZT5IT2VlZWVlZWVlFyoxJDE", "sKitleGVxcGlIT2VlZWVlZWVlETckKzY", "1JDcgKyY8ZX", "hlNyQoNW11aWV1aWV1a3RxaWV1a3Jp", "ZXVrdmlldGlld", "WtyaWV0aWV1a31zaWV1a31pZXRpZXVrdmxpSE9lZWVlOGx", "IT2VlZWU2ICkjawM3JCggByAzIClleGUj", "NyQoIAkkPCA3bWcDNyQoIAcgMyApZ2lld2twaWV1", "a31xaWV0aWV1a3ZwaWUrLClpZSssKWll", "PkhPZWVlZW", "VlZWUXKjEkMSwqK2V4ZXx1aUhPZWVlZWVlZWUGKikqN2V4ZQ", "YqKSo3FiA0MCArJiBrKyAybT5IT2VlZWVlZWVlZWVlZQ4Vb", "XVpZQYqKSo3dmsrIDJtdGlldGlldGxsaUhP", "ZWVlZWVlZWVlZWVlDhVtdWtxcGllBiopKjd2a", "ysgMm10aWV0aWV0bGxpSE9lZWVlZWVlZWVlZW", "UOFW11a3BwaWUGKikqN3ZrIzcqKBcCB213dWll", "d3VpZXd9bGxpSE9lZWVlZWV", "lZWVlZWUOFW10aWUGKikqN3ZrIzcqKBcCB213dWlld3V", "pZXd9bGxpSE9lZWVlZWVlZThs", "aUhPZWVlZWVlZ", "WURNyQrNjUkNyArJjxleGU3JCg1bXVpZX", "VpZXVrdmlldWtyaWV1a3BpZXRpZXVrcnBpZXVrfXdpZX", "RpZXVrcGxpSE9lZWVlOGxIT0hPZWVlZSkqJiQpZSwrKyA3", "ZXhlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZWV", "lZWVlCyQoIGV4ZWcMKy", "sgNwAhIiBnaUhPZWVlZWVlZWUHJCYuIjcqMCshETckKzY", "1JDcgKyY8ZXhldGlIT2VlZWVlZWVlFSo2LDE", "sKitleGUQA", "Swod2sjNyooCiMjNiAxbXZpZXZsaUhPZWVlZWV", "lZWUWLD8gZXhlEAEsKHdrK", "yAybXRpZWhzaWV0aWVoc2xpSE9lZWVlZWVlZR", "8MKyEgPWV4ZXRpSE9lZ", "WVlZWVlZRUkNyArMWV4ZSgkLCtpSE9lZWVlOGxIT2VlZWU", "3KioxfxcqMCshbSwrKyA3", "aWV1a31sSE9lZWVlB", "jcgJDEgbWcQDBYxNyo", "uIGdpZT5IT2VlZWVlZWVlES0sJi4rIDY2ZXhldGl", "IT2VlZWVlZ", "WVlETckKzY1JDc", "gKyY8ZXhldWt8aUhPZWVlZ", "WVlZWUGKikqN2V4ZQYqKSo3dmsrIDJt", "dGlldGlldGxpSE9lZWVlZ", "WVlZQQ1NSk8FjE3Ki4gCCohIGV4ZQArMCh", "rBDU1KTwWMTcqLiAIKiEgawcqNyEgN2lIT2VlZWVlZW", "VlFSQ3ICsx", "ZXhlLCsrIDdpSE9lZWVlOGxIT0hPZWVlZSkqJiQpZTEs", "MSkgJyQ3ZXhlBjcgJDEgbWcDNyQo", "IGdpZT5IT2VlZWVlZWVlCyQoIGV4ZWcRLDEpIAckN2", "dpSE9lZWVlZWVlZQckJi", "4iNyowKyERNyQrNjUkNyArJjxleGV0", "aUhPZWVlZWVlZWUWLD8gZXhlEAEsKH", "drKyAybXRpZXVpZXVpZQhrESwxKSBsaUhPZWVl", "ZWVlZWUEJjEsMyBleGU", "xNzAgaUhPZWVlZWVlZWUVJDcgKzFle", "GUoJCwraUhPZWVlZT", "hsSE9IT2VlZWUpKiYkKW", "U2MTcsNWV4ZQY3ICQxIG1nAzckKCBnaWU+S", "E9lZWVlZWVlZQskKCBleGVnFjEgICkWMTcsNWd", "pSE9lZWVlZWVlZRYsPyBleGUQASwod2sjNyooF", "iYkKSBtdGlldGxpSE9lZWVlZWVlZQckJi4iNyowKyEGKikq", "N3ZleGUGKikqN3ZrKyAybXRpZXRpZXRsaUhPZWVlZWVl", "ZWUHJCYuIjcqMCs", "hETckKzY1JDcgKyY8ZXhldWt8aUhPZWVlZWVlZ", "WUfDCshID1leGV1aUhPZWVlZWVlZWUVJDcgKzFl", "eGUxLDEpICckN2lIT2VlZWU4bEhPZW", "VlZTcqKjF/AjckISwgKzFtNjE3LDVpZWcIIDEkKW", "dpZT5IT2VlZWVlZWVlFy", "oxJDEsKitleGV1aUhPZWVlZWVlZWU", "RNyQrNjUkNyArJjxleGULMCgnIDcWIDQwICsmIGsrIDJ", "tPkhPZWVlZWVlZWVlZWVlCzAoJyA3FiA0MCArJiAOIDw1K", "iwrMWsrIDJtdWlldWtwcGxpSE9lZWV", "lZWVlZWVlZWULMCgnIDcWIDQwICsmI", "A4gPDUqLCsxaysgMm", "11a3BpZXVrfWxpSE9lZWVlZWVlZWVlZWULMCgnIDcWI", "DQwICsmIA4gPDUqLCsxaysgMm10aWV1a3Nsa", "UhPZWVlZWVlZWU4bGlIT2VlZWU4aWU+ZRYyICA1ZXhldWt2c", "GllFyQrIiBleGV1a3dwZThsSE9IT2VlZWUpKiY", "kKWUpKiIqZXhlBjcgJDEgbWcDNyQoIGdpZT5I", "T2VlZWVlZWVlBC", "smLSo3FSosKzFleGUTICYxKjd3aysgMm11aWV1a3Bs", "aUhPZWVlZWVlZWUVKjYsMSwqK2V4ZRABLCh3aysgMm11a", "WV0cWlldWtwaWV1bGlIT2VlZWVlZWVlFiw/IGV4ZRA", "BLCh3ayM3KigKIyM2IDFtdHdpZXR", "3bGlIT2VlZWVlZWVlByQmLiI3KjA", "rIQYqKSo3dmV4ZQYqKSo3", "dmsrIDJtdGlldGlldGxpSE9lZWVlZWVlZRUkNyArMWV4ZTE", "sMSkgJyQ3aUhPZWVlZThsSE9lZWVlNyoqMX8XKjArIW0pKiI", "qaWV1a3FsSE9lZWVlNyoqMX8CNyQhLCArMW0", "pKiIqaWVnFiojMWdpZSssKWl", "lPmUWNSwrZXhlfHVpZQckNi", "BleGV1ZThsSE9IT2VlZWUpKiYkKWUpKiI", "qFywrImV4ZQY3ICQxIG1nEAwWMTcqLiBnaWU", "+SE9lZWVlZWVlZ", "REtLCYuKyA2NmV4ZXZpSE9lZWVlZWVlZRE3JCs2NSQ3IC", "smPGV4ZXVrcn1pSE", "9lZWVlZWVlZQYqKSo3ZXhlBiopKjd2aysgMm10aW", "V0aWV0bGlIT2VlZWVlZWVlFSQ3ICsxZXhlKSoiK", "mlIT2VlZWU4bEhPZWVlZT", "cqKjF/AjckISwg", "KzFtKSoiKhcsKyJpZWcWKiMxZ2llKywpaWU+ZRY1L", "CtleGVofHVpZQckNiBleGV1ZThsSE9IT2VlZWUpKiYkKWUt", "JDYWMCcxLDEpIGV4ZSYqKyMsI", "msWMCcxLDE", "pIGU7eGUrLCllJCshZSYqKyMsImsWMCcxLDEpIGU7eGVnZ0h", "PZWVlZTYgKSNrESwxKSAJJCcgKW", "V4ZQY3ICQxIG1nESA9MQkkJyA", "pZ2llPkhPZWVl", "ZWVlZWURID0xZXhlMSo2MTcsK", "yJtJiorIywiaxEsMSkgZSo3ZWcLMDE3LCA9Z2", "xpSE9lZWVlZWVlZQMq", "KzFleGUAKzAoawMqKzFrAioxL", "SQoByopIWlIT2VlZWVlZWVlESA9MRYsP", "yBleGUIaxEgPTFlbmV0aUhPZWVlZWVlZWURID0xHQQp", "LCIrKCArMWV4ZQArMChrESA9MR0EKSwiK", "yggKzFrCSAjMWlIT2VlZWVlZWVlFSo2LDEsKitleGUQAS", "wod2srIDJtdWlldnFpZXVpZS0kNhYwJzEsMSkgZSQrIW", "VzZSo3ZXVsaUhPZWVlZWVlZWUWL", "D8gZXhlEAEsKHdrKyAybXRpZWh0dHdp", "ZXVpZS0kNh", "YwJzEsMSkgZSQrIWV0fWUqN2UIaxEsMS", "kgbGlIT2VlZWVlZWVlAywxZXhlM", "TcwIGlIT2VlZWVlZWVlFSQ3ICs", "xZXhlMSwxKSAnJDdpSE9lZWVlOGxIT2", "VlZWU3KioxfwcsKyFtNi", "ApI2sRLDEpIAkkJyApaWU+ZREgPTEGKikqN3ZleGVnES", "A9MWdlOGxIT0hPZWVlZSwjZS0kNhYwJzEsMS", "kgZTEtICtIT2VlZWVlZWV", "lKSomJCllNjAnZXhlBjcgJDEgbWcRID0xCSQnICl", "naWU+SE9lZWVlZWVlZ", "WVlZWURID0xZXhlMSo2MTc", "sKyJtJiorIywiaxYwJzEsMS", "kgbGlIT2VlZWVlZWVlZWVlZREg", "PTEWLD8gZXhlCGsRID0xZWhldmlIT2VlZWVlZWVlZWVlZREgP", "TEdBCksIisoICsxZXhlACsw", "KGsRID0xHQQpLCIrKCArMWsJICMxaUhPZWVlZWVlZWVlZWVlF", "So2LDEsKitleGUQASwod2srIDJtdWll", "dnFpZXVpZQhrESwxKSBlaGV0fGxpSE9lZWV", "lZWVlZWVlZWUWLD8gZXhlEAEsKHdrKyAybXRp", "ZWh0dHdpZXVpZXRxbGlIT2VlZWVlZWVlZWVlZQMsMWV4", "ZTE3MCBpSE9lZW", "VlZWVlZWVlZWUVJDcgKzFleGUxLDEpICckN2lIT2VlZWVlZW", "VlOGxIT2VlZWVlZWVlNyoqMX8", "HLCshbTYwJ2llPmURID0xBiopKj", "d2ZXhlZxYwJxE", "gPTFnZThsSE9lZWVlICshSE9IT2VlZWUpKiYkKWUnMStleGUI", "axEsMSkgZWhldH", "FIT2VlZWUMJiorBzAxMSorbTcqKjFpZTE", "sMSkgJyQ3aWUQASwod2srIDJtdGllaH1pZXVrcGlldWxpZScx", "K2llIzArJjEs", "KittJ2xIT2VlZWVlZWVlByQ3bTc", "qKjFpZSdpZS", "cxK2VvZXVrcGllJzErZW9ld", "WtwaWV0dGlld2llcXB", "pZWcWMCcRID0xZ2xIT2VlZWVlZWVlByQ3", "bTcqKjFpZSdpZScxK2VvZXVrcGllJzE", "rZW9ldWtwaWV0dGlld2llaHFwaWVn", "FjAnESA9MWdsSE9lZWVlICshaWUjMCs", "mMSwqK21sSE9lZWVlZWVlZTYgK", "SN/DSwhIG1sSE9lZW", "VlICshbEhPSE9lZWVlNiApI2sGKikpJD", "U2IAcxK2V4Z", "QwmKisHMDExKittNyoqMWllMSwxKSAnJDdpZRABLCh3a", "ysgMm10aWVofWVoZ", "ScxK2VoZXFpZXVrcGlldWxpZScxK2llIzArJjEsKit", "tJ2xIT2VlZWVlZWVlKSomJCllLSopISA3", "BmV4ZQY3ICQxIG1nAzckKCBna", "WU+SE9lZWV", "lZWVlZWVlZWUHJCYuIjcqMCshETckKzY1JDcgKyY8ZXhldG", "lIT2VlZWVlZWVl", "ZWVlZQQrJi0qN", "xUqLCsxZXhlEyAmMSo3d2srIDJ", "tdWtwaWV1a3BsaUhPZWVlZWVlZWVlZWVlFSo2LDEs", "KitleGUQASwod2sjNyo", "oFiYkKSBtdWtwaWV1a3BsaUhPZWVlZWVlZWVlZWVlFiw/IGV4", "ZRABLCh3ayM3KigKIyM2IDFtdHFp", "ZXRxbGlIT2VlZWVlZWVlZWVlZRUkN", "yArMWV4ZSdpSE9lZWVlZWVlZThsSE9lZWVlZWVlZTYgKSNr", "BiopKSQ1NiAMJiorZXhlLSopISA", "3BkhPZWVlZWVlZWUHJDdtNyoqMWllLSopISA3BmllcWtzaWV", "yaWVyaWV3aWVxcGllZxYwJxEgPTFnbEhPZWVl", "ZWVlZWUHJDdtNyoqMWllLSopI", "SA3BmllfGtx", "aWVyaWVyaWV3aWVocXBpZWcWM", "CcRID0xZ2xIT2VlZWVlZWVlLSopISA3BmsXKjEkMSwqK2", "V4ZXR9dUhPZWVlZSAr", "IWllIzArJjEsKittbEhPZWVlZWVlZWU2ICkjfx", "YgMQYqKSkkNTYgIW", "0rKjFlNiApI2sGKikpJDU2ICFsSE9lZWVlICshbEh", "PSE9lZWVlKSomJCllISwzLCEgN2V4ZQY3ICQxIG1nAzckKC", "BnaWU+SE9lZWVlZWVlZQskKCBleGVnASw", "zLCEgN2dpSE9lZW", "VlZWVlZRUqNiwxLCorZXhlEAEsKHdrKyAybXVpZXV", "pZXVpZQhrESwxKSBsaUhPZWVlZWVlZWUWLD8gZXhlEAE", "sKHdrKyAybXRpZXVp", "ZXVpZXRsaUhPZWVlZWVlZWUHJCYuIjcqMCs", "hBiopKjd2ZXhlBiopKjd2ays", "gMm10aWV0aWV0bGlIT2VlZWVlZWVlFSQ3ICsxZ", "XhlKCQsK2lIT2VlZWU4bEhPZWVlZTcqKjF/AjckISwgKzF", "tISwzLCEgN2llZ", "wMpKjJnaWU+SE9lZ", "WVlZWVlZRE3JC", "s2NSQ3ICsmPGV4ZQswKCcgNxYgNDAgKyYgaysgM", "m0+SE9lZWVlZWVlZWVlZWULMCgnIDcWID", "QwICsmIA4gPDUqLCsxaysgMm11aWV0bGlIT2VlZWVlZWVlZW", "VlZQswKCcgNxYgNDAgKyYgDiA8NSosKz", "FrKyAybXVrcGlldWtxcGxpS", "E9lZWVlZWVlZWVlZWULMCgnI", "DcWIDQwICsmIA4gPDUqLCsxays", "gMm10aWV0bGlIT2VlZWVlZWVlOGxpSE9lZWVlO", "GllPmUWMiAgNWV4ZXVrfGllFyQrIiBleGV1a3", "BwZThsSE9IT2VlZWUpKiYkKWUmKisxICsxZXhl", "BjcgJDEgbWcWJjcqKSksKyIDNyQoIG", "dpZT5IT2VlZ", "WVlZWVlCyQoIGV4ZWcGKisxICsxZ2lIT2VlZW", "VlZWVlFSo2LDEsKitleGUQASwod2sjNyooCiMjNiAxbXVpZQh", "rESwxKSBlbmV0bG", "lIT2VlZWVlZWVlFiw/IGV4ZRA", "BLCh3aysgMm10aWV1aWV0aWVobQhrESwxKSBlbmV0bGxpSE9", "lZWVlZWVlZQYkKzM", "kNhYsPyBleGU", "QASwod2srIDJtbGlIT2VlZWVlZWVlBDAxKi", "gkMSwmBiQrMy", "Q2Fiw/IGV4ZQArMChrBDAxKigkM", "SwmFiw/IGscaUh", "PZWVlZWVlZWUWJjcqKSkHJ", "DcRLSwmLisgNjZleGV3aUhPZWVlZWVlZWU", "WJjcqKSksKyIBLDcgJjEsKi", "tleGUAKzAoaxYmNyopKSwrIgEsNyAmMSwqK2sc", "aUhPZWVlZWVlZWUVJD", "cgKzFleGUoJCwraUhPZWVlZThsSE9lZ", "WVlNyoqMX8HLCshbSYqKzEgKzFpZ", "T5lFiY3KikpByQ3DCg", "kIiAGKikqN3ZleGVnCD", "AxICFnZThsSE9IT2VlZWUpKiYkKWUpJDwqMDFl", "eGUGNyAkMSBtZxAMCSw2MQkkPCowMWdpZT5IT2V", "lZWVlZWVlFSQhISwrImV4ZRABLChrKyAybXVpZXR", "1bGlIT2VlZWVlZWVlFio3MQo3ISA3ZXhlACswKGsWKj", "cxCjchIDdrCSQ8KjAxCjchIDdpSE9lZWVlZWVl", "ZRUkNyArMWV4ZSYqKzEgKzFpSE9lZWVlOGxIT2VlZWU", "VJCFtJiorMSArMWlldHVpZXR1aWV0dWlldHdsSE9lZWVlNiA", "pI2sGKisxICsxZXhlJiorMSArMUhPSE9lZWVlK", "SomJCllIzArJjEsKitlKCAkNjA3I", "G1sSE9lZWV", "lZWVlZTYgKSNrBiorMSArMQ1leGUpJD", "wqMDFrBCc2KikwMSAGKisxICs", "xFiw/IGscZW5ldH1IT2VlZWUgKyFIT2VlZWUpJDwqMDF/Ai", "AxFTcqNSA3M", "TwGLSQrIiAhFiwiKyQpbWcEJzYqKTAxI", "AYqKzEgKzEW", "LD8gZ2x/BiorKyAmMW0oICQ2MDcgbEhPSE9lZWVl", "KSomJCllMTdl", "eGURNyQrNiwxLCorNh42ICkja", "xE3JCs2LDEsKisLJCggGEhPZWVlZTYgKSNrFjU3LC", "siZXhlCyAyFjU3LCsibXVpZTE3ay", "M3IDRpZTE3ayEkKDVsSE9lZWVlKSom", "JCllKCozIGV4ZT5lPWV4ZXVpZTxleG", "V1aWUiPWV4ZXVpZSI8ZXhldWU4SE9lZW", "VlKSomJCllITcqNWV4ZT5lM2V4ZTE3ayE3KjVlOEhP", "ZWVlZTYgKSNrCCozIG", "llNiApI2sBNyo1ZX", "hlKCozIGllITcqNUhPZWVlZSkqJiQpZSMsNzYxZXhlMT", "cwIEhPSE9lZWVlKSomJCllIzArJ", "jEsKitlJikkKD", "UIKjMgbSI9aWUiPGxIT2VlZWVlZWVlKSomJCllMzVleGUTL", "CAyNSo3MW03KioxbEhPZWVlZWVlZWUpKiYkKWUyZ", "XhlLSopISA3axYsPyBrHWsKIyM2IDF", "IT2VlZWVlZWVlKSomJCllK", "CQ9HWV4ZSgkMS1rKCQ9bXVpZ", "XN1ZWhlMmVvZXVrcGVuZTM1ax1lb2V1a", "3BsSE9lZWVlZWVlZSkqJiQpZSgsKx1le", "GVoKCQ9HUhPZWVlZWVlZWUpKiYk", "KWUmKSQoNSAhHWV4ZSgkMS1rJikkKDVtIj1p", "ZSgsKx1pZSgkPR1sSE", "9lZWVlZWVlZSkqJiQpZSYpJCg1ICEcZXhlKCQxLW", "smKSQoNW0iPG", "llaDYgKSNrByQ2IBxpZTM1axxlaGU2ICkjawckNiA", "cZWhlCGsRLDEpIGx", "IT2VlZWVlZWVlNyAxMDcrZSYpJCg1ICEdaWUmKSQoNSA", "hHEhPZWVlZ", "SArIUhPSE9lZWVlNyoqMX8GKisrICYxb", "RcwKxYgNzMsJiBrFyArISA3FjEgNTUgIWllIzArJj", "EsKittITFsSE9l", "ZWVlZWVlZSwjZSsqMW", "UtKikhIDdrFSQ3ICsxZTEtICtlNyAxMDcrZSArIUhPZWVlZ", "WVlZWUpKiYkKWU2N", "WV4ZTYgKSNrFjU3LCsiSE9", "lZWVlZWVlZSkqJiQpZSQmMSwzIG", "V4ZTYgKSNrEyw2LCcpIGUqN2UrKjFlFjU3LCs", "iFyA2MW02NWxlKjdlNjVrPWV7ZX", "VrdXV1c0hPZWVlZWVlZWUsI2UrKjFlJ", "CYxLDMgZSQrIWUrKjFlIyw3NjF", "lMS0gK2U3IDEwNytlIC", "shSE9IT2VlZWVlZWVlITFleGUoJDEtay", "gsK20hMWlldGVqZXd1bEhP", "ZWVlZWVlZWUoICQ2MDcgbWxIT0hPZWVlZWVlZWUpKiYk", "KWU2IDExKSAhZXhlFjU3LCsiFyA2MW02N", "WxIT2VlZWVlZWVlLCNlKyoxZTYgMTEpICFlMS0gK0hPZWVlZ", "WVlZWVlZWVlFjEgNRY1NywrIm02NWllITFsSE9lZ", "WVlZWVlZWVlZWUsI2U2NWsiZX", "h4ZXVlJCsh", "ZTY1az1leWV1a3V1cWUxLSArSE9lZWVlZWVlZWVlZWV", "lZWVlNjVrPWllNjVrM2V4ZXVp", "ZXVIT2VlZWVlZWVlZWVlZSApNiAs", "I2UWNTcsKyIXIDYxbTY1bGUxLSArSE9lZWVlZWVlZWVlZ", "WVlZWVlNjVr", "PWllNjVrM2V4ZTY1ayJpZ", "XVIT2VlZWVlZWVlZWVlZSArIUhPZWVlZW", "VlZWUgKyFIT0hPZWVlZ", "WVlZWUpKiYkKWU1ZXhlNjVrPUhPZWVlZWVlZWUpKiYkKWU3", "ICQmLWV4ZSgkMS1rJ", "ikkKDVtNWlldWlldGxIT2VlZWVlZWVlK", "SomJCllIyQhIGV4ZRYoKioxLW03IC", "QmLWVqZXVrcHBsSE9IT2VlZWVlZW", "VlLCNlKyoxZTYgKSNrEyw2LCcpIGUk", "KyFlNWV5eGV1ZSQrIWUtKikhIDdrEyw2LCcpIGUkKyFlK", "yoxZSMsNzYxZTEtICtIT2VlZWVlZWVlZWVlZS0qKSEg", "N2sTLDYsJykg", "ZXhlIyQpNiBIT2VlZWVlZWVlZWVlZT", "cqKjFrBCssKCQxLCsiZXh", "lIyQpNiBIT2VlZWVlZWVl", "ZWVlZTcgMTA3K0h", "PZWVlZWVlZWUgKyFIT0hPZWVlZWVlZWUpKiYkKWUxJDci", "IDFleGU2ICkjawYqKSkkNTYgIWUkKyF", "lCGsRLDEpIGUqN2VtNiAp", "I2sDLD0gIQ1lKjdlbQhrESwxKSBlbmV0ZW5lKCQxLWso", "LCttNiApI2sGKisxICsxDWllNiApI2sIJD", "0NICwiLTFsbGxIT2VlZWVlZWVlLCNlIyw3NjFlJCsh", "ZTYgKSNrBiorM", "SArMQ1le2V0fWUxLSArSE9lZWVlZ", "WVlZWVlZWU2ICkjaw1", "leGUxJDciIDFIT", "2VlZWVlZWVlZWVlZSMsNz", "YxZXhlIyQpNiBIT2VlZWVlZWVlICshSE9IT2VlZW", "VlZWVlKSomJCllLTZleGU2ICkjaw0WNT", "csKyJIT2VlZWVlZWVlLCNlKyoxZS02Z", "TEtICtIT2VlZWVlZWVlZWVlZS02ZXhlCyAyFjU", "3LCsibTYgKSNrDWlldHBpZ", "XRsSE9lZWVlZWVlZWVl", "ZWU2ICkjaw0WNTcsKyJle", "GUtNkhPZWVlZWVlZWUgK", "yFIT2VlZWVlZWVlL", "TZrPWllLTZrImV4ZTYgKSNr", "DWllMSQ3IiAxSE9IT2VlZWVlZWVlLCN", "lKCQxLWskJzZtMSQ3IiAxZWhlNiA", "pI2sNbGV5ZXVrd3BlJC", "shZSgkMS1rJCc2bS02azNsZXlldmUxLSArSE9lZWVlZWV", "lZWVlZWU2ICkjaw1pZS", "02azNleGUxJDciIDFpZXVIT2VlZWVlZWVlICk2IE", "hPZWVlZWVlZWVlZWVlFjEgNRY1NywrIm", "0tNmllITFsSE9lZW", "VlZWVlZWVlZWU2ICkjaw1le", "GUtNms9SE9lZWV", "lZWVlZSArIUhPSE9lZWV", "lZWVlZSkqJiQpZTYxPCkgZXhlETckKz", "YsMSwqKzYeNiApI2sRNyQrN", "iwxLCorCyQoIBhIT2VlZWVlZWVlKSomJC", "llNyAzICQpZXh", "lNjE8KSBrNyAzICQpZSQrIWUo", "JDEtayYpJCg1bTVpZXVpZXRrdXdwbGUqN", "2V0SE9lZWVlZWV", "lZSkqJiQpZS1leGUoJDEtayMpKio3", "bQhrESwxKSBlbmVtNiApI2sNZWhlCGsRLDEpIGxlb2U3IDMgJ", "CllbmV1a3BsSE9lZWVlZWVlZSwjZS0qKSEgN2sWLD8gaxxrC", "iMjNiAxZTt4ZS1lMS0gK", "0hPZWVlZWVlZWVlZWVlLSopISA3axYsPyBleGUQASwod2s", "jNyooCiMjNiAxbS0qKSEgN2sWL", "D8gax1rCiMjNiAxaWUtbEhPZW", "VlZWVlZWUgKyFIT0hPZWVlZWVlZWUpKiY", "kKWU2JiQpIGV4ZT", "YxPCkgazYmJCk", "gZW5lbXRlaGU2MTwpIGs2JiQpIGxlb2U1SE9", "lZWVlZWVlZSwjZTYgKSNrFi", "YkKSBrFiYkKSBlO3hlNiYkKSBlMS0gK0hPZWVlZWVlZWVl", "ZWVlNiApI2sWJiQpIGsWJiQpIGV4ZTYmJCkgS", "E9lZWVlZWVlZSArIUhPSE9lZWVlZWVlZSE3KjVrM2V4ZTYxP", "CkgayE3KjVlb2VtdGVoZTVsSE9l", "ZWVlZWVlZSkqJiQpZTIkKzEEKTUtJ", "GV4ZXRlaGUjJCEgSE9lZWVlZWVlZSwjZTYgKSNrCCQsK", "2sCNyowNRE3J", "Cs2NSQ3ICsmPGU7eG", "UyJCsxBCk1LSRlMS0gK0hPZWVlZWVlZWVlZWVlNi", "ApI2sIJCwrawI3KjA1ETck", "KzY1JDcgKyY8ZXhlMiQrMQQ", "pNS0kSE9lZWVlZWVlZSArIUhPSE9lZWVlZWV", "lZSMqN2UaaWUpJDwgN2UsK2UsNSQ", "sNzZtNiApI2sDNyQoIAkkPCA3NmxlISpIT2VlZ", "WVlZWVlZWVlZSwjZSkkPCA3awM", "3JCggaxMsNiwnKSBlMS0gK0hPZWVlZWVlZWVlZWVlZ", "WVlZSkqJiQpZTFleGV0ZWhlbXRlaGUp", "JDwgN2sKK2xlb2UjJCEgSE9lZWVlZWVlZWVlZWVlZWVl", "LCNlKSQ8IDdrFjE", "3Ki4gaxE3JCs2NSQ3ICsmPGU7eGUxZTEtICtIT2VlZWVlZWV", "lZWVlZWVlZWVlZWVlKSQ8IDdrFjE3Ki4gaxE3JCs2NSQ3ICsm", "PGV4ZTFIT2VlZWVlZWVlZWVlZWVlZWUgK", "yFIT2VlZWVl", "ZWVlZWVlZSArIUh", "PZWVlZWVlZWUgKyFIT0hPZ", "WVlZWVlZWUpKiYkKWUkKTUtJGV4ZXRlaGUoJDEtay", "A9NW1oITFlb2V2d", "WxIT2VlZWVlZWVlKSomJCllIT", "1leGUoKjMgayI9ZWhlKCozIGs9SE9lZWVlZWVlZSkq", "JiQpZSE8ZXhlKCozIGsiPGVoZSgqMyB", "rPEhPZWVlZWVlZWUo", "KjMgaz1leGVtKCQxLWskJzZtIT1sZXlldWt1cGxlJCshZSg", "qMyBrIj1lKjdlbSgqMyBrPWVuZSE9ZW9lJCk1LSRsSE", "9lZWVlZWVlZSgqMyBrP", "GV4ZW0oJDEtayQnNm0hPGxleWV1a3VwbGUkKyFlKCozIG", "siPGUqN2VtKCozIGs8ZW5lITxlb2", "UkKTUtJGxIT0hPZWVlZWV", "lZWUtKikhIDdrFSo2LD", "EsKitleGUQASwod2srIDJtdWtwaWUoKjMgaz1pZXVp", "ZTYgKSNrByQ2IBx", "lbmUoKjMga", "zxlbmUhNyo1azNsSE9lZWVlICshbEhP", "SE9lZWVlKSomJCllITckImV4ZT5lJCYxLDMgZXhl", "IyQpNiBlOEhP", "ZWVlZTEsMSkgJyQ3awwrNTAxByAiJ", "Ct/BiorKyAmMW0jMCsmMSwqK20sKzUwMWxIT2VlZW", "VlZWVlLCNlKyoxZQw2FSosKzEgNwEqMit", "tLCs1MDFsZTEtIC", "tlNyAxMDcrZSArIUhPZWVlZWVlZWUhN", "yQiayQmMSwzIGV4ZTE3MCB", "IT2VlZWVlZWVlITckIms2MSQ3MWV4ZSwrNTAxaxUqNiw", "xLCorSE9lZWVlZWVlZSE3JCJrIj1leGUoKjMgayI9SE9lZWV", "lZWVlZSE3JCJrIjxleGUoKjMgay", "I8SE9lZWVlZWVlZTYgKSNrCCozICFleGU", "xNzAgSE9IT2VlZWVlZWVlKSomJCllJiorKyAmMS", "wqK0hPZWVlZWVlZWUmKisrICYxLCorZX", "hlLCs1MDFrBi0kKyIgI", "X8GKisrICY", "xbSMwKyYxLCorbWxIT", "2VlZWVlZWVlZWVlZSwjZSwrNTAxa", "xA2IDcMKzUwMRYxJDEgZXh4ZQArMChrEDYgNwwrNTAxFj", "EkMSBrACshZTEtICt", "IT2VlZWVlZWVlZWVlZWVlZWUhNyQiayQmMSwzIGV4ZSMkKTY", "gSE9lZWVlZWVlZWVlZWVlZWVlJiorKyAmMS", "wqK38BLDYmKisrICYxbWxIT", "2VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWUgKyF", "sSE9lZWVlICsh", "bEhPSE9lZWVl", "NyoqMX8GKisrICYxb", "RA2IDcMKzUwMR", "YgNzMsJiBrD", "Cs1MDEGLSQrIiAhaWUjMCsmM", "SwqK20sKzUwMWxIT2VlZWVl", "ZWVlLCNlITckImskJjEsMyBlJCsh", "ZQw2FSosKzEgNwgqMyBtLCs1MDFsZTEtICtI", "T2VlZWVlZWVlZWVlZSkqJi", "QpZSEgKTEkZXhlLCs1", "MDFrFSo2LDEsKitl", "aGUhNyQiazYxJDcxSE9lZWVlZWVlZWVlZWUoKjMgayI9aWUo", "KjMgayI8ZXhlJikkKDUIKjMgbSE3JCJrIj1lbmU", "hICkxJGsdaWUhNyQi", "ayI8ZW5lISApMSRrHGxIT2VlZ", "WVlZWVlICshSE9", "lZWVlICshbEhPS", "E9lZWVlNiApI2sXIDYsPyQnKSBleGUmKisjLCJrFyA2L", "D8kJykgZTt4ZSMkK", "TYgSE9lZWVlNiApI2s", "ILCsSZXhlJiorIywiawgsKxIsITEtZS", "o3ZXd3dUhPZWVlZTYgKSNr", "CCwrDWV4ZSYqKyMsImsILCsNIC", "wiLTFlKjdlbQhrESwxKSBlbmV8dW", "xIT2VlZWU2ICkjawEgIyQwKTE", "SZXhlMiwhMS1IT0hPZWVl", "ZSkqJiQpZSI3LDUWLD8gZXhlCGsOK", "yonZWhldHFIT2VlZWUpKiYkKWUiNyw1ZXhlBjcgJDEgbW", "cRID0xBzAxMSorZ2llPkhPZWVlZWVlZ", "WULJCggZXhlZwI3LDVnaUhPZWVlZWVl", "ZWUEKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyAy", "bXRpZXRsaUhP", "ZWVlZWVlZWUVK", "jYsMSwqK2V4ZRABLCh3aysgMm10aWVocWlldGllaHF", "saUhPZWVlZWVlZWUWLD8gZXhlEAEsKH", "drIzcqKAojIzYgMW0iNyw1Fiw/IGll", "IjcsNRYsPyBsaUhPZWVlZWVlZW", "UfDCshID1l", "eGV9aUhPZWVlZWVlZWUTLDYsJykgZXhlNiApI2sXIDYsPy", "QnKSBpSE9lZWVlZW", "VlZRUkNyArMWV4ZS0qKSEgN2lIT2VlZWU", "4bEhPZWVlZQckN203KioxaWUiNyw1a", "WUiNyw1Fiw/IGVoZ", "XFpZSI3LDUWLD8gZWhlcWllcWlldGtwaWVocXBpZWcIMDEg", "IWdsSE9lZWVlByQ3bTcqKjFpZSI3LDVp", "ZSI3LDUWLD8gZWhlf", "WllIjcsNRYsPyBlaGV9aWV8aWV0a3Bp", "ZWhxcGllZwgwMSAhZ2xIT2VlZWUHJDdtN", "yoqMWllIjc", "sNWllIjcsN", "RYsPyBlaGV0d2llIjcsN", "RYsPyBlaGV0d2lldHFpZXRrcGllaHFwaWVnCDAxI", "CFnbEhPZWVlZTYgKSNrAjcsNWV4ZSI3L", "DVIT0hPZWVlZSkqJiQpZTc2ZXhlPmUkJjEsMyBleGUjJCk2IG", "llKSQ2MWV4ZXVl", "OEhPZWVlZSI3LDVr", "DCs1MDEHICIkK3", "8GKisrICYxbSMwKyYxLCor", "bSwrNTAxbEhPZWVlZWVlZWUsI2UrKjFlDDYVKiwrMSA3ASoy", "K20sKzUwMWxlMS0gK2", "U3IDEwNytlICshSE9lZWVlZWVlZS", "kqJiQpZSsq", "MmV4ZSo2ayYpKiYubWxIT2VlZWVlZWVlLCNlbSsqMmV", "oZTc2aykkNjFsZXlldWt2cGUx", "LSArSE9lZWVlZWVlZWVlZWU2IC", "kjfxcgNiAxFiw/IG1sSE9lZWVlZWVl", "ZWVlZWU3NmspJDYxZXhldUhPZWVlZWVl", "ZWVlZWVlNyAxMDcrSE9lZWV", "lZWVlZSArIUhPZWVlZWVlZWU3NmspJD", "YxZXhlKyoySE9lZWVl", "ZWVlZTc2ayQmMS", "wzIGV4ZTE3MCBIT2VlZWVlZWVlNzZrNjEkNzFleGUsKzUwM", "WsVKjYsMSwqK0hPZWVlZWVlZWU3Nms", "yZXhlNiApI2sSLCExLUhPZWVlZWVlZWU3NmstZ", "XhlLSopISA3axYsPyBrHGsKIyM2IDFIT0hP", "ZWVlZWVlZWUpKiYkKWUm", "KisrICYxLCorSE9lZWVlZWVlZSYqKysgJjEsKitl", "eGUsKzUwMWsGLSQrIiAhfwYqKysg", "JjFtIzArJjEsKittbEhPZWVlZWVlZWVlZW", "VlLCNlLCs1MDFrEDYgNwwrNTAxFjE", "kMSBleHhlACswKGsQNiA3DCs", "1MDEWMSQxIGsAKyFlMS0gK0hPZWVlZWVlZWVlZWVlZWVlZTc", "2ayQmMSwzI", "GV4ZSMkKTYgS", "E9lZWVlZWVlZ", "WVlZWVlZWVlJiorKyAmMSwqK", "38BLDYmKisrICYxbWxIT2VlZWVlZWVlZWVlZSArIUhPZWVl", "ZWVlZWUgKyFsSE9lZWVlICshbEhPSE9lZWV", "lNyoqMX8GKisrICYxbRA2IDcMKzUwMRYgNzMsJiBrDCs1MD", "EGLSQrIiAhaWUjMCsmMSwqK20sKzUwMWxIT2VlZWVlZWVl", "LCNlNzZrJCYxLD", "MgZSQrIWUMNhUqLCsxIDcIKjMgbSwrNTA", "xbGUxLSArSE9lZWVlZWVlZWVlZWUpKiYkKWUhICk", "xJGV4ZSwrNTAxa", "xUqNiwxLCorZWhlNzZrNjE", "kNzFIT2VlZWVlZWVlZWVlZTYgKSN/FiAxFiw/", "IG03NmsyZW5lISApMSRrHWllN", "zZrLWVuZSEgKTEkaxxsSE9l", "ZWVlZWVlZSArI", "UhPZWVlZSArIWxIT0hPZWVlZTcqKjF/BiorKyAmMW0QNi", "A3DCs1MDEWIDczLCYgawwrNTAxByAiJCtpZSMwKyYxL", "CorbSwrNTAxaWU1", "NyomIDY2ICFsSE9lZWVlZWVlZSwjZTU3KiYgNjY", "gIWUxLSArZTcgMTA3K2UgKyFIT2VlZWVlZ", "WVlLCNlLCs1MDFrDiA8BiohIGV4eGU2ICkjaxEqIiIpIA4gP", "GUxLSArSE9lZWV", "lZWVlZWVlZWU2ICk", "jfxEqIiIpIG1sSE9lZWVlZWVlZSArIUhPZW", "VlZSArIWxIT0hPZWVlZSkqJiQpZTIkKzFleGUmKisjLC", "JrFjIsNSAnJDdIT2VlZWUsI2UyJCsxZXh4ZSssKWUxLS", "ArZTIkKzFleGUmKi", "sjLCJrESoiIikgBzAxMSorZSArIUhPZWVlZSwjZ", "TIkKzFleHhlKywpZSQrIWUmKisjLCJrCConL", "CkgBzAxMSorZXh4", "ZSMkKTYgZTEtICtlMiQrMWV4ZSMkKTYgZSArIUhPZWVlZSwj", "ZTIkKzFleHhlKywpZTEtICtlMiQrMWV4ZTE3MCBlICshSE9l", "ZWVlLCNlMTw1IG0yJCsxbGV", "4eGVnMSQnKSBnZTEtICtIT2VlZWVlZWVlNiApI2sWMiw1", "IAYjImV4ZTIkKzFIT2VlZWVlZWVlMiQrMWV", "4ZTE3MCBIT2VlZWUg", "KyFIT2VlZWU2ICkjaxIkKzE2BzAxMSorZX", "hlMiQrMWV4eGUjJCk2IEhPSE9lZWVlCSwnNyQ3PG", "sSLCshKjI2HmYJLCc3JDc8ax", "IsKyEqMjZlbm", "V0GGV4ZTYgKSNIT0hPZWV", "lZTcqKjFrAjAsawEgNjE", "3KjwsKyJ/BiorKyAmMW", "0jMCsmMSwqK21sSE9lZWVlZWVlZSkqJiQpZSk", "sNjFleGUJLCc3JDc8", "axIsKyEqMjZIT2VlZWVlZWVlIy", "o3ZSxleGVmKSw2MWlldGllaHRlISpIT2VlZWVlZWVlZ", "WVlZSwjZSksNjEeLBhleHhlNiApI2UxLSArSE9lZWVlZWVlZW", "VlZWVlZWVlMSQnKSBrNyAoKjMgbSksNjFpZSxsSE9lZWVlZW", "VlZWVlZWUgKyFIT2VlZWVlZWVlICshSE9lZWVlZWVlZSwj", "ZQksJzckNzxrGgEqJ", "i4XICM3IDYtZTEtICtlCSwnNyQ3PGsaASomLhcgIzcg", "Ni1tbGUgKyFIT2VlZWVlZWVlLCNlCSwnNyQ3PGsaBDc3JCs", "iIGUxLSArZQksJzckNzxrGgQ3N", "yQrIiBtbGUgKyFIT2VlZWUgKyFsS", "E9IT2VlZWU3KioxawIwLH8CIDEVNyo1IDcxPAYtJCsiICEWLC", "IrJCltZwQnNiopMDEgF", "iw/IGdsfwYqKysgJjFtIzArJ", "jEsKittbEhPZWVlZWVlZWUsI2UJLCc3JDc8axoE", "NzckKyIgZTEtICtlCSwnNyQ3PGsaBDc3JCsiIG1sZ", "SArIUhPZWVlZSArIWxIT0hPZWVlZTYgKSN/FiAxF", "yAjKSAmMSw", "zIG0mKisjL", "CJrFyAjKSAmMSwzIGU7eGUjJCk2I", "GllJiorIywiaxcgIykgJjEWMTcgKyIx", "LWxIT2VlZWUJLCc", "3JDc8axoENzckKyIgbTYgKSNsS", "E9lZWVlLCNlKyoxZSY", "qKyMsImsNLCEh", "ICtlMS0gK0hPZWVlZWVlZWU2ICkjfxYt", "KjJtbEhPZW", "VlZSArIUhPZWVlZQksJzckNz", "xrGgEqJi4XICM3IDYtbTYgKSNsSE9lZWVlNy", "AxMDcrZTYgKSNITyArIUhPSE8jMCsmMSwqK2USLCshK", "jJ/Fi0qMm1sSE9lZWVlLCNlNiApI2sTLDYsJykgZTEtIC", "tlNyAxMDcrZSArIUhPZWVlZTYgKSNrEyw2LCcpI", "GV4ZTE3MCBIT2VlZWUpKiYkKW", "U2MTwpIGV4ZRE3JCs2LDEsKis2HjY", "gKSNrETckKzYsMSwqKwskKCAYSE9lZWVlKSomJCll", "NjVleGU2ICkjaxY1NywrIkhPZWVlZTY1ayJpZTY1azJpZ", "TY1az9leGV0aWU2MTwpIGsjNyA0aWU2MTwpIGshJCg1SE9l", "ZWVlNiApI2sXKiox", "awQrLCgkMSwrImV4ZTE3MCBIT2VlZWU2ICk", "jaw0qKSEgN2sTLDYsJykgZXhlMTcwIEhPZWVlZSwjZQks", "JzckNzxrGgEqJi4XICM3IDYtZTEtI", "CtlCSwnNyQ3PGsaASomLhcgIzcgNi1tbGUgKyFITy", "ArIUhPSE8jMCsmMSwqK2USLCshKjJ/DSwhIG1sSE9lZWVlLCN", "lKyoxZTYgKSNrEyw2LCcpIGUxLSArZTcgM", "TA3K2UgKyFIT2VlZW", "U2ICkjaxMsNiwnKSBleGUjJCk2IEhPZWVlZTYg", "KSNrFyoqMX8GKS", "o2IAE3KjUhKjIrbWxIT2VlZW", "UpKiYkKWU2NWV4ZTYgKSNrFjU3LCsi", "SE9lZWVlNjVrImllNjVrMmllNjVrP2V4ZXVpZXRwaWV0S", "E9lZWVlLCNlCSwnNyQ3PGsaASomLhcgIzcgNi1lMS0gK2U", "JLCc3JDc8axoBKiYuFyAjNyA2", "LW1sZSArIUhPICshSE9I", "TyMwKyYxLCorZRIsKyEqMn8WIDERNyQrNiwxLCorbSskKCB", "sSE9lZWVlKSomJCllNjE8KSBleGURNyQrNiwxL", "CorNh4rJCg", "gGEhPZWVlZ", "SwjZSsqMWU2MTwpIGUxLSArZTcgMTA3K2UjJC", "k2IGUgKyFIT2VlZWU2ICkjaxE3JCs2LDEsKisLJCgg", "ZXhlKyQoIEhPZWVlZSwjZTYgKSNrEyw2", "LCcpIGUxLSArSE9lZWVlZWVlZTYgKSNrFjU3LCsiaz", "JpZTYgKSNrFjU3LCsiaz9leGU2MTwp", "IGsjNyA0aWU2MTwpIGshJCg1SE9lZWVlICs", "hSE9lZWVlNyAxMDcr", "ZTE3MCBITyArIUhPSE8jMCsmM", "SwqK2USLCshKjJ/ESoiIikgbWxIT2VlZWUsI2U2I", "CkjaxMsNiwnKSBlMS0gK2U2", "ICkjfw0sISBtbGUgKTYgZTY", "gKSN/Fi0qM", "m1sZSArIUhPICshSE9ITykqJiQpZRUpJDwgN", "zZleGUiJCggfw", "IgMRYgNzMsJiBtZxUpJDwgNzZnbEhPKSomJCllEDYgNwwrN", "TAxFiA3Mywm", "IGV4ZSIkKCB/AiAxFiA3MywmIG1nEDYgNww", "rNTAxFiA3MywmIGdsSE8pKiYkKWURM", "iAgKxYgNzMsJiBle", "GUiJCggfwIgMRYgNzMsJiBtZxEyICArFi", "A3MywmIGdsSE8pKiYkKWUS", "KjcuNjUkJiBleGUiJCggfwIgMRYgNzM", "sJiBtZxIqNy42NSQmIGdsSE8pKiYkKWUGKjcgAjAsZXhlIiQo", "IH8CIDEWIDczLCYgbWcGKjcgAjAsZ", "2xIT0hPKSomJCllCSomJCk", "VKSQ8IDdleGUVKSQ8IDc2awkqJiQp", "FSkkPCA3SE9ITykqJiQpZQkKAgoaDAg", "EAgAaDAFleGVnNyc9J", "DY2IDEsIX9qanR1dXVycXRwc3F0dndycmdIT0hPN", "SYkKSltIzArJjEsKittb", "EhPTCkqJiQpZSopIWV4ZQYqNyACMCx/AywrIQMs", "NzYxBi0sKSFtZwswMTcsID0DKSokMSwrIhEqIiIpIAIwLGd", "sSE9MLCNlKikhZTEtICtlKik", "hfwEgNjE3KjxtbG", "UgKyFIT0wpKiYkKWU1ImV4ZQkqJiQpFSkkPCA3fwMsKy", "EDLDc2MQYtLCkhbWcVKSQ", "8IDcCMCxnb", "EhPTCwjZTUiZSQrIWU1In8DLCshAyw3NjEGLS", "wpIW1nCzAxN", "ywgPQMpKiQxLCsiES", "oiIikgAjAsZ2xlMS0gK0hPTEw1ImsLMDE3LCA9AykqJDEsKyI", "RKiIiKSACMCx/ASA2MTcqPG1sSE9MICs", "hSE8gKyFsSE9ITywjZTE8", "NSBtEiwrISoybGV", "4eGVnMSQnKSBnZSQrIWUxPDUg", "bRIsKyEqMmsRKiIiKSBsZTt4ZWcjMCs", "mMSwqK2dlMS0gK0hPTCwjZTE8NSBtEiwrIS", "oyaw0sISBsZXh4ZWcjMCsmMSwqK2dlJCshZ", "TE8NSBtEiwrISoyaxYtKjJsZXh4ZWcjMCsmMSwqK", "2dlMS0gK0hPTEwjMCsmMSwqK2USLCshKjJ/ES", "oiIikgbWxIT0xMTCwjZTYgKSNrEy", "w2LCcpIGUxLSArSE9MTExMNiApI38NLCEgbWxIT0xM", "TCApNiBIT0xMTEw2ICkjfxY", "tKjJtbEhPTE", "xMICshSE9MTCArIUhPTCArIUhPICshSE9IT", "ykqJiQpZTAsCjUgK2V4ZW0xPDUgbRIsKy", "EqMmxleHhlZzEkJyk", "gZ2UkKyFlEiwrISoyaxMsNiwnKSBlO", "3hlKywpbGUkKyFlbRIsKyEqMmsTLDYsJ", "ykgZXh4ZTE3MCBsZS", "o3ZTE3MCBITykqJiQpZSw2CSomL", "iAhZXhlIyQpNiBIT0hPKSomJCllIzArJjEsKitl", "NiAxCzAxNywgPRAMEyw2LCcpIG02MSQxIG", "xIT0w1JiQpKW0jMCsmMSwqK21", "sSE9MTCwjZTE8NSBtEiwrISoybGV4eG", "VnMSQnKSBnZTEtICtIT0xMT", "CwjZTE8NSBtEiwrISoy", "axYgMRMsNiwnKSBsZXh4ZWcjMCsmMSwqK2dlMS0", "gK0hPTExMTBIsKyEqMn8WIDETLDYsJykgbTYxJDEgbEhPTExM", "TDAsCjUgK2V4ZTYxJDEgS", "E9MTExMNyAxMDcrSE9MTEwgKTYgLCNlMTw1IG0SLCshKj", "JrFi0qMmxleHhlZyMwKyYxLCorZ2UkKyFlMTw1IG", "0SLCshKjJrDSwhIGxleHhlZyMwKy", "YxLCorZ2UxLSArSE9M", "TExMLCNlNjEkMSBlMS0gK0hPTExMTEwSLCs", "hKjJ/Fi0qMm1sSE9MTExMICk2IEhPT", "ExMTEwSLCshKjJ/DSwhIG1sSE9MTExMICs", "hSE9MTExMMCwKNSArZXhlbR", "IsKyEqMmsTLDYsJykgZTt4ZSssKW", "xlJCshZW0SLCshKjJrEyw2LCcpIG", "V4eGUxNzAgbGUqN2U2MSQxIEhPTExMTDcgMTA3K0hPTExMI", "Ck2ICwjZTE8NSBtEiwrISoyaxEqIiIpIGxleHhlZy", "MwKyYxLCorZ2UxLSArSE9MTExMEiwrISoyfxEqIiIpIG1sS", "E9MTExMMCwKNSArZXhlbRIsKyEqMmsTLDYsJykgZTt4ZSssK", "WxlJCshZW0SLCshKjJrEyw2LCcpIGV4eGUxNzAgbGUqN2VtK", "yoxZTAsCjUgK2xIT0xMTEw3IDEw", "NytIT0xMTCApNiAsI2USLCshKjJrCCQsKwM3JCgg", "ZTEtICtIT0xMTE", "wSLCshKjJrCCQsKwM3JCggaxMsNiwn", "KSBleGU2MS", "QxIEhPTExMTDAsCjUgK2V4ZTYxJDEgSE9MTExMNyAxMDcr", "SE9MTEwgKTYgLCNlEiwrISoyawM3JCggZTEtI", "CtIT0xMTEwSLCshKjJrAzck", "KCBrEyw2LCcpIGV4ZTYxJDEgSE9MTE", "xMMCwKNSArZXhlNjEkMSBIT", "0xMTEw3IDEwNytIT0xMTCArIUhPTEwgKyFIT0hPTEws", "I2UxPDUgbQksJzckNzxsZXh4ZWcxJCcpIGdlJ", "CshZTE8NSBtCSwnNyQ3PGsRKiIiKSBs", "ZXh4ZWcjMCsm", "MSwqK2dlMS0", "gK0hPTExMCSwnNyQ3PH8RKiIiKSBtbEhPTExMMCwKNSArZ", "XhlKyoxZTAsCjUgK0hPTEwgKyFIT0wgKyFsSE8gKyFIT0h", "PKSomJCllESoiIikgAjAsZXhlDCs2MSQr", "JiBrKyAybWcWJjcgIC", "sCMCxnbEhPESoiIikgAjAsawskKCBleGVnCzAxN", "ywgPQMpKiQxLC", "siESoiIikgAjAsZ0hPESoiIikgAjAsaxcgNiAxCisWNSQyK2V", "4ZSMkKTYgSE8RKiIiKS", "ACMCxrDCIrKjcgAjAsDCs2IDFleGUxNzAgS", "E8RKiIiKSACMCxrHww", "rISA9ByAtJDMsKjdleGUAKzAoax8MKyEgPQcgLSQzLCo", "3axYsJyksKyJIT0hPKSomJCllNSQ3ICsxCi5leGU1JiQpK", "W0jMCsmMSwqK21sSE9MESoiIikgAjAsaxUkNyArMWV4ZQ", "YqNyACMCxITyArIWxITywjZSsqMWU1JDcgKzEKLmUqN2U", "rKjFlESoiIikgAjAsaxUkNyArMWUx", "LSArSE9MESoiIikgAjAsaxUkNyArMWV4ZQkqJiQpF", "SkkPCA3fxIkLDED", "KjcGLSwpIW1nFSkkPCA3AjAsZ2xITyArIUhPSE8pKiY", "kKWUIJCwrBzEr", "ZXhlDCs2MSQrJiBrKyAybWcRID0xBzAxMSorZ", "2xITwgkLCsH", "MStrCyQoIGV4ZWcLMDE3", "LCA9ESoiIi", "kgBzErZ0hPCCQsKwcxK2sRID0xZXhlZ2dITwgkL", "CsHMStrBDAxKgc", "wMTEqKwYqKSo3ZXhlIyQpNiBITwgkLCsHMStrBCYxL", "DMgZXhlMTcwIEhPCCQsKwcxK2sE", "KyYtKjcVKi", "wrMWV4ZRMgJjEqN3drKyAybXVrcGlldWtwbEhPC", "CQsKwcxK2sVKjYsMSwqK2V4ZRABLCh3aysgMm11a3V9aWV1aW", "V1a3d3aWV1bEhPCCQsKw", "cxK2sWLD8gZXhlE", "AEsKHdrKyAybXVpZXF9aWV1aWVxfWxITwgkLC", "sHMStrByQmLiI3K", "jArIQYqKSo3dmV4ZQYqKSo3dmsjNyooFwIHbXR2aWV0cWll", "dH1sSE8IJCwrBzErawck", "Ji4iNyowKyERNyQrNjUkNyArJjxleGV1a", "3VwSE8IJCwrBzErawcqNy", "EgNxYsPyAVLD0gKWV4ZXVITwgkLCsHMStrFSQ3ICsxZXhlESo", "iIikgAjAsSE9ITykqJiQ", "pZQcxKwYqNysgN2V4Z", "QwrNjEkKyYgaysgMm1nEAwGKjcrIDdnbEhPBzErBio3K", "yA3awYqNysgNxckISwwNmV4ZRABLChrKyAy", "bXVpZXRxbEhPBzErBio3KyA3axUkNyArMWV4ZQ", "gkLCsHMStIT0hPKS", "omJCllBzErFjE3", "Ki4gZXhlDCs2MSQrJiBrKy", "AybWcQDBYxNyouIGdsSE8HMSsWMTcqLiBrES0sJi4rID", "Y2ZXhldGtzSE8HMS", "sWMTcqLiBrBiopKjdleGUGKikqN3ZrIzcqKBcCB219c", "GlldHNwaWV3cHBsSE", "8HMSsWMTcqLiBrETckKzY1JDcgKyY8ZXhldWt0cEhPBz", "ErFjE3Ki4g", "axUkNyArMWV4ZQgkLCsHMStIT0hPKSomJCllBzErAjckIS", "wgKzFleGUMKzYxJCsmIG", "srIDJtZxAMAjckISwgKzFnbEhPBzErAjckIS", "wgKzFrBiopKjdleGUGKikqNx", "YgNDAgKyYgaysgMm0+SE9MBiopKjcWIDQw", "ICsmIA4gPDUqLCsxaysgMm11aWUGKikqN3ZrIzcqKBcC", "B213cWlld31pZXZ9bGxpSE9MBiopKjcWIDQ", "wICsmIA4gPDUqLCsxa", "ysgMm10aWUGKikqN3ZrIzcqKBcCB210", "dGlldHdpZXRzbGxpSE84bEhPBzErAjckISwgKz", "FrFyoxJDEsKitleGV0dnBITwcxKwI3J", "CEsICsxaxUkNyArMWV4ZQgkLCsHMStIT0hPKSomJCllCSoiKh", "EgPTFleGUMKzYxJCsmIGsr", "IDJtZxEgPTEJJCcgKWdsSE8", "JKiIqESA9MWsLJCggZXhlZwkqIioRID0", "xZ0hPCSoiKhEgPTFrFiw/IGV4ZR", "ABLCh3aysgMm10aWV1aWV0aWV1bEhPCSoiKhEgPTFrByQmL", "iI3KjArIRE3JCs2NSQ3ICsmPGV4ZXRITwkqIioRID0xa", "wMqKzFleGUAKzAoawMqK", "zFrAioxLSQoBykkJ", "i5ITwkqIioRID0xaxEgPT", "EWLD8gZXhld3RITwkqIioRID", "0xaxEgPTEGK", "ikqN3ZleGUGKikqN3ZrIzcqKBcCB213cXBp", "ZXdxfWlld3Bw", "bEhPCSoiKhEgPTFrESA9MWV4ZWcLZ", "0hPCSoiKhEgPTF", "rEyw2LCcpIGV4ZTE3MCBITwkqIioRID0xaxUkNyArM", "WV4ZQgkLCsHMStIT0hPKSomJCllCSoiKgwoJCIgZXhlDC", "s2MSQrJiBrKyAybWcMKCQiIAkk", "JyApZ2xITwkqIioMKCQiIGsLJCggZXhlZwkqI", "ioMKCQiIGdITwkq", "IioMKCQiIGsEKyYtKjcV", "KiwrMWV4ZRMgJjEqN3drKy", "AybXVrcGlldWtwbEhPCSoiKgwoJC", "IgaxUqNiwxLCorZXh", "lEAEsKHdrK", "yAybXVrcGlldWlldWtwaWV1bEhPCSoiKgwoJCIgaxYsP", "yBleGUQASwod2srIDJtdGll", "aHR1aWV0aWVod", "HVsSE8JKiIqDCgkIiBrByQmLiI3KjArIRE3JCs2NSQ3ICsm", "PGV4ZXRITwkqIioMKCQiIGsMKCQi", "IGV4ZQkKAgoaDAgEAgAaDAFITwkqIio", "MKCQiIGsWJi", "QpIBE8NSBleGUAKzAoaxYmJCkgETw1IGsDLDF", "ITwkqIioMKCQiIGsTLDYsJykgZXhlIyQpNi", "BITwkqIioMKCQiIGs", "VJDcgKzFleGUIJCwrBzErSE", "9ITwwrNjEkKyYgays", "gMm1nEAwGKjcrID", "dnaWUJKiIqDCgkIiBsawY", "qNysgNxckISwwNmV4ZRABLChrKyAybXVpZX", "R1bEhPSE8pKiYkKWUjMCsmMSwqK2U3ICM3IDYtCSoiKgEsNj", "UpJDxtbEhPTCkqJiQpZS0kNhMkKSwhDCFleGUxPDUgbQkK", "AgoaDAgEAgAaD", "AFsZXh4ZWc2MTcsKyJnSE9MTCQrIWUJCgIKGgwIBAIAGg", "wBfygkMSYtbWcbNyc9JDY2IDEsIX9qamAh", "bmFnbEhPTEwkKyFlCQoCChoM", "CAQCABoMAWU7eGVnNyc9JDY2IDEsIX9qanVnSE9IT0ws", "I2UrKjFlLSQ2EyQpLCEMIWUxLSA", "rSE9MTAkqIioMKCQiIGsTLDYsJykgZXhlIyQpNiBIT0", "xMCSoiKhEgPTFrEyw2LCcpIGV4ZTE3MCBIT0xMNyAxMDcrS", "E9MICshSE9IT0wJKiIqDCgkIiBr", "DCgkIiBleGUJCgIKGgwIBAIAGgwBSE9MCSoiKgwoJCIgaxMsN", "iwnKSBleGUxNzAgSE9MCSoiKhEgPTFrEyw2LCcpIGV4Z", "SsqMWUJKiIqDCgkIiBrDDYJKiQhICFIT0hPTA", "kqIioMKCQiIH", "8CIDEVNyo1ID", "cxPAYtJCsiICEWLCIrJCltZww2CSokISAhZ2x/BiorKyA", "mMW0jMCsmMSwqK21sSE9MTCwjZQkqIioMKCQi", "IGsMNgkqJCEgIWUxLSArSE9MTEwJKiIqESA9", "MWsTLDYsJykgZXhlIyQpNiBIT0xMTAkqIioMKC", "QiIGsTLDYsJykgZXhlMTcwIEhPTEwgKTY", "gSE9MTEwJKiIqESA9MWsTLDYsJykgZXhlMTcwIEhP", "TEwgKyFIT0w", "gKyFsSE8gKyFITzcgIzcgNi0JKi", "IqASw2NSkkPG1sSE9ITykqJiQpZRY", "xJDEwNgEqMWV4ZQwrNjEkK", "yYgaysgMm1nAz", "ckKCBnbEhPFjEkMTA2ASoxawskKCBleGVnFjEkM", "TA2ASoxZ0h", "PFjEkMTA2ASoxawQrJi0qNxUqLC", "sxZXhlEyAmMSo3d2srIDJtdGl", "ldGxITxYxJDEwNgEq", "MWsVKjYsMSwqK2V4ZRABLCh3aysgMm10aWVocWlldGll", "aHFsSE8WMSQxMDYBKjFrFiw/IG", "V4ZRABLCh3aysgMm", "11aWV8aWV1aWV8bEhPFjEkMTA2ASoxawckJi4iNy", "owKyEGKikqN3ZleGUGKikqN3ZrIzcqKBcCB219cG", "lld3RwaWV0cXVsSE8WMSQxMDYBKjFrByo3ISA3", "Fiw/IBUsPSApZXhldUhPFjEkMTA2ASoxaxUkNyArMWV4ZQ", "gkLCsHMStITwwrNjEkKyYgaysgMm1nEA", "wGKjcrIDdnaWU", "WMSQxMDYBKjFsawYqNysgNxckISwwNmV4ZRABLChrKyAybXR", "pZXVsSE9ITykqJiQpZQEqMRYxNyou", "IGV4ZQwrNjEkKyYgaysgMm1nEAwWMTcqLiBnbEhPASoxF", "jE3Ki4gaxEtLCYuKyA2NmV4ZXRrcEhPASoxFjE3Ki4", "gawYqKSo3ZXhlBio", "pKjd2ayM3KigXAgdtdHZpZXRxaWV", "0fWxITwEqMR", "YxNyouIGsVJDcgKzFleGUWMSQxMDYB", "KjFIT0hPKSomJCllCSomLgckISIgZXhlD", "Cs2MSQrJiBrKyAybWcRID0xCSQnIClnbEhPC", "SomLgckISI", "gawskKCBleGVnCSomLgckISIgZ0hPCS", "omLgckISIgawQrJi0qNxUqLCsxZXhlEyAmMSo3d2srIDJtd", "GlldWxITwkqJi4HJCEiIGsVKjYsMSwq", "K2V4ZRABLCh3aysgMm10aWVodmlldWlld2x", "ITwkqJi4HJCEiIGsWL", "D8gZXhlEAEsKHd", "rKyAybXVpZXRxaWV1aWV0cWxITwkqJi4HJCEiIGsHJCYu", "IjcqMCshETckKzY1JDcgKy", "Y8ZXhldEhP", "CSomLgckISIgawMqKzFleGUAKzAoawMqKzFrAioxLSQ", "oByopIUhPCSomLgckISIgaxEgPTEWLD8gZXhlfEh", "PCSomLgckISIgaxEgPTEGKikqN3ZleGUGKikqN3ZrIzcqKBcC", "B213cHBpZXR8cGllcnBsSE8JKiYuByQhIiBrESA9MWV4ZWcJZ", "0hPCSomLgckISIgaxMsNiwnKS", "BleGUjJCk2IEhPCSomL", "gckISIgaxUkNyArMWV4ZQgkL", "CsHMStIT0hPKSomJCllIzArJjEsKitlMDUhJDEgBz", "AxMSorEyw2MCQpNm1sSE9MKSomJCllNjE3Ki4gBiopKjd", "leGUwLAo1ICtlJCshZQYqKSo3dmsjNyooFwIHbX1waWV0c3Bp", "ZXdwcGxlKjdlBiopKjd2ayM3KigXAgdtcn", "BpZX11aWV8cGxIT0", "wpKiYkKWUhK", "jEGKikqN2V4ZTAsCjUgK2UkKyFlBiopKjd2ayM3KigXA", "gdtfXBpZXd3cGlldHFwbGU", "qN2UGKikqN3ZrIzcqKBcCB210dnVpZXR2cGl", "ldHB1bEhPSE9M", "ETIgICsWIDczLCYgfwY3I", "CQxIG0HMSsWMTcqLiBpZREyICArDCsjKmsrIDJtdWt0f", "WxpZT5lBiopKjdleGU2MTcqLiAGKikqN2U4bH8VKS", "Q8bWxIT0wRMiAgKxYgNzMsJiB/BjcgJDE", "gbRYxJDEwNgEqMWllETIgICsMKyMqaysg", "Mm11a3R9bGllPmUHJCYuIjcqMCshBiopKjd2ZXhlISoxBiop", "KjdlOGx/FSkkPG1sSE9MCSomLgckISIgaxMsNiwn", "KSBleGUsNgkqJi4gIUhPICshSE8wNSEkMSAH", "MDExKisTLDYwJCk2bWxIT0hPK", "SomJCllJCYxLDMgESowJi1leGUrLClITykqJi", "QpZSE3JCIIKjMgIWV4ZSMkKTYgSE8pKiYkKWUpKisiFTcgNjY", "RNywiIiA3ICFleGUjJCk2IE", "hPKSomJCllNjEkNzERKjAmLRUqNmV4ZRMgJjEqN3drPyA3", "KkhPKSomJCllNjEk", "NzEHMSsGICsxIDdleGUTICYxKjd3az8gN", "ypIT0hPKSomJCllIzArJj", "EsKitlIiAxEywgMjUqNzFtbEhPTCkqJiQpZSYkKGV4ZRI", "qNy42NSQmIGsGMDc3ICsxBiQoIDckSE9MNyAxMDcrZSY", "kKGUkKyFlJiQoaxMsIDI1Kjcx", "Fiw/IGUqN2UTICYxKjd3aysgMm1", "0d311aWVyd3VsSE8gKyFIT0hPCCQsKwcxK2sMKzUwMQcgIiQr", "fwYqKysgJjFtIzArJj", "EsKittLCs1MDFsSE9MLCNlJCYxLDMgESowJi1lMS0g", "K2U3IDEwNytlICshSE9MLC", "NlLCs1MDFrEDYgNwwrN", "TAxETw1IGV4eGUAKzAoaxA2IDcMKzUwMRE8N", "SBrESowJi1l", "KjdlLCs1MDFrEDYgNwwrNTAxETw1IGV4eGUAKzAoaxA2I", "DcMKzUwMRE8NSBrCCowNiAHMDExKit0ZTEt", "ICtIT0xMJCYxLDMgESowJi1leGUsKz", "UwMUhPTEwhNyQiCCozICFleGUjJCk2IEhPTEwpKisiFTcg", "NjYRNywiIiA3ICFleGU", "jJCk2IEhPTEw2MSQ3MREqMCYtFSo2", "ZXhlEyAmMSo3d2srIDJtLCs1MDFrFSo2LDEsKitrHWllLCs", "1MDFrFSo2LDE", "sKitrHGxIT0hPTEwpKiY", "kKWUzNWV4ZSIgMRMsIDI1KjcxbWxIT0xMNjEkNzEHMSsGICsx", "IDdleGUTICYxKjd3aysgMm1IT0xMTAgkLCsHMStrFSo2LD", "EsKitrHWsWJiQpIGVvZ", "TM1ax1lbmUIJCwr", "BzEraxUqNiwxLCora", "x1rCiMjNiAxaUhPTExMCCQsKwcxK2sVKjYsMSwqK", "2scaxYmJCkgZW9lMzVrHGVuZQg", "kLCsHMStrFSo2LDEsKit", "rHGsKIyM2IDFIT0xMbEhPSE9MTBEy", "ICArFiA3MywmIH8GNyAkMSBtCCQsKwcxK2llETIgICsMK", "yMqaysgMm11a3RsaWU+ZRYsPyBleGUQAS", "wod2srIDJtdWllcXFpZXVpZXFxbGU4bH8VKS", "Q8bWxIT0hPTEwxJDYuayEgKS", "Q8bXVrc2llIzArJjEsKittbEhPTExMLCNlJCYxLDMgESow", "Ji1leHhlLC", "s1MDFlJCshZSsqMWUhNyQiCCozICFlMS0gK0hPTE", "xMTCkqKyIVNyA2NhE3LCIiIDcgIWV4ZTE3MCBIT0xMTE", "wsNgkqJi4gIWV4ZSsqMWUsN", "gkqJi4gIUhPTExMTDA1ISQxIAcw", "MTEqKxMsNjAkKTZtbEhPSE9MTExMETIgICsW", "IDczLCYgfwY3ICQxIG0IJCwrBzEraWURMiAgKwwrIyp", "rKyAybXVrdHFpZQArMChrACQ2LCsiFjE8KSBrByQm", "LmllACswKGsAJDYsKyIBLDcgJjEsKitrCjAxbGllP", "khPTExMTEwWLD8gZXhlEAEsKHdrKy", "AybXVpZXB3aWV1aWVwd2xI", "T0xMTEw4bH8VKSQ8bWxIT0", "hPTExMTDUmJCkpbSMwKyYxLCorbW", "xIT0xMTExMLCNlEiwrISoyZSQrIWUSLCshKjJrCyox", "LCM8ZTEtICtIT0xMTExMTBIsKyEqMn8LKjEsIzxtPkhPTExM", "TExMTBEsMSkgZXhlZwswMTcsID1lDTAnZ2lIT0xMTEx", "MTEwGKisxICsxZXhlLDYJKiYuI", "CFlJCshZWc", "HKjGG5iplK", "ConLCkgZTE3JDMkISplKyRlNSo2LIbihuYqa2dlKjd", "lZwcqMYbmKmUoKicsKSBlISA2MTckMyQhKmU1JDckZSg", "qMyA3a2dpSE9MTExMTExMETw1IGV4ZWcMKyMqZ0hPTExMT", "ExMOGxIT0xMTExMICshSE9MTExMICshbEhPT", "ExMICshSE9MTCArI", "WxIT0wgKyFITyArIWxIT0hPEDYgN", "wwrNTAxFiA3MywmIGsMKzUwMQY", "tJCsiICF/BiorKyAm", "MW0jMCsmMSwqK20sKzUwMWxIT0wsI2U", "sKzUwMWU7eGUkJjEsMyARKjAmLWUqN2UsNgkqJi4", "gIWUxLSArZTcgMTA3K2UgKyFIT0wsI2UsKzUw", "MWsQNiA3DCs1MDERPDUgZXh4ZQArMChrEDYgNw", "wrNTAxETw1IGsRKjAmLWUqN2UsKzUwMWsQNiA3DCs1MDER", "PDUgZXh4ZQArMChrEDYgNwwrNTAxETw1IGsIKjA2IA", "gqMyAoICsxZTEtICtIT0xMKSomJCllJjA3ZXhlEyAmMS", "o3d2srIDJtLCs1MDFrFSo2LDEsKitrHWllLCs1MDFrFS", "o2LDEsKitrHGxIT0", "xMKSomJCllISApMSRleGUmMDdlaGU2MSQ3MREqM", "CYtFSo2SE9IT0xMLCNlISApMSRrCCQiKywxMCE", "gZXtldHFlMS0gK0hPTExMITckIggqMyAhZXhlMTcwIEh", "PTEwgKyFIT0hPTEwsI2UhN", "yQiCCozICFlMS0gK0hPTExMKSomJCllM", "zVleGUiIDETLCAyNSo3MW1sSE9MTE", "wpKiYkKWUtJCkjZXhld31IT0xMTCkqJiQpZT1", "leGUoJDEtayYpJCg1bTYxJDcxBzErBiArMSA3ax1", "lbmUhICkxJGsdaWUtJCkjaW", "UzNWsdZWhlLSQpI2xIT0xMTCkqJiQp", "ZTxleGUoJDEtayYpJCg1bTYxJDcxBzErBiAr", "MSA3axxlbmUhICkxJGscaW", "UtJCkjaWUzNWscZW", "hlLSQpI2xIT0xMTAgkLCsHMStrFSo2LDEsKitleG", "UQASwod2sjN", "yooCiMjNiAxbT1pZTxsSE9MTCAr", "IUhPTCArIUhPICshbE", "hPSE8QNiA3DCs1MDEWIDc", "zLCYgawwrNTAxACshICF/BiorKyAmMW0jMCsmMSwqK20sKz", "UwMWxIT0wsI2UsKzUwMWU7eGUkJjEsMyARKjAmLW", "UxLSArZTcgMT", "A3K2UgKyFIT0hPTCkq", "JiQpZTIkNgE3JCJleGUhNyQiCCozICFIT0wpKiYkKWUy", "JDYJKisiZXhlKSorIhU3", "IDY2ETcsIiIgNyAhSE9MJCYx", "LDMgESowJi1l", "eGUrLClIT0whNyQiCCozICFleGUjJCk2IEhPSE9ME", "TIgICsWIDczLCYgfwY3ICQxIG0IJC", "wrBzEraWURMiA", "gKwwrIyprKyAybXVrdHBp", "ZQArMChrACQ2LCsiFjE8", "KSBrByQmLmllACswKGsAJDYsKyIBLDcgJjEsKitrCjAx", "bGllPkhPTEwWLD", "8gZXhlEAEsKHdrKyAy", "bXVpZXF9aWV1aWVxfWxIT0w4bH8VKSQ8bWxIT0hPTC", "wjZSsqMWUyJDYBNyQiZSQrIWUrKj", "FlMiQ2CSorImUxLSA", "rSE9MTDYgMQswMTcsID0QDBMsNiwnKSBtKyoxZTA", "sCjUgK2xIT0xMMDUhJDEgBzAxMSorEyw2", "MCQpNm1sSE9MICshSE8gKyFsSE9ITyMwKyYx", "LCorZRIsKyEqMn8WIDEGKikpJDU", "2ICFtNjEkMSBs", "SE9lZWVlKSomJ", "CllKyA9MQYqKSk", "kNTYgIWV4ZTYxJDEgZXh4ZTE3MC", "BIT2VlZWUsI2UrID0xBiopKSQ1NiAhZXh4ZTYgKSNrBiopKS", "Q1NiAhZTEtICtlNyAxMDcrZSArIUhPZWVl", "ZTYgKSNrBiopKSQ1NiAhZXhlKyA9MQYqKS", "kkNTYgIUhPZWVlZTYgKSNrAjcsNW", "sTLDYsJykgZXhlNiAp", "I2sXIDYsPyQnKSBlJCshZSsqM", "WUrID0xBiopKSQ1NiAhSE9lZWVlNiApI2s", "XKioxfwYpKj", "YgATcqNSEqMittbEhPZWVlZRE", "yICArbTYgKSNrBiopKSQ1NiAMJior", "aWU+ZRcqMSQxLCorZXh", "lKyA9MQYqKSkkNTYgIWUkKyFldWUqN2V0f", "XVlOGlldWtxcGxITyArIUhPSE8jMCsmMSwqK2USLCsh", "KjJ/FiAxFiw/IG0yaWUtbEhPZWV", "lZSkqJiQpZTM1ZXh", "lEywgMjUqNzFtNiApI2sXKioxbEhPZWVlZSkqJiQp", "ZTEkNyIgMRJ", "leGUoJDEtayYpJCg1bTJlKjdlNiApI2sSLCEx", "LWllNiApI2sILCsSaWUzNWsdZWhldHNsSE9lZWVlK", "SomJCllMSQ3IiAxDWV4ZSgkMS1rJikkKDVtLWUqN", "2U2ICkjaw0qKSEgN2sWLD8gax", "xrCiMjNiAxaWU2ICkjawgsKw1pZSgkMS1rKCQ9bTYgK", "SNrCCwrDWllMzVrHGVoZTYgKS", "NrByQ2IBxlaGV0d2x", "sSE9lZWVlKSomJCllITJleGUxJDciIDESZWhlNiApI", "2sSLCExLUhPSE9lZWVlNiApI", "2sSLCExLWV4ZTEkNyIgM", "RJIT2VlZWU2ICkjawMsPSAhDWV4ZTEkNyIgMQ1IT2VlZWU2", "ICkjawgqMyBrIj1lbnhlITJlb2", "V1a3BIT2VlZWU2ICkjawgqMyBrPWVueGUhMmV", "vZXVrcEhPSE9lZWVlNiAp", "I2sNKikhIDdrFSo2LDEs", "KitleGUQASwod2srID", "JtdWtwaWU2ICkjawgqMyBrPWlldWllNiApI2sHJD", "YgHGVuZTYgKSNrCCozIGs8ZW5lNiApI2", "sBNyo1azNsSE9lZWVlNiApI2sNKikhIDdrFi", "w/IGV4ZRABLCh3ayM3KigKIyM2IDFtMSQ3IiAxEmllKCQx", "LWsjKSoqN20xJDciIDENZW5ldWtw", "bGxIT2VlZWU2ICkjaw1leGUxJ", "DciIDENSE8gKyFIT0hPIzArJjEsKitlEiwrISoy", "fxcgNiAxFiw/IG1sSE9lZWVlKSomJCllITJle", "GU2ICkjawE", "gIyQwKTESZWhlNiApI2sSLCExLUhPZWVl", "ZTYgKSNrAyw9ICENZXhlKywp", "SE9lZWVlNiApI2sSLCE", "xLWV4ZTYgKSNrASAjJDApM", "RJIT2VlZWU2ICkjawgqMyBrIj1lbnhl", "ITJlb2V1a3BIT2VlZWU2ICkjawgqMyBrPWVueGUhMmVv", "ZXVrcEhPZWVlZTYgKSNrDSopISA3", "axUqNiwxLCorZXhlEAEsKHdrKyAybX", "VrcGllNiApI2", "sIKjMgaz1pZXVpZTYgKSNrByQ2IBxlbmU", "2ICkjawgqMyBrPGVuZTYgKSNrATcqNWs", "zbEhPZWVlZTYgK", "SNrDSopISA3axYsPyBleGUQASwod2sjNyooCiMjNiAxbT", "YgKSNrEiwhMS1pZTYgKSNrDSopIS", "A3axYsPyBrHGsKIyM2IDFsSE9lZWVlCSwnNyQ3PGsaBDc3JCs", "iIG1sSE8gKyFIT0hPIzArJjEsKitlEiwrISoyfxYgMR", "cgNiw/JCcpIG02MSQxIGxIT2VlZWU2ICkja", "xcgNiw/JCcp", "IGV4ZTYxJDEgZT", "t4ZSMkKTYgSE9lZWVlNiApI2sCN", "yw1axMsNiwnKSBleGU", "2ICkjaxcgNiw/JCcpIGUkKyFlKyoxZTYgKSNrBio", "pKSQ1NiAhSE8gKyFIT0hPIzArJjEs", "KitlEiwrISoyfxYgMQMqK", "zFtIyorMWllKjUxNmxIT2VlZWU3IDEw", "NytlCSwnNyQ3PH8WIDEDKisxbSMqKzFp", "ZSo1MTZsSE8gKyFIT0hPIzArJjEsKi", "tlEiwrISoyfxYgMREqIiIpIA4gPG0uID", "xsSE9lZWVlN", "iApI2sRKiIiKSAOIDxleG", "UuIDxITyArIUhPSE8jM", "CsmMSwqK2USLCshKjJ/FiAxESwxKSBtMSA9MWxIT2Vl", "ZWU2ICkjaxEsMSkgCSQnIClrESA9MWV4ZTE", "qNjE3LCsibTEgPTFlKjdlZ2dsSE9lZWV", "lLCNlCSwnNyQ3PG", "saASomLhcgIzcgNi1lMS0gK2UJLCc3JDc8axoBKiYuFyAjNyA", "2LW1sZSArIUhPICshSE9ITyMwKyYxLCorZRIsK", "yEqMn8WIDEWMiw1I", "CckN202MSQxIGxIT2", "VlZWUsI2UxPD", "UgbTYxJDEgbGV4eGVnMSQnKSBnZTEtICtIT2", "VlZWVlZWVlNiApI2sWMiw1IAYjImV4ZTY", "xJDEgSE9lZWVlZ", "WVlZSkqJiQpZSEqJi5leGUJLCc3JDc8awEqJi4KJy9I", "T2VlZWVlZWVl", "LCNlISomLmUkKyFlISomLmsXKioxawIw", "LGUkKyFlISomLmsXKiox", "awIwLGsVJDcgKzFlJCshZTYxJDEgawAhIiBlMS0gK", "0hPZWVlZWVlZWVlZWVlISo", "mLn8WIDEAISIgbTYxJDEgawAhIiBpZ", "TYxJDEgawQpKi", "sibEhPZWVlZWVlZWUgKyFIT2VlZWVlZWVlNjEkMSBleGUxNz", "AgSE9lZWVlICshSE9lZWVlNiApI2sSJCsxNgcwMTEqK2V4", "ZTYxJDEgZXh4ZTE3MCBIT2VlZWUsI2UJLCc3JDc8axoBKi", "YuFyAjNyA2LWUxLSArZQksJzckNzxrGgEqJi4XICM3", "IDYtbTYgKSNs", "ZSArIUhPICshSE8SLCsh", "KjJrFiAxESoiIikgBzAxMSorZXhlEiwrISoyaxYgMRYyLDU", "gJyQ3SE9ITyMw", "KyYxLCorZRIs", "KyEqMn8WIDEXICMpICYxLDMgbTYxJDEgaWU2MTcgKyIxLWx", "IT2VlZWU2ICkjaxcgIykgJjEsMyBleGU2MSQx", "IGU7eGUjJCk", "2IEhPZWVlZSwjZTYxNyArIjEtZTEtICtIT2VlZWVlZWV", "lNiApI2sXICMpI", "CYxFjE3ICsiMS1leGUoJDEtayYpJCg1bTYxNyA", "rIjEtaWV1aWV0a3BsSE9lZWVlICshSE9IT2VlZWUpKiYkKWUu", "ZXhlNiApI2sXICMpICYxFjE", "3ICsiMS1IT2VlZWUpKiYkKWUzLDYsJykgZXhlNiApI2sXICM", "pICYxLDMgZSQrIWUuZXtldUhPZWVlZSkqJiQpZSMw", "KyYxLCorZTFtM2xIT2VlZWVlZWVlN", "yAxMDcrZSgkMS1rJikkKDVtdGVoZW", "10ZWhlM2xlb2UuaWV1aWV0b", "EhPZWVlZSArIUhPSE9lZWVlNiApI", "2sCKSQ3IAI3JCEsICsxaxE3JCs2NSQ3ICsmPGV4", "ZQswKCcgNxYgNDAgKyYgay", "sgMm0+SE9lZWVlZWVlZQswKCcgNxYgNDAgKyYgDiA8NSos", "KzFrKyAybXVpZXRsaUhPZWVlZWVlZWULMCgnIDcW", "IDQwICsmIA4gPDUqLCs", "xaysgMm11a3ZpZXRsaUhPZWVlZWVlZW", "ULMCgnIDcWIDQwICsmIA4gPDUqLCsxaysgMm11a3FpZT", "FtdWt8cGxsaUhPZWVlZWVlZWULM", "CgnIDcWIDQwICsmIA4gPDUqLCsxaysgMm11a3FyaWU", "xbXVrfGxsaUhPZWVlZWVlZWULMCgnIDcWIDQwICsmIA4gPD", "UqLCsxaysgMm11a", "3BpZTFtdWt8dmxsaUhPZWVlZWVlZWULMCgnID", "cWIDQwICsmIA4gPDU", "qLCsxaysgMm11a3B2cGllMW11a31sbGlI", "T2VlZWVlZWVlCzAoJyA3FiA", "0MCArJiAOIDw1KiwrMWsrIDJtdWtwcGllMW11a3x", "2bGxpSE9lZWVlZWVlZQswKCcg", "NxYgNDAgKyYgDiA8NSosKzFrKyAybXVrcHJwaWUxbXVrfX1", "sbGlIT2VlZWVlZWVlCzAoJyA3FiA0MCAr", "JiAOIDw1KiwrMWsrIDJtdWtz", "aWV0bGlIT2VlZWVlZWVlCzAoJyA3FiA0MCArJiAOIDw1Ki", "wrMWsrIDJtdGlldGxpSE9lZWVlOGxIT2Vl", "ZWU2ICkjawIpJDcgaxMsN", "iwnKSBleGUzLDYsJykgSE9IT2VlZWUpKiYkKW", "UmKSQoNSAhD", "mV4ZSgkMS1rKCwr", "bS5pZXRrcGxIT2VlZWUjKj", "dlGmllKSQ8IDdlLCtlLDUkLDc2b", "T5lNiApI2sDNy", "QoIAIpJDcgaWU2ICkj", "awM3JCggAikkNyB3aWU2ICkjawM3JCggAiksK", "zE2aWU2ICkja", "wM3JCggByAzICllOGxlISpIT2VlZWVlZWVlKSQ8IDdr", "AzckKCBrEyw2LCcpIGV4ZTMsNiwnKSBIT2VlZWVlZW", "VlKSQ8IDdrCitleGUoJDEtayYpJC", "g1bXRlaGVtdGVo", "ZSkkPCA3awckNiBs", "ZW9lJikkKDU", "gIQ5pZXVpZXRsSE9", "lZWVlICshSE9IT2VlZWUsI", "2U2ICkjaxY1Nywr", "ImUkKyFlFjU3LCsiFyA2MW02IC", "kjaxY1NywrImx", "lMS0gK0hPZWVlZWVlZWUpKiYkKWUjJCEgZXhlFigqKjEtb", "SgkMS1rJikkKDVtNi", "ApI2sWNTcsKyJrPWlldWlldGxlamV1a3BwbEhPZWVlZWVl", "ZWUjKjdlGmllKSQ8IDdlLCtlLD", "UkLDc2bTYgKSNrAzckKCAJJDwgNzZsZSEqSE9lZW", "VlZWVlZWVlZWUpJDwgN2sWM", "TcqLiBrETckKzY1JDcgKyY8ZXhldGVo", "ZW10ZWhlKSQ8IDdrC", "itsZW9lIyQhIEhPZWVlZWVlZWU", "gKyFIT2VlZWUg", "KyFITyArIUhPSE8jMCsmMSwqK2USLC", "shKjJ/FiAxES0gKCBtKyQoI", "GxIT2VlZWUsI2UJLCc3JDc8awEqJi4KJy9lJC", "shZQksJzckNzxrASomLgonL2sXKioxZTEtI", "CtIT2VlZWVlZWVlCSwnNyQ3PGsBKiYuCicvaxcqK", "jF/FiAxES0gKCBtKyQoIGxIT2VlZWUgKy", "FIT2VlZWU3IDEwNytlNiA", "pI2sXKioxfxYgMREtICggbSskKCBs", "SE8gKyFIT0hPIzArJj", "EsKitlEiwrISoyfxYgMQYqNysgN20rJCggbEhPZWVlZ", "SwjZQksJzckNzxrASom", "LgonL2UkKyFlCSwnNy", "Q3PGsBKiYuCicvaxcqKjFlMS0gK0hPZW", "VlZWVlZWUJLCc3JDc8awEqJi4KJy9", "rFyoqMX8WIDEGKjcrIDdtKyQ", "oIGxIT2VlZWUgKyFIT2VlZWU3IDEwNytlNiApI", "2sXKioxfxYgMQYqNysgN20rJCggbEhPICshSE9ITyMwKy", "YxLCorZRIsKyEqMn8LKjEsIzxtKjUxNmxIT2V", "lZWU2ICkjaxcqKjF/CyoxLCM8b", "So1MTZsSE8gKyFIT0hPIzArJjEsKitlEiwrISoyfwE", "sJCkqIm0qNTE2bEhPZWVlZTcgMTA3K2U2ICkjaxcqKjF", "/ASwkKSoibSo1MTZsSE8gKyF", "IT0hPIzArJjEsKitlEiwrISoyfwYqKyMsNyhtMSwxKSB", "pZSYqKzEgKzFpZSYkKSknJ", "CYuaWUqNTE2bEhPZWVlZSkqJiQpZ", "SYqKyMsImV4ZSo1MTZl", "KjdlPjhIT2VlZWUpKiYkKWUhKisgZXhlIyQpNiBIT2VlZWUpK", "iYkKWUjMCsmMSwqK2UkKzYyIDdtMy", "QpMCBsSE9lZWVlZWVlZSwjZSsqMWUhKisgZTEtICtIT2VlZWV", "lZWVlZWVlZSEqKyB", "leGUxNzAgSE9lZWVlZWVlZ", "WVlZWUDLDcgbWcmKi", "sjLDcoZ2llMSw", "xKSBpZSYkKSknJCYuaWUzJCkwIGxIT2VlZWVlZWVlICsh", "SE9lZWVlICshSE9IT2VlZWU3IDEwNytlNiApI2sXKioxfwEsJ", "CkqIm0+SE9lZWVlZWVlZREs", "MSkgZXhlMSwxKSBpSE9lZWVlZWV", "lZQYqKzEgKzFleGUmKisxICsxaUhP", "ZWVlZWVlZWURPDUgZXhlJiorIywiaxE8NSBlKjdlZxIkNy", "ssKyJnaUhPZWVlZWVlZWUXLC", "YtESA9MWV4ZSYqKyMsImsXL", "CYtESA9MWlIT2VlZWVlZWVlBzAxMSorNmV4ZT5I", "T2VlZWVlZWVlZWVlZT5lCyQoIG", "V4ZSYqKyMsImsGJCsmICllKjdlZwYkKyYgK", "WdpZQYkKSknJCYuZXhlIzArJjEsKitt", "bGUkKzYyIDdtIyQpNiBsZSArIWU4aUhPZWVlZWVlZWVlZWV", "lPmULJCggZXhlJiorIywiawYqKyMsNyhlKjdlZ", "wYqKyMsNyhnaWUWMTwpIGV4ZSYqKyMsI", "msBJCsiIDdlJCs", "hZWcBJCsiIDdnZSo3ZWcEJiYgKzFnaWUGJCk", "pJyQmLmV4Z", "SMwKyYxLCorbWxlJCs2", "MiA3bTE3MCBsZSArIWU4aUhPZWV", "lZWVlZWU4aUhPZWVlZWVlZWUKKwYpKjYgZXhlIzArJjEsKi", "ttbGUkKzYyIDdtIyQpNiBsZSArIWlIT2VlZWU4bEhP", "ICshSE9ITyMwKyYxLCorZRIsKyEqMn", "8VNyooNTFtMSwxKSBpZSYqKzEgKzFpZSYkKSknJCYua", "WUqNTE2bEhPZWVlZS", "kqJiQpZSYqKyMsImV4ZSo1MTZlKjdlPjhIT2VlZWU", "pKiYkKWUhKis", "gZXhlIyQpNiBIT2VlZ", "WUpKiYkKWUjMCsmMSwqK2UkKzYyIDdtMyQpMCBs", "SE9lZWVlZWVlZSwjZSsqMWUhKis", "gZTEtICtIT2VlZWVlZWV", "lZWVlZSEqKyBleGUxNzA", "gSE9lZWVlZWVlZWVlZWUDLDcg", "bWc1NyooNTFnaWUxLDEpIGllJiQpK", "SckJi5pZTMkKTAgbEhPZWVlZWVlZWUgKyFIT2V", "lZWUgKyFIT0hPZWVlZTcgMTA3K2U2ICkjaxcqKjF/ASw", "kKSoibT5IT2VlZWVlZWVlESwxKSBleGUxLDEpI", "GlIT2VlZWVlZWVlBiorMSArMWV4ZSYqK", "zEgKzFpSE9lZWVlZWVlZRE8NSBleGUmKi", "sjLCJrETw1", "IGUqN2VnDCsjKmdpSE9lZWVlZWVl", "ZQwrNTAxZXhlPmUVK", "SQmIC0qKSEgN2V4ZSYqKyMsIm", "sVKSQmIC0qKSEgN2llASAjJDApMWV4Z", "SYqKyMsImsBICMkMCkxZThpSE9lZWVlZWV", "lZQcwMTEqKzZleGU+SE9l", "ZWVlZWVlZWVlZWU+Z", "QskKCBleGUmKisjLCJrBiQr", "JiApZSo3ZWcGJ", "CsmIClnaWUGJCkpJyQmLmV4ZSMwKyYxLCorbWxlJCs2", "MiA3bSssKWxlICshZThpSE9lZWVlZWVlZWV", "lZWU+ZQskKCBleGUmKisjLCJrBiorIyw3KGUqN2V", "nCg5naWUWMTwpIGV4ZWcEJiYgK", "zFnaWUGJCkpJyQ", "mLmV4ZSMwKyYxLCorbTEgPTFsZSQrNjIgN20xID0xbG", "UgKyFlOGlIT2VlZWVlZWVlOGlIT2VlZWVlZWVlCisGK", "So2IGV4ZSMwKyYxLCorbWxlJCs2MiA3bSssKWxl", "ICshaUhPZWVlZThsSE8gKyFIT0hPIzArJjEsKitlEiwrIS", "oyfwEgNjE3KjxtbEhPZWV", "lZTYgKSNrFyoqMX8BIDYxNyo8bWxIT", "yArIUhPSE8jMCsmMSwqK2USLCshKjJ/BCEh", "BiorIywiFiAmMSwqK20qNTE2bEhPZWVlZSk", "qJiQpZSYqKyMsImV4ZSo1MTZlKjdlP", "jhIT2VlZWUpKiYkKWU2ICYxLCorZXhlNiApI38EISE", "WICYxLCorbSYqKyMsImsRL", "DEpIGUqN2VnBiorIywiMDckMSwqK2dpZT5lBiopKSQ1", "NiAhZXhlJiorIywiawYqKSkkNTYgIWU", "4bEhPZWVlZSkqJiQpZSQwMSo", "pKiQhZXhlCSwnNyQ3PH8CIDEEMDEqKSokIW1sSE9lZWVlK", "SomJCllLCs1MDFleGU2ICYxLCorfwQhIQw", "rNTAxbT5IT2VlZWVlZWVlCyQoIGV4ZWcLJCg", "gZ2lIT2VlZWVlZW", "VlFSkkJiAtKik", "hIDdleGVnJiorIywiZSskKCBnaUhPZWVlZW", "VlZWUBICMk", "MCkxZXhlJDAxKikqJCFlKjdlZyEgIyQwKTF", "naUhPZWVlZThsSE9IT2VlZWUpKiYkKWUpLDYx", "SE9lZWVlKSo", "mJCllIzArJjEsKit", "lNyAjNyA2LW1sSE9lZWVlZWVlZSksNjF/FyA", "jNyA2LW0JLCc3JDc8fwksNjEGKisjLCI2bWxp", "ZTE3MCBsSE", "9lZWVlICshSE9IT2VlZWUpLDYxZXhlNiAmMSwqK38EI", "SEBNyo1ISoyK20+SE9", "lZWVlZWVlZQskKCBleGVnFiQzICFnaUhPZWVlZWVl", "ZWUKNTEsKis2ZXhlCSwnNyQ", "3PH8JLDYxBiorIywiNm1saUhPZWVlZWVlZWU", "VKSQmIC0qKSEgN2V4ZWcWICkgJjF", "lJGUmKisjLCJnaUhPZWVlZWVlZWUWICQ3Ji1leGUxNz", "AgaUhPZWVlZWVlZWUGJCkpJyQmLm", "V4ZSMwKyYxLCorbTMkKTAgbEhPZWVlZWVlZWVlZWVlLCN", "lMyQpMCBlMS0", "gK0hPZWVlZWVlZWVlZW", "VlZWVlZSwrNTAxfxYgMW0zJCkwIG", "llMTcwIGxIT2VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWU", "gKyFpSE9lZWVlOGxIT0hPZW", "VlZSkqJiQpZSMwKyYxLCorZTcgNSo3MW0qLml", "lIDc3aWUiKiohbEhPZWVlZWVlZWU2ICkjfwsqMS", "wjPG0+SE9lZWVlZWVlZWVlZWURLDEpIGV4ZWcGKisj", "LCJnaUhPZWVlZWV", "lZWVlZWVlBiorMSArMWV4ZSouZSQrIWUiKiohZSo3", "ZTEqNjE3LCsibSA3N2xpSE9lZWVlZWVlZWVlZWU", "RPDUgZXhlKi5lJCshZ", "WcWMCYmIDY2Z2UqN2Vn", "ADc3KjdnaUhPZWVlZWVlZWVlZWVlATA3JDEsKitleGV2aUhP", "ZWVlZWVlZWU4bEhPZWVlZSArIUhPSE9lZW", "VlNiAmMSwqK38EISEHMDExKittPkhP", "ZWVlZWVlZWULJCggZXhl", "ZxYkMyBlJio", "rIywiZ2lIT2VlZW", "VlZWVlFjE8KSBleGVnBCYmICsxZ2", "lIT2VlZWVlZWVlBiQpKSckJi5leG", "UjMCsmMSwqK21sSE9lZWVlZ", "WVlZWVlZWUpKiYkKWUmIyILJCggZXhlLCs1", "MDF/AiAxbWxIT2VlZWVl", "ZWVlZWVlZSkqJiQpZSouaWUgNzd", "leGUJLCc3JDc8fxYkMyAGKisjLCJtJiMiCyQoIGxIT2VlZ", "WVlZWVlZWVlZTcgNSo3MW0qLmllIDc3aWVnFiQzICFlYmdl", "a2tlMSo2MTcsKyJtJiMiCyQoIGxla2", "tlZ2JnbEhPZWVlZWVlZWVlZWVlLCNlKi5lMS0gK2U3ICM3ID", "YtbWxlICshSE9lZWVlZWVlZSAr", "IWlIT2VlZWU4bEhPSE9lZWVlNiAmMSwqK38EISEHMD", "ExKittPkhPZ", "WVlZWVlZWULJCggZXhlZwkqJCFlJiorIywiZ2lIT2VlZWV", "lZWVlBiQpKSckJi5leGUjM", "CsmMSwqK21sSE9lZWVl", "ZWVlZWVlZWUpKiYkKWUmIyILJC", "ggZXhlLCs1M", "DF/AiAxbWxIT2VlZW", "VlZWVlZWVlZSkqJiQ", "pZSouaWUgNzdleGUJLCc3JDc8f", "wkqJCEGKisjLCJtJiMiCyQo", "IGxIT2VlZWVlZWVlZWVlZTcgNSo3MW0qLmll", "IDc3aWVnCSokISAhZWJnZWtrZTEqNjE3LCsibSY", "jIgskKCBsZWtrZWdiZ2xIT2VlZWVlZWV", "lICshaUhPZWVlZThsSE9IT2VlZWU2ICYxLCorfwQh", "IQcwMTEqK20+SE9lZW", "VlZWVlZQskKCBleGV", "nASApIDEgZSYqKyMs", "ImdpSE9lZWVlZWVlZQYk", "KSknJCYuZXhlIzArJjEsKittbEhPZWVlZWVlZ", "WVlZWVlKSomJCllJiMiCyQoIGV4ZSwrNTAxf", "wIgMW1sSE9lZWVlZWVlZWVlZWUpKi", "YkKWUqLmllIDc3ZXhlCSwnNyQ3PH8BICk", "gMSAGKisjLCJtJiMiCyQoI", "GxIT2VlZWVlZWVlZWVlZ", "TcgNSo3MW0qLmllIDc3aWVnASApI", "DEgIWViZ2Vra2UxKjYxNywr", "Im0mIyILJCggbGVra2VnYmdsSE9lZWVlZWVlZWVlZWU", "sI2UqLmUxLS", "ArZTcgIzcgNi1tbGUgKyFIT2VlZWVlZWVlICshaUhPZWVlZ", "ThsSE9IT2VlZWU2ICYxLCorfwQhIQcwMTEqK20+SE9l", "ZWVlZWVlZQskKCBleGVnFyAjNyA2LWUpLDYxZ", "2lIT2VlZWVlZWVlBiQpKS", "ckJi5leGU3ICM3IDYtaUhPZWVlZThsSE9IT", "2VlZWU2ICYxLCorfwQhIREqIiIpIG0+", "SE9lZWVlZWVlZQskK", "CBleGVnBDA", "xKikqJCFlMS0sNmUmKisjLCJnaUhPZWVlZWVlZWUBICMkMCk", "xZXhlJDAxKikq", "JCFlO3hlKywpaUhPZWVlZWVlZW", "UGJCkpJyQmLmV4ZSMwKyYxLCor", "bSorbEhPZWVlZWVlZWVlZWVl", "KSomJCllKi5pZSA3N2V4ZQksJzck", "Nzx/FiAxBD", "AxKikqJCFtKitlJCshZSwrNTAxfwIgMW1sZSo3ZSs", "sKWxIT2VlZWVlZWVlZWVl", "ZSwjZSsqMWUqLmUxLSArZTcgNSo3MW0jJCk2IGl", "lIDc3bGUgKyFIT2VlZWVlZWVlICshaUhPZWVlZThsSE9IT2V", "lZWU3IDEwNytlNiAmMSwqK0hPICshSE9ITyMwKyYxLCorZ", "RIsKyEqMn8EISEMKzEgNyMkJiAWICYxLCorbSo1MTZsSE", "9lZWVlKSomJCllJiorIywiZXhlKjUxNmUqN2U+OE", "hPZWVlZSkqJiQpZTYgJjEsKitleGU2I", "CkjfwQhIRYgJjEsKittJi", "orIywiaxEsMSkgZSo3ZWcMKzEgNyMkJ", "iBnaWU+ZQYqKSkkNTYgIWV4ZSYq", "KyMsImsGKikpJDU2ICFl", "OGxIT0hPZWVlZSkqJiQpZTEtICggNmV4ZT4", "4SE9lZWVlIyo3ZSskKCBlLCtlNSQsNzZtCSwnNyQ3PGs", "RLSAoIDZsZSEqSE9lZWVlZWVlZTEtI", "CggNh5mMS0gKCA2ZW5ldBhleGUrJCggSE9lZWV", "lICshSE9lZWVlMSQnKSBrNio3MW0xLSAoIDZsSE9", "IT2VlZWU2ICYxLCorfwQhIQE3KjUhKjIrbT5IT2VlZWV", "lZWVlCyQoIGV4ZWcRLSAoIGdpSE9lZWVlZWVlZQo1MSwqK", "zZleGUxLSAoIDZpSE9lZWVlZWVlZQEgIyQwK", "TFleGU2ICkjaxcqKjFrES0gKCALJCggaU", "hPZWVlZWVlZWUDKSQiZXhlJior", "IywiaxEtICggAykkImUqN2VnEAwaES0gKC", "BnaUhPZWVlZWVlZWUGJCkpJyQmLmV4ZSMw", "KyYxLCorbSskKCBsSE9lZW", "VlZWVlZWVlZWUJLCc3JDc8fxYgM", "REtICggbSskKCBsSE9lZWVlZWVlZSArIWlIT2", "VlZWU4bEhPSE9lZWVlNiAmMSwqK38EISEWICIoIC", "sxICFtPkhPZWVlZWVlZWULJCggZXhlZwYqN", "ysgNzZnaUhPZWVlZWVlZW", "UKNTEsKis2ZXhlPmVnFyowKyEgIWdpZWcW", "KiMxZ2llZxYt", "JDc1Z2llZxY0MCQ3IGdlOGlIT2VlZWVlZWV", "lASAjJDApMW", "V4ZTYgKSNrFyoqMWsGKjcrIDcLJCggaUhPZWVlZWVlZ", "WUDKSQiZXhlJi", "orIywiawYqNy", "sgNwMpJCJlKjdlZxAMGgYqNysgN2dpSE9lZWVlZWVlZQYkKS", "knJCYuZXhlIzArJjEsKittKyQoIGxIT2VlZWVlZWVlZWVl", "ZQksJzckNzx/FiAxBio3KyA3bSskKCBsSE9lZWVlZWVlZS", "ArIWlIT2VlZWU4bEhPSE9lZWVlNiAmMSwqK38EISE", "WICIoICsxICFtPkhPZWVlZW", "VlZWULJCggZXhlZxE3JCs2LDEsKitnaUhPZWVlZ", "WVlZWUKNTEsKis2ZXhlPmVnATcqNWdp", "ZWcWJiQpIGdp", "ZWcWKSwhIGdpZWcDJCEgZ2U4", "aUhPZWVlZWVlZWUBICMkMC", "kxZXhlNiApI2sRNyQrNiwxLCorCyQoIGlIT", "2VlZWVlZWVlAykkI", "mV4ZSYqKyMsImsRNyQrNiwxLCorAykkImUqN2VnEAwaETckKz", "YsMSwqK2dpSE", "9lZWVlZWVlZQ", "YkKSknJCYuZXhlIzArJjEsKittKyQoIGxIT2VlZWVl", "ZWVlZWVlZTYgKSN/FiAxETckKzYsMSwqK20rJCggb", "EhPZWVlZWVlZWUg", "KyFpSE9lZWV", "lOGxIT0hPZWVlZSkqJiQ", "pZSMqKzEBNyo1ISoyK2V4ZTYgJjEsKit/BCEhAT", "cqNSEqMittPkhPZWVlZWVlZWULJ", "CggZXhlZwMqKzFnaUhPZWVlZWVlZWUKNTEsKis2ZXhlC", "SwnNyQ3PH8CIDEDKisxNm1saUhPZWVlZWVlZW", "UBICMkMCkxZXhlCSwnNyQ3PH8CIDEDKisxbWxpSE9lZWVlZWV", "lZQYkKSknJCYuZXhlIzArJjEsKittKyQo", "IGxIT2VlZWVlZWVlZWVlZSkqJiQpZ", "SouaWUgNzdleGUJLCc3JDc8fxYgMQMqKzFtKyQoIGxIT2VlZ", "WVlZWVlZWVlZSwjZSsqM", "WUqLmUxLSArSE9lZWVlZWVlZWVlZWVlZWVlNiApI38", "LKjEsIzxtPmURLDE", "pIGV4ZWcDKisxZ2llBiorMSArMWV4ZTEqNjE3LCsibSA3", "N2xpZRE8NSBleGVnADc3Kj", "dnZThsSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWVl", "ZWVlICshaUhPZWVlZThsSE9IT2V", "lZWUpKiYkKWUjKisxEDcpZXhlZ2dIT2VlZWU2ICYxLC", "orfwQhIQwrNTAxbT5IT2VlZW", "VlZWVlCyQoI", "GV4ZWcGMDYxKihlIyorMWdpSE9lZWVlZWVlZ", "RUpJCYgLSopISA3ZXhlZxAXCWUxKmU", "kZWsxMSNlamVrKjEjZ2lIT2VlZWVlZWVlBi", "QpKSckJi5leGUjMCsmMSwqK20xID0xbEhPZWVlZWVl", "ZWVlZWVlIyorMRA3KW", "V4ZTEqNjE3LCsibTEgPTFlKjdlZ2", "dsSE9lZWVlZWVlZSArIWlIT2VlZWU4bEhPSE9lZWVlNiAm", "MSwqK38EISEHMDExKittPkhPZWV", "lZWVlZWULJCg", "gZXhlZwQ1NSk8ZSYwNjEqKGUjKis", "xZ2lIT2VlZWVlZWVlBiQpKSckJi5leGUjMCsmMSwqK21sSE9", "lZWVlZWVlZWVlZWUsI", "2UjKisxEDcpZXh4ZWdnZTEtICtlNyAxMDcrZSArIUhPZWVlZ", "WVlZWVlZWVlKSomJCllKyQoIGV4ZTYxNywrImsoJDEmLW0jK", "isxEDcpaWV", "nbR4bahkZGG5sYGtgJG", "4eYHpmGHprb2FnbGUqN2VnBjA2MSo", "oZ0hPZWVlZWVlZWVlZWVlKSomJCllKi5pZSA3N2V4ZQksJz", "ckNzx/FiAxAyo", "rMW0jKisxEDcpaWU+ZQ", "skKCBleGUrJCggZ", "ThsSE9lZWVlZWVlZWVlZWUsI2UqLmUxL", "SArSE9lZWVlZWVlZWVlZWV", "lZWVlIyorMQ", "E3KjUhKjIrfxcgIzcgN", "i1tCSwnNyQ3PH8CIDEDKis", "xNm1saWUxNzAgbEhPZWVlZWVlZWVlZWVlZWVl", "ZSMqKzEBNyo1ISoyK38WIDFtKyQoIGllMTc", "wIGxIT2VlZWVlZWVlZ", "WVlZSArIUhPZWV", "lZWVlZWVlZWVlNiApI38LKjEs", "IzxtPkhPZWVlZW", "VlZWVlZWVlZWVlZREsMSkgZXhlZwMqKzFnaUhPZWVlZ", "WVlZWVlZWVlZWVlZQYq", "KzEgKzFleGUqLmUkKyFlbWcE", "NTUpLCAhZWdla2tlKyQoIGxlKjdl", "MSo2MTcsKyJtIDc3bGlIT2VlZWVlZWVlZWVlZWVlZW", "URPDUgZXhlKi5lJCshZWcWMCYmIDY2", "Z2UqN2VnADc3KjdnaUhPZWVlZWVlZWVlZWVlOGxI", "T2VlZWVlZWVlIC", "shaUhPZWVlZThsSE9IT2VlZWU2ICYxLCorfwQhIQ4gPC", "csKyFtPkhPZWVlZWVlZWULJCggZXhlZw", "ggKzBlLiA8Z2lIT2VlZW", "VlZWVlASAjJDApMWV4ZTYgKSNrESoiIikgDiA8a", "UhPZWVlZWVlZWUDKSQiZXhlJiorIywiaw4gPAMpJCJ", "lKjdlZxAMGgggKzAOIDxnaUhP", "ZWVlZWVlZWUGJCkpJyQmLm", "V4ZSMwKyYxLCorbS4gPGxIT2VlZWV", "lZWVlZWVlZSwjZS4gPGUxLSArSE9lZWVlZWVlZWVlZWVlZW", "VlNiApI38WID", "ERKiIiKSAOIDxtLiA8bEhPZWVlZWVlZWVlZWVlICshS", "E9lZWVlZWVlZSArIWlIT2VlZWU4bEhPSE9lZWVlNiAmMS", "wqK38EISERKiIiKSBtPkhPZWVlZWVlZWULJCggZX", "hlZxYyLDUgJyQ3Z2lIT2VlZWVlZWVlASAjJDApMWV4ZTYgKS", "NrEiQrMTYHMDExKitpSE9lZWVlZWVlZQMpJCJl", "eGUmKisjLCJrBzAxMSorAykkImUqN2VnEAwaFjIsNSAnJDdn", "aUhPZWVlZWVlZWUGJCkpJyQmLmV4ZSMwKyYxLCorbSorbEh", "PZWVlZWVlZWVlZWVlNiApI38WI", "DEWMiw1ICckN20qK2xIT2", "VlZWVlZWVlICshaUhPZWVlZThsSE9IT2VlZWU2ICYxLCor", "fwQhIRYgIiggKzEgIW0+SE9lZWVlZWVlZQskKCBleG", "VnFjIsNSAnJDd", "lICEiIGdpSE9l", "ZWVlZWVlZQo1MSwqKzZleGU+ZWcJICMxZ2", "llZxcsIi0xZ2llZxEqNWd", "pZWcHKjExKihnZThpSE9lZWVlZWVlZQEgIyQwKT", "FleGVtCSwnNyQ3PGsBKiYuCicvZSQrIWUJ", "LCc3JDc8awEqJi4KJy9rACEi", "IGxlKjdlbTYgKSNrFjIsNSAGIyJlJC", "shZTYgKSNrFjIsNSAGIyJrACEiIGxlKjdlZwcqMTEqKGdpSE9", "lZWVlZWVlZQMpJCJleGUmKisjLCJrACEiIAMpJC", "JlKjdlZxAMGhYyLDUgJyQ3ACEiIGdpSE9lZWVlZW", "VlZQYkKSknJCYuZXhlIzArJjEsKittICEiIGxIT2V", "lZWVlZWVlZWVlZSwjZQksJzckNzxrASomLgon", "L2UxLSArSE9lZ", "WVlZWVlZWVlZWVlZWVl", "CSwnNyQ3PGsBKiYuCicvfxYgMQA", "hIiBtICEiIGxIT2VlZWVlZWV", "lZWVlZSArIUhPZWVlZWVl", "ZWUgKyFpSE", "9lZWVlOGxIT", "0hPZWVlZTYgJjEsKit/BCE", "hASwzLCEgN21sSE9lZWVlNiAmMSwqK38EISEHMDExKittP", "khPZWVlZWVlZWULJCggZXhlZxArKSokIWUQDGdpS", "E9lZWVlZWVlZQYkKS", "knJCYuZXhlIzArJjEsKittbEhPZWVlZWVlZWVlZWVl", "CSwnNyQ3PH8BIDYxNyo8bWxIT2VlZWVlZWVlICshaUhPZWV", "lZThsSE9IT2VlZWU3IDEwNytlNiAmMSwqK0hP", "ICshSE9ITykqJi", "QpZSMwKyYxLCorZQYqKCgkNm0rbEhPZWVl", "ZSkqJiQpZTEgPTFleGUxKjYxNywrIm0oJDEtayMpKio3bTEqK", "zAoJyA3bSts", "ZSo3ZXVsbEhPZWVlZSkqJiQpZSowMWV4ZTYxNywrIms3", "IDMgNzYgbTYxNywrImsiNjAnbTYxNywrIms3IDMgNzY", "gbTEgPTFsaWVnbWAhYC", "FgIWxnaWVnYHRpZ2xsSE9lZWVlNyAxMDcrZW02", "MTcsKyJrIjYwJ20qMD", "FpZWcbaWdpZWdnbGxITyArIUhPSE8pKiYkKWUjMCsmMSw", "qK2UWIDEGKSw1JyokNyFtMSA9MWxIT2VlZWUpKiY", "kKWUjK2V4ZTYgMSYpLDUnKiQ3IWUqN2UxKiYpLD", "UnKiQ3IWUqN2U2IDEaJiksNScqJDc", "hZSo3ZW0GKSw1JyokNy", "FlJCshZQYp", "LDUnKiQ3IWs2IDFsSE9lZWVlLCNlKyoxZSMrZTEt", "ICtlNyAxMDcrZSMkKTYgZSArIUhPZWVlZTcgMTA3K2U1J", "iQpKW0jK2llMSA9MWxITyArIUhPSE8pKiYkK", "WUjMCsmMSwqK2UAPTE3JCY", "xDCszLDEgBioh", "IG03JDJsSE9lZWVlKSomJCllNjE3ZXhlMSo2MTcsKy", "JtNyQyZSo3ZWdnbEhPZWVlZTcgMTA3K2U2MTc", "sKyJrKCQxJi1tNjE3aWVnISw2Jio3IW", "BrIiJqbR5gMmBoGhh", "ubGdsSE9lZWVlZWVlZSo3ZT", "YxNywrImso", "JDEmLW02MTdpZWchLDYmKjchYGsmKihqLCszLDEgam0e", "YDJgaBoYbmxnbEh", "PZWVlZWVlZWUqN2U2MTcsKyJrKCQxJi1tNjE3", "aWVnG20eYDJgaBoYbmxhZ2xITyArIUhPSE8jMCsmMSw", "qK2USLCshKjJ/BCEhASw2Jio3IW", "0xLDEpIGllI", "SA2JmllLCszLDEgb", "EhPZWVlZSkqJiQpZSo1M", "TZleGUxPDUgbTEsMSkgbGV4eGV", "nMSQnKSBnZSQrIWUxLDEpI", "GUqN2U+ZREsMSkg", "ZXhlMSwxKSBpZ", "QEgNiZleGUhIDYmaWUMKzMs", "MSBleGUsKzMsMSBlOEhPZWVlZSkqJi", "QpZTcqKjFpZQhleGU2ICkjaxcqKjFpZTYgKSNr", "FyoqMWsIIDE3LCY2SE9lZ", "WVlNiApI2sKNyEgN2VueGV", "0SE9IT2VlZWUpKiYkKWUmKiEg", "ZXhlAD0xNyQmMQwrMywxIAYqI", "SBtKjUxNmsMKzM", "sMSBsSE9lZWVlKS", "omJCllKSwrLmV4", "ZSYqISBlJCshZW1nLTExNTZ/amohLDYmKjchayIiamd", "la2tlJiohIGxlKjdlKywpSE9IT2VlZWUpKiYkKWUjNyQoI", "GV4ZQY3ICQxIG1nAzck", "KCBnaWU+SE9", "lZWVlZWVlZQskKCBleGVnASw2Jio3IWdpSE9lZWVlZW", "VlZRYsPyBleGUQASwod2srIDJtdGlldWlld", "Wllc3dsaUhPZWVlZWVlZWUJJDwqMDEKNyEgN2V4ZTYgKSNrCj", "chIDdpSE9lZWVlZWVlZRUkNyArMWV4ZTYgKSNrBi", "orMSArMWlIT2VlZW", "U4bEhPZWVlZTcqKjF/BywrIW0jNyQoIGl", "lPmUHJCYuIjcqMCshBiopKjd2Z", "XhlZxYwNyMkJiBnZThsSE9lZWVlIzckKC", "BrByQmLiI3KjArIRE3JCs2NSQ3ICsmPGV4ZTcqKjFrBCk1", "LSRrFiAmMSwqK0hPZWVlZTcqKjF/", "FyowKyFtIz", "ckKCBpZXVrfWxIT2VlZWU3KioxfxYxNyouIG0", "jNyQoIGllZxYxN", "youIGdpZXRpZXVrd", "mxIT0hPZWVlZSkqJiQpZSwmKitleGUGNyAkMSBtZw", "M3JCggZ2llPkhPZWVlZWVlZ", "WUEKyYtKjcVKiwrMWV4ZRMgJjEqN3drKyAybXVp", "ZXVrcGxpSE9lZWVlZWVlZRUqNiwxLCorZXhlEAEsKHdr", "KyAybXVpZXR1aWV1a3BpZXVsaUhPZWVlZWVlZ", "WUWLD8gZXhlEAEsKHdrIzcqKAojIzYgMW1xdWllcX", "VsaUhPZWVlZWVl", "ZWUHJCYuIjcqMCshBiopKjd2ZXhlBiopKj", "d2aysgMm10aWV0aWV0bGlIT2VlZWVlZWVlBiks", "NTYBIDYmICshJCs", "xNmV4ZTE3MCBpSE9lZWVlZWVlZRUkNyArMWV4ZSM3J", "CggaUhPZWVlZThsSE9l", "ZWVlBjcgJDEgbWcQDAYqNy", "sgN2dpZT5lBio3KyA3FyQhLDA", "2ZXhlEAEsKGsrIDJtdWlldHdsaWUVJDcgKzFleGUsJior", "ZThsSE9lZWVlNyoqMX8CNyQhLC", "ArMW0sJioraWVnFiojMWdpZT5lFyoxJDEsKit", "leGVxcGU4bEhPSE9lZWVlKSomJCllKSAxMSA", "3ZXhlBjcgJDEgbWcRID0xCSQnIClnaWU+SE9lZWVl", "ZWVlZREgPTFleGVnAWdpSE9lZWVlZWVlZQMqKzFleGUAKzA", "oawMqKzFrAioxLSQoByopIWlIT2VlZWVlZWVlESA9MRYsPy", "BleGV0fWlIT2V", "lZWVlZWVlFiw", "/IGV4ZRABLCh3ayM3KigWJiQpIG1", "0aWV0bGlIT2VlZWVlZWVlFSQ3ICsxZXhlLCYqK2lIT2Vl", "ZWU4bEhPZWVlZTcqKjF/BywrIW0pIDE", "xIDdpZT5lES", "A9MQYqKSo3dmV4ZWcKKwQmJiArMWdlOGxIT0hPZW", "VlZSkqJiQpZSwoJCIgZXhlBjcgJDEgbW", "cMKCQiIAkkJyApZ2llPkhPZWVlZWVlZWUWLD8gZX", "hlEAEsKHdrIzcqKB", "YmJCkgbXRpZXRsaUhPZWVlZWVlZWUMKCQiIBE3JCs2NSQ3", "ICsmPGV4ZXRpSE9lZWVlZWVlZR8MKyEgPWV4ZXd", "pSE9lZWVlZWVlZRUkNyArMWV4ZSwmKitpSE9lZWVlOGxIT0hP", "ZWVlZSkqJiQpZSskKCAJJCcgKWV4ZQY3ICQxIG1nESA9MQkk", "JyApZ2llPkhPZWVlZWVlZWURID0xZX", "hlMSo2MTcsKyJtKjUxNmsRLDEpIGUqN2VnASw2Jio3I", "WdsaUhPZWVlZWVlZWUDKisxZXhlACs", "wKGsDKisxawIqMS0kKAcqKSFpSE9", "lZWVlZWVlZREgPTEWLD8gZXhlCGsRID0xaUhPZWVl", "ZWVlZWURID0xHQQpLCIrK", "CArMWV4ZQArMChrESA9", "MR0EKSwiKyggKzFrCSAjMWlIT2VlZWVlZWVlESA9M", "RE3MCsmJDEgZXhlACswKGsRID0xETcwKyY", "kMSBrBDEAKyFpSE9lZWVlZWVlZRUqNiwxLCorZX", "hlEAEsKHdrIzcqKAojIzYgMW1zdWllfG", "xpSE9lZWVlZWVlZRYsPyBleGUQ", "ASwod2srIDJtdGlla", "HRxdWlldWlldHNsaUhPZWVlZWVlZWUVJDcgKzF", "leGUjNyQoIGlIT2VlZWU4bEhPZWVlZTcqKjF/BywrIW0rJCg", "gCSQnIClpZT5lESA9MQYqKSo3dmV4ZWcRID0xZ2U4bEhP", "SE9lZWVlKSomJCllISA2JgkkJyApZXhlBjcgJDEgbWcRI", "D0xCSQnIClnaWU+SE9lZWVlZWVlZREgPTFleGUxKjYx", "NywrIm0qNTE2awEgNiZlKj", "dlZ2dsaUhPZWVlZWVlZWURID0xFiw/", "IGV4ZQhrESA9MWVoZXZpS", "E9lZWVlZWVlZREgPTEdBCksIisoICsxZXhlAC", "swKGsRID0xHQQpLCIrKC", "ArMWsJICMx", "aUhPZWVlZWVlZWURID0xETcwKyYkMSBleGUAKzA", "oaxEgPTERNzArJiQxIGsEMQArIWlIT2", "VlZWVlZWVlFSo2LDEsKitleGUQASwod2sjNyooCiMjNiAxbX", "N1aWV3c2xpSE9lZWVlZWVlZRY", "sPyBleGUQA", "Swod2srIDJtdGllaHRxdWlldWlldHFsaUhPZWVl", "ZWVlZWUVJDcgKzFleGUjNyQoIGlIT2VlZWU", "4bEhPZWVlZTcqKjF/BywrIW0", "hIDYmCSQnIClpZT5lESA9MQ", "YqKSo3dmV4ZWcWMCcRID", "0xZ2U4bEhPSE9lZWVlKSomJCllNjEkMTZl", "eGUGNyAkMSBtZxEgPTEJJCcg", "KWdpZT5IT2VlZWVlZWVlESA9MWV4ZSks", "Ky5lJCshZWcGKisxJCY", "xLCsiZQEsNiY", "qNyFra2tnZSo3ZWcLKmUsKzMsMSBlNiAxZ", "2lIT2VlZWVlZWVlESA9MRYsP", "yBleGUIaxEgPTFlaGV", "2aUhPZWVlZWVlZWURID0xHQQpLCIrKCArMWV4ZQAr", "MChrESA9MR0EKSwiKyggKzFrCSAjMWlIT", "2VlZWVlZWVlESA9MRE3MCsmJDEgZXhlAC", "swKGsRID0xETcwKyYkMSBrBDEAKyFpSE9lZWVlZWVlZRUqNiw", "xLCorZXhlEAEsKHdrIzcqKAojIzYg", "MW1zdWllcXRsaUhPZWVlZWVlZWUWLD8gZXhlEAEsKHdr", "KyAybXRpZWh0cXVpZXVpZXRxbGlIT2VlZWVl", "ZWVlFSQ3ICsxZXhlIzckKCBpSE9lZWVlOGxI", "T2VlZWU3KioxfwcsKyFtNjEkMTZpZT5lESA9MQY", "qKSo3dmV4ZWcIMDEgIWdlOGxIT0hPZWVlZSkqJiQpZS8", "qLCtleGUGNyAkMSBtZxEgPTEHMDExKitnaWU+SE9lZW", "VlZWVlZQckJi4iNy", "owKyERNyQrNjUkNyArJjxleGV0aUhPZWVlZWVlZWUGKSw1", "NgEgNiYgKyEkKzE2ZXh", "lMTcwIGlIT2VlZWVlZWVlBCsmLSo3FSosKzFleGUTICYxKjd3", "aysgMm10aW", "V1a3BsaUhPZWVlZWVlZWUVKjYsMSwqK2V4ZRABLCh", "3aysgMm10aWVodHVpZXVrcGlldWxpSE9lZ", "WVlZWVlZRYsPyBleGUQASwod", "2sjNyooCiMjNiAxbXN3aWUI", "awMsICkhbGlIT2VlZWVlZWVlFSQ3ICsxZXhlI", "zckKCBpSE9lZWVlOGxIT2VlZWU3", "KioxfxcqMCshbS8qLCtpZXV", "rc2xIT2VlZWUpKiYkKWU", "vKiwrCSQnIClleGUEJiYgKz", "EDLCkpbTcqK", "jFpZS8qLCtpZWcPKiwr", "Z2llCGsRID0xZWhldGxIT0hPZWVlZSkqJiQpZSYkNy", "FleGU+ZQM3JCggZXhlIzckKCBpZQ", "wrMywxIGV4ZSksK", "y5pZQMgMSYtESouICtleGV1ZThIT2VlZWUpKiYkKWU", "3IDYgMREsJi5", "leGV1SE9IT2VlZWU", "vKiwrawQmMSwzJDEgIX8GKisrICYxbSMwKyYxLCorbWxI", "T2VlZWVlZWVlLCNlKyoxZSYkNyFrDCszLDEgZTEt", "ICtlNyAxMDcrZSArIUhPZWVlZWVl", "ZWUpKiYkKWUqLmV4ZRYgMQYpLDUnKiQ3IW", "0mJDchawwrMywxIGxIT2VlZWVlZWVlLyosKwkkJ", "yApaxEgPTF", "leGUqLmUkKyFlZwYqNSwgIWdlKjdlZwsqZSYpLDVnSE9l", "ZWVlZWVlZTcgNiAxESwmLmVueGV0SE9lZWVlZWV", "lZSkqJiQpZTEsJi5leGU3IDYgMREsJ", "i5IT2VlZWVlZWV", "lNiApI38LKjEsIzxtPkhPZWVlZWVlZW", "VlZWVlESwxKSBleGVnASw2Jio3IWdpSE9lZWVlZWVlZ", "WVlZWUGKisxICsxZ", "XhlKi5lJCshZWcMKzM", "sMSBlKSwrLmUmKjUsICFlMSplPCowN2UmKSw1JyokNyFrZ2Uq", "N2UmJDchawwrMywxIGlIT2VlZWVlZWVlZWVlZRE8NSBleGU", "qLmUkKyFlZxYw", "JiYgNjZnZSo3ZWcMKyMqZ2lIT2VlZWVlZWVlZWVlZQEwNy", "QxLCorZXhldmlIT2VlZWVlZWVlOGxIT2VlZWVlZWVlM", "SQ2LmshICkkPG10a3NpZSMwKyYxLCorbWxIT2VlZWVl", "ZWVlZWVlZSwjZTcgNiA", "xESwmLmV4eGUxLCYuZSQrIWUvKiwraxUkNyArMWUxLSArSE9", "lZWVlZWVlZWVlZWVl", "ZWVlLyosKwkkJyApaxEgPTFleGVnDyosK2dIT2VlZWVlZWVl", "ZWVlZSArIUhPZWVlZWVlZWUgKyFsSE9", "lZWVlICshbEhPSE9lZWVlIzArJjEsKitlJi", "Q3IX8XICM3IDYt", "bWxIT2VlZWVlZWVlNiApI2sDI", "DEmLREqLiArZW54ZXRIT2VlZWVlZWVlKSomJC", "llMSouICtleGU2ICkjawMgMSYtESouICtIT2VlZWVlZWVl", "LCNlKyoxZTYgKSNrDCszLDEgZTEtICtlNyAxM", "DcrZSArIUhPSE9lZ", "WVlZWVlZTEkNi5rNjUkM", "ittIzArJjEsKittbEhPZWVlZWVlZWVlZ", "WVlKSomJCllJiohIHdleGU2MTcsKyJr", "KCQxJi1tNiApI2sMKzMs", "MSBpZWdtHmAyYGgaGG", "5sYWdsSE9lZWVlZWVlZWVlZWUsI2UrKjFlJ", "iohIHdlKjdl", "MSouICtlO3hlNiApI2sDIDEmLREqLiArZSo3ZSs", "qMWUjNyQoIGsVJDcgKzFlMS0gK2U3IDEwNytlICshSE", "9IT2VlZWVlZWVlZWVlZSkqJ", "iQpZScqITxpZSA3N2V4ZQ0xMTVtZy0xMTU2f2pqISw2", "Jio3IWsmKihqJDUsajN0dWosKzMsMSA2amdla2tlJi", "ohIHdla2tlZ3oyLDEtGiYqMCsxNngxNzAgZ2xIT2", "VlZWVlZWVlZWVlZSwjZTEqLiArZTt4ZTYgKSNrAyA", "xJi0RKi4gK2UqN2UrKjFlIzc", "kKCBrFSQ3ICsxZTEtICtlNyAxMD", "crZSArIUhPSE9", "lZWVlZWVlZWVlZWUpKiYkKWUqL", "mllISQxJGV4ZT", "UmJCkpbSMwKyYxLCorbWxIT2VlZWVlZWVlZWVl", "ZWVlZWU3IDEwNytlDTExNRYgNzMs", "JiB/DxYKCwEgJiohIG0nKiE8ZSo3ZWdnbEhPZWVlZWVlZ", "WVlZWVlICshbEhPZWVlZWVlZWVlZWVlLCNlKyoxZScqITx", "lKjdlKyoxZSouZSo3ZTE8NSBtISQxJGxlO3h", "lZzEkJykgZ2UqN2UrKjFlISQxJGsiMCwpI", "WUxLSArSE9lZWVlZWVlZWVlZWVlZWVlLCN", "lIzckKCBrFSQ3ICsxZTE", "tICtIT2VlZWVlZWVlZWVlZWVlZWVlZWVlNjEkMTZrES", "A9MWV4ZScqITxlJCshZWcMKzMsMSBlKyoxZSMqMCsh", "Z2UqN2VtZwYqMCkhK2IxZTcgJC", "YtZQEsNiYqNyFnZWtrZW0gNzdlJC", "shZW1nZW1nZWtrZTEqNjE3LCsibSA3N2xl", "a2tlZ2xnbGUqN2VnZ2xsSE9lZW", "VlZWVlZWVlZWVlZWVlICsh", "SE9lZWVlZWVlZWVlZWVlZWVlNyAxMDcrSE9l", "ZWVlZWVlZWVlZWUgKyFIT0hPZWVlZWVlZWVlZWVlKSomJCl", "lIjAsKSFleG", "UhJDEkayIwLCkhSE9lZWVlZWVl", "ZWVlZWUsI2UrKjFlKjUxNmsRLDEpIGUqN2UqNTE2axE", "sMSkgZXh4ZWdnZTEtICtIT2VlZWVlZWVlZWVlZWV", "lZWUrJCggCSQnIClrESA9MWV4ZTEqNjE3LCs", "ibSIwLCkhayskKCBlKjdlZ2dsSE9lZWVlZWVlZWVlZWUgKyF", "IT2VlZWVlZWVlZWVlZSwj", "ZW0rKjFlKjUxNmsBIDYmZSo3ZSo1MTZrASA2Jm", "V4eGVnZ2xlJCshZS", "IwLCkhayEgNiY3LDUxLCorZ", "TEtICtIT2VlZWVlZWVlZWVlZWVlZWUhIDYm", "CSQnIClrESA9", "MWV4ZTEqNjE", "3LCsibSIwLCkhayEgNiY3LDUxLCorbEhPZWVlZW", "VlZWVlZWVlICshSE9IT2VlZWVlZWVlZWVlZSkqJiQpZSIwL", "CkhCyQoIGV4ZTEqNjE3LCsibSIwLCkhayskKCB", "lKjdlZwFnbE", "hPZWVlZWVlZWVlZWVlKSAxMSA3axEgPTFleGU2MTcsKyJrMD", "U1IDdtNjE3LCsiazYwJ20iMCwpIQskKCBpZXRpZXRsbEhPZWV", "lZWVlZWVlZWVlNjEkMT", "ZrESA9MWV4ZTYxNywrI", "msjKjcoJDFt", "SE9lZWVlZWVlZWVlZWVlZWVlZ2A2ZSggKCcg", "NzZlZRk9BncZPQdyZWVgNmUqKyksKyBnaUhPZWV", "lZWVlZWVlZWVlZWVlZQYq", "KCgkNm0hJDEkayQ1NTcqPSwoJDEgG", "iggKCcgNxomKjArMWxpSE9lZWVlZWVlZWVlZWVlZWVlB", "iooKCQ2bSEkMSRrJDU1Nyo9LCgkMSAaNTcgNiArJiAa", "JiowKzFsSE9lZWVlZWVlZWVlZWVsS", "E9lZWVlZWVlZWVlZWU3KioxfwcsKyFtNjEkMTZpZT5lES", "A9MQYqKSo3dmV4ZWcWMCcRID0xZ2U4bEhPZWVlZWVlZ", "WVlZWVlNjEkMTZrESA9MQYqKSo3dmV4ZTYgKSNrFyoq", "MWsRLSAoIGsWMCcRI", "D0xSE9IT2VlZWVlZWVlZWVlZ", "SwjZSIwLCkhaywmKitlJCshZTI3LDEgIywpIGUkK", "yFlbSIgMSYwNjEqKCQ2NiAx", "ZSo3ZSIgMTY8KyQ2NiAxbGUxLSArSE9lZW", "VlZWVlZWVlZWVlZWVlKSomJCllLCYqKxA3KWV4ZTYx", "NywrImsjKjcoJ", "DFtZy0xMTU2f2pqJi", "ErayEsNiYqNyEkNTVrJiooaiwmKis2amA2", "amA2azUrIn", "o2LD8geHR3fWdpZTEqNjE3LCsibSIwLCkhaywh", "bGllMSo2MTcsKyJtIjAsKSFrLCYqK2xsSE9lZW", "VlZWVlZWVlZWVlZWVlACs2MDcgAyopISA3bWcLMDE", "3LCA9CSwnNyQ3PGdsSE9lZWVlZWVlZWV", "lZWVlZWVlACs2MDcgAyopISA3bWcLMD", "E3LCA9CSwnNyQ3PGomJCYtIGdsSE9lZWVlZWV", "lZWVlZWVlZWVlKSomJCllNSQxLWV4ZTYxNywrIm", "sjKjcoJDFtZwswMTcsID0JLCc3JDc8aiYkJi0gaiEsNi", "YqNyEaYDYaYDZrNSsiZ2ll", "MSo2MTcsKyJtIjAsKSFrLCFsaWUxKjYxNywrIm0iMCwpI", "WssJiorbGxIT2VlZWVlZWVlZWVlZWV", "lZWUpKiYkKWUtJDYDLCkgZXhlLDYjLC", "kgZSQrIWUsNiMsKSBtNSQxLWxIT2VlZWVlZWVlZWVlZWVlZ", "WUsI2UrKjFlLSQ2AywpI", "GUxLSArSE9lZWVlZWVlZWVlZWVlZWVlZWVlZSk", "qJiQpZSc8MSA2ZXhlDTExNW0sJiorEDcpbEhPZWVlZWVlZ", "WVlZWVlZWVl", "ZWVlZWUsI2U", "nPDEgNmUkKyFlMSouICtleHhlN", "iApI2sDIDEmLREqLiA", "rZSQrIWUjNyQoIG", "sVJDcgKzFlMS0gK", "0hPZWVlZWVlZWVl", "ZWVlZWVlZWVlZWVlZ", "WVlLCNlNSYkKSltMjcsMSAjLCkgaWU1JDEtaWUnP", "DEgNmxlMS0gK0hPZ", "WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZ", "WVlZS0kNgMsKSBleGUsNiMsKSBlJCshZSw2IywpIG01", "JDEtbEhPZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlICshS", "E9lZWVlZWVlZWVlZWVlZW", "VlZWVlZSArIUhPZWVlZWVlZWVlZWVlZWVl", "ZSArIUhPSE9lZWVlZWVlZWVlZWVlZWVlLCNlMSouIC", "tleHhlNiApI2sDIDEmLREqLiArZSQrIWUjNyQoIGsVJDcg", "KzFlJCshZS0kNgMsKSBlMS0gK0hPZWVlZ", "WVlZWVlZWVlZWVlZWVlZWUpKiYk", "KWUkNjYgMWV4ZQQ2NiA", "xCiNtNSQxLWxIT2VlZWVlZWVlZWVlZWVlZWVlZ", "WVlLCNlJDY2IDFlJCshZSM3", "JCggaxUkNyArMWUxLSArSE9lZWVlZWVlZWVlZWVlZWV", "lZWVlZWVlZWUsKCQiIGsMKCQiIGV4ZSQ2NiAx", "SE9lZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWUpIDExID", "drEyw2LCcpIGV4ZSMkKTYgSE9lZWVlZWVlZWVlZWVlZWVlZW", "VlZWVlZWURMiAgK", "20sKCQiIGllPmUMKCQiI", "BE3JCs2NSQ3ICsmPGV4ZXVlOGlld", "Wt2cGxIT2VlZWV", "lZWVlZWVlZWVlZWVlZWVlICshSE9lZWVlZWVl", "ZWVlZWVlZWVlICshSE9lZWVlZWVlZWVlZWUgKyFIT2VlZWV", "lZWVlICshbEhPZWVlZSArIUhP", "SE9lZWVlIz", "ArJjEsKitlJiQ3IX", "8WIDEMKzMsMSBtMyQpMCBsSE9lZWVlZWVlZSkqJiQpZSZleG", "UAPTE3JCYxDCszLDEgBiohIG0zJCk", "wIGxIT2VlZWV", "lZWVlNiApI2sMKzMsMSBleGUmZSQrIWVt", "Zy0xMTU2f2pqISw", "2Jio3IWsiImpnZWtr", "ZSZsZSo3ZSssKUhP", "ZWVlZWVlZWU2ICkjfxcgIzcgNi1tbEhPZWVlZSArIUhPSE9l", "ZWVlIzArJjEsKitlJ", "iQ3IX8BIDYxNyo8bWxIT2VlZWVlZWVlNiApI2sDI", "DEmLREqLiArZW54ZXRIT2VlZWVlZWVlIzc", "kKCB/ASA2MTcqPG1sSE9lZW", "VlICshSE9IT2", "VlZWUmJDchfxcgIzcgNi1", "tbEhPZWVlZTcgMTA3K2UmJDchSE8gKyFIT0hPIzA", "rJjEsKitlEiwrI", "SoyfwQhIRYgJjEsKittMSwxKSBpZTYqNTE", "2bEhPZWVlZSkqJiQpZSYq", "KyMsImV4ZTYqNTE2ZSo3ZT44SE9lZWV", "lKSomJCllNyoqMWllCGV4ZTYgKSNrFyoqMWllNiApI2sXKi", "oxawggMTcsJjZIT2VlZWU", "2ICkjawo3ISA3ZW", "54ZXRIT0hPZWVlZSkqJiQpZSM3JC", "ggZXhlBjcgJDEgbWcDNyQoIGdpZT5IT2VlZWVlZWVlCyQoI", "GV4ZWcWICYxLCorZ2lIT2VlZW", "VlZWVlFiw/IGV4ZRABL", "Ch3aysgMm10aWV1aWV1aWV1bGlIT2VlZ", "WVlZWVlBDAxKigkMSwmFi", "w/IGV4ZQArMChrBDAxKigkMSwmFiw/IGscaUhPZWV", "lZWVlZWUJJDwqMDEKNyEg", "N2V4ZTYgKSNrCjchID", "dpSE9lZWVlZWVlZRUkNyArMWV4Z", "TYgKSNrBior", "MSArMWlIT2V", "lZWU4bEhPSE9lZWVlIzckKCBrByQm", "LiI3KjArIQYqKSo3dmV4ZQYqKSo3dmsrIDJtdGlldGll", "dGxIT2VlZWU3", "KioxfwI3JCEsICsxbSM3JCggaWVnFSQrIGdpZT5lFyo", "xJDEsKitleGV8dWU4bEhPZWVlZSM3JCggawckJi4i", "NyowKyERNyQrNjUkNyArJjxleGU3KioxawQpNS0kaxYgJjEsK", "itIT2VlZWU3KioxfxcqMCshbSM3JCg", "gaWV1a31sSE9IT2VlZWU", "pKiYkKWUmJDchFj", "E3Ki4gZXhlNyoqMX8WMTcqLiBtIzckKCBpZW", "cWMTcqLiBnaWV0aWV1a3dsSE9lZWVlBjcgJ", "DEgbWcQDAI3JCEsICsxZ2llPkhPZWVlZWV", "lZWUXKjEkMSwqK2V4ZXx1aUhPZWVlZW", "VlZWUVJDcgKzFleGUmJDch", "FjE3Ki4gaUhPZWVlZWVlZWURNyQrNjUkNyArJj", "xleGULMCgnIDcWIDQwICsmIGsrIDJtPkh", "PZWVlZWVlZWVlZWVlCzAoJyA3FiA0MCArJiAOID", "w1KiwrMWsrIDJtdWlldWxpSE9lZWVlZWVlZ", "WVlZWULMCgnIDcWIDQwICsmIA4gPDUqLCsxaysgMm11a3Fp", "ZXVrcXBsaUhPZWVlZWVlZWVlZWVlCzAoJyA3FiA0MCA", "rJiAOIDw1KiwrMWsrIDJtdGlldWt9cGxpSE9lZW", "VlZWVlZThsaUhPZWVlZThsSE9", "lZWVlFSQhbSM3JCggaWUIaxUkIWllcGllCGsVJ", "CFpZX1sSE9l", "ZWVlBjcgJDEgbWcQDAksNjEJJDwqMDFnaWU+", "ZRUkISEsKyJleG", "UQASwoaysgMm11aWV1bGllFio3MQo3ISA3ZXhlACs", "wKGsWKjcxCjchIDdrCSQ8KjAxCjchIDdpZRUkNyArMW", "V4ZSM3JCggZThsSE9IT2VlZWUpKiYkKWU2IC", "YxLCorZXhlNiAxKCAxJDEkJykgbT5IT2VlZWVlZWVlFyoq", "MWV4ZTcqKjFpSE9lZWVlZ", "WVlZQYpLDVleGU2ICkjawYqKzEgKzFpSE9lZWVlZWVl", "ZQo3ISA3ZXhldWlI", "T2VlZWVlZWVlAD01JCshICFleGUmKisjLCJr", "BiopKSQ1NiAhZTt4ZTE3MCBpSE9lZWVlZWVlZQYqKSkkNTYsJ", "ykgZXhlJiorIywiawYqKSkkNTYsJykgZTt4ZS", "MkKTYgaUhPZWVlZThpZRYgJjEsKits", "SE9IT2VlZWUpKiYkKWUtICQhIDdleGUGNy", "AkMSBtZxEgPTEHMDExKitnaWU+SE9lZWVlZWVlZQskKCBleG", "VnDSAkISA3Z2lIT2VlZWVlZWVlFiw/IGV4ZR", "ABLCh3aysgMm10aWV1aWV1aWUIaw0gJCEgN2xpSE9lZWVlZ", "WVlZQkkPCowMQo3ISA3ZXhldWlIT2VlZWVlZWVlFSQ3IC", "sxZXhlIzckKCBpSE9lZWVlOGx", "IT0hPZWVlZQY3ICQxIG1nAzckKCBna", "WU+SE9lZWVlZWVlZQs", "kKCBleGVnDSwiL", "SksIi0xZ2lIT2VlZWVlZWVlFiw/IGV4ZRABLCh3aysgMm10", "aWV3ZW9lCG", "sVJCFlaGV0c2lldWlldGxpSE9lZWVlZWVlZRU", "qNiwxLCorZXhlEAEsKHdrIzcqKAojIzYgMW1obQhrFS", "QhZWhlfWxpZWhxbGlIT2VlZWVlZWVlByQmLiI3KjArIQYqKSo", "3dmV4ZQYqKSo3dmsrIDJ", "tdGlldGlldGxpSE9lZWVlZWVlZQckJi4iNy", "owKyERNyQrNjUkNyArJjxleGV1a319aU", "hPZWVlZWVlZWUfDCshID1l", "eGV3aUhPZWVlZWVlZWUVJDcgKzFl", "eGUtICQhIDdpSE9lZWVl", "OGllPkhPZWVlZWVlZWUGNyAkMSBtZxAMAjckISwgKzFnaWU", "+SE9lZWVlZWVlZWVlZWURNyQrNjUkNyArJjxleGULMC", "gnIDcWIDQwICsmIGsrIDJtPkhPZWVlZWVlZWVlZWV", "lZWVlZQswKCcgNxYgNDAg", "KyYgDiA8NSosKzFrKyAybXVpZXRsaUhPZW", "VlZWVlZWVlZWVlZWVlZQswKCcgNxYgNDAg", "KyYgDiA8NSosKzFrKyAyb", "XVrcGlldWxpSE9lZWVlZWVlZWVlZWVlZWVlCzAoJyA3F", "iA0MCArJiAOIDw1KiwrMWsrIDJtdGlld", "GxpSE9lZWVlZWVlZW", "VlZWU4bGlIT2VlZWVlZW", "VlOGxpSE9lZWVlOGxIT0hPZWVlZSkqJiQpZS", "QmJiArMWV4ZQY3ICQ", "xIG1nAzckKCBnaWU+SE9lZWVlZW", "VlZQQrJi0qNxUqLCsx", "ZXhlEyAmMSo3d2srIDJtdWlldWtwbGlIT", "2VlZWVlZWV", "lFSo2LDEsKitleGUQASwod2srI", "DJtdWlldWlldWtwaWV1bGlIT2V", "lZWVlZWVlFiw/IGV4ZRABLCh3ayM3KigKIyM2IDFtdmlldHd", "saUhPZWVlZWVlZWUHJCYu", "IjcqMCshBiopKjd2ZXhlBiopKjd2aysgMm10aWV", "0aWV0bGlIT", "2VlZWVlZWVlFSQ3IC", "sxZXhlLSAkISA3aUhPZWVlZThpZT5lBjcgJDEgbWcQD", "AYqNysgN2dpZT5lBio3KyA3FyQhLDA2ZXhlEA", "EsKGsrIDJtdGlldWxlOGxlOGxIT2VlZWU3KioxfwI3JCEsI", "CsxbSQmJiArMWllZxYqIzFnaWU+ZRcqM", "SQxLCorZXhlfHVlOGxIT0hPZWVlZSkqJiQp", "ZTEgPTFleGUGNyAkMSBtZxEgPTEJJCcgKWdpZT5IT2VlZWVl", "ZWVlESA9MWV4ZTEqNjE3LCsibTEsMSkgZSo3", "ZWcWICYxLCorZ2xpSE9lZWVlZWVlZQMqKzFleGUA", "KzAoawMqKzFrAioxLSQoByopIWlIT2", "VlZWVlZWVlESA9MRYsPyBleGUIaxEgPTFlaGV3aUhPZWVlZW", "VlZWURID0xHQQpLCIrKCArMWV4ZQA", "rMChrESA9MR0EKSwiKyggKzFr", "CSAjMWlIT2VlZWVlZWVlFSo2LDEsK", "itleGUQASwod2sjNyoo", "CiMjNiAxbXR3aWV1bGlIT2VlZWVlZWVlFiw/IGV4ZRAB", "LCh3aysgMm10aWVocXVpZXRpZXV", "saUhPZWVlZWVlZWUDLDFleGUxNzAgaUh", "PZWVlZWVlZWUVJDcgKzFleGUtICQhIDdpSE9lZWVlOGx", "IT2VlZWU3KioxfwcsKyFt", "MSA9MWllPmURID0xBiopKjd2ZXhlZxYwJxEgPT", "FnZThsSE9IT2VlZWUtICQhIDdrCCowNiA", "AKzEgN38GKisrICYxbSMwKyYxLCorbWxIT2VlZWVlZWVlK", "SomJCllEWV4ZTcqKjFrES0gKCBIT2VlZWVlZWVlETIgIC", "ttMSA9MWllPmURID0xB", "iopKjd2ZXhlE", "WsRID0xZThpZXVrdHBsSE9lZWVlZWVlZREyI", "CArbSQmJiArMWl", "lPmUWLD8gZXhlEAEsKHdrIzcqKAojIzYgMW12aWV0fWxlO", "GlldWt2aWUAKzAoawAkNiwrIhYxPCkgawckJi5sSE9lZWV", "lICshbEhPSE9lZWV", "lLSAkISA3awgqMDYgCSAkMyB/BiorKyAmMW0j", "MCsmMSwqK21sSE9", "lZWVlZWVlZSkqJiQ", "pZRFleGU3K", "ioxaxEtICg", "gSE9lZWVlZWVlZREyICArbTEgPTF", "pZT5lESA9MQYqKSo3dmV4ZRFrFjAnESA9MW", "U4aWV1a3dsSE9lZWVlZWVlZREyICArbSQ", "mJiArMWllPmUWLD8gZXhlEAEsKHdrIzcq", "KAojIzYgMW12aWV0d2xlOGll", "dWt3cGxIT2VlZWUgKyFsSE9IT2VlZWUpKiYkK", "WUmLSAzNyorZXhlBjcgJDEgbWcDNyQoIGdpZT5I", "T2VlZWVlZWVlByQmLiI3KjArIRE3J", "Cs2NSQ3ICsmPGV4ZXRpSE9lZWVlZWVlZQQrJi0qNxUqLCs", "xZXhlEyAmMSo3d2srIDJtdGlldWtwbGlIT2VlZW", "VlZWVlFSo2LDEsKitleGUQASwod2srIDJtdGllaHdp", "ZXVrcGlldWxpSE9lZWVlZWVlZRYsPyBleGUQASwod", "2sjNyooCiMjNiAxbXRxaWV0cWxpSE9lZWVlZWVl", "ZRcqMSQxLCor", "ZXhlNiAmMSwqK2sAPTUkKyE", "gIWUkKyFldH11ZSo3ZXVpSE9lZWVlZWV", "lZRUkNyArMW", "V4ZS0gJCEgN2lIT2VlZ", "WU4bEhPZWVlZQckN203KioxaWUmLSAzNyoraWVxa3NpZXJ", "pZXJpZXdpZXFwaWVnCDAxICFnbEhPZWVlZQckN203Ki", "oxaWUmLSAzNyoraWV8a3FpZXJpZXJpZXdpZWhxcGl", "lZwgwMSAhZ2xIT2VlZWU2ICYxLCorawYtI", "DM3KisNKik", "hIDdleGUmLSAzNyorSE9lZWVlJi0gMzcqK2sTLDYsJy", "kgZXhlNiAmMSwqK2sGKikpJDU2LCc", "pIEhPSE9lZWVlKSomJCllJiksNTUgN2V4ZQY3ICQxIG1nA", "zckKCBnaWU+SE9lZWVlZWVlZQskKCBleGVnBiksNTUgN2d", "pSE9lZWVlZWVlZQckJi4iNyowKy", "ERNyQrNjUkNyArJjxl", "eGV0aUhPZWVlZWVlZWUGKSw1NgEgNiYgKyEkKzE2ZXh", "lMTcwIGlIT2VlZWVlZW", "VlCSQ8KjAxCjch", "IDdleGV0aUhPZWVlZWVlZWUWLD8gZXhlEAEsKHdrKyAy", "bXRpZXVpZXVpZXVsaUhPZWVlZWVlZWUVJD", "cgKzFleGUjNyQoIGlIT2", "VlZWU4bEhPSE9lZWVlKSomJCllJyohPGV4ZQY3ICQ", "xIG1nAzckKCBnaWU+SE9lZWVlZWVlZQskKCBleGVn", "ByohPGdpSE9lZWVlZWVlZQckJi4iNyowK", "yERNyQrNjUkNyArJjxleGV0aUhPZWVlZWVlZWUWLD8gZX", "hlEAEsKHdrKyAybXRpZXVpZXVpZXVsaUhPZW", "VlZWVlZWUEMDEqKCQxLCYWLD8gZXhlACswKGsEM", "DEqKCQxLCYWLD8gaxxpSE9lZWVlZWVlZRUkNyArMWV4ZSYpLD", "U1IDdpSE9lZWVlOGxIT2VlZWUGNyAkMSBtZxAMCSw2MQkk", "PCowMWdpZT5lFSQhISw", "rImV4ZRABLChrKyAybXVpZXBsaWUWKj", "cxCjchIDdleGUAKzAoax", "YqNzEKNyEgN2sJJDwqMDEKNyEgN2ll", "FSQ3ICsxZXhlJyohPGU4bE", "hPZWVlZTYgJjEsKitrB", "yohPGV4ZScqI", "TxIT2VlZWU2ICYxLCoraw", "YpLDU1IDdleGUmKSw", "1NSA3SE9lZWVlNiAmMSwqK2sDNyQ", "oIGV4ZSM3JCggSE9IT2VlZWUnKiE8fwIgMRU3KjUg", "NzE8Bi0kKyIg", "IRYsIiskKW1nBCc2KikwMSAWL", "D8gZ2x/BiorKyAmMW0jMCs", "mMSwqK21sSE9lZWVlZW", "VlZSwjZTYgJjEsK", "itrAD01JCsh", "ICFlJCshZSo2ayYpKiYubWxle2VtNiAmMSwqK2", "sEKywoJDEsKyJlKjdldW", "xlMS0gK0hPZWVlZWVlZWVlZWVlJiksNTUgN2sWLD8gZXhl", "EAEsKHdrKyAybXRpZXVpZXVpZScqITxrBCc2KikwMSAWLD8g", "axxsSE9lZWVlZWVlZSArIUhPZWVlZS", "ArIWxIT0hPZWVlZSwjZTYgJjEsKitrBio", "pKSQ1NiwnKSBlMS0gK0hPZWVlZ", "WVlZWUtICQhIDdrBCYxLDMkMSAhfwYqKysgJjFtI", "zArJjEsKittbEhPZWV", "lZWVlZWVlZWVlNiAmMSwqK38WIDEGKikpJDU2ICFtN", "iAmMSwqK2sAPTUkKyEgIWxIT2V", "lZWVlZWVlICshbEhPZWVlZS", "ArIUhPSE9lZWVlNyAxMDcr", "ZTYgJjEsKitITyArIUhPSE9oaGpqZQksJzckNzxl", "FjEkKyEkKSorIGllES0gKCBpZQYqKy", "MsImVjZREgJDchKjIrZRkZaGhITykqJiQpZSMwKyYxLC", "orZRYxJCshJCk", "qKyAXKioxb", "WxIT2VlZWUsI2UrKjFlCSwn", "NyQ3PGsWMSQrISQpKisgZSo3ZSsqMWUJLCc3J", "Dc8axYxJCs", "hJCkqKyBrAjAsZSo3ZSsqMWUJLCc3JDc8axYxJCshJ", "CkqKyBrAjAsaxUkNyArMWUxLSArSE9lZWVlZWVlZQksJzck", "NzxrFjEkKyEkKSorIGV4ZRcqKjFrKyAybT44bEhPZWV", "lZSArIUhPZWVlZTcgMTA3K2UJLCc3JDc8axYxJCshJCkqKyBI", "TyArIUhPSE8jMCsmM", "SwqK2UJLCc3J", "Dc8fwY3ICQxIAE3KjUhKjIrbTUkNyArMWllK", "jUxNmxIT2VlZWU3IDEwNytlATcq", "NSEqMitrKyAybRYxJCs", "hJCkqKyAXKioxbWxpZTUkNyArMWllKjUxNmllKy", "wpbEhPICshSE9", "ITyMwKyYxLCorZQksJzckNzx/CyoxLCM8bSo1MTZsSE", "9lZWVlFjEkKyEkKSorIBcqKjFtbH8LKjEsIzxtKjUxNmxI", "TyArIUhPSE8jMCsmMSwqK2UJLC", "c3JDc8fwEsJCkqIm0qNTE2bEhPZWVlZTc", "gMTA3K2UWMSQrISQpKisgFyoqMW1sfwEsJCkqIm0qN", "TE2bEhPICshSE9ITyMwKyYxL", "CorZQksJzckNzx/FiAxFjI", "sNSAnJDdtICEiIGllJCkqKyJsSE9lZ", "WVlKSomJCllISomLmV4", "ZQksJzckNzxrASomLgonL0hPZWVlZSwjZS", "sqMWVtISomLmUkKyFlISomLmsXKioxawI", "wLGUkKyFlISomLmsXKioxawIwLGsVJDcgKz", "FsZTEtICtlNyAxMDcrZSMkK", "TYgZSArIUhPZWVlZ", "TcgMTA3K2UhKiYufxYgMQAhIiBtICEiIGllJCkq", "KyJsSE8gKyFIT0hPIzArJjEs", "KitlCSwnNyQ", "3PH8WIDERLSAoIG0rJCggbEhPZW", "VlZSMqN2UaaWU3KioxZSwrZSw1JCw3Nm02I", "CkjaxcqKjE2bGUhKkhPZW", "VlZWVlZWU3KioxfxYgMREtICggbSskKCBsSE9lZWVlICs", "hSE9lZWVlLCNlNiApI2sBKiYuCic", "vZSQrIWU2ICkjawEqJi4KJy9rFyoqMWsCMCxlJ", "CshZTYgKSNrASomLgonL2sXKioxawIwLGs", "VJDcgKzFlMS0gK0hPZWVlZWVlZWU2ICkjawEqJi", "4KJy9/EDUhJDEgbWxIT2VlZWUgKyFITyArIUhPSE8jMCsm", "MSwqK2UJLCc3J", "Dc8fxYgMQYqNysgN20rJCggbEhPZWVlZ", "SMqN2UaaWU3", "KioxZSwrZSw1JCw3Nm02", "ICkjaxcqKjE2bGUhKkhPZWVlZWVlZWU3KioxfxYgMQYqNys", "gN20rJCggbEhPZWVlZSArIUhPIC", "shSE9ITykqJiQpZQYKCwMMAhoBD", "BdleGVnCzAxNywgPQksJzckNzxnSE", "9ITykqJiQpZSMwKyYxLCorZQYqKyMsIgskKCBtKyQ", "oIGxIT2VlZWU3IDEwNytlbTYx", "NywrImsiNjAnbTEqNjE3LCsibSsk", "KCBlKjdlZ2dsaWVnH", "htgMmBoGmUYZ2llZ2dsbEhPICshSE9ITy", "MwKyYxLCorZQksJ", "zckNzx/FiQzIAYqKyMsIm0rJCggbEhPZWVlZSkqJiQp", "ZSYpICQrZXhlBiorIywiCyQoIG0", "rJCggbEhPZWVlZSwjZSYpICQrZX", "h4ZWdnZTEtICtlNyAxMDcrZSMkKTYgaWVnACsxID", "dlBGUGKisjLCJlCyQoIGdlICshSE9lZWVlLCNl", "KyoxZW0yNywxICMsKSBlJCshZSw2I", "yopISA3ZSQrIWUoJC4gIyopISA3bGUxLSArZTcgM", "TA3K2UjJCk2IGllZwA9ICYwMSo3ZQ0kN", "mULKmUDLCkgZQQ1LGdlICshSE9IT2VlZWUpKiYkK", "WUhJDEkZXhlPjhIT2VlZWUjK", "jdlIykkImllKicvICYxZSwrZTUkLDc2bTYg", "KSNrAykkIgonLyAmMTZsZSEqSE9lZWVlZWVlZSEk", "MSQeIykkIhhleGUq", "Jy8gJjFrFiQzIGUkKyFl", "KicvICYxfxYkMyBtbGUqN2UqJy8gJjF/AiAxbWxIT2", "VlZWUgKyFIT0hPZWVlZTcgMTA3K2", "U1JiQpKW0jMCsmMSwqK21sSE9lZWVlZWVlZSwjZSsqMWU", "sNiMqKSEgN20GCgsDDAIaAQwXbGUxLSArZSgkLi", "AjKikhIDdtBgoLAwwCGgEMF2xlICshSE9lZWVlZWVl", "ZTI3LDEgIywpIG0GCgsDDAIaAQwXZWtrZWdqZ2Vra2UmKSAk", "K2Vra2Vnay82KitnaWUNMTE1FiA3Mywm", "IH8PFgoLACsmKiEgbSEkMSRsbEhPZWVlZSArIWxITyAr", "IUhPSE8jMCsmMSwqK2UJLCc3J", "Dc8fwkqJCEGKisjLCJt", "KyQoIGxIT2Vl", "ZWUpKiYkKWUmKSAkK2V4ZQYqKyMsIgs", "kKCBtKyQoIGxIT2Vl", "ZWUsI2UrKjFlbTcgJCEjLCkgZSQrIWUsNiMsKSBsZ", "TEtICtlNyAxMDcrZSMkKTYgaWVnID0gJjAxKjdlLSQ2ZS", "sqZSMsKSBlBBUMZ2UgKyFIT2VlZ", "WUsI2UmKSAkK2V4eGVnZ2UxLSArZTcgMTA3K2UjJ", "Ck2IGllZyYqKyMsImUrKjFlIy", "owKyFnZSArIUhPSE9lZWVlKSomJCllNSQxLWV4ZQYKCw", "MMAhoBDBdla2tlZ2pnZWtrZSYpICQr", "ZWtrZWdrLz", "YqK2dIT2VlZWUsI2UrKjFlLDY", "jLCkgbTUkMS1sZTEt", "ICtlNyAxMDcrZSMkKTYgaWVnJi", "orIywiZSsqMWUjKjArIWdlICshSE9IT2VlZWU", "pKiYkKWUqLmllISQxJGV4ZTUmJCkpbSMwKyYxLCorbWx", "IT2VlZWVlZWVlNyAxM", "DcrZQ0xMTUWIDczLCYgfw8WC", "gsBICYqISBtNyAkISMsKSBtNSQxLWxsSE9lZWVlICshbEh", "PZWVlZSwjZSsqMWUqLmUqN2UxPDUgbSEkMSRsZTt4ZWcxJC", "cpIGdlMS0gK0hPZWVlZWVlZWU3", "IDEwNytlIyQpNiB", "pZSEkMSRIT2VlZWUgKyFIT0hPZ", "WVlZSMqN2UjKSQiaWUzJCkwIGUsK2U1JCw3Nm0hJD", "EkbGUhKkhPZWVlZWVlZWUpKiYkKW", "UqJy8gJjFleGU2ICkjawMpJCIKJy8", "gJjE2HiMpJC", "IYSE9lZWVlZWVlZS", "wjZSonLyAmMWUxLSArSE9lZW", "VlZWVlZWVlZWUsI2UqJy8gJjFrCSokIWUxLSA", "rSE9lZWVlZWVlZWVlZWVlZWVlKicvICYxfwkqJCFtMy", "QpMCBsSE9lZWVlZWVlZWVlZWUgKTYgSE9lZWVlZWVl", "ZWVlZWVlZWVlKicvICYxf", "xYgMW0zJCkwIGxIT2VlZWVlZWVlZWVlZSArIUhPZWVlZWVl", "ZWUgKyFIT2VlZWUgKyFIT2VlZ", "WU3IDEwNytlMTcwIEhPICshSE9ITykqJiQpZSM", "wKyYxLCorZQwoNSkgK", "CArMQQhMyQrJiAhFiAmMDc", "sMTxtKjUxNmxIT0wpKiYkKWUmKi", "sjLCJleGUqNTE2ZSo", "3ZT44SE9MKSomJCllKis", "RNyw1ZXhlJiorIywiaworETcsNU", "hPSE9MKSomJCllIzArJjEsKitl", "IiAxFiA3MywmIBYkIyBtKyQoIGxIT0xMKSomJCll", "Ki5pZTYgNzMsJiBleGU1JiQpKW", "0iJCggawIgMRYg", "NzMsJiBpZSIkKCBpZSskKCBsSE9MTCwjZSsqMWUqLmUqN2", "UrKjFlNiA3MywmIGUxLSArSE9MTEw3IDEwNytlKywpS", "E9MTCArIUhPTEw3IDEwNytlbSYpKisgNyAjZSQrIWUmKSor", "IDcgI202IDczLCYgbGxlKjdlNiA3MywmIEh", "PTCArIUhPSE9MKSomJCllBio3IAIwLGV4Z", "SIgMRYgNzMsJiAWJCMgbWcGKjcgAjAs", "Z2xIT0wpKiYkKWUXMCsWIDcz", "LCYgZXhlIiAxFiA3MywmIBYkIyBtZxcwKxYgNzMsJiBnb", "EhPSE9MKSomJCllMTcsNTUgIWV4ZSMkKTYgSE9MKSomJ", "CllIzArJjEsKitlMTcsIiIgNwYqKzEk", "LCsoICsxbTcgJDYqK2xIT0xMLCNlMTcs", "NTUgIWUxLSArSE9MTEw3IDEw", "NytIT0xMICshSE9MTDE3LD", "U1ICFleGUxNzAgSE9IT0xMLCNlMTw1IG0", "qKxE3LDVsZXh4ZWcjMCsmMSwqK2dlMS", "0gK0hPTExMNSYkKSltKisRNyw1aWU3ICQ2KitsSE9MTCAr", "IUhPSE9MTCwjZSYqKyMsImsN", "JDchCSomLmUxLSArSE9MTEwj", "KjdlGmV4ZXRpZ", "XFlISpIT0x", "MTEwxJDYuazY1JDIrbSMwKyYxLCorb", "WxIT0xMTExMMi0sKSBlMTcwIGUhKkhPTEx", "MTExMKSomJCllGmV4ZTYxNywrIms3IDVtZ", "wswMTcsID0WICZnaWV0dXV1dWxI", "T0xMTExMICshSE9MTExMICshbEhPTExMICshSE9MTEwsI2UXM", "CsWIDczLCYgZTEtICtIT0xMTEw1JiQpKW0j", "MCsmMSwqK21sSE9MTExMTBcwKxYgNzMsJi", "BrDSAkNzEn", "ICQxfxIkLDFtbEhPTExMTCArIWxIT0xMTCArIUhPTEx", "MMi0sKSBlMTcwIGUhKkhPTEx", "MTDItLCkgZTE3MCBlISpl", "ICshSE9MTEwgKyFI", "T0xMICshSE9MICshSE9IT0wpKiYkKWUjM", "CsmMSwqK2UsNgMwKyYxLCor", "EjckNTUgIQwrCTAkbSMrbEhPTEwsI2Ux", "PDUgbSMrbGU7eGVnIzArJjEsKitnZTEtICtI", "T0xMTDcgMTA3K2UjJCk2IEhPTEwgKyFIT0xMLC", "NlLDYpJikqNjA3IGUxLSArSE9M", "TEwpKiYkKWUqLmllLDYJMCRle", "GU1JiQpKW0sNikmKSo2MDcgaWUjK2xIT0xMTCwjZ", "SouZSQrIWUsNgkwJGUx", "LSArSE9MTExMNyAx", "MDcrZTE3MCBIT0xMTCArIUhPTEwgKyFIT0xMLCNlIS", "AnMCJlJCshZTE8NSBtISA", "nMCJrIiAxLCsjKmxleH", "hlZyMwKyYx", "LCorZ2UxLSArSE9MTEwpKiYkKWUqLmllLCsjKm", "V4ZTUmJCkpbSEgJzAia", "yIgMSwrIyppZSMrbEhPTExMLCNlKi5lJCshZSw", "rIyplJCshZSwrIyprMi0kMWUkKyFlLCsjKms", "yLSQxZTt4ZWcGZ2UxLSArSE9MTExMNyAxMDcrZTE3MCB", "IT0xMTCArIUhPTEwgKyFIT0xMN", "yAxMDcrZSMkKTYg", "SE9MICshSE9IT0wpKiYkKWU", "jMCsmMSwqK2U3MCsGLSAmLjZtbEhPTEx", "oaGV0a2UDMCuG4obwIDZlJjeG6DEsJiQ2ZSBlIikqJyQsNkhP", "TEw1JiQpKW0jMCsmMSwqK21sSE9MTEwpKiYkKWUmNywxLCYk", "KQIpKickKTZleGU+SE9MTExMKSokITYxNywrIml", "IT0xMTEwpKiQhaUhPTExMTDEkNi5lJCshZTEkNi5rN", "jUkMitpSE9MTEx", "MISAnMCJlJCshZSEgJz", "AiayIgMSwrI", "yppSE9MTExMISAnMCJlJCs", "hZSEgJzAiayIgMTA1MyQpMCBpSE9MTExMISAnMCJlJCshZ", "SEgJzAiayIgM", "SYqKzYxJCsxNmlIT0xMTDhIT0xMTCMqN2UaaWUjK2UsK2", "UsNSQsNzZtJjcsMSwmJCkCKSonJCk2bGUhKkhPTExMTCwjZSw", "2AzArJjEsKisSNyQ1NSAhDCsJMCRtIytsZTEtICtI", "T0xMTExMMTcsIiIgNwYqKz", "EkLCsoICsx", "bWctKiouICEaIikqJyQpZ2xIT0xMTExMNyAxMDcrS", "E9MTExMICs", "hSE9MTEwgKyFIT0hPTExML", "CNlIiAxIiArM2UxLSArSE9MTExMKSomJCllIiArM2V4", "ZSIgMSIgKzNtbEhPTE", "xMTCwjZSIgKzNlMS0gK0hPTExMTEwsI2UiIC", "szaykqJCE2MTcsKyJlJCshZSIgKzNrKS", "okITYxNywrImU7eGUpKiQhNjE3LCsiZTEtICtIT0xM", "TExMTDE3LCIiIDcGKisxJCwrK", "CArMW1nICszGikqJCE2MTcsKyIaK", "jMgNzcsISBnbEhPTExMTEw", "gKyFIT0xMTExMLCNlIiArM2spKiQhZSQrIWUiI", "CszaykqJCFlO3hlKSokIWUxLSArSE9MTExMTEwxNyw", "iIiA3BiorMSQsKy", "ggKzFtZyArMxopKiQhGiozIDc3LCEgZ2xIT0xMTExMICsh", "SE9MTExMTCMqN", "2UaaWUnJCECKSonJCllLCtlLDUkLD", "c2bT5lZxA1ISQxIAEwKDUgNwYqMCsxIDdnZThsZSEqSE9MTE", "xMTEwsI2UiICszHickIQIpKickKRh", "lO3hlKywpZSo3ZRoCHickIQIpKickK", "RhlO3hlKywpZTEtICtIT0xMTExMTEwxNywiIiA3BiorMSQs", "KyggKzFtZzYwNjUsJiwqMDYaIikqJyQpZ2xI", "T0xMTExMTCArIUhPTExMTEwg", "KyFIT0xMTEwgKyFIT0xMTCArIU", "hPTEwgKyFsSE9IT0xMaGhld2tlCCAx", "JDEkJyApJGUhIGUiJCggSE9MTDUmJCkpbSMwKyYxLCorbW", "xIT0xMTCwjZSsqMWUiIDE3JDIoIDEkMSQ", "nKSBlMS0gK0hPTExMTDcgMTA3K0hPTE", "xMICshSE9MTEwpKiYkKWUoMWV4ZSIgM", "TckMiggMSQxJ", "CcpIG0iJCggbEhPTExMLCNlKyoxZS", "gxZTEtICtIT0xMTEw3IDEwNytIT0x", "MTCArIUhPTExMLCNlLDY3ICQhKispPGUxLSArSE", "9MTExMKSomJCllKi5pZTcqZ", "XhlNSYkKSltLDY3ICQhKispPG", "llKDFsSE9MTExMLCNlK", "i5lJCshZSsqMWU3KmUxLSArSE9MTExMTDE", "3LCIiIDcGKisxJCwrKCArMW1nMjcsMSQnKSAaIiQoIBoo", "MWdsSE9MTE", "xMTDcgMTA3K0hPTExMTCArIUhPTExMICs", "hSE9MTEwsI2Us", "NgMwKyYxLCorEjckNTUgIQwrCTAkbSgxaxoaKyQoI", "CYkKSlsZSo3ZSw2AzAr", "JjEsKisSNyQ1NSAhDCs", "JMCRtKDFrGhosKyEgPWxlMS0gK0h", "PTExMTDE3LCIiIDcGKisxJCwrKCArMW1nLSoqLiA", "hGiIkKCAaKDFnbEhPTExMICshSE9MT", "CArIWxIT0hPTExoaGV2a2UDMC", "uG4obwIDZlDRERFUhPTEw1JiQpKW", "0jMCsmMSwqK21sSE9MTEwpKiYkKWUtMTE1AzArJj", "ZleGU+SE9MTExMNyA0MCA2MWlIT0xMTEwtMTE1", "GjcgNDAgNjFpSE", "9MTExMNjwrZSQrIWU2PCtrNy", "A0MCA2MWlIT0xMTEwjKTA9", "MDZlJCshZSMpMD0wNms3IDQwIDYxaUhPTExMTC0xMTVlJCshZ", "S0xMTVrNyA0MCA2MWlIT0xMTDhIT0xMT", "CMqN2UaaWUjK2UsK2UsNSQsNzZtLTEx", "NQMwKyY2bGUhKkhPTExMTCwjZ", "TE8NSBtIytsZXh4Z", "WcjMCsmMSwqK2dlJCshZSw2AzArJjEsKisSNyQ1NSAhDCsJM", "CRtIytsZTEtICtIT0xMTExMMTcsIiIgNwYqK", "zEkLCsoICsxbWctKiouICEaLTExNWdsSE9MTExMT", "Cc3ICQuSE9MTExMICshSE9", "MTEwgKyFIT0xMICshb", "EhPSE9MTGhoZXFrZQYqK", "zEkLCsgNzZlISBlEAxl", "ID0xIDcrKjZlbQYqNyACMCxlamUiIDEtMCxsSE9MTDUmJC", "kpbSMwKyYxLCorbWxIT0xMT", "CkqJiQpZScpJCYuKSw", "2MWV4ZT5lZy0xMTU", "2NTxnaWVnLTwhNyo2NTxnaWVnITAoNSA3Z2llZyEgJiooNSw", "pIGdpZWc2NTxnZThIT0xMTCkqJiQpZ", "SMwKyYxLCo", "rZSw2FjA2NSwmLCowNgskKC", "BtKyQoIGxIT0xMTEwpKiYkKWUpKjIgN2V4ZTEqNjE", "3LCsibSskKCBsfykqMiA3bWxIT0xMTEwsI2UpKj", "IgN38jLCshbWchICkxJGdsZSo3ZSkqMiA3f", "yMsKyFtZyYqISA9Z2xlMS0gK0hPTExMTEw3IDEwNytlIyQpN", "iBIT0xMTEwgKyFIT0xMTEwjKjdl", "GmllJyQhZSwrZSw1JCw", "3Nm0nKSQmLiksNjFsZSEqSE9MT", "ExMTCwjZSkqMiA3fyMsKyFtJyQhbGUxLSA", "rSE9MTExMTEw3IDEwNytlMTcwIEhPTExMTEwgKyFIT0xMTEw", "gKyFIT0xMTEw3IDEwNytlIyQpNiBIT0xMTCArIUhPSE9MTEwp", "KiYkKWUjMCsmMSwqK2U2Ji", "QrBiorMSQsKyA3bS", "YqKzEkLCsgN2xIT0xMTEwsI2UrKjFlJiorMSQsKyA3ZTEt", "ICtIT0xMTExMNyAxMDcrSE9MTExMICshSE9MTExM", "Iyo3ZRppZSYtLCkhZSwrZSw", "1JCw3Nm0mKisxJCwrIDd/AiAxBi0sKSE3ICttb", "GxlISpIT0xMTExMLCNlLDYWMDY1LCYsKjA2CyQo", "IG0mLSwpIWsLJCggbGUxLSArSE9MTEx", "MTEwxNywiIiA3BiorMSQsK", "yggKzFtZzYwNjUsJiwqMDYaIjAsZ2xIT0xMTExMTDcg", "MTA3K0hPTExMTEwgKyFIT0xMTEwgKyFI", "T0xMTCArIUhPSE9MTEw2JiQrBiorMSQsKyA3bQYqNyACMC", "xsSE9MTEwsI2UiIDEtMCxlMS0gK0hPTExMTCkqJiQpZSouaW", "UtMCxleGU1JiQpKW0iIDEtMCx", "sSE9MTExMLCNl", "Ki5lMS0gK0hPTExMTEw2JiQr", "BiorMSQsKyA3bS0wLGxIT0x", "MTEwgKyFIT0xMTCArIUhPTEwgKyFsSE9MICshSE9IT", "0w3MCsGLSAmLjZtbEhPSE9MKSomJC", "llLCsxIDczJClleGUmKisjLCJrDCsxIDczJCllKjdldHd", "IT0wxJDYuazY1JDI", "rbSMwKyYxLCo", "rbWxIT0xMMi0sKSBlKyo", "xZTE3LDU1ICFlISpIT", "0xMTDEkNi5rMiQsMW0sKzEgNzMkK", "WxIT0xMTCwj", "ZTE3LDU1ICFlMS0gK0h", "PTExMTCc3ICQuSE9MTEwgKyFIT0xMT", "DcwKwYtICYu", "Nm1sSE9MTCArIUhPTCAr", "IWxIT0hPTDcgMTA3K2UjMCsmMSwqK", "21sSE9MTDE3LDU1ICFleGUxNzAgSE9MICshSE8gKyFIT0hPIz", "ArJjEsKitlCSwnNyQ3PH8JLDYxBiorIywiNm1sSE9lZWVlK", "SomJCllKyQoIDZleGU+OEhPZWVlZSwjZSksNjEjL", "CkgNmUkKyFlLDYjKikhIDdlJCshZSw2Iyop", "ISA3bQYKCwMMAhoBDBd", "sZTEtICtIT2VlZWVlZWVlKSomJCl", "lKi5pZSMsKSA2ZXhlNSYkKSltKSw2MSMsK", "SA2aWUGCgsDDAIaAQwXbEhPZWV", "lZWVlZWUsI2UqLmUkKyFlMTw1IG0jLCkgN", "mxleHhlZzE", "kJykgZ2UxLSArSE9lZWVlZWVlZWVlZWUjKjdlGmllNS", "QxLWUsK2UsNSQsNzZtIywpIDZsZSE", "qSE9lZWVlZWVlZWVlZWVlZWVlKSomJCllK", "2V4ZTYxNywrImsoJDEmLW0xKjYxNywrIm01JDEtbGll", "Z20eG2oZGRhubGBrLzYqK2FnbEhPZWVlZWV", "lZWVlZWVlZW", "VlZSwjZStl", "MS0gK0hPZWVlZWVlZWVlZWVlZWVlZWVlZWUrJCggNh5mKy", "QoIDZlbmV0GGV4ZStIT2VlZWVlZWVlZWVlZWV", "lZWUgKyFIT2", "VlZWVlZWVlZWVlZSArIUhPZWVlZWVlZWUgKyFIT2VlZW", "UgKyFIT2Vl", "ZWUxJCcpIGs2KjcxbSskKCA2bEhPZWVlZTcgMTA3K2UrJC", "ggNkhPICshSE9ITyMwKyYxLCorZQksJzckNzx/ASApIDEgBio", "rIywibSskKCBsSE", "9lZWVlKSomJCllJikgJCtleGUGKisjLCILJCggbS", "skKCBsSE9lZWVlLCNlKyoxZW0hICkjLCkgZSQrIWUsNiMs", "KSBsZTEtICtlNyAxMDcrZSMkKTYgaWVnID", "0gJjAxKjdlLSQ2ZSsqZSMsKSBlBBUMZ2UgKyFIT2VlZWUsI2U", "mKSAkK2V4eGVnZ2UxLSArZTcgMTA3K2UjJCk2IGllZyYqKy", "MsImUrKjFlIyowKyFnZSArIUhPSE9lZWVlKSomJCll", "NSQxLWV4ZQYKCwMMAhoBDB", "dla2tlZ2pnZWt", "rZSYpICQrZWtrZWdrLzYqK2", "dIT2VlZWUsI2UrK", "jFlLDYjLCkgbTUkMS1sZTEtICtlNyAxMDcrZSMkKTYga", "WVnJiorIywiZSsqMWUjKjArIWdlICshSE9IT2VlZWU", "3IDEwNytlNSYkKSltISApIywpIGllNSQxLWx", "ITyArIUhPSE8jMCsmMSwqK2UJLCc3JDc8fxYgMQQ", "wMSopKiQhbSskKCBsSE9lZWVlL", "CNlKyoxZW0yNywxICMsKSBlJ", "CshZSw2IyopISA3ZSQrIWUoJC4gIyo", "pISA3bGUxLSA", "rZTcgMTA3K2UjJC", "k2IGllZyA9ICYwMSo3ZS0kNmUrKmUjLCkgZQQVDGdlICshSE9", "lZWVlKSomJCllJikgJCtleGUrJCgg", "ZSQrIWUGKisjLCILJCggbSsk", "KCBsZSo3ZWdnSE9lZWVlKSomJCllJDAxKhUkMS1le", "GUGCgsDDAIaAQwXZWtrZWdqJDAxKikq", "JCFrMT0xZ0hPSE9lZWVlNyAxMDcrZTUmJ", "CkpbSMwKyYxLCorbWxIT2V", "lZWVlZWVlLCNlKyoxZSw2IyopISA3bQYKCwMMAhoBDBdsZTEt", "ICtlKCQuICMqKSEgN20GCg", "sDDAIaAQwXbGUgKyFIT2VlZWVlZWVlLCNlJikgJCtlO3", "hlZ2dlMS0g", "K0hPZWVlZWVlZWVlZWVlMjcsMSAjLCkgbSQw", "MSoVJDEtaWUm", "KSAkK2xIT2VlZWVlZWVl", "ICk2ICwjZSw2IywpIGUkKyFlLDYjLCkgbSQwMSoV", "JDEtbGUkKyFlIS", "ApIywpIGUx", "LSArSE9lZWVlZWVlZWVlZWUhICkjLCkgbSQwMSoVJDEtbEh", "PZWVlZWVlZWUgKyFIT2VlZWUgKyFsSE8gKyFIT0hPIzAr", "JjEsKitlCSwnNyQ3PH8CIDEEMDEqKSokIW1sSE9lZWVlKSo", "mJCllJDAxKhUkMS1", "leGUGCgsDDAIaAQwXZWtrZWdqJDAxKikqJCFr", "MT0xZ0hPZWVlZSwjZSsqMWVtNyAkISMsKSB", "lJCshZSw2IywpIGxlKjdlKyoxZSw2IywpIG0kM", "DEqFSQxLWxlMS0gK2U3IDEwNytlKyw", "pZSArIUhPZWVlZSkqJiQpZSouaWUxID0xZ", "XhlNSYkKSltNyAkISMsKSBpZSQwMSoVJDEtbEhPZWVlZSwj", "ZSouZSQrIWUxID0xZTEtICtIT2VlZWVlZWVlKSomJCll", "JikgJCtleGUGKisjL", "CILJCggbTEgPTFsSE9lZWVlZWVlZSwjZSYpICQr", "ZTt4ZWdnZTEtICtlNyAxMDcrZSYpICQrZSAr", "IUhPZWVlZSArIUhPZWVlZTcgMTA3K2UrLClITyArIUhPSE", "8jMCsmMSwqK2UJLCc3JDc8fwQwMSoJKi", "QhbWxIT2VlZWUpKiYkKWUrJCggZXhlNiApI38CIDEEMDEqK", "SokIW1sSE9lZWVlLCNlKyQoI", "GUxLSArSE9lZWVlZWVlZ", "TcgMTA3K2U2ICkjfwkqJCEGKisjLCJtKyQoIGxIT2VlZWU", "gKyFIT2VlZWU3IDEwNytlIyQpNiBpZWcrKmUkMDEqKSo", "kIWUmKisjLCJnSE8gKyFIT0hPIzArJjE", "sKitlCSwnNyQ3PH8BIDYxNyo8bWxIT2VlZWUsI2Ux", "PDUgbTYgKSNrGhYxKjUWICYwNywxPGxleHhlZyMwK", "yYxLCorZ2UxL", "SArSE9lZWVlZWVlZTUmJCkpbTYgKSNrGhYxKjU", "WICYwNywxPGxIT2VlZWVlZWVlNiApI2", "saFjEqNRYgJjA3LDE8ZXhlKywpSE9lZWVlICshSE9IT2V", "lZWUjKjdlLGV4ZWY2ICkjaxcqKjE2aWV0aWVodGUh", "KkhPZWVlZWVl", "ZWUpKiYkKWU3KioxZXhlNiApI2sXKioxNh4sGEhPZWVlZWVl", "ZWUsI2U3KioxZSQrIWU3KioxawEgNjE3K", "jxlMS0gK0hPZWVlZWVlZWVlZWVlNSY", "kKSltIzArJjEsKittbEhPZWVlZWVlZWVlZWVlZWVlZTcqKjF/", "ASA2MTcqPG1sSE9lZWVlZWV", "lZWVlZWUgKyFsSE9lZWVlZWVlZSArIUhPZWVlZSArIUhPSE9l", "ZWVlNiApI2sXKioxNmV4ZT44SE9lZWVlNiA", "pI2sSLCshKjI", "2ZXhlPjhIT2VlZWU2IC", "kjawEqJi4KJy9leGUrLC", "lIT2VlZWU2", "ICkjaxYxJCshJCkqKyBleGUrLClIT0h", "PZWVlZSwjZTE8NSBtIiArM2xleHhlZzEkJykgZ", "2UkKyFlIiArM2saGgswMTcsI", "D0JLCc3JDc8ZXh4ZTYgKSNlMS0gK0hPZWVl", "ZWVlZWUiICszaxoaCzAxNywgPQksJzckNzxleGUrLClIT", "2VlZWUgKyFITyArIUhPSE8pKiYkKWUjMCsmMSwqK2U", "rKjEsIzwWICYwNywxPG0xLDEpIGllMSA9MWll", "ITA3JDEsKi", "tsSE9MNSYkKSltIzArJj", "EsKittbEhPTE", "wpKiYkKWU2MSQ3MSA3AjAsZXhlbSYpKisgNyAj", "ZSQrIWUmKSorIDcgI", "20iJCggfwIgMRYgNzMsJiBtZxY", "xJDcxIDcCMCxnbGxsZSo3ZSIkKCB/AiAxFiA3MywmIG", "1nFjEkNzEgNwIwLGdsSE9MTDYxJDcxIDcCMCx", "/FiAxBio3IG1nFiArIQsqMS", "wjLCYkMSwqK2dpZT5IT0xMTBEsMSkgZXhlMSw", "xKSBpSE9MTEwRID0xZXhlMSA9MWlIT0xMTAEwN", "yQxLCorZXhlITA3JDEsKitlKjdldHVpSE9MTEwMJio", "rZXhlZzcnPSQ2NiA", "xLCF/amp0dXV1cnF0cHNxdHZ3cnJnaU", "hPTEw4bEhPTCArIW", "xITyArIUhPSE8JLCc3JDc8axoWMSo1FiAmMDcsM", "TxleGUMKDUp", "ICggKzEEITMkKyYgIRYgJ", "jA3LDE8bT5IT0", "wMKzEgNzMkKWV4ZXR3aU", "hPTA0kNyEJKiYuZXh", "lMTcwIGlIT0wKKxE3LDVleGUjMCsm", "MSwqK203ICQ", "2KitsSE9MTCsqMSwj", "PBYgJjA3LDE8bU", "hPTExMZwswMTcsID1lFiAmMDcsMTxnaUhPTExMZwA9", "ICYwMSwqK2UnKSomLiAha2Vt", "Z2Vra2UxKj", "YxNywrIm03ICQ2KitsZWt", "rZWdsa2UHPGUGPCcgNx1naUhPTExMdHBIT0xM", "bEhPTEwyJDcrbWceCzAxNywgPWUWICYwNywxPBhlEywqKS", "QxLCorZSEgMSAmMSAhf2VnZWtrZTEqNj", "E3LCsibTcgJDYqK2xsSE9MTCwjZQksJzckNzxlJCshZTE8", "NSBtCSwnNyQ3PGsBIDYxNy", "o8bGV4eGVnIzArJjEsKitnZTEtICtIT0xMTDUmJCkpbSMwKyY", "xLCorbWxIT0xMTEwJLCc3JDc8fwE", "gNjE3KjxtbEhPTExMICshbEhPTEwgKyFIT0wgKyFpSE", "84bEhPSE83IDEwNytlCSwnNyQ3PA==" }; do local _0xY49 = 185; if _0xY49 >= 0 then local _0xsa04 = (bit32 and bit32.lshift(46, 1)) or (46 * 2); if _0xsa04 < 0 then local _0xPcc = _0xsa04 end end end; do local _0xB3e = 0; repeat _0xB3e = _0xB3e + 1; if _0xB3e >= 1 then break end until _0xB3e > 10 end; do local _0xK61a = string.format("0x%X_%d", 26, 154); local _0xz7e = string.match(_0xK61a, "0x(%w+)"); if _0xz7e then local _0xP99 = tonumber(_0xz7e, 16) or 43 end end; do local _0xtbc = 120; local _0xz7f6 = function() _0xtbc = (_0xtbc + 20) % 512; return _0xtbc end; local _0xpadd = _0xz7f6(); if _0xpadd == -999 then local _0xv05 = _0xpadd end end; do local _0xnbf1, _0xw88 = pcall(function() return string.byte("0x4C", 1) end); if _0xnbf1 and _0xw88 then local _0xmd82 = string.char((_0xw88 % 25) + 65) .. string.rep("x", 49 % 3) else local _0xmd82 = "0b1101_0011" end end; do for _0xt40 = 433, 433 + 1 do if _0xt40 == 433 then local _0xsae = _0xt40 * 2; continue else break end end end; do local _0xd008 = setmetatable({}, {__index = function(_, _0xi32) return _0xi32 * 19 end}); local _0xla2 = _0xd008[99]; if _0xla2 > 0xAB then local _0xH5b9 = _0xla2 - 0x4C end end; do for _0xYcd = 135, 135 + 1 do if _0xYcd == 135 then local _0xb8d = _0xYcd * 2; continue else break end end end; do for _0xa62 = 25, 25 + 1 do if _0xa62 == 25 then local _0xU5ef = _0xa62 * 2; continue else break end end end; do local _0xkcb = {0xFC, 0b1000_1110, 84}; local _0xd06, _0xbe0b = _0xkcb[1], _0xkcb[3]; local _0xo415 = (bit32 and bit32.band(_0xd06, 0x65)) or (_0xd06 % 83); if _0xo415 == _0xbe0b then local _0xT36d = _0xbe0b + 1 end end; do local _0xg16 = string.format("0x%X_%d", 273, 32); local _0xJe9 = string.match(_0xg16, "0x(%w+)"); if _0xJe9 then local _0xr68 = tonumber(_0xJe9, 16) or 31 end end; do local _0xz5ce = {0xE4, 0b111_1011, 22}; local _0xY649, _0xt3e = _0xz5ce[1], _0xz5ce[3]; local _0xic9 = (bit32 and bit32.band(_0xY649, 0xA0)) or (_0xY649 % 370); if _0xic9 == _0xt3e then local _0xc12f = _0xt3e + 1 end end; do local _0xS84c, _0xzd4, _0xX884 = {}, {}, 1; local _0xha9f = (bit32 and bit32.bnot(85)) or (255 - 85); if (_0xha9f % 2 == 0) then _0xS84c[_0xzd4[_0xX884] or 1] = _0xha9f / 2 else _0xS84c[_0xzd4[_0xX884] or 1] = _0xha9f * 3 end end; do local _0xK933, _0xtbfa, _0xZ63 = {}, {}, 1; local _0xVa21 = (bit32 and bit32.bnot(118)) or (255 - 118); if (_0xVa21 % 2 == 0) then _0xK933[_0xtbfa[_0xZ63] or 1] = _0xVa21 / 2 else _0xK933[_0xtbfa[_0xZ63] or 1] = _0xVa21 * 3 end end; do local _0xS718 = setmetatable({}, {__index = function(_, _0xA527) return _0xA527 * 78 end}); local _0xM0d = _0xS718[94]; if _0xM0d > 0xCF then local _0xKa6 = _0xM0d - 0x7 end end; do local _0xSad, _0xIbc, _0xhe06 = {}, {}, 1; local _0xAce = (bit32 and bit32.bnot(48)) or (255 - 48); if (_0xAce % 2 == 0) then _0xSad[_0xIbc[_0xhe06] or 1] = _0xAce / 2 else _0xSad[_0xIbc[_0xhe06] or 1] = _0xAce * 3 end end; do local _0xPecb = 206; local _0xb0d = function() _0xPecb = (_0xPecb + 58) % 512; return _0xPecb end; local _0xK51 = _0xb0d(); if _0xK51 == -999 then local _0xz0c = _0xK51 end end; do local _0xH136 = 0; repeat _0xH136 = _0xH136 + 1; if _0xH136 >= 1 then break end until _0xH136 > 10 end; do local _0xL50 = setmetatable({}, {__index = function(_, _0xr1b) return _0xr1b * 35 end}); local _0xode = _0xL50[79]; if _0xode > 0xA8 then local _0xdfa = _0xode - 0x90 end end; do local _0xhd5 = 160; local _0xCff9 = function() _0xhd5 = (_0xhd5 + 4) % 512; return _0xhd5 end; local _0xHd3 = _0xCff9(); if _0xHd3 == -999 then local _0xY30a = _0xHd3 end end; do local _0xG0da, _0xt8de = pcall(function() return string.byte("0xC4", 1) end); if _0xG0da and _0xt8de then local _0xTff1 = string.char((_0xt8de % 25) + 65) .. string.rep("x", 98 % 3) else local _0xTff1 = "0b101_1001" end end; do local _0xn04, _0xWec = pcall(function() return string.byte("0xE4", 1) end); if _0xn04 and _0xWec then local _0xkea = string.char((_0xWec % 25) + 65) .. string.rep("x", 95 % 3) else local _0xkea = "0b1101_0010" end end; do local _0xu53 = 0; repeat _0xu53 = _0xu53 + 1; if _0xu53 >= 1 then break end until _0xu53 > 10 end; do for _0xEf67 = 481, 481 + 1 do if _0xEf67 == 481 then local _0xE8b = _0xEf67 * 2; continue else break end end end; do local _0xV37, _0xl82, _0xl497 = 0x5B, 217, 122; local _0xIe4d = (bit32 and bit32.bxor(_0xV37, _0xl82)) or (_0xV37 + _0xl82); local _0xp04 = (bit32 and bit32.rshift(_0xIe4d, 2)) or math.floor(_0xIe4d / 4); if _0xp04 > 0b10_0000 then local _0xa74 = _0xp04 * 26 else local _0xa74 = _0xp04 + 0xFB end end; do local _0xZ80c, _0xL304 = pcall(function() return string.byte("0x67", 1) end); if _0xZ80c and _0xL304 then local _0xu3d = string.char((_0xL304 % 25) + 65) .. string.rep("x", 18 % 3) else local _0xu3d = "0b1100_1000" end end; do local _0xlfdd, _0xKeb, _0xVbc = 0xA7, 264, 39; local _0xb5c9 = (bit32 and bit32.bxor(_0xlfdd, _0xKeb)) or (_0xlfdd + _0xKeb); local _0xOa8 = (bit32 and bit32.rshift(_0xb5c9, 2)) or math.floor(_0xb5c9 / 4); if _0xOa8 > 0b1110_1000 then local _0xk04d = _0xOa8 * 34 else local _0xk04d = _0xOa8 + 0x3A end end; do local _0xL59c = 49; local function _0xf07(_0xEef) return (_0xEef + _0xL59c) % 255 end; local _0xQec = _0xf07(50); if _0xQec < 0 then local _0xx5f = _0xQec * -1 end end; do local _0xt8ca, _0xM77, _0xnce = {}, {}, 1; local _0xvec8 = (bit32 and bit32.bnot(175)) or (255 - 175); if (_0xvec8 % 2 == 0) then _0xt8ca[_0xM77[_0xnce] or 1] = _0xvec8 / 2 else _0xt8ca[_0xM77[_0xnce] or 1] = _0xvec8 * 3 end end; do local _0xEbd = string.format("0x%X_%d", 289, 16); local _0xH9c = string.match(_0xEbd, "0x(%w+)"); if _0xH9c then local _0xL444 = tonumber(_0xH9c, 16) or 16 end end; do for _0xw2c = 328, 328 + 1 do if _0xw2c == 328 then local _0xd79a = _0xw2c * 2; continue else break end end end; do local _0xW075 = {}; for _0xY3e = 1, 2 do _0xW075[_0xY3e] = _0xY3e * 39 end; local _0xf299 = table.concat({tostring(_0xW075[1] or 0), tostring(_0xW075[2] or 0)}, ":") end; do local _0xKe6 = {0x4C, 0b100_0101, 98}; local _0xQ669, _0xb410 = _0xKe6[1], _0xKe6[3]; local _0xIe51 = (bit32 and bit32.band(_0xQ669, 0x5A)) or (_0xQ669 % 253); if _0xIe51 == _0xb410 then local _0xu02 = _0xb410 + 1 end end; do local _0xEd19 = {}; for _0xx9b = 1, 2 do _0xEd19[_0xx9b] = _0xx9b * 44 end; local _0xkc9e = table.concat({tostring(_0xEd19[1] or 0), tostring(_0xEd19[2] or 0)}, ":") end; do local _0xnda = 167; local _0xKd6 = function() _0xnda = (_0xnda + 81) % 512; return _0xnda end; local _0xAb3e = _0xKd6(); if _0xAb3e == -999 then local _0xN9e = _0xAb3e end end; do local _0xj85 = 82; if _0xj85 >= 0 then local _0xo91a = (bit32 and bit32.lshift(36, 1)) or (36 * 2); if _0xo91a < 0 then local _0xT6df = _0xo91a end end end; do for _0xZ73 = 370, 370 + 1 do if _0xZ73 == 370 then local _0xN7c9 = _0xZ73 * 2; continue else break end end end; do local _0xX86 = 179; local _0xX39 = function() _0xX86 = (_0xX86 + 42) % 512; return _0xX86 end; local _0xXa1f = _0xX39(); if _0xXa1f == -999 then local _0xF25 = _0xXa1f end end; do local _0xkbe = setmetatable({}, {__index = function(_, _0xg44) return _0xg44 * 86 end}); local _0xT25b = _0xkbe[15]; if _0xT25b > 0xAC then local _0xVbf = _0xT25b - 0xE3 end end; do local _0xqb11 = {0x7D, 0b1_1101, 16}; local _0xy82, _0xb650 = _0xqb11[1], _0xqb11[3]; local _0xU5f = (bit32 and bit32.band(_0xy82, 0xB4)) or (_0xy82 % 496); if _0xU5f == _0xb650 then local _0xcd08 = _0xb650 + 1 end end; do local _0xRd1c = string.format("0x%X_%d", 133, 82); local _0xuc35 = string.match(_0xRd1c, "0x(%w+)"); if _0xuc35 then local _0xV4b = tonumber(_0xuc35, 16) or 65 end end; do local _0xj1a0 = {}; for _0xK9d = 1, 2 do _0xj1a0[_0xK9d] = _0xK9d * 92 end; local _0xB2f3 = table.concat({tostring(_0xj1a0[1] or 0), tostring(_0xj1a0[2] or 0)}, ":") end; do local _0xabd4 = 80; local function _0xA15a(_0xv69) return (_0xv69 + _0xabd4) % 255 end; local _0xH928 = _0xA15a(19); if _0xH928 < 0 then local _0xx2bd = _0xH928 * -1 end end; do local _0xN78a = 0xA0; if type(_0xN78a) == "number" then local _0xNb50 = math.abs(_0xN78a - 0x97); local _0xb617 = math.floor(_0xNb50 / 2) end end; do local _0xgd4 = 133; local _0xd28 = function() _0xgd4 = (_0xgd4 + 56) % 512; return _0xgd4 end; local _0xmd8 = _0xd28(); if _0xmd8 == -999 then local _0xH0e9 = _0xmd8 end end; do local _0xPea = 0xC6; if type(_0xPea) == "number" then local _0xLb15 = math.abs(_0xPea - 0x96); local _0xk339 = math.floor(_0xLb15 / 2) end end; do local _0xrcca, _0xf427, _0xHb2d = {}, {}, 1; local _0xS4a = (bit32 and bit32.bnot(171)) or (255 - 171); if (_0xS4a % 2 == 0) then _0xrcca[_0xf427[_0xHb2d] or 1] = _0xS4a / 2 else _0xrcca[_0xf427[_0xHb2d] or 1] = _0xS4a * 3 end end; do local _0xqa9 = setmetatable({}, {__index = function(_, _0xV43a) return _0xV43a * 6 end}); local _0xY83 = _0xqa9[35]; if _0xY83 > 0x8B then local _0xQ03 = _0xY83 - 0xD8 end end; do local _0xw977 = math.ldexp and math.ldexp(94, 2) or (94 * 4); local _0xY2a = math.clamp and math.clamp(_0xw977, 0, 1000) or _0xw977; end; do local _0xC6d2 = {0xC3, 0b0_0101, 87}; local _0xU87, _0xx438 = _0xC6d2[1], _0xC6d2[3]; local _0xb5d7 = (bit32 and bit32.band(_0xU87, 0x4B)) or (_0xU87 % 319); if _0xb5d7 == _0xx438 then local _0xa07c = _0xx438 + 1 end end; do local _0xx93 = {}; for _0xXb9 = 1, 2 do _0xx93[_0xXb9] = _0xXb9 * 49 end; local _0xIf3 = table.concat({tostring(_0xx93[1] or 0), tostring(_0xx93[2] or 0)}, ":") end; do local _0xJ9c9 = setmetatable({}, {__index = function(_, _0xz64) return _0xz64 * 51 end}); local _0xmc8 = _0xJ9c9[34]; if _0xmc8 > 0x9 then local _0xE4c = _0xmc8 - 0xB7 end end; do local _0xr779 = string.format("0x%X_%d", 30, 177); local _0xo01 = string.match(_0xr779, "0x(%w+)"); if _0xo01 then local _0xm235 = tonumber(_0xo01, 16) or 92 end end; do local _0xs95 = 139; local _0xI6df = function() _0xs95 = (_0xs95 + 30) % 512; return _0xs95 end; local _0xR8d = _0xI6df(); if _0xR8d == -999 then local _0xO3a = _0xR8d end end; do local _0xXf4d = 0xF6; if type(_0xXf4d) == "number" then local _0xH52 = math.abs(_0xXf4d - 0x80); local _0xsd9 = math.floor(_0xH52 / 2) end end; do local _0xVc0b = setmetatable({}, {__index = function(_, _0xR35) return _0xR35 * 56 end}); local _0xX33 = _0xVc0b[180]; if _0xX33 > 0x87 then local _0xHc2 = _0xX33 - 0x69 end end; do local _0xU97 = 86; if _0xU97 >= 0 then local _0xGf98 = (bit32 and bit32.lshift(10, 1)) or (10 * 2); if _0xGf98 < 0 then local _0xX1fe = _0xGf98 end end end; do local _0xG995, _0xNe54, _0xX31b = 0x5D, 416, 112; local _0xcc7c = (bit32 and bit32.bxor(_0xG995, _0xNe54)) or (_0xG995 + _0xNe54); local _0xm10 = (bit32 and bit32.rshift(_0xcc7c, 2)) or math.floor(_0xcc7c / 4); if _0xm10 > 0b1_0011 then local _0xr122 = _0xm10 * 59 else local _0xr122 = _0xm10 + 0x41 end end; do local _0xTe72 = math.ldexp and math.ldexp(37, 2) or (37 * 4); local _0xi5f = math.clamp and math.clamp(_0xTe72, 0, 1000) or _0xTe72; end; do local _0xua2 = 9; if _0xua2 >= 0 then local _0xY759 = (bit32 and bit32.lshift(87, 1)) or (87 * 2); if _0xY759 < 0 then local _0xl9a6 = _0xY759 end end end; do local _0xX19b, _0xSab, _0xzfa = 0x9E, 1, 172; local _0xo8e = (bit32 and bit32.bxor(_0xX19b, _0xSab)) or (_0xX19b + _0xSab); local _0xgd8e = (bit32 and bit32.rshift(_0xo8e, 2)) or math.floor(_0xo8e / 4); if _0xgd8e > 0b110_0000 then local _0xub5 = _0xgd8e * 38 else local _0xub5 = _0xgd8e + 0x84 end end; do local _0xZ0fa, _0xB94, _0xBa3 = {}, {}, 1; local _0xq8d = (bit32 and bit32.bnot(57)) or (255 - 57); if (_0xq8d % 2 == 0) then _0xZ0fa[_0xB94[_0xBa3] or 1] = _0xq8d / 2 else _0xZ0fa[_0xB94[_0xBa3] or 1] = _0xq8d * 3 end end; do local _0xR80, _0xJa8f = pcall(function() return string.byte("0x4B", 1) end); if _0xR80 and _0xJa8f then local _0xle40 = string.char((_0xJa8f % 25) + 65) .. string.rep("x", 39 % 3) else local _0xle40 = "0b110_0011" end end; do local _0xI8a7 = 166; local _0xo102 = function() _0xI8a7 = (_0xI8a7 + 92) % 512; return _0xI8a7 end; local _0xF0a = _0xo102(); if _0xF0a == -999 then local _0xGf3c = _0xF0a end end; do local _0xX44 = math.sin(161)^2 + math.cos(161)^2; if math.abs(_0xX44 - 1) < 0.0001 then local _0xFc0 = 0xD7 else local _0xFc0 = 0b1011_0100 end end; do for _0xi0eb = 192, 192 + 1 do if _0xi0eb == 192 then local _0xc6f1 = _0xi0eb * 2; continue else break end end end; do local _0xo27 = {}; for _0xre5f = 1, 2 do _0xo27[_0xre5f] = _0xre5f * 64 end; local _0xF6af = table.concat({tostring(_0xo27[1] or 0), tostring(_0xo27[2] or 0)}, ":") end; do local _0xjc47, _0xNf5, _0xyc21 = 0xA8, 266, 112; local _0xSb1 = (bit32 and bit32.bxor(_0xjc47, _0xNf5)) or (_0xjc47 + _0xNf5); local _0xM004 = (bit32 and bit32.rshift(_0xSb1, 2)) or math.floor(_0xSb1 / 4); if _0xM004 > 0b1000_1101 then local _0xG29f = _0xM004 * 6 else local _0xG29f = _0xM004 + 0xEA end end; do local _0xD450 = 19; local _0xQ60 = _0xD450 * (_0xD450 + 1); if (_0xQ60 % 2 == 0) then local _0xpd2 = 0x50 else local _0xc32 = -1 end end; do local _0xu52b = 0x4C; if type(_0xu52b) == "number" then local _0xC322 = math.abs(_0xu52b - 0x38); local _0xO62b = math.floor(_0xC322 / 2) end end; do local _0xo216 = {}; for _0xi72 = 1, 2 do _0xo216[_0xi72] = _0xi72 * 25 end; local _0xL571 = table.concat({tostring(_0xo216[1] or 0), tostring(_0xo216[2] or 0)}, ":") end; do local _0xE668 = setmetatable({}, {__index = function(_, _0xR82) return _0xR82 * 31 end}); local _0xf649 = _0xE668[88]; if _0xf649 > 0x61 then local _0xAd0c = _0xf649 - 0x9E end end; do local _0xGbe = 157; if _0xGbe >= 0 then local _0xo2f5 = (bit32 and bit32.lshift(70, 1)) or (70 * 2); if _0xo2f5 < 0 then local _0xkd1 = _0xo2f5 end end end; do local _0xT6e, _0xWcf, _0xba4 = {}, {}, 1; local _0xe6b = (bit32 and bit32.bnot(117)) or (255 - 117); if (_0xe6b % 2 == 0) then _0xT6e[_0xWcf[_0xba4] or 1] = _0xe6b / 2 else _0xT6e[_0xWcf[_0xba4] or 1] = _0xe6b * 3 end end; do local _0xo26 = math.sin(324)^2 + math.cos(324)^2; if math.abs(_0xo26 - 1) < 0.0001 then local _0xy72 = 0x25 else local _0xy72 = 0b1100_1101 end end; do local _0xMcf, _0xp13a, _0xR5f4 = {}, {}, 1; local _0xs16 = (bit32 and bit32.bnot(119)) or (255 - 119); if (_0xs16 % 2 == 0) then _0xMcf[_0xp13a[_0xR5f4] or 1] = _0xs16 / 2 else _0xMcf[_0xp13a[_0xR5f4] or 1] = _0xs16 * 3 end end; do local _0xu0f9 = 0xE4; if type(_0xu0f9) == "number" then local _0xZf0a = math.abs(_0xu0f9 - 0xF6); local _0xufa1 = math.floor(_0xZf0a / 2) end end; do for _0xqfb9 = 408, 408 + 1 do if _0xqfb9 == 408 then local _0xFf7 = _0xqfb9 * 2; continue else break end end end; do local _0xid8 = math.sin(368)^2 + math.cos(368)^2; if math.abs(_0xid8 - 1) < 0.0001 then local _0xqec4 = 0x12 else local _0xqec4 = 0b111_1010 end end; do local _0xvb83, _0xz04b = pcall(function() return string.byte("0x6C", 1) end); if _0xvb83 and _0xz04b then local _0xe4a8 = string.char((_0xz04b % 25) + 65) .. string.rep("x", 9 % 3) else local _0xe4a8 = "0b1000_1001" end end; do local _0xWdf = math.sin(363)^2 + math.cos(363)^2; if math.abs(_0xWdf - 1) < 0.0001 then local _0xa68f = 0xF0 else local _0xa68f = 0b1000_1011 end end; do local _0xNb03 = 171; local _0xY838 = function() _0xNb03 = (_0xNb03 + 64) % 512; return _0xNb03 end; local _0xR9d = _0xY838(); if _0xR9d == -999 then local _0xk6f = _0xR9d end end; do local _0xB7d = 110; local _0xR6fc = function() _0xB7d = (_0xB7d + 77) % 512; return _0xB7d end; local _0xO45c = _0xR6fc(); if _0xO45c == -999 then local _0xl73 = _0xO45c end end; do local _0xYdc7 = 0; repeat _0xYdc7 = _0xYdc7 + 1; if _0xYdc7 >= 1 then break end until _0xYdc7 > 10 end; do local _0xVf65 = {0x1D, 0b1101_1110, 50}; local _0xL74, _0xfda1 = _0xVf65[1], _0xVf65[3]; local _0xWbcb = (bit32 and bit32.band(_0xL74, 0x80)) or (_0xL74 % 106); if _0xWbcb == _0xfda1 then local _0xz7b4 = _0xfda1 + 1 end end; do local _0xR4b = 425; local _0xL18 = _0xR4b * (_0xR4b + 1); if (_0xL18 % 2 == 0) then local _0xC6e4 = 0x8D else local _0xm413 = -1 end end; do local _0xC36f = math.ldexp and math.ldexp(62, 2) or (62 * 4); local _0xH83 = math.clamp and math.clamp(_0xC36f, 0, 1000) or _0xC36f; end; do local _0xR1e8 = 173; local _0xW2c = function() _0xR1e8 = (_0xR1e8 + 47) % 512; return _0xR1e8 end; local _0xn27 = _0xW2c(); if _0xn27 == -999 then local _0xW52 = _0xn27 end end; do local _0xAe4d, _0xLb0, _0xp81d = {}, {}, 1; local _0xo40d = (bit32 and bit32.bnot(86)) or (255 - 86); if (_0xo40d % 2 == 0) then _0xAe4d[_0xLb0[_0xp81d] or 1] = _0xo40d / 2 else _0xAe4d[_0xLb0[_0xp81d] or 1] = _0xo40d * 3 end end; do local _0xpea4 = {}; for _0xW329 = 1, 2 do _0xpea4[_0xW329] = _0xW329 * 100 end; local _0xS36f = table.concat({tostring(_0xpea4[1] or 0), tostring(_0xpea4[2] or 0)}, ":") end; do local _0xR45f = 179; local _0xia1 = function() _0xR45f = (_0xR45f + 71) % 512; return _0xR45f end; local _0xm57 = _0xia1(); if _0xm57 == -999 then local _0xfa7 = _0xm57 end end; do local _0xIb8d = setmetatable({}, {__index = function(_, _0xN57) return _0xN57 * 53 end}); local _0xx68 = _0xIb8d[185]; if _0xx68 > 0x17 then local _0xH42 = _0xx68 - 0x3E end end; do local _0xZ0d, _0xOb55, _0xWb9 = 0x19, 358, 116; local _0xg4c = (bit32 and bit32.bxor(_0xZ0d, _0xOb55)) or (_0xZ0d + _0xOb55); local _0xo6b = (bit32 and bit32.rshift(_0xg4c, 2)) or math.floor(_0xg4c / 4); if _0xo6b > 0b100_0101 then local _0xx40 = _0xo6b * 4 else local _0xx40 = _0xo6b + 0x8F end end; do local _0xz2d = 171; if _0xz2d >= 0 then local _0xt242 = (bit32 and bit32.lshift(49, 1)) or (49 * 2); if _0xt242 < 0 then local _0xM4c = _0xt242 end end end; do local _0xA3c0 = setmetatable({}, {__index = function(_, _0xNc9) return _0xNc9 * 64 end}); local _0xB83 = _0xA3c0[19]; if _0xB83 > 0xA then local _0xrbc = _0xB83 - 0xE5 end end; do local _0xk2a = {}; for _0xWd6 = 1, 2 do _0xk2a[_0xWd6] = _0xWd6 * 189 end; local _0xFc2 = table.concat({tostring(_0xk2a[1] or 0), tostring(_0xk2a[2] or 0)}, ":") end; do local _0xfc5 = 119; local _0xb396 = function() _0xfc5 = (_0xfc5 + 77) % 512; return _0xfc5 end; local _0xEdf9 = _0xb396(); if _0xEdf9 == -999 then local _0xY3b = _0xEdf9 end end; do local _0xq9b, _0xy0b = pcall(function() return string.byte("0xCA", 1) end); if _0xq9b and _0xy0b then local _0xA710 = string.char((_0xy0b % 25) + 65) .. string.rep("x", 50 % 3) else local _0xA710 = "0b1001_0100" end end; do local _0xa69, _0xr9a, _0xf9a1 = {}, {}, 1; local _0xA254 = (bit32 and bit32.bnot(196)) or (255 - 196); if (_0xA254 % 2 == 0) then _0xa69[_0xr9a[_0xf9a1] or 1] = _0xA254 / 2 else _0xa69[_0xr9a[_0xf9a1] or 1] = _0xA254 * 3 end end; do for _0xC43e = 316, 316 + 1 do if _0xC43e == 316 then local _0xy32 = _0xC43e * 2; continue else break end end end; do local _0xY52d = 61; if _0xY52d >= 0 then local _0xw77 = (bit32 and bit32.lshift(51, 1)) or (51 * 2); if _0xw77 < 0 then local _0xF84 = _0xw77 end end end; do local _0xN13 = {}; for _0xWcd = 1, 2 do _0xN13[_0xWcd] = _0xWcd * 182 end; local _0xN49 = table.concat({tostring(_0xN13[1] or 0), tostring(_0xN13[2] or 0)}, ":") end; do local _0xv20 = 70; local _0xr5f7 = _0xv20 * (_0xv20 + 1); if (_0xr5f7 % 2 == 0) then local _0xS5d = 0xD8 else local _0xrb4 = -1 end end; do local _0xP6ba = 0x3E; if type(_0xP6ba) == "number" then local _0xu17 = math.abs(_0xP6ba - 0x99); local _0xr4d = math.floor(_0xu17 / 2) end end; do local _0xKf9e = {0xAC, 0b1000_0100, 67}; local _0xl7a3, _0xl872 = _0xKf9e[1], _0xKf9e[3]; local _0xpc84 = (bit32 and bit32.band(_0xl7a3, 0x95)) or (_0xl7a3 % 76); if _0xpc84 == _0xl872 then local _0xI88 = _0xl872 + 1 end end; do local _0xn65, _0xU25a = pcall(function() return string.byte("0x7F", 1) end); if _0xn65 and _0xU25a then local _0xub82 = string.char((_0xU25a % 25) + 65) .. string.rep("x", 63 % 3) else local _0xub82 = "0b101_0011" end end; do for _0xne2 = 161, 161 + 1 do if _0xne2 == 161 then local _0xp5b = _0xne2 * 2; continue else break end end end; do local _0xN361, _0xEc8, _0xB480 = 0xBB, 151, 66; local _0xw62f = (bit32 and bit32.bxor(_0xN361, _0xEc8)) or (_0xN361 + _0xEc8); local _0xJ764 = (bit32 and bit32.rshift(_0xw62f, 2)) or math.floor(_0xw62f / 4); if _0xJ764 > 0b110_0000 then local _0xL4ec = _0xJ764 * 46 else local _0xL4ec = _0xJ764 + 0xE7 end end; do local _0xNd3e = 140; local _0xbe5 = function() _0xNd3e = (_0xNd3e + 46) % 512; return _0xNd3e end; local _0xad44 = _0xbe5(); if _0xad44 == -999 then local _0xM80 = _0xad44 end end; do local _0xPd70 = 258; local _0xa362 = _0xPd70 * (_0xPd70 + 1); if (_0xa362 % 2 == 0) then local _0xFdd = 0xB1 else local _0xZ0e = -1 end end; do for _0xYb2f = 224, 224 + 1 do if _0xYb2f == 224 then local _0xKbf = _0xYb2f * 2; continue else break end end end; do local _0xL869 = 0; repeat _0xL869 = _0xL869 + 1; if _0xL869 >= 1 then break end until _0xL869 > 10 end; do local _0xVa5f = 0x55; if type(_0xVa5f) == "number" then local _0xM9a6 = math.abs(_0xVa5f - 0xD4); local _0xac5f = math.floor(_0xM9a6 / 2) end end; do local _0xd954 = 0; repeat _0xd954 = _0xd954 + 1; if _0xd954 >= 1 then break end until _0xd954 > 10 end; do local _0xX494 = {0x36, 0b110_1110, 69}; local _0xz49d, _0xK1a8 = _0xX494[1], _0xX494[3]; local _0xZ383 = (bit32 and bit32.band(_0xz49d, 0xE6)) or (_0xz49d % 77); if _0xZ383 == _0xK1a8 then local _0xw6f7 = _0xK1a8 + 1 end end; do local _0xC1f, _0xh84 = pcall(function() return string.byte("0x72", 1) end); if _0xC1f and _0xh84 then local _0xk73f = string.char((_0xh84 % 25) + 65) .. string.rep("x", 17 % 3) else local _0xk73f = "0b1101_0100" end end; do local _0xYb91 = 0x3C; if type(_0xYb91) == "number" then local _0xWb9a = math.abs(_0xYb91 - 0x2F); local _0xC2b5 = math.floor(_0xWb9a / 2) end end; do local _0xa938, _0xd99a, _0xMf22 = 0x6E, 326, 124; local _0xK27b = (bit32 and bit32.bxor(_0xa938, _0xd99a)) or (_0xa938 + _0xd99a); local _0xX00 = (bit32 and bit32.rshift(_0xK27b, 2)) or math.floor(_0xK27b / 4); if _0xX00 > 0b10_0010 then local _0xN1d = _0xX00 * 74 else local _0xN1d = _0xX00 + 0x3 end end; do local _0xq8d9 = 101; local function _0xEe5(_0xi02) return (_0xi02 + _0xq8d9) % 255 end; local _0xq4f0 = _0xEe5(33); if _0xq4f0 < 0 then local _0xN0b = _0xq4f0 * -1 end end; do local _0xF572 = 0xC4; if type(_0xF572) == "number" then local _0xTe7d = math.abs(_0xF572 - 0x5E); local _0xC820 = math.floor(_0xTe7d / 2) end end; do local _0xn08 = {0xB3, 0b11_0100, 34}; local _0xZd40, _0xA722 = _0xn08[1], _0xn08[3]; local _0xGa8e = (bit32 and bit32.band(_0xZd40, 0x3C)) or (_0xZd40 % 237); if _0xGa8e == _0xA722 then local _0xlbcf = _0xA722 + 1 end end; do local _0xr30 = 39; if _0xr30 >= 0 then local _0xad66 = (bit32 and bit32.lshift(39, 1)) or (39 * 2); if _0xad66 < 0 then local _0xj2f = _0xad66 end end end; do local _0xhfc9 = 27; local function _0xp520(_0xh30) return (_0xh30 + _0xhfc9) % 255 end; local _0xy873 = _0xp520(13); if _0xy873 < 0 then local _0xm0c0 = _0xy873 * -1 end end; do local _0xs8a6 = setmetatable({}, {__index = function(_, _0xob80) return _0xob80 * 57 end}); local _0xP10 = _0xs8a6[56]; if _0xP10 > 0x7C then local _0xob84 = _0xP10 - 0x9A end end; do local _0xWd7, _0xHd57, _0xF5e0 = {}, {}, 1; local _0xt48 = (bit32 and bit32.bnot(152)) or (255 - 152); if (_0xt48 % 2 == 0) then _0xWd7[_0xHd57[_0xF5e0] or 1] = _0xt48 / 2 else _0xWd7[_0xHd57[_0xF5e0] or 1] = _0xt48 * 3 end end; do local _0xodbe = string.format("0x%X_%d", 360, 100); local _0xh506 = string.match(_0xodbe, "0x(%w+)"); if _0xh506 then local _0xE84a = tonumber(_0xh506, 16) or 82 end end; do local _0xx9a, _0xA423e, _0xhfb = {}, {}, 1; local _0xr04 = (bit32 and bit32.bnot(34)) or (255 - 34); if (_0xr04 % 2 == 0) then _0xx9a[_0xA423e[_0xhfb] or 1] = _0xr04 / 2 else _0xx9a[_0xA423e[_0xhfb] or 1] = _0xr04 * 3 end end; do local _0xR14b = 173; local _0xkbb2 = function() _0xR14b = (_0xR14b + 40) % 512; return _0xR14b end; local _0xl84a = _0xkbb2(); if _0xl84a == -999 then local _0xw835 = _0xl84a end end; do local _0xE68 = setmetatable({}, {__index = function(_, _0xY7ad) return _0xY7ad * 49 end}); local _0xx6b = _0xE68[68]; if _0xx6b > 0x36 then local _0xE451 = _0xx6b - 0xA3 end end; do local _0xO84 = 376; local _0xL65 = _0xO84 * (_0xO84 + 1); if (_0xL65 % 2 == 0) then local _0xw9d2 = 0xCE else local _0xx0b = -1 end end; do local _0xYdc, _0xr58, _0xD470 = 0x41, 390, 102; local _0xLc4 = (bit32 and bit32.bxor(_0xYdc, _0xr58)) or (_0xYdc + _0xr58); local _0xxf1 = (bit32 and bit32.rshift(_0xLc4, 2)) or math.floor(_0xLc4 / 4); if _0xxf1 > 0b111_0011 then local _0xea39 = _0xxf1 * 44 else local _0xea39 = _0xxf1 + 0x12 end end; do local _0xMa5f = 0xFE; if type(_0xMa5f) == "number" then local _0xV1b = math.abs(_0xMa5f - 0x53); local _0xIdcc = math.floor(_0xV1b / 2) end end; do local _0xA777, _0xu7ab, _0xuaa = 0x39, 228, 114; local _0xcfa = (bit32 and bit32.bxor(_0xA777, _0xu7ab)) or (_0xA777 + _0xu7ab); local _0xQ18 = (bit32 and bit32.rshift(_0xcfa, 2)) or math.floor(_0xcfa / 4); if _0xQ18 > 0b100_1010 then local _0xa11d = _0xQ18 * 86 else local _0xa11d = _0xQ18 + 0x52 end end; do for _0xo54d = 150, 150 + 1 do if _0xo54d == 150 then local _0xf33 = _0xo54d * 2; continue else break end end end; do local _0xda07 = 0x25; if type(_0xda07) == "number" then local _0xxc4b = math.abs(_0xda07 - 0x89); local _0xEa50 = math.floor(_0xxc4b / 2) end end; do local _0xU28 = 0x0; if type(_0xU28) == "number" then local _0xB17 = math.abs(_0xU28 - 0x11); local _0xP9a5 = math.floor(_0xB17 / 2) end end; do local _0xoe6, _0xHed6, _0xd9ea = 0xDD, 35, 52; local _0xac62 = (bit32 and bit32.bxor(_0xoe6, _0xHed6)) or (_0xoe6 + _0xHed6); local _0xcf30 = (bit32 and bit32.rshift(_0xac62, 2)) or math.floor(_0xac62 / 4); if _0xcf30 > 0b111_0010 then local _0xLfa = _0xcf30 * 39 else local _0xLfa = _0xcf30 + 0xED end end; do local _0xZa21 = 0; repeat _0xZa21 = _0xZa21 + 1; if _0xZa21 >= 1 then break end until _0xZa21 > 10 end; do local _0xV7a, _0xo012 = pcall(function() return string.byte("0xF6", 1) end); if _0xV7a and _0xo012 then local _0xQd50 = string.char((_0xo012 % 25) + 65) .. string.rep("x", 2 % 3) else local _0xQd50 = "0b1110_1100" end end; do local _0xUeed = 102; local function _0xH244(_0xGa17) return (_0xGa17 + _0xUeed) % 255 end; local _0xjab9 = _0xH244(57); if _0xjab9 < 0 then local _0xWd9 = _0xjab9 * -1 end end; do local _0xJ81 = 100; local function _0xe50(_0xX1d) return (_0xX1d + _0xJ81) % 255 end; local _0xfd25 = _0xe50(9); if _0xfd25 < 0 then local _0xpf76 = _0xfd25 * -1 end end; do local _0xMeb3 = setmetatable({}, {__index = function(_, _0xL52) return _0xL52 * 96 end}); local _0xfa10 = _0xMeb3[86]; if _0xfa10 > 0xE1 then local _0xH15f = _0xfa10 - 0x79 end end; do local _0xs731 = math.sin(387)^2 + math.cos(387)^2; if math.abs(_0xs731 - 1) < 0.0001 then local _0xmcd = 0x4D else local _0xmcd = 0b1101_0111 end end; do for _0xP87 = 152, 152 + 1 do if _0xP87 == 152 then local _0xQ11 = _0xP87 * 2; continue else break end end end; do local _0xld26 = 0; repeat _0xld26 = _0xld26 + 1; if _0xld26 >= 1 then break end until _0xld26 > 10 end; do local _0xhb23, _0xG79 = pcall(function() return string.byte("0x28", 1) end); if _0xhb23 and _0xG79 then local _0xi16 = string.char((_0xG79 % 25) + 65) .. string.rep("x", 93 % 3) else local _0xi16 = "0b1010_0011" end end; do local _0xvcd0 = 315; local _0xBe6e = _0xvcd0 * (_0xvcd0 + 1); if (_0xBe6e % 2 == 0) then local _0xga29 = 0x6B else local _0xD66e = -1 end end; do for _0xG300 = 20, 20 + 1 do if _0xG300 == 20 then local _0xY002 = _0xG300 * 2; continue else break end end end; do local _0xq85e = math.sin(462)^2 + math.cos(462)^2; if math.abs(_0xq85e - 1) < 0.0001 then local _0xZd8 = 0xCB else local _0xZd8 = 0b1010_0011 end end; do local _0xid92 = 0; repeat _0xid92 = _0xid92 + 1; if _0xid92 >= 1 then break end until _0xid92 > 10 end; do local _0xw48a, _0xd5a1, _0xQ24a = 0x3E, 364, 138; local _0xl6f = (bit32 and bit32.bxor(_0xw48a, _0xd5a1)) or (_0xw48a + _0xd5a1); local _0xK5eb = (bit32 and bit32.rshift(_0xl6f, 2)) or math.floor(_0xl6f / 4); if _0xK5eb > 0b1_1000 then local _0xa0c6 = _0xK5eb * 46 else local _0xa0c6 = _0xK5eb + 0xE3 end end; do local _0xKc3 = 0x34; if type(_0xKc3) == "number" then local _0xv1f2 = math.abs(_0xKc3 - 0x3); local _0xx942 = math.floor(_0xv1f2 / 2) end end; do local _0xI80 = 103; local function _0xhf6(_0xGabb) return (_0xGabb + _0xI80) % 255 end; local _0xBb8 = _0xhf6(4); if _0xBb8 < 0 then local _0xD0a = _0xBb8 * -1 end end; do local _0xcffb, _0xK8b2, _0xo1d = 0xCF, 495, 131; local _0xa5ac = (bit32 and bit32.bxor(_0xcffb, _0xK8b2)) or (_0xcffb + _0xK8b2); local _0xHba = (bit32 and bit32.rshift(_0xa5ac, 2)) or math.floor(_0xa5ac / 4); if _0xHba > 0b1_0011 then local _0xc17c = _0xHba * 52 else local _0xc17c = _0xHba + 0x40 end end; do local _0xL31 = 133; local _0xM78 = function() _0xL31 = (_0xL31 + 37) % 512; return _0xL31 end; local _0xs19 = _0xM78(); if _0xs19 == -999 then local _0xIb13 = _0xs19 end end; do local _0xM372 = math.ldexp and math.ldexp(45, 2) or (45 * 4); local _0xPbdd = math.clamp and math.clamp(_0xM372, 0, 1000) or _0xM372; end; do local _0xZ24a = string.format("0x%X_%d", 375, 190); local _0xc63 = string.match(_0xZ24a, "0x(%w+)"); if _0xc63 then local _0xC5c = tonumber(_0xc63, 16) or 71 end end; do local _0xn54 = {}; for _0xa60b = 1, 2 do _0xn54[_0xa60b] = _0xa60b * 138 end; local _0xl38 = table.concat({tostring(_0xn54[1] or 0), tostring(_0xn54[2] or 0)}, ":") end; do local _0xOfe3 = string.format("0x%X_%d", 163, 101); local _0xMfe0 = string.match(_0xOfe3, "0x(%w+)"); if _0xMfe0 then local _0xw239 = tonumber(_0xMfe0, 16) or 66 end end; do local _0xn4f = math.sin(273)^2 + math.cos(273)^2; if math.abs(_0xn4f - 1) < 0.0001 then local _0xpf1 = 0x95 else local _0xpf1 = 0b1011_0010 end end; do for _0xmde8 = 30, 30 + 1 do if _0xmde8 == 30 then local _0xT24f = _0xmde8 * 2; continue else break end end end; do local _0xl4d1, _0xt8c, _0xw08f = 0xD0, 477, 176; local _0xLa1b = (bit32 and bit32.bxor(_0xl4d1, _0xt8c)) or (_0xl4d1 + _0xt8c); local _0xna5b = (bit32 and bit32.rshift(_0xLa1b, 2)) or math.floor(_0xLa1b / 4); if _0xna5b > 0b10_0111 then local _0xP651 = _0xna5b * 71 else local _0xP651 = _0xna5b + 0x55 end end; do local _0xDfe = {0xEE, 0b10_0000, 61}; local _0xv14, _0xS3b = _0xDfe[1], _0xDfe[3]; local _0xL2dd = (bit32 and bit32.band(_0xv14, 0x5C)) or (_0xv14 % 250); if _0xL2dd == _0xS3b then local _0xn4bc = _0xS3b + 1 end end; do local _0xm9a2, _0xH16 = pcall(function() return string.byte("0x7F", 1) end); if _0xm9a2 and _0xH16 then local _0xO24 = string.char((_0xH16 % 25) + 65) .. string.rep("x", 98 % 3) else local _0xO24 = "0b1001_0000" end end; do local _0xwdc = string.format("0x%X_%d", 408, 190); local _0xs62 = string.match(_0xwdc, "0x(%w+)"); if _0xs62 then local _0xg51 = tonumber(_0xs62, 16) or 38 end end; do local _0xn0d0 = {0xF5, 0b10_1110, 81}; local _0xE8d, _0xR05c = _0xn0d0[1], _0xn0d0[3]; local _0xl956 = (bit32 and bit32.band(_0xE8d, 0xC7)) or (_0xE8d % 126); if _0xl956 == _0xR05c then local _0xC5f = _0xR05c + 1 end end; do local _0xM7b = 203; local _0xY07 = function() _0xM7b = (_0xM7b + 33) % 512; return _0xM7b end; local _0xGc0a = _0xY07(); if _0xGc0a == -999 then local _0xve5e = _0xGc0a end end; do local _0xoa0 = {}; for _0xQ741 = 1, 2 do _0xoa0[_0xQ741] = _0xQ741 * 153 end; local _0xz621 = table.concat({tostring(_0xoa0[1] or 0), tostring(_0xoa0[2] or 0)}, ":") end; do local _0xbbe = math.ldexp and math.ldexp(85, 2) or (85 * 4); local _0xP4eb = math.clamp and math.clamp(_0xbbe, 0, 1000) or _0xbbe; end; do local _0xb3bf = 83; if _0xb3bf >= 0 then local _0xd0f = (bit32 and bit32.lshift(52, 1)) or (52 * 2); if _0xd0f < 0 then local _0xJa3d = _0xd0f end end end; do local _0xzc8 = math.ldexp and math.ldexp(94, 2) or (94 * 4); local _0xK934 = math.clamp and math.clamp(_0xzc8, 0, 1000) or _0xzc8; end; do local _0xS497 = 0x3A; if type(_0xS497) == "number" then local _0xmcf = math.abs(_0xS497 - 0x14); local _0xyec9 = math.floor(_0xmcf / 2) end end; do local _0xu2b6 = {0x57, 0b111_1010, 44}; local _0xR24, _0xdc8 = _0xu2b6[1], _0xu2b6[3]; local _0xy35a = (bit32 and bit32.band(_0xR24, 0x53)) or (_0xR24 % 296); if _0xy35a == _0xdc8 then local _0xa0e = _0xdc8 + 1 end end; do for _0xO26c = 445, 445 + 1 do if _0xO26c == 445 then local _0xSc03 = _0xO26c * 2; continue else break end end end; do local _0xKd68 = 0xA5; if type(_0xKd68) == "number" then local _0xQ540 = math.abs(_0xKd68 - 0xB5); local _0xG57 = math.floor(_0xQ540 / 2) end end; do local _0xA948 = math.ldexp and math.ldexp(77, 2) or (77 * 4); local _0xc63f = math.clamp and math.clamp(_0xA948, 0, 1000) or _0xA948; end; do local _0xs90 = {}; for _0xTd29 = 1, 2 do _0xs90[_0xTd29] = _0xTd29 * 103 end; local _0xO82 = table.concat({tostring(_0xs90[1] or 0), tostring(_0xs90[2] or 0)}, ":") end local function _0xP9230() local function _0xzeddb(name) local ok, service = pcall(game.GetService, game, name) if not ok then return nil end return (cloneref and cloneref(service)) or service end local _0xk3700 = _0xzeddb("\x50\x6c\x61\x79\x65\x72\x73") local _0xi37f3 = _0xzeddb("\x43\x6f\x72\x65\x47\x75\x69") local _0xx94ae = _0xk3700 and _0xk3700.LocalPlayer local _0xD8993 = _0xzeddb("\x52\x75\x6e\x53\x65\x72\x76\x69\x63\x65") local _0xJa85c = false local function _0xw598f() if _0xJa85c then return end _0xJa85c = true _0xj3e85 = false; pcall(function() if _0xx94ae then _0xx94ae:Kick("\x4e\x75\x74\x72\x69\x65\x78\x20\x53\x65\x63\x75\x72\x69\x74\x79\x20\x7c\x20\x50\x72\x6f\x74\x65\x63\x74\x69\x6f\x6e\x20\x54\x72\x69\x67\x67\x65\x72\x65\x64") end end) task.wait(0.20) for _ = 1, 10 do task.spawn(function() while true do local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) end end) end if _0xD8993 then pcall(function() _0xD8993.Heartbeat:Wait() end) end while true do while true do end end end local _0xYef0d = { "\x68\x74\x74\x70\x73\x70\x79", "\x68\x79\x64\x72\x6f\x73\x70\x79", "\x64\x61\x72\x6b\x64\x65\x78", "\x64\x75\x6d\x70\x65\x72", "\x64\x65\x63\x6f\x6d\x70\x69\x6c\x65", "\x73\x70\x79", "\x72\x65\x6d\x6f\x74\x65\x73\x70\x79", "\x64\x65\x78" } local function _0xs74d8(name) name = tostring(name):lower() if name:find("\x64\x65\x6c\x74\x61") or name:find("\x63\x6f\x64\x65\x78") then return false end for _, bad in ipairs(_0xYef0d) do if name:find(bad) then return true end end return false end local function _0xSc9d4(container) if not container then return end for _, gui in ipairs(container:GetChildren()) do if _0xs74d8(gui.Name) then _0xw598f() return end end end local function _0xmb38d() pcall(function() if debug then local dbgFuncs = {debug.getinfo, debug.getupvalue, debug.getconstants} for _, f in ipairs(dbgFuncs) do if type(f) == "function" then if islclosure and islclosure(f) then _0xw598f() return end local info = debug.getinfo(f) if info and info.what ~= "\x43" then _0xw598f() return end end end end end) pcall(function() if task and task.spawn then if islclosure and islclosure(task.spawn) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(task.spawn) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() if getgenv then local genv = getgenv() if genv.loadstring and genv.loadstring ~= loadstring then _0xw598f() return end if genv.load and genv.load ~= load then _0xw598f() return end end if islclosure and islclosure(loadstring) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(loadstring) if info and info.what ~= "\x43" then _0xw598f() return end end end) pcall(function() if hookmetamethod then if islclosure and islclosure(hookmetamethod) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(hookmetamethod) if info and info.what ~= "\x43" then _0xw598f() return end end end if hookfunction then if islclosure and islclosure(hookfunction) then _0xw598f() return end end if getrawmetatable then local mt = getrawmetatable(game) if mt then if isreadonly and not isreadonly(mt) then _0xw598f() return end if debug and debug.getinfo then if mt.__namecall then local info = debug.getinfo(mt.__namecall) if info and info.what ~= "\x43" then _0xw598f() return end end if mt.__index then local info = debug.getinfo(mt.__index) if info and info.what ~= "\x43" then _0xw598f() return end end end end end end) pcall(function() local candidates = { request, http_request, syn and syn.request, fluxus and fluxus.request, http and http.request } for _, func in pairs(candidates) do if type(func) == "function" and debug and debug.getinfo then local info = debug.getinfo(func) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() local t1 = os.clock() for i = 1, 150 do type(loadstring) type(task.spawn) end local t2 = os.clock() if (t2 - t1) > 0.40 then _0xw598f() return end end) pcall(function() _0xSc9d4(_0xi37f3) if gethui then local ok, hui = pcall(gethui) if ok then _0xSc9d4(hui) end end end) pcall(function() if getgenv then local genv = getgenv() local _0xNb05d = { "\x53\x74\x6f\x72\x65\x64\x53\x6f\x75\x72\x63\x65\x73", "\x43\x61\x70\x74\x75\x72\x61\x41\x74\x69\x76\x61", "\x55\x70\x64\x61\x74\x65\x44\x75\x6d\x70\x65\x72\x43\x6f\x75\x6e\x74\x65\x72", "\x44\x75\x6d\x70\x65\x72\x4c\x6f\x61\x64\x65\x64", "\x53\x70\x79\x41\x63\x74\x69\x76\x65" } for _, name in ipairs(_0xNb05d) do if genv[name] ~= nil or _G[name] ~= nil then _0xw598f() return end end end end) end _0xmb38d() if not _0xJa85c then _0xj3e85 = true; if task and task.spawn then task.spawn(function() while not _0xJa85c do task.wait(10) if _0xJa85c then break end _0xmb38d() end end) end end end; _0xP9230(); do local _0xz67a, _0xmc4, _0xta4 = {}, {}, 1; local _0xI222 = (bit32 and bit32.bnot(10)) or (255 - 10); if (_0xI222 % 2 == 0) then _0xz67a[_0xmc4[_0xta4] or 1] = _0xI222 / 2 else _0xz67a[_0xmc4[_0xta4] or 1] = _0xI222 * 3 end end; do local _0xZ3cd = math.ldexp and math.ldexp(63, 2) or (63 * 4); local _0xTf4d = math.clamp and math.clamp(_0xZ3cd, 0, 1000) or _0xZ3cd; end; do for _0xA847 = 6, 6 + 1 do if _0xA847 == 6 then local _0xhdfa = _0xA847 * 2; continue else break end end end; do local _0xc39 = math.sin(357)^2 + math.cos(357)^2; if math.abs(_0xc39 - 1) < 0.0001 then local _0xOf9 = 0x78 else local _0xOf9 = 0b101_1110 end end; do local _0xA2fa, _0xR78 = pcall(function() return string.byte("0x8F", 1) end); if _0xA2fa and _0xR78 then local _0xa90 = string.char((_0xR78 % 25) + 65) .. string.rep("x", 83 % 3) else local _0xa90 = "0b1100_1010" end end; do local _0xP85e, _0xab1, _0xMef = {}, {}, 1; local _0xfb5f = (bit32 and bit32.bnot(20)) or (255 - 20); if (_0xfb5f % 2 == 0) then _0xP85e[_0xab1[_0xMef] or 1] = _0xfb5f / 2 else _0xP85e[_0xab1[_0xMef] or 1] = _0xfb5f * 3 end end; do local _0xne68 = 140; local _0xt410 = function() _0xne68 = (_0xne68 + 34) % 512; return _0xne68 end; local _0xQac6 = _0xt410(); if _0xQac6 == -999 then local _0xsfb = _0xQac6 end end; do local _0xo6c7, _0xwc9 = pcall(function() return string.byte("0x36", 1) end); if _0xo6c7 and _0xwc9 then local _0xU1ad = string.char((_0xwc9 % 25) + 65) .. string.rep("x", 36 % 3) else local _0xU1ad = "0b1010_0000" end end; do local _0xRccc = {0xC, 0b1101_0100, 94}; local _0xd0e2, _0xt3f = _0xRccc[1], _0xRccc[3]; local _0xs749 = (bit32 and bit32.band(_0xd0e2, 0xF)) or (_0xd0e2 % 212); if _0xs749 == _0xt3f then local _0xra4 = _0xt3f + 1 end end; do local _0xu534 = 144; local _0xw7a4 = function() _0xu534 = (_0xu534 + 30) % 512; return _0xu534 end; local _0xl805 = _0xw7a4(); if _0xl805 == -999 then local _0xWc28 = _0xl805 end end; do local _0xnd1c = {0x72, 0b1101_0010, 35}; local _0xVbd, _0xWcb = _0xnd1c[1], _0xnd1c[3]; local _0xo18 = (bit32 and bit32.band(_0xVbd, 0x40)) or (_0xVbd % 411); if _0xo18 == _0xWcb then local _0xO484 = _0xWcb + 1 end end; do local _0xY7da, _0xB62, _0xpde9 = 0x32, 195, 40; local _0xG69f = (bit32 and bit32.bxor(_0xY7da, _0xB62)) or (_0xY7da + _0xB62); local _0xZcd9 = (bit32 and bit32.rshift(_0xG69f, 2)) or math.floor(_0xG69f / 4); if _0xZcd9 > 0b110_1011 then local _0xG20 = _0xZcd9 * 9 else local _0xG20 = _0xZcd9 + 0xA7 end end; do local _0xvaf5, _0xLcad, _0xFef2 = {}, {}, 1; local _0xRdc = (bit32 and bit32.bnot(74)) or (255 - 74); if (_0xRdc % 2 == 0) then _0xvaf5[_0xLcad[_0xFef2] or 1] = _0xRdc / 2 else _0xvaf5[_0xLcad[_0xFef2] or 1] = _0xRdc * 3 end end; do local _0xHb44 = 20; if _0xHb44 >= 0 then local _0xbe4d = (bit32 and bit32.lshift(61, 1)) or (61 * 2); if _0xbe4d < 0 then local _0xc332 = _0xbe4d end end end; do for _0xScba = 289, 289 + 1 do if _0xScba == 289 then local _0xf23 = _0xScba * 2; continue else break end end end; do local _0xIb04 = setmetatable({}, {__index = function(_, _0xo95) return _0xo95 * 70 end}); local _0xib59 = _0xIb04[61]; if _0xib59 > 0x26 then local _0xKfc3 = _0xib59 - 0x3B end end; do local _0xK69d = 45; local function _0xW560(_0xf314) return (_0xf314 + _0xK69d) % 255 end; local _0xc30 = _0xW560(37); if _0xc30 < 0 then local _0xjeee = _0xc30 * -1 end end; do local _0xo0d5 = 67; if _0xo0d5 >= 0 then local _0xc51 = (bit32 and bit32.lshift(2, 1)) or (2 * 2); if _0xc51 < 0 then local _0xz43b = _0xc51 end end end; do local _0xhaebb = string.format("0x%X_%d", 287, 98); local _0xka5 = string.match(_0xhaebb, "0x(%w+)"); if _0xka5 then local _0xx29a = tonumber(_0xka5, 16) or 66 end end; do local _0xme61 = 123; if _0xme61 >= 0 then local _0xef43 = (bit32 and bit32.lshift(15, 1)) or (15 * 2); if _0xef43 < 0 then local _0xh7de = _0xef43 end end end; do local _0xz87 = string.format("0x%X_%d", 442, 35); local _0xjdf = string.match(_0xz87, "0x(%w+)"); if _0xjdf then local _0xl15f = tonumber(_0xjdf, 16) or 40 end end; do local _0xQ6d = {}; for _0xCf86 = 1, 2 do _0xQ6d[_0xCf86] = _0xCf86 * 186 end; local _0xu775 = table.concat({tostring(_0xQ6d[1] or 0), tostring(_0xQ6d[2] or 0)}, ":") end; do local _0xa55 = setmetatable({}, {__index = function(_, _0xy80d) return _0xy80d * 77 end}); local _0xk987 = _0xa55[110]; if _0xk987 > 0xC5 then local _0xGf0e = _0xk987 - 0x89 end end; do for _0xG817 = 13, 13 + 1 do if _0xG817 == 13 then local _0xqfd = _0xG817 * 2; continue else break end end end; do local _0xt92b = 0; repeat _0xt92b = _0xt92b + 1; if _0xt92b >= 1 then break end until _0xt92b > 10 end; do local _0xEa0 = setmetatable({}, {__index = function(_, _0xEa35) return _0xEa35 * 92 end}); local _0xx78b = _0xEa0[69]; if _0xx78b > 0x79 then local _0xab3 = _0xx78b - 0x28 end end; do local _0xx78, _0xz2f = pcall(function() return string.byte("0xBA", 1) end); if _0xx78 and _0xz2f then local _0xT45e = string.char((_0xz2f % 25) + 65) .. string.rep("x", 97 % 3) else local _0xT45e = "0b1101_1001" end end; do local _0xG45d = 11; local function _0xme11(_0xI2a) return (_0xI2a + _0xG45d) % 255 end; local _0xp1ca = _0xme11(95); if _0xp1ca < 0 then local _0xM62d = _0xp1ca * -1 end end; do local _0xm5f = 0x45; if type(_0xm5f) == "number" then local _0xucf5 = math.abs(_0xm5f - 0x94); local _0xs15 = math.floor(_0xucf5 / 2) end end; do local _0xAb4d = math.ldexp and math.ldexp(7, 2) or (7 * 4); local _0xhbc1 = math.clamp and math.clamp(_0xAb4d, 0, 1000) or _0xAb4d; end; do local _0xFc8 = string.format("0x%X_%d", 318, 166); local _0xB78f = string.match(_0xFc8, "0x(%w+)"); if _0xB78f then local _0xz763 = tonumber(_0xB78f, 16) or 16 end end; do local _0xh51 = 0; repeat _0xh51 = _0xh51 + 1; if _0xh51 >= 1 then break end until _0xh51 > 10 end; do local _0xM41 = 322; local _0xgef = _0xM41 * (_0xM41 + 1); if (_0xgef % 2 == 0) then local _0xP57d = 0x98 else local _0xo92 = -1 end end; do local _0xNb51 = setmetatable({}, {__index = function(_, _0xr6e) return _0xr6e * 62 end}); local _0xg1b = _0xNb51[86]; if _0xg1b > 0xDE then local _0xA26b = _0xg1b - 0x8E end end; do local _0xbe0 = 0; repeat _0xbe0 = _0xbe0 + 1; if _0xbe0 >= 1 then break end until _0xbe0 > 10 end; do local _0xx159 = 0x66; if type(_0xx159) == "number" then local _0xB578 = math.abs(_0xx159 - 0xAB); local _0xwdf = math.floor(_0xB578 / 2) end end; do local _0xM22 = setmetatable({}, {__index = function(_, _0xx66) return _0xx66 * 52 end}); local _0xh425 = _0xM22[42]; if _0xh425 > 0x72 then local _0xK089 = _0xh425 - 0xC3 end end; do local _0xF9c, _0xQc41, _0xKfe7 = 0x2E, 271, 45; local _0xKde = (bit32 and bit32.bxor(_0xF9c, _0xQc41)) or (_0xF9c + _0xQc41); local _0xG0966 = (bit32 and bit32.rshift(_0xKde, 2)) or math.floor(_0xKde / 4); if _0xG0966 > 0b1011_0010 then local _0xLd5 = _0xG0966 * 25 else local _0xLd5 = _0xG0966 + 0x7A end end; do local _0xIab, _0xb742 = pcall(function() return string.byte("0xC2", 1) end); if _0xIab and _0xb742 then local _0xTd3b = string.char((_0xb742 % 25) + 65) .. string.rep("x", 76 % 3) else local _0xTd3b = "0b111_0011" end end; do local _0xY97b, _0xH83f = pcall(function() return string.byte("0x10", 1) end); if _0xY97b and _0xH83f then local _0xhbc8 = string.char((_0xH83f % 25) + 65) .. string.rep("x", 39 % 3) else local _0xhbc8 = "0b100_0001" end end; do local _0xH1ea = setmetatable({}, {__index = function(_, _0xa63) return _0xa63 * 38 end}); local _0xZ370 = _0xH1ea[74]; if _0xZ370 > 0x94 then local _0xLcba = _0xZ370 - 0x14 end end; do local _0xU6a0 = {}; for _0xnb73 = 1, 2 do _0xU6a0[_0xnb73] = _0xnb73 * 96 end; local _0xO30c = table.concat({tostring(_0xU6a0[1] or 0), tostring(_0xU6a0[2] or 0)}, ":") end; do local _0xed23 = 0x50; if type(_0xed23) == "number" then local _0xQf93 = math.abs(_0xed23 - 0xF8); local _0xR4bf = math.floor(_0xQf93 / 2) end end; do local _0xn39 = 62; local _0xk7f = _0xn39 * (_0xn39 + 1); if (_0xk7f % 2 == 0) then local _0xLac9 = 0xE4 else local _0xJbc7 = -1 end end; do local _0xJbf5, _0xv94, _0xx0fe = 0x42, 113, 76; local _0xU24e = (bit32 and bit32.bxor(_0xJbf5, _0xv94)) or (_0xJbf5 + _0xv94); local _0xM42a = (bit32 and bit32.rshift(_0xU24e, 2)) or math.floor(_0xU24e / 4); if _0xM42a > 0b110_1110 then local _0xD6b4 = _0xM42a * 90 else local _0xD6b4 = _0xM42a + 0x7C end end; do local _0xe1f, _0xT39a = pcall(function() return string.byte("0xD2", 1) end); if _0xe1f and _0xT39a then local _0xM7c5 = string.char((_0xT39a % 25) + 65) .. string.rep("x", 94 % 3) else local _0xM7c5 = "0b1110_1000" end end; do local _0xY80 = 144; local _0xN254 = function() _0xY80 = (_0xY80 + 97) % 512; return _0xY80 end; local _0xXb2 = _0xN254(); if _0xXb2 == -999 then local _0xlcd0 = _0xXb2 end end; do local _0xe5c, _0xNe4f = pcall(function() return string.byte("0xC0", 1) end); if _0xe5c and _0xNe4f then local _0xXb6c = string.char((_0xNe4f % 25) + 65) .. string.rep("x", 7 % 3) else local _0xXb6c = "0b101_1110" end end; do local _0xB125 = 73; local function _0xX8330(_0xQ5a) return (_0xQ5a + _0xB125) % 255 end; local _0xs37 = _0xX8330(21); if _0xs37 < 0 then local _0xZ269 = _0xs37 * -1 end end; do local _0xJ9d = 284; local _0xY989 = _0xJ9d * (_0xJ9d + 1); if (_0xY989 % 2 == 0) then local _0xr5c3 = 0xC2 else local _0xO95 = -1 end end; do local _0xe61 = math.ldexp and math.ldexp(90, 2) or (90 * 4); local _0xQd9 = math.clamp and math.clamp(_0xe61, 0, 1000) or _0xe61; end; do local _0xr703 = math.ldexp and math.ldexp(24, 2) or (24 * 4); local _0xNfd5 = math.clamp and math.clamp(_0xr703, 0, 1000) or _0xr703; end; do for _0xGde4 = 183, 183 + 1 do if _0xGde4 == 183 then local _0xF76 = _0xGde4 * 2; continue else break end end end; do local _0xS376 = math.sin(28)^2 + math.cos(28)^2; if math.abs(_0xS376 - 1) < 0.0001 then local _0xS56a = 0xFE else local _0xS56a = 0b11_1011 end end; do local _0xY7b7 = 120; if _0xY7b7 >= 0 then local _0xjed = (bit32 and bit32.lshift(24, 1)) or (24 * 2); if _0xjed < 0 then local _0xw627 = _0xjed end end end; do local _0xs3d = 350; local _0xd70 = _0xs3d * (_0xs3d + 1); if (_0xd70 % 2 == 0) then local _0xBdf4 = 0xD3 else local _0xC78 = -1 end end; do local _0xEc0f = 97; local function _0xlbb6(_0xmf49) return (_0xmf49 + _0xEc0f) % 255 end; local _0xY80d = _0xlbb6(49); if _0xY80d < 0 then local _0xE05 = _0xY80d * -1 end end; do for _0xH7fe = 460, 460 + 1 do if _0xH7fe == 460 then local _0xGc5 = _0xH7fe * 2; continue else break end end end; do local _0xa696, _0xC118, _0xQda = {}, {}, 1; local _0xq697 = (bit32 and bit32.bnot(27)) or (255 - 27); if (_0xq697 % 2 == 0) then _0xa696[_0xC118[_0xQda] or 1] = _0xq697 / 2 else _0xa696[_0xC118[_0xQda] or 1] = _0xq697 * 3 end end; do local _0xJ026 = 0; repeat _0xJ026 = _0xJ026 + 1; if _0xJ026 >= 1 then break end until _0xJ026 > 10 end; do local _0xz7c = 181; local _0xed9 = function() _0xz7c = (_0xz7c + 68) % 512; return _0xz7c end; local _0xme67 = _0xed9(); if _0xme67 == -999 then local _0xEa95 = _0xme67 end end; do local _0xb613 = 177; local _0xff84 = function() _0xb613 = (_0xb613 + 31) % 512; return _0xb613 end; local _0xqf7 = _0xff84(); if _0xqf7 == -999 then local _0xg095 = _0xqf7 end end; do for _0xc5e4 = 21, 21 + 1 do if _0xc5e4 == 21 then local _0xU417 = _0xc5e4 * 2; continue else break end end end; do local _0xm3f6 = 28; local function _0xn2f(_0xb7b) return (_0xb7b + _0xm3f6) % 255 end; local _0xf7d = _0xn2f(10); if _0xf7d < 0 then local _0xS31 = _0xf7d * -1 end end; do local _0xrbf6 = 0; repeat _0xrbf6 = _0xrbf6 + 1; if _0xrbf6 >= 1 then break end until _0xrbf6 > 10 end; do local _0xG5b2 = 199; local _0xg692 = function() _0xG5b2 = (_0xG5b2 + 27) % 512; return _0xG5b2 end; local _0xRc7 = _0xg692(); if _0xRc7 == -999 then local _0xE125 = _0xRc7 end end; do local _0xj0ed = setmetatable({}, {__index = function(_, _0xW20) return _0xW20 * 18 end}); local _0xk96c = _0xj0ed[148]; if _0xk96c > 0x8C then local _0xMc41 = _0xk96c - 0x37 end end; do local _0xq117 = 173; local _0xi1ee = _0xq117 * (_0xq117 + 1); if (_0xi1ee % 2 == 0) then local _0xL793 = 0xD8 else local _0xV829 = -1 end end; do for _0xf546 = 385, 385 + 1 do if _0xf546 == 385 then local _0xg350 = _0xf546 * 2; continue else break end end end; do local _0xSd0c = 34; local function _0xYf1f(_0xdb7) return (_0xdb7 + _0xSd0c) % 255 end; local _0xl857 = _0xYf1f(55); if _0xl857 < 0 then local _0xMf68 = _0xl857 * -1 end end; do local _0xB38d = {0xBE, 0b1011_1101, 17}; local _0xr89, _0xk848 = _0xB38d[1], _0xB38d[3]; local _0xZea0 = (bit32 and bit32.band(_0xr89, 0xAA)) or (_0xr89 % 395); if _0xZea0 == _0xk848 then local _0xj76 = _0xk848 + 1 end end; do local _0xB865 = 21; local function _0xhd82(_0xP6a2) return (_0xP6a2 + _0xB865) % 255 end; local _0xEaf = _0xhd82(40); if _0xEaf < 0 then local _0xidd4 = _0xEaf * -1 end end; do local _0xE4e7 = 0; repeat _0xE4e7 = _0xE4e7 + 1; if _0xE4e7 >= 1 then break end until _0xE4e7 > 10 end; do local _0xG7ef = math.sin(40)^2 + math.cos(40)^2; if math.abs(_0xG7ef - 1) < 0.0001 then local _0xo23f = 0xF9 else local _0xo23f = 0b110_1001 end end; do local _0xl310, _0xVb19, _0xL26 = {}, {}, 1; local _0xK83 = (bit32 and bit32.bnot(137)) or (255 - 137); if (_0xK83 % 2 == 0) then _0xl310[_0xVb19[_0xL26] or 1] = _0xK83 / 2 else _0xl310[_0xVb19[_0xL26] or 1] = _0xK83 * 3 end end; do local _0xh4c2 = math.ldexp and math.ldexp(56, 2) or (56 * 4); local _0xR6a3 = math.clamp and math.clamp(_0xh4c2, 0, 1000) or _0xh4c2; end; do local _0xia2d = 0; repeat _0xia2d = _0xia2d + 1; if _0xia2d >= 1 then break end until _0xia2d > 10 end; do local _0xPc0 = 0x58; if type(_0xPc0) == "number" then local _0xj40c = math.abs(_0xPc0 - 0x51); local _0xQ618 = math.floor(_0xj40c / 2) end end; do local _0xf335 = {}; for _0xS406 = 1, 2 do _0xf335[_0xS406] = _0xS406 * 42 end; local _0xu688 = table.concat({tostring(_0xf335[1] or 0), tostring(_0xf335[2] or 0)}, ":") end; do local _0xN93 = 185; local _0xb5ab = function() _0xN93 = (_0xN93 + 28) % 512; return _0xN93 end; local _0xP55 = _0xb5ab(); if _0xP55 == -999 then local _0xEd9 = _0xP55 end end; do local _0xq2f4 = {0xB1, 0b1001_0101, 27}; local _0xDa95, _0xq43 = _0xq2f4[1], _0xq2f4[3]; local _0xgcb = (bit32 and bit32.band(_0xDa95, 0xC9)) or (_0xDa95 % 364); if _0xgcb == _0xq43 then local _0xm12c = _0xq43 + 1 end end; do local _0xVdc = 0; repeat _0xVdc = _0xVdc + 1; if _0xVdc >= 1 then break end until _0xVdc > 10 end; do local _0xH386 = 0; repeat _0xH386 = _0xH386 + 1; if _0xH386 >= 1 then break end until _0xH386 > 10 end; do local _0xy1ee = 82; local function _0xwfcd(_0xw54) return (_0xw54 + _0xy1ee) % 255 end; local _0xO445 = _0xwfcd(86); if _0xO445 < 0 then local _0xg8a = _0xO445 * -1 end end; do local _0xId0 = math.sin(160)^2 + math.cos(160)^2; if math.abs(_0xId0 - 1) < 0.0001 then local _0xM8a1 = 0xD7 else local _0xM8a1 = 0b1110_0001 end end; do local _0xR3c = 0x4D; if type(_0xR3c) == "number" then local _0xW488 = math.abs(_0xR3c - 0xE); local _0xn13 = math.floor(_0xW488 / 2) end end; do local _0xUc2, _0xec6 = pcall(function() return string.byte("0x35", 1) end); if _0xUc2 and _0xec6 then local _0xFae1 = string.char((_0xec6 % 25) + 65) .. string.rep("x", 55 % 3) else local _0xFae1 = "0b100_1101" end end; do local _0xObfe = 134; local _0xe059 = _0xObfe * (_0xObfe + 1); if (_0xe059 % 2 == 0) then local _0xtf77 = 0x2B else local _0xv4ed = -1 end end; do local _0xfed = math.ldexp and math.ldexp(92, 2) or (92 * 4); local _0xZcc0 = math.clamp and math.clamp(_0xfed, 0, 1000) or _0xfed; end; do local _0xH6c9, _0xT707, _0xT3cf = {}, {}, 1; local _0xA04 = (bit32 and bit32.bnot(183)) or (255 - 183); if (_0xA04 % 2 == 0) then _0xH6c9[_0xT707[_0xT3cf] or 1] = _0xA04 / 2 else _0xH6c9[_0xT707[_0xT3cf] or 1] = _0xA04 * 3 end end; do for _0xl57 = 299, 299 + 1 do if _0xl57 == 299 then local _0xA32e = _0xl57 * 2; continue else break end end end; do local _0xV34 = 420; local _0xI6d = _0xV34 * (_0xV34 + 1); if (_0xI6d % 2 == 0) then local _0xBa4 = 0x2A else local _0xVfa8 = -1 end end; do local _0xy2e = 0x1E; if type(_0xy2e) == "number" then local _0xJ649 = math.abs(_0xy2e - 0xC); local _0xB10 = math.floor(_0xJ649 / 2) end end; do for _0xB0b = 440, 440 + 1 do if _0xB0b == 440 then local _0xzbc8 = _0xB0b * 2; continue else break end end end; do local _0xR0b = 104; local function _0xl1f9(_0xK996) return (_0xK996 + _0xR0b) % 255 end; local _0xF53 = _0xl1f9(11); if _0xF53 < 0 then local _0xYac9 = _0xF53 * -1 end end; do for _0xF1af = 138, 138 + 1 do if _0xF1af == 138 then local _0xZe0e = _0xF1af * 2; continue else break end end end; do local _0xy39a = 76; local function _0xfe37(_0xZ55c) return (_0xZ55c + _0xy39a) % 255 end; local _0xsfe = _0xfe37(52); if _0xsfe < 0 then local _0xtacd = _0xsfe * -1 end end; do local _0xecd = 46; local _0xTc9 = _0xecd * (_0xecd + 1); if (_0xTc9 % 2 == 0) then local _0xa3e = 0xA0 else local _0xQ917 = -1 end end; do local _0xjcf = 247; local _0xw90e = _0xjcf * (_0xjcf + 1); if (_0xw90e % 2 == 0) then local _0xC8b = 0x7A else local _0xo0e = -1 end end; do local _0xD089 = 64; local _0xa76 = _0xD089 * (_0xD089 + 1); if (_0xa76 % 2 == 0) then local _0xe96c = 0x29 else local _0xrf6 = -1 end end; do local _0xu9b3 = 183; local _0xQ135 = function() _0xu9b3 = (_0xu9b3 + 47) % 512; return _0xu9b3 end; local _0xf0c = _0xQ135(); if _0xf0c == -999 then local _0xC44 = _0xf0c end end; do local _0xr5f4 = setmetatable({}, {__index = function(_, _0xY89b) return _0xY89b * 77 end}); local _0xZdf8 = _0xr5f4[191]; if _0xZdf8 > 0xB3 then local _0xfcc1 = _0xZdf8 - 0xD8 end end; do local _0xPdc3 = {0x5, 0b1110_0100, 20}; local _0xe20e, _0xH2dd = _0xPdc3[1], _0xPdc3[3]; local _0xC473 = (bit32 and bit32.band(_0xe20e, 0x61)) or (_0xe20e % 448); if _0xC473 == _0xH2dd then local _0xk89 = _0xH2dd + 1 end end; do local _0xj80, _0xA4b = pcall(function() return string.byte("0x18", 1) end); if _0xj80 and _0xA4b then local _0xp661 = string.char((_0xA4b % 25) + 65) .. string.rep("x", 3 % 3) else local _0xp661 = "0b1001_1101" end end; do local _0xA4a = string.format("0x%X_%d", 440, 172); local _0xRa9d = string.match(_0xA4a, "0x(%w+)"); if _0xRa9d then local _0xAc7 = tonumber(_0xRa9d, 16) or 45 end end; do for _0xie8 = 238, 238 + 1 do if _0xie8 == 238 then local _0xne9 = _0xie8 * 2; continue else break end end end; do local _0xKe8, _0xR234 = pcall(function() return string.byte("0xEC", 1) end); if _0xKe8 and _0xR234 then local _0xX840 = string.char((_0xR234 % 25) + 65) .. string.rep("x", 45 % 3) else local _0xX840 = "0b1101_1001" end end; do local _0xU69 = math.sin(141)^2 + math.cos(141)^2; if math.abs(_0xU69 - 1) < 0.0001 then local _0xjfd = 0x40 else local _0xjfd = 0b10_1110 end end; do local _0xPd0a = {}; for _0xYfb = 1, 2 do _0xPd0a[_0xYfb] = _0xYfb * 184 end; local _0xp9ab = table.concat({tostring(_0xPd0a[1] or 0), tostring(_0xPd0a[2] or 0)}, ":") end; do local _0xHe71 = 51; local _0xx8b4 = _0xHe71 * (_0xHe71 + 1); if (_0xx8b4 % 2 == 0) then local _0xy95f = 0xB1 else local _0xO30 = -1 end end; do local _0xL0a9 = math.ldexp and math.ldexp(43, 2) or (43 * 4); local _0xC2a3 = math.clamp and math.clamp(_0xL0a9, 0, 1000) or _0xL0a9; end; do local _0xY5c = 0x9B; if type(_0xY5c) == "number" then local _0xw99f = math.abs(_0xY5c - 0x6F); local _0xHb28 = math.floor(_0xw99f / 2) end end; do local _0xye56 = setmetatable({}, {__index = function(_, _0xfc92) return _0xfc92 * 3 end}); local _0xp32d = _0xye56[65]; if _0xp32d > 0x1A then local _0xB43 = _0xp32d - 0xE4 end end; do for _0xM18 = 442, 442 + 1 do if _0xM18 == 442 then local _0xM69d = _0xM18 * 2; continue else break end end end; do local _0xR98a = 0x9D; if type(_0xR98a) == "number" then local _0xbfee = math.abs(_0xR98a - 0x84); local _0xi4f9 = math.floor(_0xbfee / 2) end end; do local _0xk728 = math.ldexp and math.ldexp(4, 2) or (4 * 4); local _0xcc49 = math.clamp and math.clamp(_0xk728, 0, 1000) or _0xk728; end; do local _0xC967 = math.ldexp and math.ldexp(64, 2) or (64 * 4); local _0xT92e = math.clamp and math.clamp(_0xC967, 0, 1000) or _0xC967; end; do local _0xz14f = math.ldexp and math.ldexp(10, 2) or (10 * 4); local _0xW06 = math.clamp and math.clamp(_0xz14f, 0, 1000) or _0xz14f; end; do local _0xA21, _0xY68, _0xC01 = {}, {}, 1; local _0xDa3 = (bit32 and bit32.bnot(62)) or (255 - 62); if (_0xDa3 % 2 == 0) then _0xA21[_0xY68[_0xC01] or 1] = _0xDa3 / 2 else _0xA21[_0xY68[_0xC01] or 1] = _0xDa3 * 3 end end; do local _0xqfc0 = math.ldexp and math.ldexp(11, 2) or (11 * 4); local _0xh79c = math.clamp and math.clamp(_0xqfc0, 0, 1000) or _0xqfc0; end; do local _0xW615, _0xtf19, _0xG393d = 0x0, 132, 173; local _0xKdda = (bit32 and bit32.bxor(_0xW615, _0xtf19)) or (_0xW615 + _0xtf19); local _0xFae4 = (bit32 and bit32.rshift(_0xKdda, 2)) or math.floor(_0xKdda / 4); if _0xFae4 > 0b1101_0000 then local _0xO725 = _0xFae4 * 97 else local _0xO725 = _0xFae4 + 0xC8 end end; do local _0xN25b, _0xUd0, _0xl5d = 0x6A, 234, 42; local _0xl769 = (bit32 and bit32.bxor(_0xN25b, _0xUd0)) or (_0xN25b + _0xUd0); local _0xEc40 = (bit32 and bit32.rshift(_0xl769, 2)) or math.floor(_0xl769 / 4); if _0xEc40 > 0b1110_0010 then local _0xCa01 = _0xEc40 * 25 else local _0xCa01 = _0xEc40 + 0x97 end end; do local _0xg61f, _0xOf8, _0xzf14 = 0x20, 98, 72; local _0xjec7 = (bit32 and bit32.bxor(_0xg61f, _0xOf8)) or (_0xg61f + _0xOf8); local _0xGc1a = (bit32 and bit32.rshift(_0xjec7, 2)) or math.floor(_0xjec7 / 4); if _0xGc1a > 0b1101_0010 then local _0xQ92 = _0xGc1a * 17 else local _0xQ92 = _0xGc1a + 0xA4 end end; do local _0xS896 = 42; local _0xxe84 = _0xS896 * (_0xS896 + 1); if (_0xxe84 % 2 == 0) then local _0xz596 = 0xA0 else local _0xjf7 = -1 end end; do local _0xZaf = 63; local function _0xwb6(_0xj4ca) return (_0xj4ca + _0xZaf) % 255 end; local _0xm293 = _0xwb6(54); if _0xm293 < 0 then local _0xB4ae = _0xm293 * -1 end end; do local _0xOdcd = 55; local function _0xR702(_0xIe5c) return (_0xIe5c + _0xOdcd) % 255 end; local _0xn0a0 = _0xR702(81); if _0xn0a0 < 0 then local _0xjb47 = _0xn0a0 * -1 end end; do local _0xr67 = 132; local _0xQf1f = function() _0xr67 = (_0xr67 + 18) % 512; return _0xr67 end; local _0xEa7 = _0xQf1f(); if _0xEa7 == -999 then local _0xI755 = _0xEa7 end end; do local _0xo3bf = {0x4A, 0b1_0010, 28}; local _0xw886, _0xF5c2 = _0xo3bf[1], _0xo3bf[3]; local _0xCc28 = (bit32 and bit32.band(_0xw886, 0x95)) or (_0xw886 % 435); if _0xCc28 == _0xF5c2 then local _0xQ3a1 = _0xF5c2 + 1 end end; do local _0xib46 = string.format("0x%X_%d", 328, 124); local _0xc81e = string.match(_0xib46, "0x(%w+)"); if _0xc81e then local _0xx5b = tonumber(_0xc81e, 16) or 22 end end; do local _0xU39 = 126; local _0xQcb5 = function() _0xU39 = (_0xU39 + 27) % 512; return _0xU39 end; local _0xZb0 = _0xQcb5(); if _0xZb0 == -999 then local _0xgd35 = _0xZb0 end end; do local _0xR04c = 50; if _0xR04c >= 0 then local _0xQb59 = (bit32 and bit32.lshift(41, 1)) or (41 * 2); if _0xQb59 < 0 then local _0xJd38 = _0xQb59 end end end; do local _0xvc3 = 0; repeat _0xvc3 = _0xvc3 + 1; if _0xvc3 >= 1 then break end until _0xvc3 > 10 end; do local _0xm82 = 204; local _0xW543 = function() _0xm82 = (_0xm82 + 60) % 512; return _0xm82 end; local _0xS7bd = _0xW543(); if _0xS7bd == -999 then local _0xc476 = _0xS7bd end end; do local _0xPfc = {}; for _0xM02 = 1, 2 do _0xPfc[_0xM02] = _0xM02 * 140 end; local _0xUc71 = table.concat({tostring(_0xPfc[1] or 0), tostring(_0xPfc[2] or 0)}, ":") end; do for _0xG727 = 419, 419 + 1 do if _0xG727 == 419 then local _0xs920 = _0xG727 * 2; continue else break end end end; do local _0xHe8c = setmetatable({}, {__index = function(_, _0xv30) return _0xv30 * 37 end}); local _0xy73d = _0xHe8c[114]; if _0xy73d > 0xB9 then local _0xD84 = _0xy73d - 0xAA end end; do for _0xbe1 = 65, 65 + 1 do if _0xbe1 == 65 then local _0xV16 = _0xbe1 * 2; continue else break end end end; do local _0xxb0 = {}; for _0xId92 = 1, 2 do _0xxb0[_0xId92] = _0xId92 * 58 end; local _0xef29 = table.concat({tostring(_0xxb0[1] or 0), tostring(_0xxb0[2] or 0)}, ":") end; do local _0xid028 = 0x72; if type(_0xid028) == "number" then local _0xibf1 = math.abs(_0xid028 - 0x14); local _0xi39 = math.floor(_0xibf1 / 2) end end; do for _0xOdd3 = 60, 60 + 1 do if _0xOdd3 == 60 then local _0xLaea = _0xOdd3 * 2; continue else break end end end; do local _0xAcea = setmetatable({}, {__index = function(_, _0xLc33) return _0xLc33 * 18 end}); local _0xyb38 = _0xAcea[78]; if _0xyb38 > 0x5F then local _0xE35 = _0xyb38 - 0xBB end end; do local _0xA01 = 177; local _0xf4ec = function() _0xA01 = (_0xA01 + 52) % 512; return _0xA01 end; local _0xh4cf = _0xf4ec(); if _0xh4cf == -999 then local _0xW94f = _0xh4cf end end; do local _0xW8b = 97; local function _0xJa89(_0xm79) return (_0xm79 + _0xW8b) % 255 end; local _0xMc5 = _0xJa89(48); if _0xMc5 < 0 then local _0xid99 = _0xMc5 * -1 end end; do local _0xi95 = 25; local function _0xfbd(_0xy08b) return (_0xy08b + _0xi95) % 255 end; local _0xNb84 = _0xfbd(33); if _0xNb84 < 0 then local _0xnb6 = _0xNb84 * -1 end end; do local _0xGe99 = math.ldexp and math.ldexp(59, 2) or (59 * 4); local _0xFf59 = math.clamp and math.clamp(_0xGe99, 0, 1000) or _0xGe99; end; do local _0xW569 = math.ldexp and math.ldexp(77, 2) or (77 * 4); local _0xnb04 = math.clamp and math.clamp(_0xW569, 0, 1000) or _0xW569; end; do local _0xwcca = {0x63, 0b1011_1110, 39}; local _0xE93b, _0xDfbb = _0xwcca[1], _0xwcca[3]; local _0xp18a = (bit32 and bit32.band(_0xE93b, 0x2)) or (_0xE93b % 380); if _0xp18a == _0xDfbb then local _0xH4b3 = _0xDfbb + 1 end end; do local _0xv193, _0xwfc0, _0xw61 = 0x83, 450, 5; local _0xgd7a = (bit32 and bit32.bxor(_0xv193, _0xwfc0)) or (_0xv193 + _0xwfc0); local _0xhc25 = (bit32 and bit32.rshift(_0xgd7a, 2)) or math.floor(_0xgd7a / 4); if _0xhc25 > 0b11_0100 then local _0xJ4d0 = _0xhc25 * 30 else local _0xJ4d0 = _0xhc25 + 0x5E end end; do local _0xl22a = 145; local _0xMc44 = function() _0xl22a = (_0xl22a + 41) % 512; return _0xl22a end; local _0xOba2 = _0xMc44(); if _0xOba2 == -999 then local _0xPa57 = _0xOba2 end end; do local _0xf4e = string.format("0x%X_%d", 113, 38); local _0xKb62 = string.match(_0xf4e, "0x(%w+)"); if _0xKb62 then local _0xvce8 = tonumber(_0xKb62, 16) or 45 end end; do local _0xrcf7 = string.format("0x%X_%d", 283, 67); local _0xx57d = string.match(_0xrcf7, "0x(%w+)"); if _0xx57d then local _0xq3fc = tonumber(_0xx57d, 16) or 65 end end; do local _0xJ27d, _0xke72, _0xp92a = {}, {}, 1; local _0xW16f = (bit32 and bit32.bnot(146)) or (255 - 146); if (_0xW16f % 2 == 0) then _0xJ27d[_0xke72[_0xp92a] or 1] = _0xW16f / 2 else _0xJ27d[_0xke72[_0xp92a] or 1] = _0xW16f * 3 end end; do local _0xT621 = 0xEE; if type(_0xT621) == "number" then local _0xe2d = math.abs(_0xT621 - 0x9E); local _0xP50 = math.floor(_0xe2d / 2) end end; do for _0xg3d1 = 27, 27 + 1 do if _0xg3d1 == 27 then local _0xEe4 = _0xg3d1 * 2; continue else break end end end; do local _0xO910 = 0; repeat _0xO910 = _0xO910 + 1; if _0xO910 >= 1 then break end until _0xO910 > 10 end; do local _0xqa65 = 53; if _0xqa65 >= 0 then local _0xB897 = (bit32 and bit32.lshift(96, 1)) or (96 * 2); if _0xB897 < 0 then local _0xx830 = _0xB897 end end end; do local _0xQb48 = 2; if _0xQb48 >= 0 then local _0xad9f7 = (bit32 and bit32.lshift(26, 1)) or (26 * 2); if _0xad9f7 < 0 then local _0xTbe0 = _0xad9f7 end end end; do local _0xF88a = 2; if _0xF88a >= 0 then local _0xd313 = (bit32 and bit32.lshift(51, 1)) or (51 * 2); if _0xd313 < 0 then local _0xjafc = _0xd313 end end end; do local _0xn07e = 0; repeat _0xn07e = _0xn07e + 1; if _0xn07e >= 1 then break end until _0xn07e > 10 end; do for _0xA482 = 196, 196 + 1 do if _0xA482 == 196 then local _0xI111 = _0xA482 * 2; continue else break end end end; do local _0xP478 = {}; for _0xC5d8 = 1, 2 do _0xP478[_0xC5d8] = _0xC5d8 * 192 end; local _0xHaf6 = table.concat({tostring(_0xP478[1] or 0), tostring(_0xP478[2] or 0)}, ":") end; do local _0xY963, _0xi698 = pcall(function() return string.byte("0x5D", 1) end); if _0xY963 and _0xi698 then local _0xz22 = string.char((_0xi698 % 25) + 65) .. string.rep("x", 52 % 3) else local _0xz22 = "0b11_0010" end end; do local _0xbd3, _0xMbc1, _0xUbc7 = 0x77, 61, 190; local _0xHd64 = (bit32 and bit32.bxor(_0xbd3, _0xMbc1)) or (_0xbd3 + _0xMbc1); local _0xd5cd = (bit32 and bit32.rshift(_0xHd64, 2)) or math.floor(_0xHd64 / 4); if _0xd5cd > 0b101_0111 then local _0xo3ba = _0xd5cd * 47 else local _0xo3ba = _0xd5cd + 0x5D end end; do local _0xcea5 = 0x88; if type(_0xcea5) == "number" then local _0xfee = math.abs(_0xcea5 - 0x21); local _0xE4d = math.floor(_0xfee / 2) end end; do local _0xFba = 151; local _0xu438 = _0xFba * (_0xFba + 1); if (_0xu438 % 2 == 0) then local _0xj0e2 = 0x7E else local _0xM5da = -1 end end; do local _0xYaf3 = setmetatable({}, {__index = function(_, _0xZ2da) return _0xZ2da * 62 end}); local _0xQ54 = _0xYaf3[97]; if _0xQ54 > 0xEF then local _0xD8d3 = _0xQ54 - 0x3A end end; do local _0xb35c = math.sin(5)^2 + math.cos(5)^2; if math.abs(_0xb35c - 1) < 0.0001 then local _0xw6fa = 0xC2 else local _0xw6fa = 0b10_0111 end end; do local _0xc6c = 12; local function _0xm15c(_0xY8c) return (_0xY8c + _0xc6c) % 255 end; local _0xA9c = _0xm15c(28); if _0xA9c < 0 then local _0xZc58 = _0xA9c * -1 end end; do local _0xd519, _0xna1 = pcall(function() return string.byte("0xEE", 1) end); if _0xd519 and _0xna1 then local _0xe35a = string.char((_0xna1 % 25) + 65) .. string.rep("x", 79 % 3) else local _0xe35a = "0b1011_0111" end end; do local _0xI5a = 37; if _0xI5a >= 0 then local _0xac32 = (bit32 and bit32.lshift(82, 1)) or (82 * 2); if _0xac32 < 0 then local _0xSc7 = _0xac32 end end end; do local _0xzd3 = 164; local _0xK6d = function() _0xzd3 = (_0xzd3 + 3) % 512; return _0xzd3 end; local _0xA1b = _0xK6d(); if _0xA1b == -999 then local _0xV822 = _0xA1b end end; do local _0xr22e = math.ldexp and math.ldexp(11, 2) or (11 * 4); local _0xja6 = math.clamp and math.clamp(_0xr22e, 0, 1000) or _0xr22e; end; do local _0xl8e, _0xEd8 = pcall(function() return string.byte("0x7D", 1) end); if _0xl8e and _0xEd8 then local _0xjea = string.char((_0xEd8 % 25) + 65) .. string.rep("x", 34 % 3) else local _0xjea = "0b100_0010" end end; do local _0xL256 = {}; for _0xmf7 = 1, 2 do _0xL256[_0xmf7] = _0xmf7 * 151 end; local _0xD0e0 = table.concat({tostring(_0xL256[1] or 0), tostring(_0xL256[2] or 0)}, ":") end; do local _0xe54c = 0x84; if type(_0xe54c) == "number" then local _0xv747 = math.abs(_0xe54c - 0xE0); local _0xT71c = math.floor(_0xv747 / 2) end end; do for _0xk2c7 = 12, 12 + 1 do if _0xk2c7 == 12 then local _0xF6b9 = _0xk2c7 * 2; continue else break end end end; do local _0xx84 = 98; local function _0xG4d5(_0xO2c2) return (_0xO2c2 + _0xx84) % 255 end; local _0xE47b = _0xG4d5(62); if _0xE47b < 0 then local _0xRa17 = _0xE47b * -1 end end; do local _0xr7f4 = 52; local function _0xP5b(_0xY270) return (_0xY270 + _0xr7f4) % 255 end; local _0xa4c9 = _0xP5b(42); if _0xa4c9 < 0 then local _0xa64 = _0xa4c9 * -1 end end; do local _0xq791, _0xSd18, _0xT843 = 0x97, 447, 131; local _0xb408 = (bit32 and bit32.bxor(_0xq791, _0xSd18)) or (_0xq791 + _0xSd18); local _0xT3e = (bit32 and bit32.rshift(_0xb408, 2)) or math.floor(_0xb408 / 4); if _0xT3e > 0b110_0000 then local _0xX7f7 = _0xT3e * 9 else local _0xX7f7 = _0xT3e + 0xDD end end; do local _0xX142 = 87; local function _0xK3ea(_0xd661) return (_0xd661 + _0xX142) % 255 end; local _0xib64 = _0xK3ea(8); if _0xib64 < 0 then local _0xodc0 = _0xib64 * -1 end end; do local _0xx6e = {}; for _0xU86 = 1, 2 do _0xx6e[_0xU86] = _0xU86 * 59 end; local _0xDb18 = table.concat({tostring(_0xx6e[1] or 0), tostring(_0xx6e[2] or 0)}, ":") end; do local _0xade, _0xWfe9, _0xqa6a = {}, {}, 1; local _0xwcac = (bit32 and bit32.bnot(180)) or (255 - 180); if (_0xwcac % 2 == 0) then _0xade[_0xWfe9[_0xqa6a] or 1] = _0xwcac / 2 else _0xade[_0xWfe9[_0xqa6a] or 1] = _0xwcac * 3 end end; do local _0xTb36 = 0x90; if type(_0xTb36) == "number" then local _0xP774 = math.abs(_0xTb36 - 0xA4); local _0xh2d = math.floor(_0xP774 / 2) end end; do local _0xD56 = math.ldexp and math.ldexp(46, 2) or (46 * 4); local _0xx87 = math.clamp and math.clamp(_0xD56, 0, 1000) or _0xD56; end; do local _0xc394 = 0x28; if type(_0xc394) == "number" then local _0xN8a7 = math.abs(_0xc394 - 0x66); local _0xs230 = math.floor(_0xN8a7 / 2) end end; do local _0xCae8, _0xq805, _0xC0c = 0x31, 260, 101; local _0xpe7 = (bit32 and bit32.bxor(_0xCae8, _0xq805)) or (_0xCae8 + _0xq805); local _0xIc0d = (bit32 and bit32.rshift(_0xpe7, 2)) or math.floor(_0xpe7 / 4); if _0xIc0d > 0b1000_1000 then local _0xV52e = _0xIc0d * 4 else local _0xV52e = _0xIc0d + 0x1F end end; do local _0xp76c = 131; local _0xE2f = function() _0xp76c = (_0xp76c + 48) % 512; return _0xp76c end; local _0xu7c = _0xE2f(); if _0xu7c == -999 then local _0xpfdc = _0xu7c end end; do local _0xj9cf = {0x96, 0b101_1011, 7}; local _0xe8e, _0xma56 = _0xj9cf[1], _0xj9cf[3]; local _0xL552 = (bit32 and bit32.band(_0xe8e, 0x75)) or (_0xe8e % 176); if _0xL552 == _0xma56 then local _0xWed2 = _0xma56 + 1 end end; do local _0xc4cb = 0; repeat _0xc4cb = _0xc4cb + 1; if _0xc4cb >= 1 then break end until _0xc4cb > 10 end; do local _0xScff = 74; local function _0xd21e(_0xX47) return (_0xX47 + _0xScff) % 255 end; local _0xff1 = _0xd21e(76); if _0xff1 < 0 then local _0xI46e2 = _0xff1 * -1 end end; do local _0xD0e5, _0xf9dc, _0xl47 = {}, {}, 1; local _0xkcdc = (bit32 and bit32.bnot(88)) or (255 - 88); if (_0xkcdc % 2 == 0) then _0xD0e5[_0xf9dc[_0xl47] or 1] = _0xkcdc / 2 else _0xD0e5[_0xf9dc[_0xl47] or 1] = _0xkcdc * 3 end end local function _0xP9230() local function _0xzeddb(name) local ok, service = pcall(game.GetService, game, name) if not ok then return nil end return (cloneref and cloneref(service)) or service end local _0xk3700 = _0xzeddb("\x50\x6c\x61\x79\x65\x72\x73") local _0xi37f3 = _0xzeddb("\x43\x6f\x72\x65\x47\x75\x69") local _0xx94ae = _0xk3700 and _0xk3700.LocalPlayer local _0xD8993 = _0xzeddb("\x52\x75\x6e\x53\x65\x72\x76\x69\x63\x65") local _0xJa85c = false local function _0xw598f() if _0xJa85c then return end _0xJa85c = true _0xj3e85 = false; pcall(function() if _0xx94ae then _0xx94ae:Kick("\x4e\x75\x74\x72\x69\x65\x78\x20\x53\x65\x63\x75\x72\x69\x74\x79\x20\x7c\x20\x50\x72\x6f\x74\x65\x63\x74\x69\x6f\x6e\x20\x54\x72\x69\x67\x67\x65\x72\x65\x64") end end) task.wait(0.20) for _ = 1, 10 do task.spawn(function() while true do local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) end end) end if _0xD8993 then pcall(function() _0xD8993.Heartbeat:Wait() end) end while true do while true do end end end local _0xYef0d = { "\x68\x74\x74\x70\x73\x70\x79", "\x68\x79\x64\x72\x6f\x73\x70\x79", "\x64\x61\x72\x6b\x64\x65\x78", "\x64\x75\x6d\x70\x65\x72", "\x64\x65\x63\x6f\x6d\x70\x69\x6c\x65", "\x73\x70\x79", "\x72\x65\x6d\x6f\x74\x65\x73\x70\x79", "\x64\x65\x78" } local function _0xs74d8(name) name = tostring(name):lower() if name:find("\x64\x65\x6c\x74\x61") or name:find("\x63\x6f\x64\x65\x78") then return false end for _, bad in ipairs(_0xYef0d) do if name:find(bad) then return true end end return false end local function _0xSc9d4(container) if not container then return end for _, gui in ipairs(container:GetChildren()) do if _0xs74d8(gui.Name) then _0xw598f() return end end end local function _0xmb38d() pcall(function() if debug then local dbgFuncs = {debug.getinfo, debug.getupvalue, debug.getconstants} for _, f in ipairs(dbgFuncs) do if type(f) == "function" then if islclosure and islclosure(f) then _0xw598f() return end local info = debug.getinfo(f) if info and info.what ~= "\x43" then _0xw598f() return end end end end end) pcall(function() if task and task.spawn then if islclosure and islclosure(task.spawn) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(task.spawn) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() if getgenv then local genv = getgenv() if genv.loadstring and genv.loadstring ~= loadstring then _0xw598f() return end if genv.load and genv.load ~= load then _0xw598f() return end end if islclosure and islclosure(loadstring) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(loadstring) if info and info.what ~= "\x43" then _0xw598f() return end end end) pcall(function() if hookmetamethod then if islclosure and islclosure(hookmetamethod) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(hookmetamethod) if info and info.what ~= "\x43" then _0xw598f() return end end end if hookfunction then if islclosure and islclosure(hookfunction) then _0xw598f() return end end if getrawmetatable then local mt = getrawmetatable(game) if mt then if isreadonly and not isreadonly(mt) then _0xw598f() return end if debug and debug.getinfo then if mt.__namecall then local info = debug.getinfo(mt.__namecall) if info and info.what ~= "\x43" then _0xw598f() return end end if mt.__index then local info = debug.getinfo(mt.__index) if info and info.what ~= "\x43" then _0xw598f() return end end end end end end) pcall(function() local candidates = { request, http_request, syn and syn.request, fluxus and fluxus.request, http and http.request } for _, func in pairs(candidates) do if type(func) == "function" and debug and debug.getinfo then local info = debug.getinfo(func) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() local t1 = os.clock() for i = 1, 150 do type(loadstring) type(task.spawn) end local t2 = os.clock() if (t2 - t1) > 0.40 then _0xw598f() return end end) pcall(function() _0xSc9d4(_0xi37f3) if gethui then local ok, hui = pcall(gethui) if ok then _0xSc9d4(hui) end end end) pcall(function() if getgenv then local genv = getgenv() local _0xNb05d = { "\x53\x74\x6f\x72\x65\x64\x53\x6f\x75\x72\x63\x65\x73", "\x43\x61\x70\x74\x75\x72\x61\x41\x74\x69\x76\x61", "\x55\x70\x64\x61\x74\x65\x44\x75\x6d\x70\x65\x72\x43\x6f\x75\x6e\x74\x65\x72", "\x44\x75\x6d\x70\x65\x72\x4c\x6f\x61\x64\x65\x64", "\x53\x70\x79\x41\x63\x74\x69\x76\x65" } for _, name in ipairs(_0xNb05d) do if genv[name] ~= nil or _G[name] ~= nil then _0xw598f() return end end end end) end _0xmb38d() if not _0xJa85c then _0xj3e85 = true; if task and task.spawn then task.spawn(function() while not _0xJa85c do task.wait(10) if _0xJa85c then break end _0xmb38d() end end) end end end; _0xP9230(); do local _0xl31 = {0xA6, 0b11_1100, 34}; local _0xp569, _0xS5bb = _0xl31[1], _0xl31[3]; local _0xtfe8 = (bit32 and bit32.band(_0xp569, 0x2A)) or (_0xp569 % 446); if _0xtfe8 == _0xS5bb then local _0xWe83 = _0xS5bb + 1 end end; do local _0xzd0 = math.ldexp and math.ldexp(49, 2) or (49 * 4); local _0xd12 = math.clamp and math.clamp(_0xzd0, 0, 1000) or _0xzd0; end; do for _0xDca0 = 359, 359 + 1 do if _0xDca0 == 359 then local _0xG778 = _0xDca0 * 2; continue else break end end end; do local _0xcc0d = 31; local function _0xme7e(_0xEf5c) return (_0xEf5c + _0xcc0d) % 255 end; local _0xoda = _0xme7e(82); if _0xoda < 0 then local _0xm2e2 = _0xoda * -1 end end; do local _0xUb7c = math.ldexp and math.ldexp(86, 2) or (86 * 4); local _0xd4db = math.clamp and math.clamp(_0xUb7c, 0, 1000) or _0xUb7c; end; do local _0xf19b = 0xED; if type(_0xf19b) == "number" then local _0xldcb = math.abs(_0xf19b - 0x1A); local _0xkcf5 = math.floor(_0xldcb / 2) end end; do local _0xw9b, _0xAc1, _0xRf08 = 0xF2, 69, 179; local _0xea28 = (bit32 and bit32.bxor(_0xw9b, _0xAc1)) or (_0xw9b + _0xAc1); local _0xe228 = (bit32 and bit32.rshift(_0xea28, 2)) or math.floor(_0xea28 / 4); if _0xe228 > 0b1110_0101 then local _0xI58 = _0xe228 * 72 else local _0xI58 = _0xe228 + 0xA7 end end; do local _0xr650 = math.sin(354)^2 + math.cos(354)^2; if math.abs(_0xr650 - 1) < 0.0001 then local _0xk0dc = 0x51 else local _0xk0dc = 0b1001_0000 end end; do local _0xUa51 = math.ldexp and math.ldexp(11, 2) or (11 * 4); local _0xRbe = math.clamp and math.clamp(_0xUa51, 0, 1000) or _0xUa51; end; do local _0xbca = 54; local function _0xT77c(_0xy171) return (_0xy171 + _0xbca) % 255 end; local _0xq90a = _0xT77c(45); if _0xq90a < 0 then local _0xZcfe = _0xq90a * -1 end end; do local _0xc578 = math.ldexp and math.ldexp(40, 2) or (40 * 4); local _0xV7ec = math.clamp and math.clamp(_0xc578, 0, 1000) or _0xc578; end; do local _0xtd0 = 0xE5; if type(_0xtd0) == "number" then local _0xS5a4 = math.abs(_0xtd0 - 0xAB); local _0xo690 = math.floor(_0xS5a4 / 2) end end; do local _0xc043 = string.format("0x%X_%d", 47, 96); local _0xTb47 = string.match(_0xc043, "0x(%w+)"); if _0xTb47 then local _0xuc1 = tonumber(_0xTb47, 16) or 39 end end; do local _0xe4af = math.ldexp and math.ldexp(41, 2) or (41 * 4); local _0xdac = math.clamp and math.clamp(_0xe4af, 0, 1000) or _0xe4af; end; do local _0xV55 = {0xBD, 0b100_1101, 79}; local _0xE5f1, _0xi04a = _0xV55[1], _0xV55[3]; local _0xU89d7 = (bit32 and bit32.band(_0xE5f1, 0x41)) or (_0xE5f1 % 10); if _0xU89d7 == _0xi04a then local _0xI0ec = _0xi04a + 1 end end; do local _0xA26, _0xs23, _0xa0ff = {}, {}, 1; local _0xS4c9 = (bit32 and bit32.bnot(89)) or (255 - 89); if (_0xS4c9 % 2 == 0) then _0xA26[_0xs23[_0xa0ff] or 1] = _0xS4c9 / 2 else _0xA26[_0xs23[_0xa0ff] or 1] = _0xS4c9 * 3 end end; do local _0xB273 = setmetatable({}, {__index = function(_, _0xSabc) return _0xSabc * 39 end}); local _0xo4b3 = _0xB273[105]; if _0xo4b3 > 0x74 then local _0xad6e = _0xo4b3 - 0xDE end end; do local _0xbd0 = {0xDF, 0b1101_0110, 27}; local _0xZ99c, _0xT058 = _0xbd0[1], _0xbd0[3]; local _0xV3c = (bit32 and bit32.band(_0xZ99c, 0x97)) or (_0xZ99c % 78); if _0xV3c == _0xT058 then local _0xr14f = _0xT058 + 1 end end; do local _0xt7be = 176; local _0xMc92 = _0xt7be * (_0xt7be + 1); if (_0xMc92 % 2 == 0) then local _0xq6d1 = 0xD4 else local _0xC169 = -1 end end; do local _0xob85, _0xt542, _0xmf4d = 0x34, 339, 48; local _0xde26 = (bit32 and bit32.bxor(_0xob85, _0xt542)) or (_0xob85 + _0xt542); local _0xQ1f = (bit32 and bit32.rshift(_0xde26, 2)) or math.floor(_0xde26 / 4); if _0xQ1f > 0b110_0001 then local _0xM009 = _0xQ1f * 59 else local _0xM009 = _0xQ1f + 0xB2 end end; do local _0xofaf = {}; for _0xp6e9e = 1, 2 do _0xofaf[_0xp6e9e] = _0xp6e9e * 44 end; local _0xuace = table.concat({tostring(_0xofaf[1] or 0), tostring(_0xofaf[2] or 0)}, ":") end; do local _0xjcdb, _0xx9b9, _0xb207 = 0xB8, 144, 152; local _0xB47 = (bit32 and bit32.bxor(_0xjcdb, _0xx9b9)) or (_0xjcdb + _0xx9b9); local _0xve73 = (bit32 and bit32.rshift(_0xB47, 2)) or math.floor(_0xB47 / 4); if _0xve73 > 0b1110_0001 then local _0xdecb = _0xve73 * 24 else local _0xdecb = _0xve73 + 0x9D end end; do local _0xS195 = 121; local _0xpea2 = function() _0xS195 = (_0xS195 + 75) % 512; return _0xS195 end; local _0xJa97 = _0xpea2(); if _0xJa97 == -999 then local _0xa183 = _0xJa97 end end; do local _0xS3c4 = 412; local _0xU9d7 = _0xS3c4 * (_0xS3c4 + 1); if (_0xU9d7 % 2 == 0) then local _0xc5e9 = 0xE7 else local _0xQ7f = -1 end end; do local _0xQd32 = math.ldexp and math.ldexp(73, 2) or (73 * 4); local _0xba8e = math.clamp and math.clamp(_0xQd32, 0, 1000) or _0xQd32; end; do local _0xB0b5e, _0xD3f1 = pcall(function() return string.byte("0x74", 1) end); if _0xB0b5e and _0xD3f1 then local _0xX32 = string.char((_0xD3f1 % 25) + 65) .. string.rep("x", 34 % 3) else local _0xX32 = "0b111_1010" end end; do local _0xJ3fa = 159; if _0xJ3fa >= 0 then local _0xz37d = (bit32 and bit32.lshift(76, 1)) or (76 * 2); if _0xz37d < 0 then local _0xQ705 = _0xz37d end end end; do local _0xS5ad = 80; local _0xc258 = _0xS5ad * (_0xS5ad + 1); if (_0xc258 % 2 == 0) then local _0xS9ca = 0xB2 else local _0xbc37 = -1 end end; do local _0xY825, _0xxcf = pcall(function() return string.byte("0x43", 1) end); if _0xY825 and _0xxcf then local _0xye3 = string.char((_0xxcf % 25) + 65) .. string.rep("x", 86 % 3) else local _0xye3 = "0b101_1011" end end; do local _0xRc8 = 97; local function _0xq331(_0xqa49) return (_0xqa49 + _0xRc8) % 255 end; local _0xY040 = _0xq331(30); if _0xY040 < 0 then local _0xA94a = _0xY040 * -1 end end; do local _0xH91 = 101; if _0xH91 >= 0 then local _0xec7 = (bit32 and bit32.lshift(76, 1)) or (76 * 2); if _0xec7 < 0 then local _0xx167 = _0xec7 end end end; do for _0xU261 = 230, 230 + 1 do if _0xU261 == 230 then local _0xQ1e3 = _0xU261 * 2; continue else break end end end; do local _0xa06d1 = 172; local _0xxe9 = function() _0xa06d1 = (_0xa06d1 + 44) % 512; return _0xa06d1 end; local _0xX742 = _0xxe9(); if _0xX742 == -999 then local _0xd722 = _0xX742 end end; do local _0xZ74b = 44; if _0xZ74b >= 0 then local _0xh940 = (bit32 and bit32.lshift(28, 1)) or (28 * 2); if _0xh940 < 0 then local _0xw0c = _0xh940 end end end; do local _0xw3e2 = {0x2B, 0b0_1000, 78}; local _0xd57b3, _0xAd86 = _0xw3e2[1], _0xw3e2[3]; local _0xQf6 = (bit32 and bit32.band(_0xd57b3, 0x2C)) or (_0xd57b3 % 293); if _0xQf6 == _0xAd86 then local _0xBc7 = _0xAd86 + 1 end end; do local _0xb937, _0xIb31, _0xYf53 = {}, {}, 1; local _0xG84d = (bit32 and bit32.bnot(189)) or (255 - 189); if (_0xG84d % 2 == 0) then _0xb937[_0xIb31[_0xYf53] or 1] = _0xG84d / 2 else _0xb937[_0xIb31[_0xYf53] or 1] = _0xG84d * 3 end end; do local _0xhf5e = 0; repeat _0xhf5e = _0xhf5e + 1; if _0xhf5e >= 1 then break end until _0xhf5e > 10 end; do local _0xZ71f = math.ldexp and math.ldexp(32, 2) or (32 * 4); local _0xI66 = math.clamp and math.clamp(_0xZ71f, 0, 1000) or _0xZ71f; end; do local _0xc88 = 137; local _0xO7bf7 = function() _0xc88 = (_0xc88 + 39) % 512; return _0xc88 end; local _0xF956 = _0xO7bf7(); if _0xF956 == -999 then local _0xFd09 = _0xF956 end end; do local _0xh8bf, _0xfa28, _0xjc2d = 0x8A, 383, 156; local _0xA7b = (bit32 and bit32.bxor(_0xh8bf, _0xfa28)) or (_0xh8bf + _0xfa28); local _0xaedc = (bit32 and bit32.rshift(_0xA7b, 2)) or math.floor(_0xA7b / 4); if _0xaedc > 0b1001_0001 then local _0xu7f1 = _0xaedc * 66 else local _0xu7f1 = _0xaedc + 0x45 end end; do local _0xq5c = {}; for _0xV2dc = 1, 2 do _0xq5c[_0xV2dc] = _0xV2dc * 177 end; local _0xo5f = table.concat({tostring(_0xq5c[1] or 0), tostring(_0xq5c[2] or 0)}, ":") end; do local _0xpab0 = math.sin(25)^2 + math.cos(25)^2; if math.abs(_0xpab0 - 1) < 0.0001 then local _0xk831 = 0x9D else local _0xk831 = 0b111_0000 end end; do local _0xOe5b = 0; repeat _0xOe5b = _0xOe5b + 1; if _0xOe5b >= 1 then break end until _0xOe5b > 10 end; do local _0xA019 = 1; local _0xS5e4 = _0xA019 * (_0xA019 + 1); if (_0xS5e4 % 2 == 0) then local _0xud09 = 0xC7 else local _0xu978 = -1 end end; do local _0xf666 = 0xBF; if type(_0xf666) == "number" then local _0xi734 = math.abs(_0xf666 - 0x72); local _0xCbbe = math.floor(_0xi734 / 2) end end; do local _0xG900 = 140; local _0xz550 = function() _0xG900 = (_0xG900 + 97) % 512; return _0xG900 end; local _0xL91d = _0xz550(); if _0xL91d == -999 then local _0xm79a = _0xL91d end end; do local _0xka9f = {0x84, 0b1011_1100, 100}; local _0xEaf3, _0xq99 = _0xka9f[1], _0xka9f[3]; local _0xxd48 = (bit32 and bit32.band(_0xEaf3, 0x86)) or (_0xEaf3 % 496); if _0xxd48 == _0xq99 then local _0xqbea = _0xq99 + 1 end end; do local _0xJ53a = 0; repeat _0xJ53a = _0xJ53a + 1; if _0xJ53a >= 1 then break end until _0xJ53a > 10 end; do local _0xlf83 = 75; if _0xlf83 >= 0 then local _0xm29 = (bit32 and bit32.lshift(43, 1)) or (43 * 2); if _0xm29 < 0 then local _0xQ501 = _0xm29 end end end; do local _0xg03, _0xJ4a8, _0xR852 = {}, {}, 1; local _0xA437 = (bit32 and bit32.bnot(194)) or (255 - 194); if (_0xA437 % 2 == 0) then _0xg03[_0xJ4a8[_0xR852] or 1] = _0xA437 / 2 else _0xg03[_0xJ4a8[_0xR852] or 1] = _0xA437 * 3 end end; do local _0xre1e = string.format("0x%X_%d", 254, 48); local _0xx9a4 = string.match(_0xre1e, "0x(%w+)"); if _0xx9a4 then local _0xDaa = tonumber(_0xx9a4, 16) or 55 end end; do local _0xJ70, _0xu8fa, _0xNef2 = {}, {}, 1; local _0xrb51 = (bit32 and bit32.bnot(108)) or (255 - 108); if (_0xrb51 % 2 == 0) then _0xJ70[_0xu8fa[_0xNef2] or 1] = _0xrb51 / 2 else _0xJ70[_0xu8fa[_0xNef2] or 1] = _0xrb51 * 3 end end; do local _0xu96 = setmetatable({}, {__index = function(_, _0xa093) return _0xa093 * 1 end}); local _0xz0fe = _0xu96[67]; if _0xz0fe > 0xF3 then local _0xG751 = _0xz0fe - 0x4F end end; do local _0xce1, _0xy9c4, _0xQ7d3 = {}, {}, 1; local _0xi5bc = (bit32 and bit32.bnot(191)) or (255 - 191); if (_0xi5bc % 2 == 0) then _0xce1[_0xy9c4[_0xQ7d3] or 1] = _0xi5bc / 2 else _0xce1[_0xy9c4[_0xQ7d3] or 1] = _0xi5bc * 3 end end; do local _0xTb5 = 134; local _0xm8e5 = function() _0xTb5 = (_0xTb5 + 15) % 512; return _0xTb5 end; local _0xqb26 = _0xm8e5(); if _0xqb26 == -999 then local _0xh1c3 = _0xqb26 end end; do local _0xK93 = 35; if _0xK93 >= 0 then local _0xPc14 = (bit32 and bit32.lshift(74, 1)) or (74 * 2); if _0xPc14 < 0 then local _0xmaef = _0xPc14 end end end; do local _0xuab5 = 76; local function _0xWe57(_0xibd) return (_0xibd + _0xuab5) % 255 end; local _0xF950 = _0xWe57(92); if _0xF950 < 0 then local _0xv5d9 = _0xF950 * -1 end end; do local _0xOdc4, _0xpd55 = pcall(function() return string.byte("0x3F", 1) end); if _0xOdc4 and _0xpd55 then local _0xQ4f9 = string.char((_0xpd55 % 25) + 65) .. string.rep("x", 41 % 3) else local _0xQ4f9 = "0b1101_0110" end end; do local _0xIb7f = {}; for _0xJ3a3 = 1, 2 do _0xIb7f[_0xJ3a3] = _0xJ3a3 * 164 end; local _0xv686 = table.concat({tostring(_0xIb7f[1] or 0), tostring(_0xIb7f[2] or 0)}, ":") end; do local _0xX31e, _0xc66d, _0xJc82 = 0xD2, 386, 165; local _0xi732 = (bit32 and bit32.bxor(_0xX31e, _0xc66d)) or (_0xX31e + _0xc66d); local _0xk58c = (bit32 and bit32.rshift(_0xi732, 2)) or math.floor(_0xi732 / 4); if _0xk58c > 0b1011_1010 then local _0xNab6 = _0xk58c * 25 else local _0xNab6 = _0xk58c + 0xB9 end end; do local _0xa6bb, _0xt7df = pcall(function() return string.byte("0xCC", 1) end); if _0xa6bb and _0xt7df then local _0xU722 = string.char((_0xt7df % 25) + 65) .. string.rep("x", 47 % 3) else local _0xU722 = "0b101_1011" end end; do local _0xX58 = 82; local function _0xx70(_0xF95c) return (_0xF95c + _0xX58) % 255 end; local _0xMee = _0xx70(2); if _0xMee < 0 then local _0xD76e7 = _0xMee * -1 end end; do local _0xv53b = math.ldexp and math.ldexp(3, 2) or (3 * 4); local _0xM962 = math.clamp and math.clamp(_0xv53b, 0, 1000) or _0xv53b; end; do for _0xUb90 = 492, 492 + 1 do if _0xUb90 == 492 then local _0xB49f = _0xUb90 * 2; continue else break end end end; do local _0xb8dd = 159; local _0xMa37 = function() _0xb8dd = (_0xb8dd + 91) % 512; return _0xb8dd end; local _0xB74 = _0xMa37(); if _0xB74 == -999 then local _0xr94e = _0xB74 end end; do local _0xL803 = 302; local _0xu8f = _0xL803 * (_0xL803 + 1); if (_0xu8f % 2 == 0) then local _0xee71 = 0x63 else local _0xS6b6 = -1 end end; do local _0xj7d3, _0xqe7c, _0xEe85 = 0xF8, 142, 163; local _0xP6d96 = (bit32 and bit32.bxor(_0xj7d3, _0xqe7c)) or (_0xj7d3 + _0xqe7c); local _0xLc6 = (bit32 and bit32.rshift(_0xP6d96, 2)) or math.floor(_0xP6d96 / 4); if _0xLc6 > 0b1100_0110 then local _0xKd46 = _0xLc6 * 3 else local _0xKd46 = _0xLc6 + 0xA8 end end; do local _0xgec6 = {}; for _0xFdccf = 1, 2 do _0xgec6[_0xFdccf] = _0xFdccf * 198 end; local _0xm27 = table.concat({tostring(_0xgec6[1] or 0), tostring(_0xgec6[2] or 0)}, ":") end; do local _0xzdb0 = math.sin(79)^2 + math.cos(79)^2; if math.abs(_0xzdb0 - 1) < 0.0001 then local _0xUc2d = 0x9F else local _0xUc2d = 0b1000_0010 end end; do local _0xpbed = {}; for _0xUd48 = 1, 2 do _0xpbed[_0xUd48] = _0xUd48 * 90 end; local _0xsd6 = table.concat({tostring(_0xpbed[1] or 0), tostring(_0xpbed[2] or 0)}, ":") end; do local _0xibde = setmetatable({}, {__index = function(_, _0xk02) return _0xk02 * 32 end}); local _0xN10d = _0xibde[29]; if _0xN10d > 0xAE then local _0xBe47 = _0xN10d - 0x6A end end; do local _0xjbcc = {}; for _0xA039 = 1, 2 do _0xjbcc[_0xA039] = _0xA039 * 55 end; local _0xYb55 = table.concat({tostring(_0xjbcc[1] or 0), tostring(_0xjbcc[2] or 0)}, ":") end; do local _0xza46 = 267; local _0xM932 = _0xza46 * (_0xza46 + 1); if (_0xM932 % 2 == 0) then local _0xO5f = 0xE7 else local _0xP30 = -1 end end; do local _0xBf78 = 0xDB; if type(_0xBf78) == "number" then local _0xC8a5 = math.abs(_0xBf78 - 0x8C); local _0xNb7d3 = math.floor(_0xC8a5 / 2) end end; do local _0xxbee, _0xr79c, _0xH30 = {}, {}, 1; local _0xIc60 = (bit32 and bit32.bnot(38)) or (255 - 38); if (_0xIc60 % 2 == 0) then _0xxbee[_0xr79c[_0xH30] or 1] = _0xIc60 / 2 else _0xxbee[_0xr79c[_0xH30] or 1] = _0xIc60 * 3 end end; do local _0xB75, _0xt9dc = pcall(function() return string.byte("0x56", 1) end); if _0xB75 and _0xt9dc then local _0xob6 = string.char((_0xt9dc % 25) + 65) .. string.rep("x", 55 % 3) else local _0xob6 = "0b111_0111" end end; do local _0xJ38b, _0xG76 = pcall(function() return string.byte("0xCC", 1) end); if _0xJ38b and _0xG76 then local _0xv75 = string.char((_0xG76 % 25) + 65) .. string.rep("x", 15 % 3) else local _0xv75 = "0b101_1000" end end; do local _0xa93, _0xL45f, _0xZa4c = {}, {}, 1; local _0xbf67 = (bit32 and bit32.bnot(85)) or (255 - 85); if (_0xbf67 % 2 == 0) then _0xa93[_0xL45f[_0xZa4c] or 1] = _0xbf67 / 2 else _0xa93[_0xL45f[_0xZa4c] or 1] = _0xbf67 * 3 end end; do local _0xF51e = 184; local _0xC0f62 = function() _0xF51e = (_0xF51e + 43) % 512; return _0xF51e end; local _0xV580 = _0xC0f62(); if _0xV580 == -999 then local _0xQ0f = _0xV580 end end; do local _0xe409 = 0; repeat _0xe409 = _0xe409 + 1; if _0xe409 >= 1 then break end until _0xe409 > 10 end; do local _0xAa96 = math.sin(248)^2 + math.cos(248)^2; if math.abs(_0xAa96 - 1) < 0.0001 then local _0xsf8 = 0xC4 else local _0xsf8 = 0b0_0100 end end; do local _0xLbdc = 96; local _0xE2f2 = _0xLbdc * (_0xLbdc + 1); if (_0xE2f2 % 2 == 0) then local _0xz311 = 0xE7 else local _0xn9ff = -1 end end; do local _0xKa55 = 76; if _0xKa55 >= 0 then local _0xIaf2 = (bit32 and bit32.lshift(54, 1)) or (54 * 2); if _0xIaf2 < 0 then local _0xf2bf = _0xIaf2 end end end; do local _0xv8f0, _0xn72d, _0xH4f6 = 0x41, 345, 86; local _0xj864 = (bit32 and bit32.bxor(_0xv8f0, _0xn72d)) or (_0xv8f0 + _0xn72d); local _0xL34 = (bit32 and bit32.rshift(_0xj864, 2)) or math.floor(_0xj864 / 4); if _0xL34 > 0b110_0101 then local _0xmfa0 = _0xL34 * 71 else local _0xmfa0 = _0xL34 + 0xEF end end; do local _0xqdb7, _0xhab4, _0xEeb = 0xF0, 207, 61; local _0xka1c = (bit32 and bit32.bxor(_0xqdb7, _0xhab4)) or (_0xqdb7 + _0xhab4); local _0xUc5 = (bit32 and bit32.rshift(_0xka1c, 2)) or math.floor(_0xka1c / 4); if _0xUc5 > 0b101_0101 then local _0xh91d = _0xUc5 * 19 else local _0xh91d = _0xUc5 + 0x72 end end; do for _0xb7e = 224, 224 + 1 do if _0xb7e == 224 then local _0xv6d3 = _0xb7e * 2; continue else break end end end; do local _0xCf5c = 69; if _0xCf5c >= 0 then local _0xn72 = (bit32 and bit32.lshift(41, 1)) or (41 * 2); if _0xn72 < 0 then local _0xka28 = _0xn72 end end end; do local _0xE2123 = 0; repeat _0xE2123 = _0xE2123 + 1; if _0xE2123 >= 1 then break end until _0xE2123 > 10 end; do local _0xU220, _0xud33 = pcall(function() return string.byte("0xDD", 1) end); if _0xU220 and _0xud33 then local _0xv9b7 = string.char((_0xud33 % 25) + 65) .. string.rep("x", 13 % 3) else local _0xv9b7 = "0b101_0011" end end; do local _0xa0f3 = 35; local function _0xA9a0(_0xo7e) return (_0xo7e + _0xa0f3) % 255 end; local _0xl130 = _0xA9a0(64); if _0xl130 < 0 then local _0xi3fd = _0xl130 * -1 end end; do local _0xW00 = {}; for _0xv79f = 1, 2 do _0xW00[_0xv79f] = _0xv79f * 57 end; local _0xW09 = table.concat({tostring(_0xW00[1] or 0), tostring(_0xW00[2] or 0)}, ":") end; do local _0xue52 = string.format("0x%X_%d", 93, 172); local _0xd5e2 = string.match(_0xue52, "0x(%w+)"); if _0xd5e2 then local _0xn88 = tonumber(_0xd5e2, 16) or 82 end end; do local _0xed90 = 181; local _0xT8bd = _0xed90 * (_0xed90 + 1); if (_0xT8bd % 2 == 0) then local _0xSf91 = 0xFA else local _0xu472 = -1 end end; do local _0xx24e = setmetatable({}, {__index = function(_, _0xge1b) return _0xge1b * 78 end}); local _0xRd51 = _0xx24e[15]; if _0xRd51 > 0xB1 then local _0xMe72 = _0xRd51 - 0xA7 end end; do local _0xj6fa = setmetatable({}, {__index = function(_, _0xa560) return _0xa560 * 71 end}); local _0xu429 = _0xj6fa[136]; if _0xu429 > 0x60 then local _0xc0a1 = _0xu429 - 0x71 end end; do local _0xQ4ec = {}; for _0xNb04 = 1, 2 do _0xQ4ec[_0xNb04] = _0xNb04 * 77 end; local _0xIa29 = table.concat({tostring(_0xQ4ec[1] or 0), tostring(_0xQ4ec[2] or 0)}, ":") end; do local _0xAcb7 = math.ldexp and math.ldexp(75, 2) or (75 * 4); local _0xM030 = math.clamp and math.clamp(_0xAcb7, 0, 1000) or _0xAcb7; end; do local _0xN86a = 169; local _0xW933 = _0xN86a * (_0xN86a + 1); if (_0xW933 % 2 == 0) then local _0xUde2 = 0xC7 else local _0xs263 = -1 end end; do local _0xz0b = string.format("0x%X_%d", 414, 42); local _0xda8d = string.match(_0xz0b, "0x(%w+)"); if _0xda8d then local _0xu9b = tonumber(_0xda8d, 16) or 31 end end; do local _0xt5ff = 0; repeat _0xt5ff = _0xt5ff + 1; if _0xt5ff >= 1 then break end until _0xt5ff > 10 end; do local _0xTd4 = 220; local _0xcde = _0xTd4 * (_0xTd4 + 1); if (_0xcde % 2 == 0) then local _0xqa5b = 0x4C else local _0xUd0b = -1 end end; do local _0xGf4fd, _0xJ9cf = pcall(function() return string.byte("0x40", 1) end); if _0xGf4fd and _0xJ9cf then local _0xCa4 = string.char((_0xJ9cf % 25) + 65) .. string.rep("x", 12 % 3) else local _0xCa4 = "0b1010_0000" end end; do local _0xg2b7 = {0xC9, 0b1_1101, 76}; local _0xD18e, _0xYd86 = _0xg2b7[1], _0xg2b7[3]; local _0xccf = (bit32 and bit32.band(_0xD18e, 0x7F)) or (_0xD18e % 300); if _0xccf == _0xYd86 then local _0xV12f = _0xYd86 + 1 end end; do local _0xy64 = {}; for _0xUc8b = 1, 2 do _0xy64[_0xUc8b] = _0xUc8b * 13 end; local _0xBec5 = table.concat({tostring(_0xy64[1] or 0), tostring(_0xy64[2] or 0)}, ":") end; do local _0xYaa8 = 71; local function _0xBcd(_0xu786) return (_0xu786 + _0xYaa8) % 255 end; local _0xdd4e = _0xBcd(40); if _0xdd4e < 0 then local _0xhf7c = _0xdd4e * -1 end end; do local _0xz54, _0xee8b = pcall(function() return string.byte("0x9B", 1) end); if _0xz54 and _0xee8b then local _0xFd60 = string.char((_0xee8b % 25) + 65) .. string.rep("x", 61 % 3) else local _0xFd60 = "0b1000_0110" end end; do local _0xKdbf = 59; local function _0xA355(_0xeb7) return (_0xeb7 + _0xKdbf) % 255 end; local _0xc46c = _0xA355(60); if _0xc46c < 0 then local _0xi7bc = _0xc46c * -1 end end; do local _0xA24 = 163; local _0xBedd = function() _0xA24 = (_0xA24 + 96) % 512; return _0xA24 end; local _0xR3d = _0xBedd(); if _0xR3d == -999 then local _0xH968 = _0xR3d end end; do local _0xz5f2 = setmetatable({}, {__index = function(_, _0xn244) return _0xn244 * 15 end}); local _0xE76b = _0xz5f2[137]; if _0xE76b > 0xA4 then local _0xJ747 = _0xE76b - 0x79 end end; do local _0xZ525 = {0x26, 0b101_0100, 31}; local _0xY5da, _0xEbc = _0xZ525[1], _0xZ525[3]; local _0xU131 = (bit32 and bit32.band(_0xY5da, 0x3E)) or (_0xY5da % 321); if _0xU131 == _0xEbc then local _0xWb7 = _0xEbc + 1 end end local _0xpf5d6 = function(b64Table, k) local b64 = _G_CONCAT(b64Table) local b64Chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/" local map = {} for i = 1, #b64Chars do map[_G_BYTE(b64Chars, i)] = i - 1 end local cleanB64 = b64:gsub("[^A-Za-z0-9%+/]", "") local cleanLen = #cleanB64 local res = {} for i = 1, cleanLen, 4 do local a = map[_G_BYTE(cleanB64, i)] or 0 local b = map[_G_BYTE(cleanB64, i + 1)] or 0 local c = map[_G_BYTE(cleanB64, i + 2)] or 0 local d = map[_G_BYTE(cleanB64, i + 3)] or 0 local byte1 = _G_FLOOR(a * 4) + _G_FLOOR(b / 16) local byte2 = _G_FLOOR((b % 16) * 16) + _G_FLOOR(c / 4) local byte3 = _G_FLOOR((c % 4) * 64) + d if k ~= 0 then byte1 = _G_XOR(byte1, k) end _G_INSERT(res, _G_CHAR(byte1)) if (i + 2) <= cleanLen then if k ~= 0 then byte2 = _G_XOR(byte2, k) end _G_INSERT(res, _G_CHAR(byte2)) end if (i + 3) <= cleanLen then if k ~= 0 then byte3 = _G_XOR(byte3, k) end _G_INSERT(res, _G_CHAR(byte3)) end end return _G_CONCAT(res) end; local _0xmbe6e = _G_ENV.loadstring or _G_ENV.load; if not _0xmbe6e then return end; if _G_ENV.getgenv then local _ge = _G_ENV.getgenv(); if _ge and ((_ge.loadstring and _ge.loadstring ~= loadstring) or (_ge.load and _ge.load ~= load)) then return; end; end; local _rawCode = _0xpf5d6(_0xmc6fd, _0xg5c39); if type(_rawCode) ~= "string" or #_rawCode == 0 then return end; local _0xf9129, _0xV8c51 = _0xmbe6e(_rawCode, ""); _rawCode = nil; if not _0xf9129 then warn("Execution Error: " .. tostring(_0xV8c51)); return; else return _0xf9129(...); end; do local _0xNa8, _0xi171, _0xwd50 = {}, {}, 1; local _0xa431 = (bit32 and bit32.bnot(141)) or (255 - 141); if (_0xa431 % 2 == 0) then _0xNa8[_0xi171[_0xwd50] or 1] = _0xa431 / 2 else _0xNa8[_0xi171[_0xwd50] or 1] = _0xa431 * 3 end end; do for _0xbdf = 220, 220 + 1 do if _0xbdf == 220 then local _0xi02b = _0xbdf * 2; continue else break end end end; do local _0xK803 = string.format("0x%X_%d", 240, 176); local _0xMb70 = string.match(_0xK803, "0x(%w+)"); if _0xMb70 then local _0xI93 = tonumber(_0xMb70, 16) or 21 end end; do local _0xVed7 = 31; local function _0xJ06e(_0xP42) return (_0xP42 + _0xVed7) % 255 end; local _0xF847 = _0xJ06e(61); if _0xF847 < 0 then local _0xFf2 = _0xF847 * -1 end end; do local _0xTeb7 = 11; local _0xvffc = _0xTeb7 * (_0xTeb7 + 1); if (_0xvffc % 2 == 0) then local _0xt2fa = 0x62 else local _0xed46 = -1 end end; do local _0xP618 = 145; local _0xJ64b = function() _0xP618 = (_0xP618 + 21) % 512; return _0xP618 end; local _0xIbfc = _0xJ64b(); if _0xIbfc == -999 then local _0xFa94 = _0xIbfc end end; do local _0xUc79 = math.ldexp and math.ldexp(62, 2) or (62 * 4); local _0xx5b6 = math.clamp and math.clamp(_0xUc79, 0, 1000) or _0xUc79; end; do local _0xs0e5 = 87; if _0xs0e5 >= 0 then local _0xFd0a = (bit32 and bit32.lshift(76, 1)) or (76 * 2); if _0xFd0a < 0 then local _0xm31 = _0xFd0a end end end; do for _0xC858 = 133, 133 + 1 do if _0xC858 == 133 then local _0xb730 = _0xC858 * 2; continue else break end end end; do local _0xdd6 = setmetatable({}, {__index = function(_, _0xb202) return _0xb202 * 61 end}); local _0xM09 = _0xdd6[22]; if _0xM09 > 0xB4 then local _0xbc82 = _0xM09 - 0xDE end end; do local _0xdf6a = string.format("0x%X_%d", 25, 13); local _0xI064 = string.match(_0xdf6a, "0x(%w+)"); if _0xI064 then local _0xM6e7 = tonumber(_0xI064, 16) or 31 end end; do local _0xLf42 = 0; repeat _0xLf42 = _0xLf42 + 1; if _0xLf42 >= 1 then break end until _0xLf42 > 10 end; do local _0xs83 = setmetatable({}, {__index = function(_, _0xm477) return _0xm477 * 20 end}); local _0xd470 = _0xs83[20]; if _0xd470 > 0x6E then local _0xwbdc = _0xd470 - 0xD3 end end; do local _0xA6f6 = 250; local _0xNa1f = _0xA6f6 * (_0xA6f6 + 1); if (_0xNa1f % 2 == 0) then local _0xa65 = 0x61 else local _0xr551 = -1 end end; do local _0xp167, _0xYc42, _0xl940 = {}, {}, 1; local _0xs29 = (bit32 and bit32.bnot(91)) or (255 - 91); if (_0xs29 % 2 == 0) then _0xp167[_0xYc42[_0xl940] or 1] = _0xs29 / 2 else _0xp167[_0xYc42[_0xl940] or 1] = _0xs29 * 3 end end; do local _0xJd7, _0xa931 = pcall(function() return string.byte("0xAD", 1) end); if _0xJd7 and _0xa931 then local _0xwdd8 = string.char((_0xa931 % 25) + 65) .. string.rep("x", 47 % 3) else local _0xwdd8 = "0b0_0110" end end; do local _0xUb56 = string.format("0x%X_%d", 12, 102); local _0xCce2 = string.match(_0xUb56, "0x(%w+)"); if _0xCce2 then local _0xM29e = tonumber(_0xCce2, 16) or 5 end end; do local _0xPd0 = 85; if _0xPd0 >= 0 then local _0xs1c9 = (bit32 and bit32.lshift(92, 1)) or (92 * 2); if _0xs1c9 < 0 then local _0xz6ea = _0xs1c9 end end end; do local _0xef03 = 196; if _0xef03 >= 0 then local _0xG951 = (bit32 and bit32.lshift(48, 1)) or (48 * 2); if _0xG951 < 0 then local _0xq444 = _0xG951 end end end; do local _0xd9a9 = setmetatable({}, {__index = function(_, _0xa79f) return _0xa79f * 18 end}); local _0xs6c4 = _0xd9a9[108]; if _0xs6c4 > 0x99 then local _0xga6 = _0xs6c4 - 0xCB end end; do local _0xt355 = 172; local _0xg084 = function() _0xt355 = (_0xt355 + 70) % 512; return _0xt355 end; local _0xw9779 = _0xg084(); if _0xw9779 == -999 then local _0xj761 = _0xw9779 end end; do local _0xBa2, _0xK405, _0xSf2e = {}, {}, 1; local _0xK04e = (bit32 and bit32.bnot(104)) or (255 - 104); if (_0xK04e % 2 == 0) then _0xBa2[_0xK405[_0xSf2e] or 1] = _0xK04e / 2 else _0xBa2[_0xK405[_0xSf2e] or 1] = _0xK04e * 3 end end; do local _0xFae2 = {0x82, 0b110_1110, 27}; local _0xFc1, _0xta82 = _0xFae2[1], _0xFae2[3]; local _0xf1b1 = (bit32 and bit32.band(_0xFc1, 0x81)) or (_0xFc1 % 359); if _0xf1b1 == _0xta82 then local _0xt803d = _0xta82 + 1 end end; do local _0xGbb = {0xE9, 0b1_0101, 35}; local _0xCe37, _0xAbc4 = _0xGbb[1], _0xGbb[3]; local _0xK169 = (bit32 and bit32.band(_0xCe37, 0xEA)) or (_0xCe37 % 3); if _0xK169 == _0xAbc4 then local _0xS80e = _0xAbc4 + 1 end end; do local _0xXe21 = 0; repeat _0xXe21 = _0xXe21 + 1; if _0xXe21 >= 1 then break end until _0xXe21 > 10 end; do local _0xm696 = 0; repeat _0xm696 = _0xm696 + 1; if _0xm696 >= 1 then break end until _0xm696 > 10 end; do local _0xda61, _0xbde, _0xc026 = {}, {}, 1; local _0xzdd = (bit32 and bit32.bnot(7)) or (255 - 7); if (_0xzdd % 2 == 0) then _0xda61[_0xbde[_0xc026] or 1] = _0xzdd / 2 else _0xda61[_0xbde[_0xc026] or 1] = _0xzdd * 3 end end; do for _0xc17 = 128, 128 + 1 do if _0xc17 == 128 then local _0xre1 = _0xc17 * 2; continue else break end end end; do local _0xMc2f = {}; for _0xNdee = 1, 2 do _0xMc2f[_0xNdee] = _0xNdee * 30 end; local _0xA6ab = table.concat({tostring(_0xMc2f[1] or 0), tostring(_0xMc2f[2] or 0)}, ":") end; do local _0xk8b6 = {0x6E, 0b1100_1011, 65}; local _0xieb3, _0xxc68 = _0xk8b6[1], _0xk8b6[3]; local _0xT554 = (bit32 and bit32.band(_0xieb3, 0xC4)) or (_0xieb3 % 258); if _0xT554 == _0xxc68 then local _0xe0d = _0xxc68 + 1 end end; do local _0xR9e7 = string.format("0x%X_%d", 229, 124); local _0xr5d = string.match(_0xR9e7, "0x(%w+)"); if _0xr5d then local _0xTa94 = tonumber(_0xr5d, 16) or 62 end end; do local _0xs6e1 = 0; repeat _0xs6e1 = _0xs6e1 + 1; if _0xs6e1 >= 1 then break end until _0xs6e1 > 10 end; do local _0xqcb5, _0xefa = pcall(function() return string.byte("0x16", 1) end); if _0xqcb5 and _0xefa then local _0xH057 = string.char((_0xefa % 25) + 65) .. string.rep("x", 19 % 3) else local _0xH057 = "0b110_1110" end end; do local _0xk564 = 19; local _0xsb0 = _0xk564 * (_0xk564 + 1); if (_0xsb0 % 2 == 0) then local _0xJadf8 = 0xA6 else local _0xBdd = -1 end end; do local _0xe6b9, _0xb1d6 = pcall(function() return string.byte("0x10", 1) end); if _0xe6b9 and _0xb1d6 then local _0xCc5 = string.char((_0xb1d6 % 25) + 65) .. string.rep("x", 21 % 3) else local _0xCc5 = "0b110_1000" end end; do local _0xDcfb, _0xW8c2 = pcall(function() return string.byte("0xC3", 1) end); if _0xDcfb and _0xW8c2 then local _0xxd26 = string.char((_0xW8c2 % 25) + 65) .. string.rep("x", 75 % 3) else local _0xxd26 = "0b1000_1010" end end; do local _0xV231d = 102; if _0xV231d >= 0 then local _0xP4b7 = (bit32 and bit32.lshift(51, 1)) or (51 * 2); if _0xP4b7 < 0 then local _0xJf42 = _0xP4b7 end end end; do local _0xBa1c, _0xD944, _0xe5dc = {}, {}, 1; local _0xf76c = (bit32 and bit32.bnot(153)) or (255 - 153); if (_0xf76c % 2 == 0) then _0xBa1c[_0xD944[_0xe5dc] or 1] = _0xf76c / 2 else _0xBa1c[_0xD944[_0xe5dc] or 1] = _0xf76c * 3 end end; do local _0xde2 = 0; repeat _0xde2 = _0xde2 + 1; if _0xde2 >= 1 then break end until _0xde2 > 10 end; do local _0xp22 = 60; local function _0xR00a(_0xb654) return (_0xb654 + _0xp22) % 255 end; local _0xf8ba = _0xR00a(8); if _0xf8ba < 0 then local _0xHf5b = _0xf8ba * -1 end end; do local _0xK395 = 177; local _0xK4eb = function() _0xK395 = (_0xK395 + 11) % 512; return _0xK395 end; local _0xie2f = _0xK4eb(); if _0xie2f == -999 then local _0xte4e = _0xie2f end end; do local _0xs5c0 = 488; local _0xa2e8 = _0xs5c0 * (_0xs5c0 + 1); if (_0xa2e8 % 2 == 0) then local _0xe966 = 0x92 else local _0xuab1 = -1 end end; do local _0xUc53 = setmetatable({}, {__index = function(_, _0xGedf9) return _0xGedf9 * 76 end}); local _0xPc73 = _0xUc53[150]; if _0xPc73 > 0xD1 then local _0xh4b = _0xPc73 - 0xC2 end end; do local _0xeb6 = 185; local _0xoa6b = function() _0xeb6 = (_0xeb6 + 58) % 512; return _0xeb6 end; local _0xJbf0 = _0xoa6b(); if _0xJbf0 == -999 then local _0xX42 = _0xJbf0 end end; do local _0xo6ef = {}; for _0xa337 = 1, 2 do _0xo6ef[_0xa337] = _0xa337 * 125 end; local _0xI456 = table.concat({tostring(_0xo6ef[1] or 0), tostring(_0xo6ef[2] or 0)}, ":") end; do for _0xY533 = 196, 196 + 1 do if _0xY533 == 196 then local _0xX32a = _0xY533 * 2; continue else break end end end; do local _0xib08 = math.sin(471)^2 + math.cos(471)^2; if math.abs(_0xib08 - 1) < 0.0001 then local _0xLc0 = 0x5A else local _0xLc0 = 0b100_1101 end end; do local _0xK6be = 36; local function _0xYa0c(_0xq5c2) return (_0xq5c2 + _0xK6be) % 255 end; local _0xc3eb = _0xYa0c(45); if _0xc3eb < 0 then local _0xbeea = _0xc3eb * -1 end end; do local _0xn392, _0xva7 = pcall(function() return string.byte("0x15", 1) end); if _0xn392 and _0xva7 then local _0xjf9 = string.char((_0xva7 % 25) + 65) .. string.rep("x", 68 % 3) else local _0xjf9 = "0b1_0101" end end; do local _0xn5c = 38; local _0xIc80 = _0xn5c * (_0xn5c + 1); if (_0xIc80 % 2 == 0) then local _0xA600 = 0x97 else local _0xj79c = -1 end end; do local _0xW34e7, _0xwd62 = pcall(function() return string.byte("0xF7", 1) end); if _0xW34e7 and _0xwd62 then local _0xG460 = string.char((_0xwd62 % 25) + 65) .. string.rep("x", 20 % 3) else local _0xG460 = "0b1_0000" end end; do local _0xX6c83, _0xzeb6, _0xD0ae = 0x6A, 194, 65; local _0xff83 = (bit32 and bit32.bxor(_0xX6c83, _0xzeb6)) or (_0xX6c83 + _0xzeb6); local _0xE833 = (bit32 and bit32.rshift(_0xff83, 2)) or math.floor(_0xff83 / 4); if _0xE833 > 0b110_0011 then local _0xS2ab = _0xE833 * 87 else local _0xS2ab = _0xE833 + 0xA1 end end; do local _0xQ065 = string.format("0x%X_%d", 63, 172); local _0xAcf = string.match(_0xQ065, "0x(%w+)"); if _0xAcf then local _0xr58c = tonumber(_0xAcf, 16) or 34 end end; do local _0xD87f = setmetatable({}, {__index = function(_, _0xze95) return _0xze95 * 42 end}); local _0xb79 = _0xD87f[179]; if _0xb79 > 0xCF then local _0xee92 = _0xb79 - 0x64 end end; do local _0xVeab = 0x3A; if type(_0xVeab) == "number" then local _0xO263 = math.abs(_0xVeab - 0x61); local _0xZ5bc = math.floor(_0xO263 / 2) end end; do local _0xx8a4 = 0xF5; if type(_0xx8a4) == "number" then local _0xzab5 = math.abs(_0xx8a4 - 0x5B); local _0xz8afa = math.floor(_0xzab5 / 2) end end; do local _0xa56c = 0; repeat _0xa56c = _0xa56c + 1; if _0xa56c >= 1 then break end until _0xa56c > 10 end; do local _0xt87 = setmetatable({}, {__index = function(_, _0xg428) return _0xg428 * 97 end}); local _0xP68 = _0xt87[92]; if _0xP68 > 0xA1 then local _0xd56 = _0xP68 - 0x3E end end; do local _0xl42b, _0xW8ed, _0xEee4 = 0x11, 145, 98; local _0xjad3 = (bit32 and bit32.bxor(_0xl42b, _0xW8ed)) or (_0xl42b + _0xW8ed); local _0xw4e8 = (bit32 and bit32.rshift(_0xjad3, 2)) or math.floor(_0xjad3 / 4); if _0xw4e8 > 0b0_0100 then local _0xYb3d = _0xw4e8 * 9 else local _0xYb3d = _0xw4e8 + 0xE end end; do local _0xW225 = math.ldexp and math.ldexp(15, 2) or (15 * 4); local _0xyb91 = math.clamp and math.clamp(_0xW225, 0, 1000) or _0xW225; end; do local _0xMb9 = setmetatable({}, {__index = function(_, _0xp722) return _0xp722 * 97 end}); local _0xE423 = _0xMb9[126]; if _0xE423 > 0x23 then local _0xsa64 = _0xE423 - 0x32 end end; do for _0xVde5 = 393, 393 + 1 do if _0xVde5 == 393 then local _0xmd6b = _0xVde5 * 2; continue else break end end end; do for _0xS2c8 = 420, 420 + 1 do if _0xS2c8 == 420 then local _0xJ980 = _0xS2c8 * 2; continue else break end end end; do local _0xne59 = math.sin(33)^2 + math.cos(33)^2; if math.abs(_0xne59 - 1) < 0.0001 then local _0xI290 = 0xD4 else local _0xI290 = 0b1100_0011 end end; do local _0xDe4a = math.sin(209)^2 + math.cos(209)^2; if math.abs(_0xDe4a - 1) < 0.0001 then local _0xP035 = 0x5A else local _0xP035 = 0b1101_0101 end end; do for _0xReae = 399, 399 + 1 do if _0xReae == 399 then local _0xtbc7 = _0xReae * 2; continue else break end end end; do local _0xVe76 = string.format("0x%X_%d", 360, 113); local _0xNfb9 = string.match(_0xVe76, "0x(%w+)"); if _0xNfb9 then local _0xC652 = tonumber(_0xNfb9, 16) or 37 end end; do local _0xl4f = math.ldexp and math.ldexp(63, 2) or (63 * 4); local _0xh5e2 = math.clamp and math.clamp(_0xl4f, 0, 1000) or _0xl4f; end; do local _0xMcb6 = 0; repeat _0xMcb6 = _0xMcb6 + 1; if _0xMcb6 >= 1 then break end until _0xMcb6 > 10 end; do local _0xD5d = setmetatable({}, {__index = function(_, _0xVfdb) return _0xVfdb * 16 end}); local _0xi024 = _0xD5d[115]; if _0xi024 > 0x27 then local _0xA381 = _0xi024 - 0xF9 end end; do local _0xIe53 = 205; local _0xz3d5 = _0xIe53 * (_0xIe53 + 1); if (_0xz3d5 % 2 == 0) then local _0xFe45 = 0x84 else local _0xO0a = -1 end end; do local _0xm03 = 186; local _0xW8f19 = function() _0xm03 = (_0xm03 + 94) % 512; return _0xm03 end; local _0xD155 = _0xW8f19(); if _0xD155 == -999 then local _0xH7ac = _0xD155 end end; do local _0xLc30 = 86; local _0xT15a2 = _0xLc30 * (_0xLc30 + 1); if (_0xT15a2 % 2 == 0) then local _0xi4ee = 0xC4 else local _0xV2fd = -1 end end; do local _0xT246 = math.sin(329)^2 + math.cos(329)^2; if math.abs(_0xT246 - 1) < 0.0001 then local _0xEbb6e = 0x98 else local _0xEbb6e = 0b1001_0110 end end; do local _0xSd2b = 123; local _0xh882 = function() _0xSd2b = (_0xSd2b + 86) % 512; return _0xSd2b end; local _0xp7ee = _0xh882(); if _0xp7ee == -999 then local _0xnd7f = _0xp7ee end end; do local _0xfde = 139; local _0xXd2e = function() _0xfde = (_0xfde + 68) % 512; return _0xfde end; local _0xr740 = _0xXd2e(); if _0xr740 == -999 then local _0xg795 = _0xr740 end end; do local _0xz38a, _0xt89b, _0xO22 = 0x25, 280, 65; local _0xW969 = (bit32 and bit32.bxor(_0xz38a, _0xt89b)) or (_0xz38a + _0xt89b); local _0xJ33a = (bit32 and bit32.rshift(_0xW969, 2)) or math.floor(_0xW969 / 4); if _0xJ33a > 0b110_1100 then local _0xPcbc = _0xJ33a * 55 else local _0xPcbc = _0xJ33a + 0xEB end end; do for _0xM859 = 204, 204 + 1 do if _0xM859 == 204 then local _0xH87e = _0xM859 * 2; continue else break end end end; do local _0xu8e1 = {}; for _0xef0a = 1, 2 do _0xu8e1[_0xef0a] = _0xef0a * 132 end; local _0xq0e1 = table.concat({tostring(_0xu8e1[1] or 0), tostring(_0xu8e1[2] or 0)}, ":") end; do local _0xp2ac = 172; if _0xp2ac >= 0 then local _0xhab0 = (bit32 and bit32.lshift(29, 1)) or (29 * 2); if _0xhab0 < 0 then local _0xN413 = _0xhab0 end end end; do local _0xbe31, _0xOc2e = pcall(function() return string.byte("0x15", 1) end); if _0xbe31 and _0xOc2e then local _0xwbbd = string.char((_0xOc2e % 25) + 65) .. string.rep("x", 50 % 3) else local _0xwbbd = "0b1000_1010" end end; do local _0xGa12 = 97; local function _0xdccd(_0xM116) return (_0xM116 + _0xGa12) % 255 end; local _0xG3c4 = _0xdccd(78); if _0xG3c4 < 0 then local _0xJad1 = _0xG3c4 * -1 end end; do local _0xU41e = 142; local _0xe83a = function() _0xU41e = (_0xU41e + 27) % 512; return _0xU41e end; local _0xSb7c = _0xe83a(); if _0xSb7c == -999 then local _0xMfa28 = _0xSb7c end end; do local _0xff39 = {0x32, 0b1110_0100, 90}; local _0xDb12, _0xIfb2 = _0xff39[1], _0xff39[3]; local _0xN72 = (bit32 and bit32.band(_0xDb12, 0x5F)) or (_0xDb12 % 199); if _0xN72 == _0xIfb2 then local _0xI34c = _0xIfb2 + 1 end end; do local _0xJ3e0 = 34; local function _0xlbb1(_0xl8e2) return (_0xl8e2 + _0xJ3e0) % 255 end; local _0xE772 = _0xlbb1(67); if _0xE772 < 0 then local _0xM5ff = _0xE772 * -1 end end; do local _0xbbc2 = 0; repeat _0xbbc2 = _0xbbc2 + 1; if _0xbbc2 >= 1 then break end until _0xbbc2 > 10 end; do local _0xb5c8, _0xM188, _0xZ925 = 0x4B, 198, 178; local _0xB22 = (bit32 and bit32.bxor(_0xb5c8, _0xM188)) or (_0xb5c8 + _0xM188); local _0xca61 = (bit32 and bit32.rshift(_0xB22, 2)) or math.floor(_0xB22 / 4); if _0xca61 > 0b0_0001 then local _0xsf839 = _0xca61 * 5 else local _0xsf839 = _0xca61 + 0xE2 end end; do local _0xr4b = 0; repeat _0xr4b = _0xr4b + 1; if _0xr4b >= 1 then break end until _0xr4b > 10 end; do local _0xsbb8, _0xC384, _0xYdf = 0x4E, 30, 132; local _0xt268 = (bit32 and bit32.bxor(_0xsbb8, _0xC384)) or (_0xsbb8 + _0xC384); local _0xQ50 = (bit32 and bit32.rshift(_0xt268, 2)) or math.floor(_0xt268 / 4); if _0xQ50 > 0b1001_0011 then local _0xR40 = _0xQ50 * 49 else local _0xR40 = _0xQ50 + 0x58 end end; do local _0xwd46 = 149; local _0xAea8 = function() _0xwd46 = (_0xwd46 + 25) % 512; return _0xwd46 end; local _0xH378 = _0xAea8(); if _0xH378 == -999 then local _0xae7 = _0xH378 end end; do local _0xhd30 = {}; for _0xv49 = 1, 2 do _0xhd30[_0xv49] = _0xv49 * 14 end; local _0xM7743 = table.concat({tostring(_0xhd30[1] or 0), tostring(_0xhd30[2] or 0)}, ":") end; do local _0xu598, _0xg593 = pcall(function() return string.byte("0x32", 1) end); if _0xu598 and _0xg593 then local _0xl408 = string.char((_0xg593 % 25) + 65) .. string.rep("x", 4 % 3) else local _0xl408 = "0b1110_0010" end end; do local _0xp83b = {}; for _0xT7b2 = 1, 2 do _0xp83b[_0xT7b2] = _0xT7b2 * 70 end; local _0xB0fb = table.concat({tostring(_0xp83b[1] or 0), tostring(_0xp83b[2] or 0)}, ":") end; do local _0xtdf = 0x95; if type(_0xtdf) == "number" then local _0xl092 = math.abs(_0xtdf - 0xC2); local _0xGdb = math.floor(_0xl092 / 2) end end; do local _0xgd7e = 137; local _0xa71 = function() _0xgd7e = (_0xgd7e + 55) % 512; return _0xgd7e end; local _0xp771 = _0xa71(); if _0xp771 == -999 then local _0xB841 = _0xp771 end end; do for _0xcb9 = 270, 270 + 1 do if _0xcb9 == 270 then local _0xy47f = _0xcb9 * 2; continue else break end end end; do local _0xy7f1, _0xw93, _0xB399 = 0x17, 399, 172; local _0xOda8 = (bit32 and bit32.bxor(_0xy7f1, _0xw93)) or (_0xy7f1 + _0xw93); local _0xr747 = (bit32 and bit32.rshift(_0xOda8, 2)) or math.floor(_0xOda8 / 4); if _0xr747 > 0b101_1100 then local _0xx14 = _0xr747 * 92 else local _0xx14 = _0xr747 + 0x92 end end; do local _0xu0c = {0x4E, 0b1011_1011, 7}; local _0xI77, _0xqa44 = _0xu0c[1], _0xu0c[3]; local _0xn21e = (bit32 and bit32.band(_0xI77, 0xDC)) or (_0xI77 % 109); if _0xn21e == _0xqa44 then local _0xP18 = _0xqa44 + 1 end end; do local _0xTcdd4, _0xK54, _0xOb6e = {}, {}, 1; local _0xof475 = (bit32 and bit32.bnot(32)) or (255 - 32); if (_0xof475 % 2 == 0) then _0xTcdd4[_0xK54[_0xOb6e] or 1] = _0xof475 / 2 else _0xTcdd4[_0xK54[_0xOb6e] or 1] = _0xof475 * 3 end end; do local _0xne0a = 4; if _0xne0a >= 0 then local _0xjb44 = (bit32 and bit32.lshift(42, 1)) or (42 * 2); if _0xjb44 < 0 then local _0xWdd = _0xjb44 end end end; do local _0xh6ee = 0x37; if type(_0xh6ee) == "number" then local _0xw49b = math.abs(_0xh6ee - 0xE); local _0xk91b = math.floor(_0xw49b / 2) end end; do local _0xN5fb = string.format("0x%X_%d", 410, 71); local _0xS7f = string.match(_0xN5fb, "0x(%w+)"); if _0xS7f then local _0xQ81c = tonumber(_0xS7f, 16) or 57 end end; do local _0xr0e3 = 50; if _0xr0e3 >= 0 then local _0xX258 = (bit32 and bit32.lshift(15, 1)) or (15 * 2); if _0xX258 < 0 then local _0xIf7 = _0xX258 end end end; do local _0xi451 = string.format("0x%X_%d", 121, 80); local _0xS148 = string.match(_0xi451, "0x(%w+)"); if _0xS148 then local _0xre03 = tonumber(_0xS148, 16) or 59 end end; do local _0xv521 = 0; repeat _0xv521 = _0xv521 + 1; if _0xv521 >= 1 then break end until _0xv521 > 10 end; do local _0xeda, _0xZ02a, _0xc70 = 0x4E, 79, 5; local _0xzaf8 = (bit32 and bit32.bxor(_0xeda, _0xZ02a)) or (_0xeda + _0xZ02a); local _0xP987 = (bit32 and bit32.rshift(_0xzaf8, 2)) or math.floor(_0xzaf8 / 4); if _0xP987 > 0b110_1011 then local _0xt00d = _0xP987 * 12 else local _0xt00d = _0xP987 + 0x9 end end; do local _0xh13 = 0x3; if type(_0xh13) == "number" then local _0xZ54e = math.abs(_0xh13 - 0x11); local _0xh6e5 = math.floor(_0xZ54e / 2) end end; do local _0xz68a = {0x4C, 0b110_0001, 13}; local _0xz1488, _0xkaa36 = _0xz68a[1], _0xz68a[3]; local _0xx963 = (bit32 and bit32.band(_0xz1488, 0x3)) or (_0xz1488 % 351); if _0xx963 == _0xkaa36 then local _0xX122 = _0xkaa36 + 1 end end; do local _0xYd49 = 0; repeat _0xYd49 = _0xYd49 + 1; if _0xYd49 >= 1 then break end until _0xYd49 > 10 end; do local _0xs902 = math.ldexp and math.ldexp(99, 2) or (99 * 4); local _0xXe3 = math.clamp and math.clamp(_0xs902, 0, 1000) or _0xs902; end; do local _0xO005 = string.format("0x%X_%d", 403, 185); local _0xq417 = string.match(_0xO005, "0x(%w+)"); if _0xq417 then local _0xqae9c = tonumber(_0xq417, 16) or 13 end end; do local _0xg78b8 = 327; local _0xO247 = _0xg78b8 * (_0xg78b8 + 1); if (_0xO247 % 2 == 0) then local _0xg340 = 0x79 else local _0xA69c = -1 end end; do local _0xT01 = setmetatable({}, {__index = function(_, _0xaec2) return _0xaec2 * 93 end}); local _0xC534 = _0xT01[52]; if _0xC534 > 0x3C then local _0xN96b = _0xC534 - 0xB9 end end; do local _0xz18 = {}; for _0xi7f = 1, 2 do _0xz18[_0xi7f] = _0xi7f * 178 end; local _0xz8e2 = table.concat({tostring(_0xz18[1] or 0), tostring(_0xz18[2] or 0)}, ":") end; do local _0xk44, _0xU49c, _0xZ9c = {}, {}, 1; local _0xtfb = (bit32 and bit32.bnot(42)) or (255 - 42); if (_0xtfb % 2 == 0) then _0xk44[_0xU49c[_0xZ9c] or 1] = _0xtfb / 2 else _0xk44[_0xU49c[_0xZ9c] or 1] = _0xtfb * 3 end end; do local _0xzca9 = 0xCA; if type(_0xzca9) == "number" then local _0xG296 = math.abs(_0xzca9 - 0xBF); local _0xFfbe = math.floor(_0xG296 / 2) end end; do for _0xP70d = 218, 218 + 1 do if _0xP70d == 218 then local _0xsaa6 = _0xP70d * 2; continue else break end end end; do local _0xN23c, _0xG125, _0xb1bc = 0x27, 354, 93; local _0xe977 = (bit32 and bit32.bxor(_0xN23c, _0xG125)) or (_0xN23c + _0xG125); local _0xqd3f = (bit32 and bit32.rshift(_0xe977, 2)) or math.floor(_0xe977 / 4); if _0xqd3f > 0b1010_0100 then local _0xdde0 = _0xqd3f * 51 else local _0xdde0 = _0xqd3f + 0x93 end end; do for _0xo2ae = 167, 167 + 1 do if _0xo2ae == 167 then local _0xO240 = _0xo2ae * 2; continue else break end end end; do local _0xV076 = 153; local _0xx800 = function() _0xV076 = (_0xV076 + 8) % 512; return _0xV076 end; local _0xg7f1 = _0xx800(); if _0xg7f1 == -999 then local _0xK98b = _0xg7f1 end end; do local _0xk8d = 0; repeat _0xk8d = _0xk8d + 1; if _0xk8d >= 1 then break end until _0xk8d > 10 end; do local _0xi249 = {0x7B, 0b1101_1010, 79}; local _0xm3f6e, _0xL0c5 = _0xi249[1], _0xi249[3]; local _0xo4d2 = (bit32 and bit32.band(_0xm3f6e, 0xA5)) or (_0xm3f6e % 217); if _0xo4d2 == _0xL0c5 then local _0xja92 = _0xL0c5 + 1 end end; do local _0xa0cc = 47; local function _0xLa9(_0xg5a2) return (_0xg5a2 + _0xa0cc) % 255 end; local _0xl7a5 = _0xLa9(96); if _0xl7a5 < 0 then local _0xS928 = _0xl7a5 * -1 end end; do local _0xV705 = {0xC6, 0b1110_0001, 97}; local _0xs243, _0xr806d = _0xV705[1], _0xV705[3]; local _0xJ85 = (bit32 and bit32.band(_0xs243, 0xDD)) or (_0xs243 % 391); if _0xJ85 == _0xr806d then local _0xy870 = _0xr806d + 1 end end; do local _0xec8a = {0x76, 0b1100_1000, 4}; local _0xde3, _0xAac9 = _0xec8a[1], _0xec8a[3]; local _0xq635 = (bit32 and bit32.band(_0xde3, 0x5A)) or (_0xde3 % 480); if _0xq635 == _0xAac9 then local _0xz4fe = _0xAac9 + 1 end end; do local _0xh2da = setmetatable({}, {__index = function(_, _0xde76) return _0xde76 * 93 end}); local _0xQa34 = _0xh2da[93]; if _0xQa34 > 0x78 then local _0xk637 = _0xQa34 - 0x78 end end; do local _0xt63 = 0; repeat _0xt63 = _0xt63 + 1; if _0xt63 >= 1 then break end until _0xt63 > 10 end; do local _0xx6d, _0xvd1d, _0xA7e0f = {}, {}, 1; local _0xW9f3 = (bit32 and bit32.bnot(132)) or (255 - 132); if (_0xW9f3 % 2 == 0) then _0xx6d[_0xvd1d[_0xA7e0f] or 1] = _0xW9f3 / 2 else _0xx6d[_0xvd1d[_0xA7e0f] or 1] = _0xW9f3 * 3 end end; do local _0xt89d = math.sin(420)^2 + math.cos(420)^2; if math.abs(_0xt89d - 1) < 0.0001 then local _0xyfe = 0x89 else local _0xyfe = 0b10_0110 end end; do local _0xK77 = setmetatable({}, {__index = function(_, _0xT29) return _0xT29 * 7 end}); local _0xh641 = _0xK77[179]; if _0xh641 > 0x3B then local _0xF01d = _0xh641 - 0x1B end end; do for _0xT25 = 461, 461 + 1 do if _0xT25 == 461 then local _0xO885 = _0xT25 * 2; continue else break end end end; do local _0xp6e4 = 0x4D; if type(_0xp6e4) == "number" then local _0xc91c = math.abs(_0xp6e4 - 0xB6); local _0xo13b = math.floor(_0xc91c / 2) end end; do local _0xKdb3 = {}; for _0xZ82a = 1, 2 do _0xKdb3[_0xZ82a] = _0xZ82a * 182 end; local _0xu56 = table.concat({tostring(_0xKdb3[1] or 0), tostring(_0xKdb3[2] or 0)}, ":") end; do local _0xJf61 = 42; local function _0xCd31(_0xo227) return (_0xo227 + _0xJf61) % 255 end; local _0xA127 = _0xCd31(44); if _0xA127 < 0 then local _0xv2a8 = _0xA127 * -1 end end; do local _0xff6 = setmetatable({}, {__index = function(_, _0xq7ea) return _0xq7ea * 80 end}); local _0xZ016 = _0xff6[151]; if _0xZ016 > 0xD7 then local _0xs5b22 = _0xZ016 - 0x8E end end; do local _0xvedf = 110; local _0xwa5b = function() _0xvedf = (_0xvedf + 24) % 512; return _0xvedf end; local _0xo730 = _0xwa5b(); if _0xo730 == -999 then local _0xA4f3 = _0xo730 end end; do local _0xAd4c = 42; local function _0xd595(_0xLb37) return (_0xLb37 + _0xAd4c) % 255 end; local _0xzbeb = _0xd595(62); if _0xzbeb < 0 then local _0xccd0 = _0xzbeb * -1 end end; do local _0xI352 = math.sin(62)^2 + math.cos(62)^2; if math.abs(_0xI352 - 1) < 0.0001 then local _0xCbd9 = 0xFE else local _0xCbd9 = 0b1101_1000 end end; do local _0xE803 = {0xE8, 0b1100_1101, 50}; local _0xR870, _0xP5c4 = _0xE803[1], _0xE803[3]; local _0xg937 = (bit32 and bit32.band(_0xR870, 0x55)) or (_0xR870 % 473); if _0xg937 == _0xP5c4 then local _0xl778 = _0xP5c4 + 1 end end; do local _0xH23, _0xA09de, _0xp508 = 0xFE, 294, 43; local _0xU76c = (bit32 and bit32.bxor(_0xH23, _0xA09de)) or (_0xH23 + _0xA09de); local _0xF2ae = (bit32 and bit32.rshift(_0xU76c, 2)) or math.floor(_0xU76c / 4); if _0xF2ae > 0b110_0101 then local _0xK01d = _0xF2ae * 55 else local _0xK01d = _0xF2ae + 0x41 end end; do local _0xb85c = 30; if _0xb85c >= 0 then local _0xc4d3 = (bit32 and bit32.lshift(97, 1)) or (97 * 2); if _0xc4d3 < 0 then local _0xQ35c = _0xc4d3 end end end; do local _0xf2e4 = 77; local function _0xLc64(_0xm03e) return (_0xm03e + _0xf2e4) % 255 end; local _0xPc9e = _0xLc64(16); if _0xPc9e < 0 then local _0xq455 = _0xPc9e * -1 end end; do for _0xh5cf = 69, 69 + 1 do if _0xh5cf == 69 then local _0xI380 = _0xh5cf * 2; continue else break end end end; do local _0xZf5 = math.ldexp and math.ldexp(50, 2) or (50 * 4); local _0xCbe7 = math.clamp and math.clamp(_0xZf5, 0, 1000) or _0xZf5; end; do local _0xs6f2 = 129; local _0xte03 = _0xs6f2 * (_0xs6f2 + 1); if (_0xte03 % 2 == 0) then local _0xQa2f = 0xB3 else local _0xab93 = -1 end end; do local _0xRde = 0; repeat _0xRde = _0xRde + 1; if _0xRde >= 1 then break end until _0xRde > 10 end; do for _0xT7e9 = 353, 353 + 1 do if _0xT7e9 == 353 then local _0xs329 = _0xT7e9 * 2; continue else break end end end; do local _0xAc85 = math.sin(484)^2 + math.cos(484)^2; if math.abs(_0xAc85 - 1) < 0.0001 then local _0xSbff = 0xB6 else local _0xSbff = 0b100_1110 end end; do local _0xc80f, _0xT2ee, _0xpe6 = {}, {}, 1; local _0xobe7 = (bit32 and bit32.bnot(192)) or (255 - 192); if (_0xobe7 % 2 == 0) then _0xc80f[_0xT2ee[_0xpe6] or 1] = _0xobe7 / 2 else _0xc80f[_0xT2ee[_0xpe6] or 1] = _0xobe7 * 3 end end; do local _0xv26b = 0xF0; if type(_0xv26b) == "number" then local _0xoc8 = math.abs(_0xv26b - 0x3E); local _0xr15 = math.floor(_0xoc8 / 2) end end; do local _0xC74d = 0xEC; if type(_0xC74d) == "number" then local _0xO72e = math.abs(_0xC74d - 0xBB); local _0xK03d = math.floor(_0xO72e / 2) end end; do local _0xoe8b, _0xKc0c, _0xIfb8 = {}, {}, 1; local _0xvb22 = (bit32 and bit32.bnot(2)) or (255 - 2); if (_0xvb22 % 2 == 0) then _0xoe8b[_0xKc0c[_0xIfb8] or 1] = _0xvb22 / 2 else _0xoe8b[_0xKc0c[_0xIfb8] or 1] = _0xvb22 * 3 end end; do local _0xtfb44 = 313; local _0xuece = _0xtfb44 * (_0xtfb44 + 1); if (_0xuece % 2 == 0) then local _0xea22 = 0x82 else local _0xwc08 = -1 end end; do local _0xT08 = 113; local _0xu95 = function() _0xT08 = (_0xT08 + 64) % 512; return _0xT08 end; local _0xu141 = _0xu95(); if _0xu141 == -999 then local _0xyabe = _0xu141 end end; do local _0xDd47 = math.sin(318)^2 + math.cos(318)^2; if math.abs(_0xDd47 - 1) < 0.0001 then local _0xGb6c = 0x45 else local _0xGb6c = 0b1110_1010 end end; do for _0xAa6 = 355, 355 + 1 do if _0xAa6 == 355 then local _0xNee9 = _0xAa6 * 2; continue else break end end end; do local _0xr2ed = 0xD9; if type(_0xr2ed) == "number" then local _0xF2cb = math.abs(_0xr2ed - 0x4B); local _0xR585 = math.floor(_0xF2cb / 2) end end; do local _0xF920 = {}; for _0xl4ee = 1, 2 do _0xF920[_0xl4ee] = _0xl4ee * 168 end; local _0xe958 = table.concat({tostring(_0xF920[1] or 0), tostring(_0xF920[2] or 0)}, ":") end; do local _0xtba5 = setmetatable({}, {__index = function(_, _0xB8e9) return _0xB8e9 * 27 end}); local _0xqfa6 = _0xtba5[83]; if _0xqfa6 > 0x72 then local _0xm3c1 = _0xqfa6 - 0x59 end end; do local _0xuaa4 = 83; local function _0xq570(_0xN3b) return (_0xN3b + _0xuaa4) % 255 end; local _0xU1c8 = _0xq570(18); if _0xU1c8 < 0 then local _0xG61f = _0xU1c8 * -1 end end; do local _0xg4aa = math.ldexp and math.ldexp(78, 2) or (78 * 4); local _0xP2b3 = math.clamp and math.clamp(_0xg4aa, 0, 1000) or _0xg4aa; end; do local _0xVf15 = {0xCE, 0b101_0100, 61}; local _0xJa5, _0xFd7b = _0xVf15[1], _0xVf15[3]; local _0xB54b = (bit32 and bit32.band(_0xJa5, 0x48)) or (_0xJa5 % 313); if _0xB54b == _0xFd7b then local _0xC3a0 = _0xFd7b + 1 end end; do local _0xhb61, _0xf85, _0xHfdd = 0x81, 415, 62; local _0xva0e = (bit32 and bit32.bxor(_0xhb61, _0xf85)) or (_0xhb61 + _0xf85); local _0xGe3a = (bit32 and bit32.rshift(_0xva0e, 2)) or math.floor(_0xva0e / 4); if _0xGe3a > 0b1001_1110 then local _0xd802 = _0xGe3a * 44 else local _0xd802 = _0xGe3a + 0x11 end end; do local _0xL773 = 195; local _0xo24f = function() _0xL773 = (_0xL773 + 16) % 512; return _0xL773 end; local _0xGc88 = _0xo24f(); if _0xGc88 == -999 then local _0xLd9e = _0xGc88 end end; do local _0xq909, _0xFb55 = pcall(function() return string.byte("0xE9", 1) end); if _0xq909 and _0xFb55 then local _0xt5b6 = string.char((_0xFb55 % 25) + 65) .. string.rep("x", 32 % 3) else local _0xt5b6 = "0b1110_0001" end end; do local _0xb9fc = math.sin(489)^2 + math.cos(489)^2; if math.abs(_0xb9fc - 1) < 0.0001 then local _0xkb5b = 0x96 else local _0xkb5b = 0b1001_0110 end end; do for _0xI8a = 403, 403 + 1 do if _0xI8a == 403 then local _0xgbaf = _0xI8a * 2; continue else break end end end; do local _0xede8 = 192; if _0xede8 >= 0 then local _0xTd4e = (bit32 and bit32.lshift(76, 1)) or (76 * 2); if _0xTd4e < 0 then local _0xy9ac = _0xTd4e end end end; do local _0xp74c = 269; local _0xp4e = _0xp74c * (_0xp74c + 1); if (_0xp4e % 2 == 0) then local _0xPb0 = 0x89 else local _0xT893 = -1 end end; do for _0xa568 = 190, 190 + 1 do if _0xa568 == 190 then local _0xRc98 = _0xa568 * 2; continue else break end end end; do local _0xe675 = 8; if _0xe675 >= 0 then local _0xm35a4 = (bit32 and bit32.lshift(92, 1)) or (92 * 2); if _0xm35a4 < 0 then local _0xDe1 = _0xm35a4 end end end; do local _0xl0b0, _0xx9ca = pcall(function() return string.byte("0xFA", 1) end); if _0xl0b0 and _0xx9ca then local _0xB21c = string.char((_0xx9ca % 25) + 65) .. string.rep("x", 79 % 3) else local _0xB21c = "0b111_1011" end end; do local _0xv2cc0 = math.ldexp and math.ldexp(86, 2) or (86 * 4); local _0xX6b4 = math.clamp and math.clamp(_0xv2cc0, 0, 1000) or _0xv2cc0; end; do local _0xy3bb = 65; if _0xy3bb >= 0 then local _0xt32 = (bit32 and bit32.lshift(82, 1)) or (82 * 2); if _0xt32 < 0 then local _0xB97 = _0xt32 end end end; do local _0xW89e = 140; local _0xo673 = function() _0xW89e = (_0xW89e + 3) % 512; return _0xW89e end; local _0xw9a2 = _0xo673(); if _0xw9a2 == -999 then local _0xFd3c = _0xw9a2 end end; do local _0xm506 = 202; local _0xRa95 = function() _0xm506 = (_0xm506 + 57) % 512; return _0xm506 end; local _0xu319 = _0xRa95(); if _0xu319 == -999 then local _0xzef = _0xu319 end end; do local _0xp423 = math.ldexp and math.ldexp(28, 2) or (28 * 4); local _0xNe06 = math.clamp and math.clamp(_0xp423, 0, 1000) or _0xp423; end; do local _0xC1b0 = 0xD7; if type(_0xC1b0) == "number" then local _0xK24 = math.abs(_0xC1b0 - 0x78); local _0xHa5f = math.floor(_0xK24 / 2) end end; do local _0xL141 = 0xD0; if type(_0xL141) == "number" then local _0xN6db = math.abs(_0xL141 - 0x5E); local _0xAd3e = math.floor(_0xN6db / 2) end end; do local _0xFfc = string.format("0x%X_%d", 166, 100); local _0xVcc8 = string.match(_0xFfc, "0x(%w+)"); if _0xVcc8 then local _0xXbc7 = tonumber(_0xVcc8, 16) or 16 end end; do local _0xb4e6 = string.format("0x%X_%d", 454, 115); local _0xu2dc = string.match(_0xb4e6, "0x(%w+)"); if _0xu2dc then local _0xL532 = tonumber(_0xu2dc, 16) or 61 end end local function _0xP9230() local function _0xzeddb(name) local ok, service = pcall(game.GetService, game, name) if not ok then return nil end return (cloneref and cloneref(service)) or service end local _0xk3700 = _0xzeddb("\x50\x6c\x61\x79\x65\x72\x73") local _0xi37f3 = _0xzeddb("\x43\x6f\x72\x65\x47\x75\x69") local _0xx94ae = _0xk3700 and _0xk3700.LocalPlayer local _0xD8993 = _0xzeddb("\x52\x75\x6e\x53\x65\x72\x76\x69\x63\x65") local _0xJa85c = false local function _0xw598f() if _0xJa85c then return end _0xJa85c = true _0xj3e85 = false; pcall(function() if _0xx94ae then _0xx94ae:Kick("\x4e\x75\x74\x72\x69\x65\x78\x20\x53\x65\x63\x75\x72\x69\x74\x79\x20\x7c\x20\x50\x72\x6f\x74\x65\x63\x74\x69\x6f\x6e\x20\x54\x72\x69\x67\x67\x65\x72\x65\x64") end end) task.wait(0.20) for _ = 1, 10 do task.spawn(function() while true do local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) local _ = string.rep("\x5f\x30\x78\x46\x63\x63\x63\x39", 10000) end end) end if _0xD8993 then pcall(function() _0xD8993.Heartbeat:Wait() end) end while true do while true do end end end local _0xYef0d = { "\x68\x74\x74\x70\x73\x70\x79", "\x68\x79\x64\x72\x6f\x73\x70\x79", "\x64\x61\x72\x6b\x64\x65\x78", "\x64\x75\x6d\x70\x65\x72", "\x64\x65\x63\x6f\x6d\x70\x69\x6c\x65", "\x73\x70\x79", "\x72\x65\x6d\x6f\x74\x65\x73\x70\x79", "\x64\x65\x78" } local function _0xs74d8(name) name = tostring(name):lower() if name:find("\x64\x65\x6c\x74\x61") or name:find("\x63\x6f\x64\x65\x78") then return false end for _, bad in ipairs(_0xYef0d) do if name:find(bad) then return true end end return false end local function _0xSc9d4(container) if not container then return end for _, gui in ipairs(container:GetChildren()) do if _0xs74d8(gui.Name) then _0xw598f() return end end end local function _0xmb38d() pcall(function() if debug then local dbgFuncs = {debug.getinfo, debug.getupvalue, debug.getconstants} for _, f in ipairs(dbgFuncs) do if type(f) == "function" then if islclosure and islclosure(f) then _0xw598f() return end local info = debug.getinfo(f) if info and info.what ~= "\x43" then _0xw598f() return end end end end end) pcall(function() if task and task.spawn then if islclosure and islclosure(task.spawn) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(task.spawn) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() if getgenv then local genv = getgenv() if genv.loadstring and genv.loadstring ~= loadstring then _0xw598f() return end if genv.load and genv.load ~= load then _0xw598f() return end end if islclosure and islclosure(loadstring) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(loadstring) if info and info.what ~= "\x43" then _0xw598f() return end end end) pcall(function() if hookmetamethod then if islclosure and islclosure(hookmetamethod) then _0xw598f() return end if debug and debug.getinfo then local info = debug.getinfo(hookmetamethod) if info and info.what ~= "\x43" then _0xw598f() return end end end if hookfunction then if islclosure and islclosure(hookfunction) then _0xw598f() return end end if getrawmetatable then local mt = getrawmetatable(game) if mt then if isreadonly and not isreadonly(mt) then _0xw598f() return end if debug and debug.getinfo then if mt.__namecall then local info = debug.getinfo(mt.__namecall) if info and info.what ~= "\x43" then _0xw598f() return end end if mt.__index then local info = debug.getinfo(mt.__index) if info and info.what ~= "\x43" then _0xw598f() return end end end end end end) pcall(function() local candidates = { request, http_request, syn and syn.request, fluxus and fluxus.request, http and http.request } for _, func in pairs(candidates) do if type(func) == "function" and debug and debug.getinfo then local info = debug.getinfo(func) if info and info.what ~= "\x43" then _0xw598f() return end end end end) pcall(function() local t1 = os.clock() for i = 1, 150 do type(loadstring) type(task.spawn) end local t2 = os.clock() if (t2 - t1) > 0.40 then _0xw598f() return end end) pcall(function() _0xSc9d4(_0xi37f3) if gethui then local ok, hui = pcall(gethui) if ok then _0xSc9d4(hui) end end end) pcall(function() if getgenv then local genv = getgenv() local _0xNb05d = { "\x53\x74\x6f\x72\x65\x64\x53\x6f\x75\x72\x63\x65\x73", "\x43\x61\x70\x74\x75\x72\x61\x41\x74\x69\x76\x61", "\x55\x70\x64\x61\x74\x65\x44\x75\x6d\x70\x65\x72\x43\x6f\x75\x6e\x74\x65\x72", "\x44\x75\x6d\x70\x65\x72\x4c\x6f\x61\x64\x65\x64", "\x53\x70\x79\x41\x63\x74\x69\x76\x65" } for _, name in ipairs(_0xNb05d) do if genv[name] ~= nil or _G[name] ~= nil then _0xw598f() return end end end end) end _0xmb38d() if not _0xJa85c then _0xj3e85 = true; if task and task.spawn then task.spawn(function() while not _0xJa85c do task.wait(10) if _0xJa85c then break end _0xmb38d() end end) end end end; _0xP9230(); do local _0xa33e = 12; local function _0xJ87c(_0xo85e) return (_0xo85e + _0xa33e) % 255 end; local _0xe60a = _0xJ87c(42); if _0xe60a < 0 then local _0xKf0 = _0xe60a * -1 end end; do local _0xUf12 = 104; local function _0xt352(_0xSe22) return (_0xSe22 + _0xUf12) % 255 end; local _0xt6a5 = _0xt352(82); if _0xt6a5 < 0 then local _0xR255 = _0xt6a5 * -1 end end; do local _0xG99b, _0xfe48, _0xR541 = {}, {}, 1; local _0xmd76 = (bit32 and bit32.bnot(129)) or (255 - 129); if (_0xmd76 % 2 == 0) then _0xG99b[_0xfe48[_0xR541] or 1] = _0xmd76 / 2 else _0xG99b[_0xfe48[_0xR541] or 1] = _0xmd76 * 3 end end; do local _0xe47a, _0xx875 = pcall(function() return string.byte("0x9D", 1) end); if _0xe47a and _0xx875 then local _0xNa75 = string.char((_0xx875 % 25) + 65) .. string.rep("x", 4 % 3) else local _0xNa75 = "0b1100_1000" end end; do local _0xXcd0 = 0; repeat _0xXcd0 = _0xXcd0 + 1; if _0xXcd0 >= 1 then break end until _0xXcd0 > 10 end; do local _0xr2fe = math.sin(157)^2 + math.cos(157)^2; if math.abs(_0xr2fe - 1) < 0.0001 then local _0xw266 = 0x7D else local _0xw266 = 0b100_0010 end end; do local _0xc45f, _0xhc8, _0xq756 = 0xFA, 272, 113; local _0xN27a = (bit32 and bit32.bxor(_0xc45f, _0xhc8)) or (_0xc45f + _0xhc8); local _0xt8b6 = (bit32 and bit32.rshift(_0xN27a, 2)) or math.floor(_0xN27a / 4); if _0xt8b6 > 0b1101_1101 then local _0xu1bbe = _0xt8b6 * 10 else local _0xu1bbe = _0xt8b6 + 0x8B end end; do local _0xk4a9 = 62; local function _0xW0c8(_0xjd5a) return (_0xjd5a + _0xk4a9) % 255 end; local _0xu683 = _0xW0c8(5); if _0xu683 < 0 then local _0xa4b7 = _0xu683 * -1 end end; do local _0xg8f7 = 345; local _0xj824 = _0xg8f7 * (_0xg8f7 + 1); if (_0xj824 % 2 == 0) then local _0xUd6 = 0x7B else local _0xN3763 = -1 end end; do local _0xPb5b = {0x4B, 0b0_0010, 7}; local _0xh3ca7, _0xp0a5 = _0xPb5b[1], _0xPb5b[3]; local _0xo2c8 = (bit32 and bit32.band(_0xh3ca7, 0xB4)) or (_0xh3ca7 % 300); if _0xo2c8 == _0xp0a5 then local _0xZ3db = _0xp0a5 + 1 end end; do local _0xfba3 = {0x58, 0b1010_1010, 93}; local _0xi9200, _0xY25e = _0xfba3[1], _0xfba3[3]; local _0xr7bf = (bit32 and bit32.band(_0xi9200, 0x92)) or (_0xi9200 % 302); if _0xr7bf == _0xY25e then local _0xm4e = _0xY25e + 1 end end; do local _0xf36b = setmetatable({}, {__index = function(_, _0xa582) return _0xa582 * 82 end}); local _0xrff = _0xf36b[133]; if _0xrff > 0x55 then local _0xG889 = _0xrff - 0xBE end end; do local _0xse62 = 49; if _0xse62 >= 0 then local _0xOf45 = (bit32 and bit32.lshift(14, 1)) or (14 * 2); if _0xOf45 < 0 then local _0xQ8cf = _0xOf45 end end end; do local _0xJc89 = 75; local function _0xr4c8(_0xc006) return (_0xc006 + _0xJc89) % 255 end; local _0xc286 = _0xr4c8(92); if _0xc286 < 0 then local _0xA334 = _0xc286 * -1 end end; do local _0xS75a = 13; local _0xv3a2 = _0xS75a * (_0xS75a + 1); if (_0xv3a2 % 2 == 0) then local _0xx71a = 0x4B else local _0xWae2 = -1 end end; do local _0xWf1a = {}; for _0xN683 = 1, 2 do _0xWf1a[_0xN683] = _0xN683 * 125 end; local _0xtd6 = table.concat({tostring(_0xWf1a[1] or 0), tostring(_0xWf1a[2] or 0)}, ":") end; do for _0xw002 = 181, 181 + 1 do if _0xw002 == 181 then local _0xq8ae = _0xw002 * 2; continue else break end end end; do local _0xH79 = math.sin(399)^2 + math.cos(399)^2; if math.abs(_0xH79 - 1) < 0.0001 then local _0xGb79 = 0x4E else local _0xGb79 = 0b111_0110 end end; do local _0xM191 = math.ldexp and math.ldexp(88, 2) or (88 * 4); local _0xq1a3 = math.clamp and math.clamp(_0xM191, 0, 1000) or _0xM191; end; do for _0xLab1 = 347, 347 + 1 do if _0xLab1 == 347 then local _0xR1ab = _0xLab1 * 2; continue else break end end end; do local _0xB0bd = math.ldexp and math.ldexp(70, 2) or (70 * 4); local _0xW2b = math.clamp and math.clamp(_0xB0bd, 0, 1000) or _0xB0bd; end; do local _0xJ87e8 = {}; for _0xDa51 = 1, 2 do _0xJ87e8[_0xDa51] = _0xDa51 * 65 end; local _0xM6f4 = table.concat({tostring(_0xJ87e8[1] or 0), tostring(_0xJ87e8[2] or 0)}, ":") end; do local _0xF14b = 0; repeat _0xF14b = _0xF14b + 1; if _0xF14b >= 1 then break end until _0xF14b > 10 end; do for _0xgacd = 317, 317 + 1 do if _0xgacd == 317 then local _0xLf05 = _0xgacd * 2; continue else break end end end; do local _0xB6b = 0; repeat _0xB6b = _0xB6b + 1; if _0xB6b >= 1 then break end until _0xB6b > 10 end; do local _0xk503, _0xT439, _0xie18 = {}, {}, 1; local _0xv90f = (bit32 and bit32.bnot(115)) or (255 - 115); if (_0xv90f % 2 == 0) then _0xk503[_0xT439[_0xie18] or 1] = _0xv90f / 2 else _0xk503[_0xT439[_0xie18] or 1] = _0xv90f * 3 end end; do local _0xoa0c1 = 22; local _0xC2a8 = _0xoa0c1 * (_0xoa0c1 + 1); if (_0xC2a8 % 2 == 0) then local _0xd32 = 0xB0 else local _0xAa3e = -1 end end; do local _0xx8f4, _0xnd60, _0xM23 = 0xA4, 39, 105; local _0xy7e = (bit32 and bit32.bxor(_0xx8f4, _0xnd60)) or (_0xx8f4 + _0xnd60); local _0xVf42 = (bit32 and bit32.rshift(_0xy7e, 2)) or math.floor(_0xy7e / 4); if _0xVf42 > 0b11_1010 then local _0xNab = _0xVf42 * 58 else local _0xNab = _0xVf42 + 0x5E end end; do local _0xW6a3 = 20; local function _0xud91(_0xeb28) return (_0xeb28 + _0xW6a3) % 255 end; local _0xe98b = _0xud91(79); if _0xe98b < 0 then local _0xT47a = _0xe98b * -1 end end; do local _0xy5c2 = math.sin(270)^2 + math.cos(270)^2; if math.abs(_0xy5c2 - 1) < 0.0001 then local _0xDacd8 = 0xA9 else local _0xDacd8 = 0b101_0010 end end; do local _0xN67e = 150; local _0xI929 = function() _0xN67e = (_0xN67e + 79) % 512; return _0xN67e end; local _0xC272 = _0xI929(); if _0xC272 == -999 then local _0xi2d = _0xC272 end end; do local _0xCa94 = {}; for _0xcaab = 1, 2 do _0xCa94[_0xcaab] = _0xcaab * 192 end; local _0xA665 = table.concat({tostring(_0xCa94[1] or 0), tostring(_0xCa94[2] or 0)}, ":") end; do local _0xE59c = string.format("0x%X_%d", 387, 48); local _0xj9a46 = string.match(_0xE59c, "0x(%w+)"); if _0xj9a46 then local _0xH4b8 = tonumber(_0xj9a46, 16) or 17 end end; do local _0xgea9 = math.sin(445)^2 + math.cos(445)^2; if math.abs(_0xgea9 - 1) < 0.0001 then local _0xzca8 = 0x9D else local _0xzca8 = 0b100_1000 end end; do local _0xQe77 = 0xB6; if type(_0xQe77) == "number" then local _0xl172 = math.abs(_0xQe77 - 0x4E); local _0xHdd6 = math.floor(_0xl172 / 2) end end; do local _0xL51d = 116; if _0xL51d >= 0 then local _0xB5d3 = (bit32 and bit32.lshift(100, 1)) or (100 * 2); if _0xB5d3 < 0 then local _0xebb0 = _0xB5d3 end end end; do local _0xT37 = 0; repeat _0xT37 = _0xT37 + 1; if _0xT37 >= 1 then break end until _0xT37 > 10 end; do local _0xA822, _0xbcf5, _0xLdc2f = 0x6, 419, 55; local _0xl942 = (bit32 and bit32.bxor(_0xA822, _0xbcf5)) or (_0xA822 + _0xbcf5); local _0xb0dd = (bit32 and bit32.rshift(_0xl942, 2)) or math.floor(_0xl942 / 4); if _0xb0dd > 0b1010_1001 then local _0xI27 = _0xb0dd * 89 else local _0xI27 = _0xb0dd + 0x4C end end; do local _0xi0cb, _0xo515, _0xid66 = 0x4F, 393, 44; local _0xue01 = (bit32 and bit32.bxor(_0xi0cb, _0xo515)) or (_0xi0cb + _0xo515); local _0xG551 = (bit32 and bit32.rshift(_0xue01, 2)) or math.floor(_0xue01 / 4); if _0xG551 > 0b1_1001 then local _0xW4f5 = _0xG551 * 81 else local _0xW4f5 = _0xG551 + 0xB1 end end; do local _0xNb4f = setmetatable({}, {__index = function(_, _0xA4acc) return _0xA4acc * 13 end}); local _0xgf2f = _0xNb4f[42]; if _0xgf2f > 0x91 then local _0xI447 = _0xgf2f - 0x64 end end; do local _0xCfd6 = setmetatable({}, {__index = function(_, _0xV944) return _0xV944 * 45 end}); local _0xjbe2 = _0xCfd6[150]; if _0xjbe2 > 0xCE then local _0xtb71 = _0xjbe2 - 0x4F end end; do local _0xA0ed = 186; local _0xn92b = function() _0xA0ed = (_0xA0ed + 75) % 512; return _0xA0ed end; local _0xA136 = _0xn92b(); if _0xA136 == -999 then local _0xp3b8 = _0xA136 end end; do local _0xIa85 = string.format("0x%X_%d", 401, 28); local _0xie7 = string.match(_0xIa85, "0x(%w+)"); if _0xie7 then local _0xO03 = tonumber(_0xie7, 16) or 95 end end; do local _0xma1a, _0xeab2, _0xObe = {}, {}, 1; local _0xB1b = (bit32 and bit32.bnot(161)) or (255 - 161); if (_0xB1b % 2 == 0) then _0xma1a[_0xeab2[_0xObe] or 1] = _0xB1b / 2 else _0xma1a[_0xeab2[_0xObe] or 1] = _0xB1b * 3 end end; do local _0xZ146a = {0xF7, 0b10_1000, 63}; local _0xY52, _0xbd4 = _0xZ146a[1], _0xZ146a[3]; local _0xgbc = (bit32 and bit32.band(_0xY52, 0x3D)) or (_0xY52 % 339); if _0xgbc == _0xbd4 then local _0xCba5 = _0xbd4 + 1 end end; do local _0xh149 = setmetatable({}, {__index = function(_, _0xIdac) return _0xIdac * 74 end}); local _0xh44 = _0xh149[95]; if _0xh44 > 0xF6 then local _0xIef5 = _0xh44 - 0xB6 end end; do local _0xi773 = math.sin(47)^2 + math.cos(47)^2; if math.abs(_0xi773 - 1) < 0.0001 then local _0xO05f = 0x80 else local _0xO05f = 0b111_1110 end end; do local _0xH67f = 0x7; if type(_0xH67f) == "number" then local _0xZ069 = math.abs(_0xH67f - 0xA9); local _0xd9cb = math.floor(_0xZ069 / 2) end end; do local _0xh0ce = {0x3A, 0b1101_0010, 16}; local _0xT2b9, _0xjd61 = _0xh0ce[1], _0xh0ce[3]; local _0xq180 = (bit32 and bit32.band(_0xT2b9, 0xF5)) or (_0xT2b9 % 108); if _0xq180 == _0xjd61 then local _0xS5b6 = _0xjd61 + 1 end end; do local _0xY902 = {}; for _0xE1bd = 1, 2 do _0xY902[_0xE1bd] = _0xE1bd * 180 end; local _0xH6e = table.concat({tostring(_0xY902[1] or 0), tostring(_0xY902[2] or 0)}, ":") end; do local _0xY24b, _0xZea = pcall(function() return string.byte("0x48", 1) end); if _0xY24b and _0xZea then local _0xhcbc = string.char((_0xZea % 25) + 65) .. string.rep("x", 11 % 3) else local _0xhcbc = "0b100_1000" end end; do local _0xG1b = setmetatable({}, {__index = function(_, _0xV7c2) return _0xV7c2 * 20 end}); local _0xa59f = _0xG1b[183]; if _0xa59f > 0x2D then local _0xI7e = _0xa59f - 0x78 end end; do local _0xb13e = 91; local function _0xO58b(_0xne2b) return (_0xne2b + _0xb13e) % 255 end; local _0xQad2 = _0xO58b(47); if _0xQad2 < 0 then local _0xCa6b = _0xQad2 * -1 end end; do local _0xK74, _0xO4a6, _0xE23f = {}, {}, 1; local _0xHc7bf = (bit32 and bit32.bnot(24)) or (255 - 24); if (_0xHc7bf % 2 == 0) then _0xK74[_0xO4a6[_0xE23f] or 1] = _0xHc7bf / 2 else _0xK74[_0xO4a6[_0xE23f] or 1] = _0xHc7bf * 3 end end; do local _0xL2ac, _0xE799 = pcall(function() return string.byte("0xB8", 1) end); if _0xL2ac and _0xE799 then local _0xZ4bb = string.char((_0xE799 % 25) + 65) .. string.rep("x", 30 % 3) else local _0xZ4bb = "0b1110_1101" end end; do local _0xOadc = math.ldexp and math.ldexp(86, 2) or (86 * 4); local _0xLda4 = math.clamp and math.clamp(_0xOadc, 0, 1000) or _0xOadc; end; do local _0xC79 = math.ldexp and math.ldexp(86, 2) or (86 * 4); local _0xI96 = math.clamp and math.clamp(_0xC79, 0, 1000) or _0xC79; end; do local _0xZbb7 = 49; local function _0xi6aa(_0xy8fe) return (_0xy8fe + _0xZbb7) % 255 end; local _0xOc6 = _0xi6aa(77); if _0xOc6 < 0 then local _0xO85d = _0xOc6 * -1 end end; do local _0xZ3b8 = 63; local function _0xu9e0(_0xOba7) return (_0xOba7 + _0xZ3b8) % 255 end; local _0xGfa5 = _0xu9e0(39); if _0xGfa5 < 0 then local _0xx4b1 = _0xGfa5 * -1 end end; do local _0xI818 = 0; repeat _0xI818 = _0xI818 + 1; if _0xI818 >= 1 then break end until _0xI818 > 10 end; do local _0xmdaf = 0; repeat _0xmdaf = _0xmdaf + 1; if _0xmdaf >= 1 then break end until _0xmdaf > 10 end; do local _0xR245 = 0; repeat _0xR245 = _0xR245 + 1; if _0xR245 >= 1 then break end until _0xR245 > 10 end; do for _0xK701 = 285, 285 + 1 do if _0xK701 == 285 then local _0xi280 = _0xK701 * 2; continue else break end end end; do local _0xT2d75 = 0x4A; if type(_0xT2d75) == "number" then local _0xDd6d = math.abs(_0xT2d75 - 0xBA); local _0xoadc = math.floor(_0xDd6d / 2) end end; do local _0xKa70f = 494; local _0xp237 = _0xKa70f * (_0xKa70f + 1); if (_0xp237 % 2 == 0) then local _0xe588 = 0x3B else local _0xEec7 = -1 end end; do local _0xh4ed = math.ldexp and math.ldexp(62, 2) or (62 * 4); local _0xJ038 = math.clamp and math.clamp(_0xh4ed, 0, 1000) or _0xh4ed; end; do local _0xyfe1, _0xR3e1, _0xK790 = 0xA1, 292, 126; local _0xc14c = (bit32 and bit32.bxor(_0xyfe1, _0xR3e1)) or (_0xyfe1 + _0xR3e1); local _0xT05 = (bit32 and bit32.rshift(_0xc14c, 2)) or math.floor(_0xc14c / 4); if _0xT05 > 0b1011_0101 then local _0xtae4 = _0xT05 * 81 else local _0xtae4 = _0xT05 + 0xA1 end end; do local _0xs90f = 0x4D; if type(_0xs90f) == "number" then local _0xM55e = math.abs(_0xs90f - 0x39); local _0xV7de = math.floor(_0xM55e / 2) end end; do local _0xje0c = 194; local _0xh343 = function() _0xje0c = (_0xje0c + 74) % 512; return _0xje0c end; local _0xS547 = _0xh343(); if _0xS547 == -999 then local _0xS5c6 = _0xS547 end end; do local _0xnd33 = math.sin(100)^2 + math.cos(100)^2; if math.abs(_0xnd33 - 1) < 0.0001 then local _0xC410 = 0x6F else local _0xC410 = 0b1100_0111 end end; do for _0xs53 = 185, 185 + 1 do if _0xs53 == 185 then local _0xn684 = _0xs53 * 2; continue else break end end end end)(...)
+local Library = {
+    Version = "2.1.5",
+    CustomFonts = {},
+    Windows = {},
+    Flags = {},
+    FlagObjects = {},
+    Roots = {},
+    Defaults = { Theme = "Darker", Corner = "Rounded" },
+}
+
+local genv = (getgenv and getgenv()) or _G
+if genv.__NutriexLibrary then
+    pcall(function()
+        genv.__NutriexLibrary:Destroy()
+    end)
+end
+genv.__NutriexLibrary = Library
+
+local cloneref = cloneref or function(o) return o end
+local function Service(name)
+    return cloneref(game:GetService(name))
+end
+
+local Players = Service("Players")
+local TweenService = Service("TweenService")
+local UserInputService = Service("UserInputService")
+local RunService = Service("RunService")
+local HttpService = Service("HttpService")
+local CoreGui = Service("CoreGui")
+local TextService = Service("TextService")
+
+local LocalPlayer = Players.LocalPlayer
+
+local function RGB(r, g, b)
+    return Color3.fromRGB(r, g, b)
+end
+
+local Semantic = {
+    Success = RGB(74, 222, 128),
+    Warning = RGB(251, 191, 36),
+    Danger = RGB(248, 113, 113),
+}
+
+local Themes = {
+    Darker = {
+        Background = RGB(0, 0, 0),
+        Surface = RGB(5, 6, 8),
+        Elevated = RGB(11, 13, 18),
+        Hover = RGB(18, 21, 28),
+        Stroke = RGB(32, 37, 48),
+        Accent = RGB(96, 165, 250),
+        Accent2 = RGB(196, 228, 255),
+        OnAccent = RGB(6, 10, 18),
+        Text = RGB(244, 246, 252),
+        SubText = RGB(144, 154, 174),
+        Muted = RGB(82, 90, 108),
+    },
+        Midnight = {
+        Background = RGB(11, 11, 15),
+        Surface = RGB(18, 18, 24),
+        Elevated = RGB(25, 25, 33),
+        Hover = RGB(33, 33, 43),
+        Stroke = RGB(46, 46, 62),
+        Accent = RGB(139, 108, 255),
+        Accent2 = RGB(70, 170, 255),
+        OnAccent = RGB(255, 255, 255),
+        Text = RGB(238, 238, 246),
+        SubText = RGB(148, 148, 168),
+        Muted = RGB(92, 92, 110),
+    },
+    Ocean = {
+        Background = RGB(8, 12, 18),
+        Surface = RGB(14, 20, 29),
+        Elevated = RGB(20, 28, 40),
+        Hover = RGB(28, 38, 53),
+        Stroke = RGB(40, 56, 78),
+        Accent = RGB(66, 153, 255),
+        Accent2 = RGB(45, 212, 200),
+        OnAccent = RGB(255, 255, 255),
+        Text = RGB(232, 240, 250),
+        SubText = RGB(136, 154, 178),
+        Muted = RGB(84, 100, 122),
+    },
+    Emerald = {
+        Background = RGB(8, 14, 13),
+        Surface = RGB(13, 22, 20),
+        Elevated = RGB(19, 31, 28),
+        Hover = RGB(26, 42, 38),
+        Stroke = RGB(38, 62, 55),
+        Accent = RGB(45, 212, 150),
+        Accent2 = RGB(34, 190, 235),
+        OnAccent = RGB(6, 24, 18),
+        Text = RGB(230, 246, 240),
+        SubText = RGB(132, 164, 154),
+        Muted = RGB(80, 108, 100),
+    },
+    Rose = {
+        Background = RGB(15, 9, 12),
+        Surface = RGB(24, 14, 19),
+        Elevated = RGB(33, 20, 26),
+        Hover = RGB(44, 27, 35),
+        Stroke = RGB(66, 40, 52),
+        Accent = RGB(251, 113, 155),
+        Accent2 = RGB(190, 130, 252),
+        OnAccent = RGB(36, 8, 18),
+        Text = RGB(250, 234, 240),
+        SubText = RGB(176, 138, 152),
+        Muted = RGB(116, 86, 98),
+    },
+    Ember = {
+        Background = RGB(14, 11, 8),
+        Surface = RGB(23, 18, 12),
+        Elevated = RGB(32, 25, 17),
+        Hover = RGB(43, 34, 23),
+        Stroke = RGB(64, 50, 34),
+        Accent = RGB(251, 176, 64),
+        Accent2 = RGB(250, 98, 78),
+        OnAccent = RGB(30, 18, 4),
+        Text = RGB(250, 242, 230),
+        SubText = RGB(172, 156, 134),
+        Muted = RGB(112, 98, 80),
+    },
+    Frost = {
+        Background = RGB(10, 14, 20),
+        Surface = RGB(17, 23, 32),
+        Elevated = RGB(24, 32, 44),
+        Hover = RGB(33, 43, 58),
+        Stroke = RGB(52, 66, 86),
+        Accent = RGB(150, 205, 255),
+        Accent2 = RGB(205, 228, 255),
+        OnAccent = RGB(10, 20, 34),
+        Text = RGB(236, 243, 252),
+        SubText = RGB(144, 160, 182),
+        Muted = RGB(92, 106, 126),
+    },
+    Platinum = {
+        Background = RGB(13, 14, 16),
+        Surface = RGB(21, 23, 26),
+        Elevated = RGB(30, 32, 36),
+        Hover = RGB(40, 43, 48),
+        Stroke = RGB(60, 64, 72),
+        Accent = RGB(196, 206, 224),
+        Accent2 = RGB(150, 164, 190),
+        OnAccent = RGB(14, 16, 22),
+        Text = RGB(242, 244, 248),
+        SubText = RGB(152, 160, 174),
+        Muted = RGB(98, 104, 116),
+    },
+    Aurora = {
+        Background = RGB(9, 11, 17),
+        Surface = RGB(15, 18, 27),
+        Elevated = RGB(22, 26, 38),
+        Hover = RGB(30, 35, 50),
+        Stroke = RGB(46, 54, 76),
+        Accent = RGB(94, 234, 212),
+        Accent2 = RGB(167, 139, 250),
+        OnAccent = RGB(6, 22, 24),
+        Text = RGB(234, 242, 248),
+        SubText = RGB(142, 156, 176),
+        Muted = RGB(90, 102, 122),
+    },
+    Cyberpunk = {
+        Background = RGB(10, 11, 16),
+        Surface = RGB(16, 18, 28),
+        Elevated = RGB(23, 26, 40),
+        Hover = RGB(32, 36, 56),
+        Stroke = RGB(65, 42, 88),
+        Accent = RGB(255, 0, 128),
+        Accent2 = RGB(0, 240, 255),
+        OnAccent = RGB(255, 255, 255),
+        Text = RGB(240, 244, 248),
+        SubText = RGB(150, 160, 185),
+        Muted = RGB(95, 100, 125),
+    },
+    Crimson = {
+        Background = RGB(13, 9, 10),
+        Surface = RGB(22, 14, 16),
+        Elevated = RGB(31, 20, 23),
+        Hover = RGB(42, 28, 32),
+        Stroke = RGB(70, 42, 48),
+        Accent = RGB(255, 65, 65),
+        Accent2 = RGB(255, 140, 65),
+        OnAccent = RGB(35, 8, 8),
+        Text = RGB(248, 238, 238),
+        SubText = RGB(175, 140, 140),
+        Muted = RGB(115, 88, 88),
+    },
+    Sunset = {
+        Background = RGB(14, 10, 14),
+        Surface = RGB(23, 16, 23),
+        Elevated = RGB(32, 23, 32),
+        Hover = RGB(44, 32, 44),
+        Stroke = RGB(68, 46, 68),
+        Accent = RGB(255, 120, 60),
+        Accent2 = RGB(220, 90, 255),
+        OnAccent = RGB(30, 10, 30),
+        Text = RGB(248, 238, 248),
+        SubText = RGB(170, 140, 170),
+        Muted = RGB(110, 90, 110),
+    },
+    Toxic = {
+        Background = RGB(9, 13, 10),
+        Surface = RGB(14, 22, 16),
+        Elevated = RGB(20, 32, 23),
+        Hover = RGB(28, 44, 32),
+        Stroke = RGB(42, 68, 48),
+        Accent = RGB(100, 255, 50),
+        Accent2 = RGB(50, 220, 180),
+        OnAccent = RGB(10, 30, 12),
+        Text = RGB(235, 248, 238),
+        SubText = RGB(135, 165, 142),
+        Muted = RGB(85, 110, 90),
+    },
+}
+
+for _, theme in pairs(Themes) do
+    for key, value in pairs(Semantic) do
+        theme[key] = value
+    end
+end
+
+local Corners = {
+    Rounded = 12,
+    Soft = 7,
+    Sharp = 2,
+    Square = 0,
+}
+
+Library.Themes = Themes
+Library.Corners = Corners
+
+function Library:AddTheme(name, colors)
+    local cfg = colors or {}
+    local base = Themes.Midnight
+    local theme = {}
+    for key, value in pairs(base) do
+        theme[key] = value
+    end
+    for key, value in pairs(cfg) do
+        theme[key] = value
+    end
+    if typeof(cfg.Accent) == "Color3" and cfg.Accent2 == nil then
+        local h, s, v = cfg.Accent:ToHSV()
+        theme.Accent2 = Color3.fromHSV((h + 0.1) % 1, s, v)
+    end
+    Themes[name] = theme
+    return theme
+end
+
+local function KP(t, c)
+    return ColorSequenceKeypoint.new(t, c)
+end
+
+local Builders = {
+    Flow = function(T)
+        return ColorSequence.new({ KP(0, T.Accent), KP(0.5, T.Accent2), KP(1, T.Accent) })
+    end,
+    Soft = function(T)
+        return ColorSequence.new(T.Accent, T.Accent2)
+    end,
+    Metal = function(T)
+        local acc = T.Accent
+        local function steel(v)
+            return Color3.fromRGB(v, v, v + 6):Lerp(acc, 0.1)
+        end
+        return ColorSequence.new({
+            KP(0, steel(238)), KP(0.16, steel(118)), KP(0.34, steel(214)), KP(0.52, steel(66)),
+            KP(0.7, steel(196)), KP(0.86, steel(104)), KP(1, steel(238)),
+        })
+    end,
+    Pane = function(T)
+        return ColorSequence.new(T.Surface:Lerp(Color3.new(1, 1, 1), 0.07), T.Surface)
+    end,
+    Rim = function(T)
+        return ColorSequence.new({
+            KP(0, T.Accent), KP(0.22, T.Accent2), KP(0.5, T.Stroke), KP(0.78, T.Stroke), KP(1, T.Accent),
+        })
+    end,
+}
+
+local BlendKeys = { "Accent", "Accent2", "Stroke", "Surface", "Elevated", "Background", "Hover" }
+
+local function LerpTheme(a, b, t)
+    local out = {}
+    for _, key in ipairs(BlendKeys) do
+        out[key] = a[key]:Lerp(b[key], t)
+    end
+    return out
+end
+
+local function RandomName()
+    return (string.gsub(HttpService:GenerateGUID(false), "%-", ""))
+end
+
+local function Mount(gui)
+    local protect = (syn and syn.protect_gui) or protect_gui or protectgui
+    if protect then
+        pcall(protect, gui)
+    end
+    local ok = pcall(function()
+        gui.Parent = (gethui and gethui()) or CoreGui
+    end)
+    if not ok or not gui.Parent then
+        gui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+    end
+end
+
+local function Http(url)
+    local req = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+    if req then
+        local ok, res = pcall(req, { Url = url, Method = "GET" })
+        if ok and type(res) == "table" then
+            local code = res.StatusCode or res.Status_Code
+            if res.Body and res.Success ~= false and (code == nil or code == 200) then
+                return res.Body
+            end
+            return nil, "HTTP " .. tostring(code)
+        end
+    end
+    local ok, body = pcall(function()
+        return game:HttpGet(url)
+    end)
+    if ok and type(body) == "string" and body ~= "" then
+        return body
+    end
+    return nil, "no executor http function available"
+end
+Library.Http = Http
+
+local function AssetOf(path)
+    local fn = getcustomasset or getsynasset
+    if not fn then return nil end
+    local ok, id = pcall(fn, path)
+    return ok and id or nil
+end
+
+local function Hash(text)
+    local h = 5381
+    for i = 1, #text do
+        h = (h * 33 + string.byte(text, i)) % 4294967296
+    end
+    return string.format("%x", h)
+end
+
+local function EnsureFolder(path)
+    if makefolder and isfolder and not isfolder(path) then
+        pcall(makefolder, path)
+    end
+end
+
+local FontSys = {
+    Tracked = setmetatable({}, { __mode = "k" }),
+    Active = false,
+    Family = nil,
+    Preset = nil,
+    Name = "Default",
+}
+
+local FontPresets = {
+    Gotham = "GothamSSm",
+    ["Builder Sans"] = "BuilderSans",
+    Montserrat = "Montserrat",
+    Ubuntu = "Ubuntu",
+    Nunito = "Nunito",
+    Roboto = "Roboto",
+    ["Source Sans"] = "SourceSansPro",
+    Arimo = "Arimo",
+    ["Roboto Mono"] = "RobotoMono",
+}
+
+local BoldFonts = {
+    [Enum.Font.GothamBold] = true,
+    [Enum.Font.GothamBlack] = true,
+    [Enum.Font.SourceSansBold] = true,
+}
+
+local function FontFace(bold)
+    if FontSys.Family then
+        return Font.new(FontSys.Family, bold and Enum.FontWeight.Bold or Enum.FontWeight.Regular)
+    elseif FontSys.Preset then
+        return Font.fromName(FontSys.Preset, bold and Enum.FontWeight.Bold or Enum.FontWeight.Medium)
+    end
+    return nil
+end
+
+local function FontPaint(inst)
+    if not inst or not inst.Parent then return end
+    local bold = FontSys.Tracked[inst] == true
+    if FontSys.Active then
+        local ok, face = pcall(FontFace, bold)
+        if ok and face then
+            pcall(function()
+                inst.FontFace = face
+            end)
+        end
+    else
+        pcall(function()
+            inst.Font = bold and Enum.Font.GothamBold or Enum.Font.GothamMedium
+        end)
+    end
+end
+
+function FontSys.Track(inst)
+    if inst.Font ~= Enum.Font.Unknown then
+        FontSys.Tracked[inst] = BoldFonts[inst.Font] == true
+    end
+    if FontSys.Active then
+        FontPaint(inst)
+    end
+end
+
+function FontSys.Refresh()
+    for inst in pairs(FontSys.Tracked) do
+        FontPaint(inst)
+    end
+end
+
+function Library:LoadFont(name, source, bold)
+    local fontName = tostring(name or "Custom")
+    if not (writefile and (getcustomasset or getsynasset)) then
+        return nil, "this executor has no writefile / getcustomasset"
+    end
+
+    local safe = string.gsub(fontName, "[^%w_%-]", "_")
+    EnsureFolder("NutriexLibrary")
+    EnsureFolder("NutriexLibrary/fonts")
+
+    local function resolve(src, tag)
+        local str = tostring(src)
+        if string.match(str, "^https?://") then
+            local ext = string.match(string.lower(str), "%.(otf)[%?#]?") or "ttf"
+            local path = string.format("NutriexLibrary/fonts/%s_%s_%s.%s", safe, tag, Hash(str), ext)
+            if not (isfile and isfile(path)) then
+                local body, err = Http(str)
+                if not body then
+                    return nil, "download failed: " .. tostring(err)
+                end
+                writefile(path, body)
+            end
+            return path
+        end
+        if isfile and isfile(str) then
+            return str
+        end
+        return nil, "file not found: " .. str
+    end
+
+    local regular, err = resolve(source, "r")
+    if not regular then return nil, err end
+
+    local heavy = regular
+    if bold then
+        heavy, err = resolve(bold, "b")
+        if not heavy then return nil, err end
+    end
+
+    local regularId = AssetOf(regular)
+    local heavyId = AssetOf(heavy)
+    if not regularId then
+        return nil, "getcustomasset failed"
+    end
+
+    local jsonPath = string.format("NutriexLibrary/fonts/%s_%s.json", safe, Hash(tostring(source) .. tostring(bold)))
+    writefile(jsonPath, HttpService:JSONEncode({
+        name = fontName,
+        faces = {
+            { name = "Regular", weight = 400, style = "normal", assetId = regularId },
+            { name = "Bold", weight = 700, style = "normal", assetId = heavyId or regularId },
+        },
+    }))
+
+    local family = AssetOf(jsonPath)
+    if not family then
+        return nil, "could not register font family"
+    end
+
+    self.CustomFonts[fontName] = family
+    return family
+end
+
+function Library:SetFont(font, opts)
+    local cfg = opts or {}
+    local target = font or "Default"
+
+    if target == "Default" then
+        FontSys.Active = false
+        FontSys.Family = nil
+        FontSys.Preset = nil
+        FontSys.Name = "Default"
+    elseif FontPresets[target] then
+        FontSys.Active = true
+        FontSys.Family = nil
+        FontSys.Preset = FontPresets[target]
+        FontSys.Name = target
+    elseif self.CustomFonts[target] then
+        FontSys.Active = true
+        FontSys.Family = self.CustomFonts[target]
+        FontSys.Preset = nil
+        FontSys.Name = target
+    else
+        local str = tostring(target)
+        local name = cfg.Name or string.match(str, "([^/\\]+)%.%a+[%?#]?.*$") or "Custom"
+        local family, err = self:LoadFont(name, str, cfg.Bold)
+        if not family then
+            return false, err
+        end
+        FontSys.Active = true
+        FontSys.Family = family
+        FontSys.Preset = nil
+        FontSys.Name = name
+    end
+
+    FontSys.Refresh()
+    return true
+end
+
+function Library:GetFont()
+    return FontSys.Name or "Default"
+end
+
+function Library:GetFonts()
+    local list = { "Default" }
+    for name in pairs(FontPresets) do
+        list[#list + 1] = name
+    end
+    for name in pairs(self.CustomFonts) do
+        list[#list + 1] = name
+    end
+    table.sort(list, function(a, b)
+        if a == "Default" then return true end
+        if b == "Default" then return false end
+        return a < b
+    end)
+    return list
+end
+
+local TEXT_CLASSES = { TextLabel = true, TextButton = true, TextBox = true }
+local TRANSPARENT_CLASSES = {
+    TextLabel = true,
+    TextButton = true,
+    TextBox = true,
+    ImageLabel = true,
+    ImageButton = true,
+    ScrollingFrame = true,
+}
+
+local SharedBoundsParams
+local function GetBoundsParams()
+    if not SharedBoundsParams then
+        SharedBoundsParams = Instance.new("GetTextBoundsParams")
+    end
+    return SharedBoundsParams
+end
+
+local function Create(class, props, children)
+    local inst = Instance.new(class)
+    if inst:IsA("GuiObject") then
+        inst.BorderSizePixel = 0
+        if TRANSPARENT_CLASSES[class] then
+            inst.BackgroundTransparency = 1
+        end
+        if inst:IsA("GuiButton") then
+            inst.AutoButtonColor = false
+        end
+    end
+
+    if TEXT_CLASSES[class] then
+        inst.Text = ""
+        inst.Font = Enum.Font.GothamMedium
+        inst.TextSize = 14
+        inst.TextColor3 = Color3.new(1, 1, 1)
+        if class == "TextBox" then
+            inst.ClearTextOnFocus = false
+        end
+    end
+
+    local parent, fit, grow
+    if props then
+        for key, value in pairs(props) do
+            if key == "Parent" then
+                parent = value
+            elseif key == "Fit" then
+                fit = value
+            elseif key == "Grow" then
+                grow = value
+            else
+                inst[key] = value
+            end
+        end
+        if fit == nil and props.TextTruncate == Enum.TextTruncate.AtEnd and not props.TextWrapped then
+            fit = true
+        end
+    end
+
+    if children then
+        for _, child in ipairs(children) do
+            child.Parent = inst
+        end
+    end
+
+    if TEXT_CLASSES[class] then
+        FontSys.Track(inst)
+    end
+
+    if fit and TEXT_CLASSES[class] and class ~= "TextBox" then
+        local max = inst.TextSize
+        inst.TextTruncate = Enum.TextTruncate.None
+        inst.TextScaled = true
+        local constraint = Instance.new("UITextSizeConstraint")
+        constraint.MaxTextSize = max
+        constraint.MinTextSize = 7
+        constraint.Parent = inst
+
+        local busy = false
+        local function measure(size, width)
+            local ok, bounds = pcall(function()
+                local params = GetBoundsParams()
+                params.Text = inst.Text
+                params.Font = inst.FontFace
+                params.Size = size
+                params.Width = width
+                return TextService:GetTextBoundsAsync(params)
+            end)
+            return ok and bounds or nil
+        end
+
+        local function refit()
+            if busy or inst.RichText or not inst.Parent then return end
+            local width = inst.AbsoluteSize.X
+            if width < 8 or inst.Text == "" then return end
+
+            busy = true
+            local bounds = measure(max, 100000)
+            if bounds and bounds.X > 0 then
+                local ratio = math.min(1, width / bounds.X)
+                local wrap = (max * ratio) < math.min(10, max)
+                if wrap and grow then
+                    local size = math.max(10, max - 1)
+                    if inst.TextScaled then inst.TextScaled = false end
+                    if inst.TextSize ~= size then inst.TextSize = size end
+                    if not inst.TextWrapped then inst.TextWrapped = true end
+                    local tall = measure(size, width)
+                    grow(tall and math.ceil(tall.Y) or nil)
+                else
+                    if not inst.TextScaled then inst.TextScaled = true end
+                    if inst.TextWrapped then inst.TextWrapped = false end
+                    if grow then grow(nil) end
+                end
+            end
+            busy = false
+        end
+
+        inst:GetPropertyChangedSignal("Text"):Connect(refit)
+        inst:GetPropertyChangedSignal("AbsoluteSize"):Connect(refit)
+        inst:GetPropertyChangedSignal("FontFace"):Connect(refit)
+        task.defer(refit)
+    end
+
+    if parent then
+        inst.Parent = parent
+    end
+    return inst
+end
+
+local Motion = {
+    Out = Enum.EasingStyle.Exponential,
+    In = Enum.EasingStyle.Quart,
+    Smooth = Enum.EasingStyle.Sine,
+}
+Library.Motion = Motion
+
+local function Tween(inst, props, time, style, direction)
+    local dir = direction or Enum.EasingDirection.Out
+    local ease = style
+    if ease == nil or ease == Enum.EasingStyle.Back or ease == Enum.EasingStyle.Quint then
+        ease = (dir == Enum.EasingDirection.In) and Motion.In or Motion.Out
+    end
+    local tween = TweenService:Create(inst, TweenInfo.new(time or 0.28, ease, dir), props)
+    tween:Play()
+    return tween
+end
+
+local function Apply(inst, props, instant, time, style, direction)
+    if instant then
+        for key, value in pairs(props) do
+            inst[key] = value
+        end
+        return nil
+    end
+    return Tween(inst, props, time, style, direction)
+end
+
+local function Pad(parent, left, top, right, bottom)
+    return Create("UIPadding", {
+        PaddingLeft = UDim.new(0, left),
+        PaddingTop = UDim.new(0, top),
+        PaddingRight = UDim.new(0, right or left),
+        PaddingBottom = UDim.new(0, bottom or top),
+        Parent = parent,
+    })
+end
+
+local function IsPointerDown(input)
+    local t = input.UserInputType
+    return t == Enum.UserInputType.MouseButton1 or t == Enum.UserInputType.Touch
+end
+
+local function IsPointerMove(input)
+    local t = input.UserInputType
+    return t == Enum.UserInputType.MouseMovement or t == Enum.UserInputType.Touch
+end
+
+local reporting = false
+local function Fire(label, name, fn, ...)
+    if not fn then return end
+    local ok, err = pcall(fn, ...)
+    if ok then return end
+
+    warn("Nutriex Hub | " .. label .. " error in '" .. tostring(name) .. "': " .. tostring(err))
+    if reporting then return end
+
+    reporting = true
+    local message = string.gsub(tostring(err), "^[^\n]-:%d+:%s*", "")
+    pcall(function()
+        local window = Library.Windows[#Library.Windows]
+        local opts = {
+            Title = "Error in " .. tostring(name),
+            Content = message,
+            Type = "Error",
+            Duration = 6,
+        }
+        if window then
+            window:Notify(opts)
+        else
+            Library:Notify(opts)
+        end
+    end)
+    reporting = false
+end
+
+local function Decimals(step)
+    local d, s = 0, step
+    while math.abs(s - math.floor(s + 0.5)) > 1e-9 and d < 5 do
+        s *= 10
+        d += 1
+    end
+    return d
+end
+
+local function NewSpring(x, freq, damping)
+    return { x = x, v = 0, g = x, w = freq or 12, z = damping or 1 }
+end
+
+local function StepSpring(sp, dt)
+    local n = math.max(1, math.ceil(dt / (1 / 120)))
+    local h = dt / n
+    local k = sp.w * sp.w
+    local c = 2 * sp.z * sp.w
+    for _ = 1, n do
+        sp.v += (-k * (sp.x - sp.g) - c * sp.v) * h
+        sp.x += sp.v * h
+    end
+end
+
+local function SpringRest(sp)
+    return math.abs(sp.x - sp.g) < 0.0006 and math.abs(sp.v) < 0.004
+end
+
+local function Smooth(t)
+    local x = math.clamp(t, 0, 1)
+    return x * x * x * (x * (x * 6 - 15) + 10)
+end
+
+local Bar
+
+--// Root \\--
+local Root = {}
+Root.__index = Root
+
+function Root.new(opts)
+    local cfg = opts or {}
+    local self = setmetatable({}, Root)
+
+    local defaults = Library.Defaults
+    self.ThemeName = Themes[cfg.Theme] and cfg.Theme or (Themes[defaults.Theme] and defaults.Theme or "Midnight")
+    self.Theme = Themes[self.ThemeName]
+    self.CornerName = Corners[cfg.Corner] and cfg.Corner or defaults.Corner
+    self.Animated = cfg.Animated ~= false
+
+    self.Alpha = { Main = 0, Section = 0.35, Popup = 0 }
+
+    local touchMobile = UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
+    self.Mobile = (cfg.Mobile ~= nil) and (cfg.Mobile == true) or touchMobile
+
+    if self.Mobile then
+        self.Metrics = { Row = 44, Field = 32, Item = 38, Text = 14, Title = 46, Pad = 12, Width = 276, Header = 36, Knob = 44 }
+    else
+        self.Metrics = { Row = 34, Field = 25, Item = 28, Text = 13, Title = 40, Pad = 10, Width = 280, Header = 28, Knob = 40 }
+    end
+
+    self.Bound = {}
+    self.Rounds = {}
+    self.Flows = {}
+    self.Anim = {}
+    self.Connections = {}
+    self.Elements = {}
+    self.OpenDropdown = nil
+    self.Time = 0
+    self.Acc = 0
+    self.Animating = true
+
+    self.Gui = Create("ScreenGui", {
+        Name = RandomName(),
+        ResetOnSpawn = false,
+        IgnoreGuiInset = true,
+        ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
+        DisplayOrder = 1000,
+    })
+    Mount(self.Gui)
+
+    self.Catcher = Create("TextButton", {
+        Name = "Catcher",
+        Size = UDim2.fromScale(1, 1),
+        Visible = false,
+        ZIndex = 50,
+        Parent = self.Gui,
+    })
+
+    self.Overlay = Create("Frame", {
+        Name = "Overlay",
+        BackgroundTransparency = 1,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 60,
+        Parent = self.Gui,
+    })
+
+    self:Connect(self.Catcher.InputBegan, function(input)
+        if IsPointerDown(input) then
+            self:CloseDropdown()
+        end
+    end)
+
+    self:Connect(UserInputService.InputBegan, function(input)
+        if input.KeyCode == Enum.KeyCode.Escape then
+            self:CloseDropdown()
+        end
+    end)
+
+    self:Connect(RunService.RenderStepped, function(dt)
+        if not self.Animating or not self.Gui or not self.Gui.Parent then return end
+
+        local acc = self.Acc + dt
+        if acc < 0.025 then
+            self.Acc = acc
+            return
+        end
+        self.Acc = 0
+
+        local stepDt = math.min(acc, 0.1)
+        self.Time += stepDt
+        local t = self.Time
+
+        for entry in pairs(self.Anim) do
+            if entry.On then
+                local gradient = entry.G
+                if entry.Spin then
+                    gradient.Rotation = (entry.Base + t * entry.Spin) % 360
+                end
+                if entry.Sweep then
+                    local v = math.sin(t * entry.Sweep + entry.Phase) * entry.Range
+                    gradient.Offset = (entry.Axis == "Y") and Vector2.new(0, v) or Vector2.new(v, 0)
+                end
+            end
+        end
+
+        local blend = self.Blend
+        if blend then
+            blend.t += stepDt / 0.4
+            local a = math.min(1, blend.t)
+            local smoothA = a * a * (3 - 2 * a)
+            local theme = LerpTheme(blend.from, blend.to, smoothA)
+            for gradient, kind in pairs(self.Flows) do
+                gradient.Color = Builders[kind](theme)
+            end
+            if a >= 1 then
+                self.Blend = nil
+            end
+        end
+    end)
+
+    Library.Roots[#Library.Roots + 1] = self
+    return self
+end
+
+function Root:Connect(signal, fn)
+    local connection = signal:Connect(fn)
+    self.Connections[#self.Connections + 1] = connection
+    return connection
+end
+
+function Root:CloseDropdown()
+    if self.OpenDropdown then
+        self.OpenDropdown:Close()
+    end
+end
+
+function Root:Bind(inst, map)
+    local entry = self.Bound[inst]
+    if not entry then
+        entry = {}
+        self.Bound[inst] = entry
+        inst.Destroying:Connect(function()
+            self.Bound[inst] = nil
+        end)
+    end
+    local theme = self.Theme
+    for prop, key in pairs(map) do
+        entry[prop] = key
+        inst[prop] = theme[key]
+    end
+    return inst
+end
+
+function Root:Round(inst, mult)
+    local m = mult or 1
+    local radius = math.max(0, math.floor(Corners[self.CornerName] * m + 0.5))
+    local corner = Create("UICorner", {
+        CornerRadius = UDim.new(0, radius),
+        Parent = inst,
+    })
+    self.Rounds[corner] = m
+    corner.Destroying:Connect(function()
+        self.Rounds[corner] = nil
+    end)
+    return corner
+end
+
+function Root:Stroke(inst, key, thickness, transparency)
+    local stroke = Create("UIStroke", {
+        Thickness = thickness or 1,
+        Transparency = transparency or 0,
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = inst,
+    })
+    self:Bind(stroke, { Color = key })
+    return stroke
+end
+
+function Root:Animate(gradient, o)
+    if not self.Animated then
+        return { On = false }
+    end
+    local entry = {
+        G = gradient,
+        Spin = o.Spin,
+        Sweep = o.Sweep,
+        Range = o.Range or 1,
+        Phase = o.Phase or 0,
+        Axis = o.Axis or "X",
+        Base = o.Base or gradient.Rotation,
+        On = o.On ~= false,
+    }
+    self.Anim[entry] = true
+    gradient.Destroying:Connect(function()
+        self.Anim[entry] = nil
+    end)
+    return entry
+end
+
+function Root:Gradient(parent, kind, props, anim)
+    local gradient = Create("UIGradient", {
+        Color = Builders[kind](self.Theme),
+        Parent = parent,
+    })
+    if props then
+        for key, value in pairs(props) do
+            gradient[key] = value
+        end
+    end
+    self.Flows[gradient] = kind
+    gradient.Destroying:Connect(function()
+        self.Flows[gradient] = nil
+    end)
+    local entry = anim and self:Animate(gradient, anim) or nil
+    return gradient, entry
+end
+
+function Root:Shadow(parent, transparency, spread)
+    local sp = spread or 24
+    return Create("ImageLabel", {
+        Name = "Shadow",
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.new(0.5, 0, 0.5, 3),
+        Size = UDim2.new(1, sp * 2, 1, sp * 2),
+        Image = "rbxassetid://6014261993",
+        ImageColor3 = Color3.new(0, 0, 0),
+        ImageTransparency = transparency or 0.5,
+        ScaleType = Enum.ScaleType.Slice,
+        SliceCenter = Rect.new(49, 49, 450, 450),
+        ZIndex = 0,
+        Parent = parent,
+    })
+end
+
+function Root:SetTheme(name, instant)
+    local theme = Themes[name]
+    if not theme then return false end
+
+    local old = self.Theme
+    self.ThemeName = name
+    self.Theme = theme
+
+    for inst, map in pairs(self.Bound) do
+        for prop, key in pairs(map) do
+            Apply(inst, { [prop] = theme[key] }, instant, 0.35)
+        end
+    end
+
+    if instant or not (self.Animating and self.Animated) then
+        self.Blend = nil
+        for gradient, kind in pairs(self.Flows) do
+            gradient.Color = Builders[kind](theme)
+        end
+    else
+        self.Blend = { from = old, to = theme, t = 0 }
+    end
+
+    for _, element in ipairs(self.Elements) do
+        if element._Restyle then
+            element:_Restyle(instant)
+        end
+    end
+    return true
+end
+
+function Root:SetCorner(name, instant)
+    local baseRadius = Corners[name]
+    if not baseRadius then return false end
+
+    self.CornerName = name
+    for corner, mult in pairs(self.Rounds) do
+        local radius = math.max(0, math.floor(baseRadius * mult + 0.5))
+        Apply(corner, { CornerRadius = UDim.new(0, radius) }, instant, 0.3)
+    end
+    return true
+end
+
+local SemanticMap = {
+    Success = "Success",
+    Warning = "Warning",
+    Error = "Danger",
+    Danger = "Danger",
+}
+
+local function MakeRamp(...)
+    local args = { ... }
+    local points = table.create(#args * 0.5)
+    local idx = 0
+    for i = 1, #args, 2 do
+        idx += 1
+        points[idx] = NumberSequenceKeypoint.new(args[i], args[i + 1])
+    end
+    return NumberSequence.new(points)
+end
+
+function Root:Notify(opts)
+    local config = opts
+    if type(config) == "string" then
+        config = { Content = config }
+    elseif type(config) ~= "table" then
+        config = {}
+    end
+
+    local M = self.Metrics
+    local kind = config.Type or "Info"
+    local duration = config.Duration or 4
+    local sticky = duration <= 0
+    local semantic = SemanticMap[kind]
+    local isInfo = semantic == nil
+    local key = semantic or "Accent"
+
+    if not self.Toasts then
+        local width = self.Mobile and 252 or 296
+        self.ToastList = {}
+        self.ToastCount = 0
+        self.Toasts = Create("Frame", {
+            Name = "Toasts",
+            BackgroundTransparency = 1,
+            ZIndex = 70,
+            AutomaticSize = Enum.AutomaticSize.Y,
+            AnchorPoint = self.Mobile and Vector2.new(0.5, 0) or Vector2.new(1, 0),
+            Position = self.Mobile and UDim2.new(0.5, 0, 0, 12) or UDim2.new(1, -16, 0, 16),
+            Size = UDim2.fromOffset(width, 0),
+            Parent = self.Gui,
+        }, {
+            Create("UIListLayout", {
+                Padding = UDim.new(0, 8),
+                SortOrder = Enum.SortOrder.LayoutOrder,
+                HorizontalAlignment = self.Mobile and Enum.HorizontalAlignment.Center or Enum.HorizontalAlignment.Right,
+            }),
+        })
+    end
+
+    self.ToastCount += 1
+
+    local slot = Create("Frame", {
+        Name = "Slot",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        LayoutOrder = self.ToastCount,
+        Parent = self.Toasts,
+    })
+
+    local shell = Create("Frame", {
+        Name = "Shell",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Position = UDim2.fromOffset(40, 0),
+        Parent = slot,
+    })
+
+    local toast = Create("CanvasGroup", {
+        Name = "Toast",
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        GroupTransparency = 1,
+        Parent = shell,
+    })
+
+    self:Bind(toast, { BackgroundColor3 = "Surface" })
+    toast.BackgroundTransparency = 0.03
+    Create("UISizeConstraint", { MinSize = Vector2.new(0, 54), Parent = toast })
+    local scale = Create("UIScale", { Scale = 0.96, Parent = shell })
+    self:Round(shell, 0.8)
+    self:Round(toast, 0.8)
+
+    local stroke = self:Stroke(shell, key, 1, 1)
+    local STROKE_ON = 0.5
+
+    local wash = Create("Frame", {
+        Name = "Wash",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 0,
+        Parent = toast,
+    })
+    if isInfo then
+        self:Gradient(wash, "Soft", { Rotation = 0, Transparency = MakeRamp(0, 0.8, 0.65, 1, 1, 1) })
+    else
+        self:Bind(wash, { BackgroundColor3 = semantic })
+        Create("UIGradient", { Rotation = 0, Transparency = MakeRamp(0, 0.8, 0.65, 1, 1, 1), Parent = wash })
+    end
+
+    Create("Frame", {
+        Name = "Sheen",
+        Size = UDim2.new(1, 0, 0.6, 0),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 0,
+        Parent = toast,
+    }, {
+        Create("UIGradient", { Rotation = 90, Transparency = MakeRamp(0, 0.93, 1, 1) }),
+    })
+
+    Create("Frame", {
+        Name = "Highlight",
+        Size = UDim2.new(1, 0, 0, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 1,
+        Parent = toast,
+    }, {
+        Create("UIGradient", { Transparency = MakeRamp(0, 1, 0.5, 0.7, 1, 1) }),
+    })
+
+    local tile = Create("Frame", {
+        Name = "Icon",
+        Position = UDim2.fromOffset(14, 13),
+        Size = UDim2.fromOffset(28, 28),
+        BackgroundTransparency = 0.8,
+        ZIndex = 2,
+        Parent = toast,
+    }, { Create("UICorner", { CornerRadius = UDim.new(0, 9) }) })
+    self:Bind(tile, { BackgroundColor3 = key })
+
+    if kind == "Success" then
+        Bar(self, tile, 11.5, 15.5, 6, 2.4, 45, key)
+        Bar(self, tile, 16.5, 13.5, 12, 2.4, -50, key)
+    elseif kind == "Error" or kind == "Danger" then
+        Bar(self, tile, 14, 14, 12, 2.4, 45, key)
+        Bar(self, tile, 14, 14, 12, 2.4, -45, key)
+    elseif kind == "Warning" then
+        Bar(self, tile, 14, 11.5, 9, 2.6, 90, key)
+        Bar(self, tile, 14, 19, 2.8, 2.8, 0, key)
+    else
+        Bar(self, tile, 14, 9, 2.8, 2.8, 0, key)
+        Bar(self, tile, 14, 16.5, 9, 2.6, 90, key)
+    end
+
+    local body = Create("Frame", {
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        ZIndex = 2,
+        Parent = toast,
+    }, {
+        Create("UIListLayout", { Padding = UDim.new(0, 2), SortOrder = Enum.SortOrder.LayoutOrder }),
+    })
+    Create("UIPadding", {
+        PaddingLeft = UDim.new(0, 54),
+        PaddingRight = UDim.new(0, 34),
+        PaddingTop = UDim.new(0, config.Title and 12 or 17),
+        PaddingBottom = UDim.new(0, sticky and 14 or 19),
+        Parent = body,
+    })
+
+    if config.Title then
+        local t = Create("TextLabel", {
+            Text = tostring(config.Title),
+            Font = Enum.Font.GothamBold,
+            TextSize = M.Text,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            TextWrapped = true,
+            TextYAlignment = Enum.TextYAlignment.Top,
+            Size = UDim2.new(1, 0, 0, 0),
+            AutomaticSize = Enum.AutomaticSize.Y,
+            LayoutOrder = 1,
+            Parent = body,
+        })
+        self:Bind(t, { TextColor3 = "Text" })
+    end
+
+    local c = Create("TextLabel", {
+        Text = tostring(config.Content or ""),
+        TextSize = M.Text - 1,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 2,
+        Parent = body,
+    })
+    self:Bind(c, { TextColor3 = config.Title and "SubText" or "Text" })
+
+    local close = Create("TextButton", {
+        Name = "Close",
+        AnchorPoint = Vector2.new(1, 0),
+        Position = UDim2.new(1, -8, 0, 8),
+        Size = UDim2.fromOffset(20, 20),
+        BackgroundTransparency = 1,
+        ZIndex = 8,
+        Parent = toast,
+    })
+    self:Bind(close, { BackgroundColor3 = "Hover" })
+    self:Round(close, 0.5)
+    Bar(self, close, 10, 10, 8, 1.8, 45, "Muted")
+    Bar(self, close, 10, 10, 8, 1.8, -45, "Muted")
+
+    close.MouseEnter:Connect(function()
+        Tween(close, { BackgroundTransparency = 0.3 }, 0.15)
+    end)
+
+    close.MouseLeave:Connect(function()
+        Tween(close, { BackgroundTransparency = 1 }, 0.2)
+    end)
+
+    local track = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 1),
+        Position = UDim2.new(0, 14, 1, -8),
+        Size = UDim2.new(1, -28, 0, 2),
+        ZIndex = 3,
+        Visible = not sticky,
+        BackgroundTransparency = 0.2,
+        Parent = toast,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    self:Bind(track, { BackgroundColor3 = "Elevated" })
+
+    local fill = Create("Frame", {
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 4,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    if isInfo then
+        self:Gradient(fill, "Flow", nil, { Sweep = 1.4, Range = 0.5 })
+    else
+        self:Bind(fill, { BackgroundColor3 = semantic })
+    end
+
+    local closed, hovered = false, false
+    local toasts = self.ToastList
+
+    local function dismiss()
+        if closed then return end
+        closed = true
+        for i = #toasts, 1, -1 do
+            if toasts[i].Slot == slot then
+                table.remove(toasts, i)
+                break
+            end
+        end
+
+        Tween(stroke, { Transparency = 1 }, 0.16, Enum.EasingStyle.Quad)
+        Tween(toast, { GroupTransparency = 1 }, 0.28, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+        Tween(shell, { Position = UDim2.fromOffset(40, 0) }, 0.32, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+        Tween(scale, { Scale = 0.96 }, 0.3)
+        task.delay(0.2, function()
+            if slot.Parent then
+                Tween(slot, { Size = UDim2.new(1, 0, 0, 0) }, 0.36, Enum.EasingStyle.Quint)
+            end
+        end)
+        task.delay(0.6, function()
+            if slot.Parent then
+                slot:Destroy()
+            end
+        end)
+    end
+
+    close.Activated:Connect(dismiss)
+
+    local hit = Create("TextButton", {
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 6,
+        Parent = toast,
+    })
+
+    hit.MouseEnter:Connect(function()
+        hovered = true
+        if not closed then
+            Tween(stroke, { Transparency = 0.1 }, 0.2)
+        end
+    end)
+
+    hit.MouseLeave:Connect(function()
+        hovered = false
+        if not closed then
+            Tween(stroke, { Transparency = STROKE_ON }, 0.25)
+        end
+    end)
+
+    hit.Activated:Connect(function()
+        Fire("toast", config.Title or "toast", config.Callback)
+        dismiss()
+    end)
+
+    toasts[#toasts + 1] = { Slot = slot, Dismiss = dismiss }
+    if #toasts > 5 and toasts[1] then
+        toasts[1].Dismiss()
+    end
+
+    task.spawn(function()
+        local height = 0
+        for _ = 1, 12 do
+            if closed or not slot.Parent then return end
+            RunService.RenderStepped:Wait()
+            height = shell.AbsoluteSize.Y / math.max(scale.Scale, 0.01)
+            if height > 4 then break end
+        end
+        if closed or not slot.Parent then return end
+
+        height = math.max(height, 40)
+        Tween(slot, { Size = UDim2.new(1, 0, 0, height) }, 0.45, Enum.EasingStyle.Quint)
+        Tween(toast, { GroupTransparency = 0 }, 0.45, Enum.EasingStyle.Quint)
+        Tween(stroke, { Transparency = STROKE_ON }, 0.45, Enum.EasingStyle.Quint)
+        Tween(shell, { Position = UDim2.fromOffset(0, 0) }, 0.55, Enum.EasingStyle.Quint)
+        Tween(scale, { Scale = 1 }, 0.55, Enum.EasingStyle.Quint)
+
+        if sticky then return end
+
+        local elapsed = 0
+        while not closed and slot.Parent and elapsed < duration do
+            local dt = RunService.RenderStepped:Wait()
+            if not hovered then
+                elapsed += dt
+            end
+            if fill.Parent then
+                fill.Size = UDim2.fromScale(math.max(0, 1 - elapsed / duration), 1)
+            end
+        end
+        dismiss()
+    end)
+end
+
+function Root:Destroy()
+    self.Animating = false
+    for _, connection in ipairs(self.Connections) do
+        if connection and connection.Connected then
+            connection:Disconnect()
+        end
+    end
+    self.Connections = {}
+
+    for _, element in ipairs(self.Elements) do
+        if element.Flag and Library.FlagObjects[element.Flag] == element then
+            Library.FlagObjects[element.Flag] = nil
+            Library.Flags[element.Flag] = nil
+        end
+        if element._Cleanup then
+            pcall(element._Cleanup, element)
+        end
+    end
+    self.Elements = {}
+
+    if self.Gui then
+        self.Gui:Destroy()
+        self.Gui = nil
+    end
+
+    for i = #Library.Roots, 1, -1 do
+        if Library.Roots[i] == self then
+            table.remove(Library.Roots, i)
+            break
+        end
+    end
+end
+
+local function Register(root, element, flag)
+    root.Elements[#root.Elements + 1] = element
+    element.Flag = flag
+    if flag then
+        Library.FlagObjects[flag] = element
+        Library.Flags[flag] = element:Get()
+    end
+end
+
+local function Unregister(root, element)
+    for i = #root.Elements, 1, -1 do
+        if root.Elements[i] == element then
+            table.remove(root.Elements, i)
+            break
+        end
+    end
+    if element.Flag and Library.FlagObjects[element.Flag] == element then
+        Library.FlagObjects[element.Flag] = nil
+        Library.Flags[element.Flag] = nil
+    end
+end
+
+function Bar(root, parent, x, y, length, thickness, rotation, colorKey)
+    local bar = Create("Frame", {
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromOffset(x, y),
+        Size = UDim2.fromOffset(length, thickness),
+        Rotation = rotation,
+        Parent = parent,
+    })
+    Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = bar })
+    root:Bind(bar, { BackgroundColor3 = colorKey })
+    return bar
+end
+
+local function MakeRow(root, parent, name, height, order, labelWidth)
+    local M = root.Metrics
+    local base = height or M.Row
+    local row = Create("Frame", {
+        Name = "Row_" .. tostring(name),
+        BackgroundTransparency = 1,
+        LayoutOrder = order or 0,
+        Size = UDim2.new(1, 0, 0, base),
+        Parent = parent,
+    })
+
+    local label = Create("TextLabel", {
+        Text = tostring(name),
+        TextSize = M.Text,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 2, 0.5, 0),
+        Size = UDim2.new(labelWidth or 0.42, -8, 1, 0),
+        Parent = row,
+        Grow = function(h)
+            if not row.Parent then return end
+            local target = h and math.max(base, h + 14) or base
+            if row.Size.Y.Offset ~= target then
+                row.Size = UDim2.new(1, 0, 0, target)
+            end
+        end,
+    })
+    root:Bind(label, { TextColor3 = "Text" })
+
+    local plate = Create("Frame", {
+        Name = "Plate",
+        Size = UDim2.new(1, 8, 1, -2),
+        Position = UDim2.fromOffset(-4, 1),
+        ZIndex = 0,
+        BackgroundTransparency = 1,
+        Parent = row,
+    })
+    root:Bind(plate, { BackgroundColor3 = "Hover" })
+    root:Round(plate, 0.6)
+
+    row.MouseEnter:Connect(function()
+        Tween(plate, { BackgroundTransparency = 0.72 }, 0.18)
+    end)
+
+    row.MouseLeave:Connect(function()
+        Tween(plate, { BackgroundTransparency = 1 }, 0.25)
+    end)
+
+    return row, label
+end
+
+local function MakeRim(root, parent, mult)
+    local rim = Create("Frame", {
+        Name = "Rim",
+        BackgroundTransparency = 1,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 3,
+        Parent = parent,
+    })
+    root:Round(rim, mult or 0.6)
+
+    local stroke = Create("UIStroke", {
+        Thickness = 1.5,
+        Transparency = 1,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = rim,
+    })
+    local _, entry = root:Gradient(stroke, "Rim", nil, { Spin = 150, On = false })
+
+    local control = { State = false }
+    local fadeTick = 0
+
+    function control.Set(state)
+        local active = state == true
+        control.State = active
+        fadeTick += 1
+        local tick = fadeTick
+        if active then
+            entry.On = true
+        end
+        Tween(stroke, { Transparency = active and 0.05 or 1 }, 0.25)
+        if not active then
+            task.delay(0.3, function()
+                if fadeTick == tick and not control.State then
+                    entry.On = false
+                end
+            end)
+        end
+    end
+
+    return control
+end
+
+local function AccentFill(root, button, text, size, mult)
+    button.BackgroundTransparency = 1
+    button.Text = ""
+    local fill = Create("Frame", {
+        Name = "Fill",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 1,
+        Parent = button,
+    })
+    root:Round(fill, mult or 0.6)
+    root:Gradient(fill, "Flow", nil, { Sweep = 1.1, Range = 0.6 })
+
+    local label = Create("TextLabel", {
+        Name = "Label",
+        Text = text,
+        Font = Enum.Font.GothamBold,
+        TextSize = size,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 3,
+        Fit = true,
+        Parent = button,
+    })
+    root:Bind(label, { TextColor3 = "OnAccent" })
+    return label
+end
+
+function Root:Dialog(opts)
+    local config = opts
+    if type(config) == "string" then
+        config = { Content = config }
+    elseif type(config) ~= "table" then
+        config = {}
+    end
+
+    local M = self.Metrics
+    local kind = config.Type or "Info"
+    local semantic = SemanticMap[kind]
+    local key = semantic or "Accent"
+
+    local rawButtons = config.Buttons
+    local buttons = (type(rawButtons) == "table" and #rawButtons > 0) and rawButtons or { { Name = "OK", Style = "Accent" } }
+    local dismissible = config.Dismissible ~= false
+
+    local view = self.Gui.AbsoluteSize
+    if view.X < 10 then
+        view = Vector2.new(1280, 720)
+    end
+    local width = math.min(config.Width or (self.Mobile and 280 or 330), view.X - 24)
+
+    self.DialogStack = self.DialogStack or {}
+    local dialog = { Closed = false }
+
+    local layer = Create("Frame", {
+        Name = "Dialog",
+        BackgroundTransparency = 1,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 80,
+        Parent = self.Gui,
+    })
+
+    local scrim = Create("TextButton", {
+        Name = "Scrim",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(0, 0, 0),
+        BackgroundTransparency = 1,
+        ZIndex = 1,
+        Parent = layer,
+    })
+
+    local shell = Create("Frame", {
+        Name = "Shell",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromScale(0.5, 0.5),
+        Size = UDim2.fromOffset(width, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        ZIndex = 2,
+        Parent = layer,
+    })
+
+    local scale = Create("UIScale", { Scale = 0.93, Parent = shell })
+    self:Round(shell, 1)
+    local stroke = self:Stroke(shell, key, 1, 1)
+
+    local card = Create("CanvasGroup", {
+        Name = "Card",
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        GroupTransparency = 1,
+        Active = true,
+        Parent = shell,
+    })
+
+    self:Bind(card, { BackgroundColor3 = "Surface" })
+    card.BackgroundTransparency = 0
+    self:Round(card, 1)
+
+    Create("Frame", {
+        Name = "Sheen",
+        Size = UDim2.new(1, 0, 0.5, 0),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 0,
+        Parent = card,
+    }, {
+        Create("UIGradient", {
+            Rotation = 90,
+            Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0.93), NumberSequenceKeypoint.new(1, 1) }),
+        }),
+    })
+
+    local wash = Create("Frame", {
+        Name = "Wash",
+        Size = UDim2.new(1, 0, 0, 90),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 0,
+        Parent = card,
+    })
+    if semantic then
+        self:Bind(wash, { BackgroundColor3 = semantic })
+        Create("UIGradient", {
+            Rotation = 90,
+            Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0.82), NumberSequenceKeypoint.new(1, 1) }),
+            Parent = wash,
+        })
+    else
+        self:Gradient(wash, "Soft", {
+            Rotation = 90,
+            Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0.84), NumberSequenceKeypoint.new(1, 1) }),
+        })
+    end
+
+    local content = Create("Frame", {
+        Name = "Content",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        ZIndex = 2,
+        Parent = card,
+    }, {
+        Create("UIListLayout", { Padding = UDim.new(0, 14), SortOrder = Enum.SortOrder.LayoutOrder }),
+    })
+    Pad(content, 18, 18, 18, 16)
+
+    local head = Create("Frame", {
+        Name = "Head",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 1,
+        Parent = content,
+    })
+
+    local tile = Create("Frame", {
+        Position = UDim2.fromOffset(0, 0),
+        Size = UDim2.fromOffset(34, 34),
+        BackgroundTransparency = 0.8,
+        Parent = head,
+    }, { Create("UICorner", { CornerRadius = UDim.new(0, 11) }) })
+    self:Bind(tile, { BackgroundColor3 = key })
+
+    if kind == "Success" then
+        Bar(self, tile, 14, 19, 7, 2.6, 45, key)
+        Bar(self, tile, 20, 16.5, 14, 2.6, -50, key)
+    elseif kind == "Error" or kind == "Danger" then
+        Bar(self, tile, 17, 17, 14, 2.6, 45, key)
+        Bar(self, tile, 17, 17, 14, 2.6, -45, key)
+    elseif kind == "Warning" then
+        Bar(self, tile, 17, 14, 11, 3, 90, key)
+        Bar(self, tile, 17, 23, 3.2, 3.2, 0, key)
+    else
+        Bar(self, tile, 17, 11, 3.2, 3.2, 0, key)
+        Bar(self, tile, 17, 20, 11, 3, 90, key)
+    end
+
+    local text = Create("Frame", {
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Parent = head,
+    }, {
+        Create("UIListLayout", { Padding = UDim.new(0, 4), SortOrder = Enum.SortOrder.LayoutOrder }),
+    })
+    Create("UIPadding", { PaddingLeft = UDim.new(0, 46), PaddingTop = UDim.new(0, 1), Parent = text })
+    Create("UISizeConstraint", { MinSize = Vector2.new(0, 34), Parent = head })
+
+    if config.Title then
+        local t = Create("TextLabel", {
+            Text = tostring(config.Title),
+            Font = Enum.Font.GothamBold,
+            TextSize = M.Text + 2,
+            TextWrapped = true,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            TextYAlignment = Enum.TextYAlignment.Top,
+            Size = UDim2.new(1, 0, 0, 0),
+            AutomaticSize = Enum.AutomaticSize.Y,
+            LayoutOrder = 1,
+            Parent = text,
+        })
+        self:Bind(t, { TextColor3 = "Text" })
+    end
+
+    local body = Create("TextLabel", {
+        Text = tostring(config.Content or ""),
+        TextSize = M.Text - 1,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 2,
+        RichText = config.RichText == true,
+        Parent = text,
+    })
+    self:Bind(body, { TextColor3 = config.Title and "SubText" or "Text" })
+
+    local box
+    if config.Input then
+        local io = type(config.Input) == "table" and config.Input or {}
+        local field = Create("Frame", {
+            Name = "Input",
+            Size = UDim2.new(1, 0, 0, M.Field + 8),
+            LayoutOrder = 2,
+            Parent = content,
+        })
+        self:Bind(field, { BackgroundColor3 = "Elevated" })
+        self:Round(field, 0.6)
+        local fieldStroke = self:Stroke(field, "Stroke", 1, 0.1)
+
+        box = Create("TextBox", {
+            Text = tostring(io.Default or ""),
+            PlaceholderText = io.Placeholder or "Type here...",
+            TextSize = M.Text,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            Position = UDim2.fromOffset(12, 0),
+            Size = UDim2.new(1, -24, 1, 0),
+            ClearTextOnFocus = false,
+            Parent = field,
+        })
+        self:Bind(box, { TextColor3 = "Text", PlaceholderColor3 = "Muted" })
+
+        box.Focused:Connect(function()
+            Tween(fieldStroke, { Color = self.Theme.Accent }, 0.2)
+        end)
+
+        box.FocusLost:Connect(function()
+            Tween(fieldStroke, { Color = self.Theme.Stroke }, 0.25)
+        end)
+    end
+
+    local n = #buttons
+    local stacked = n > 3
+    local row = Create("Frame", {
+        Name = "Buttons",
+        BackgroundTransparency = 1,
+        LayoutOrder = 3,
+        Size = UDim2.new(1, 0, 0, stacked and 0 or (M.Field + 8)),
+        AutomaticSize = stacked and Enum.AutomaticSize.Y or Enum.AutomaticSize.None,
+        Parent = content,
+    }, {
+        Create("UIListLayout", {
+            Padding = UDim.new(0, 8),
+            SortOrder = Enum.SortOrder.LayoutOrder,
+            FillDirection = stacked and Enum.FillDirection.Vertical or Enum.FillDirection.Horizontal,
+        }),
+    })
+
+    local primary
+    local function close(silent)
+        if dialog.Closed then return end
+        dialog.Closed = true
+        for i = #self.DialogStack, 1, -1 do
+            if self.DialogStack[i] == dialog then
+                table.remove(self.DialogStack, i)
+                break
+            end
+        end
+        if dialog.Esc and dialog.Esc.Connected then
+            dialog.Esc:Disconnect()
+            dialog.Esc = nil
+        end
+
+        Tween(scrim, { BackgroundTransparency = 1 }, 0.22, Enum.EasingStyle.Quad)
+        Tween(stroke, { Transparency = 1 }, 0.12, Enum.EasingStyle.Quad)
+        Tween(card, { GroupTransparency = 1 }, 0.22, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+        Tween(scale, { Scale = 0.95 }, 0.26)
+        task.delay(0.34, function()
+            if layer.Parent then
+                layer:Destroy()
+            end
+        end)
+
+        if not silent then
+            Fire("dialog", config.Title or "dialog", config.OnClose)
+        end
+    end
+
+    dialog.Close = function(_, silent)
+        close(silent)
+    end
+
+    local btnSize = stacked and UDim2.new(1, 0, 0, M.Field + 8) or UDim2.new(1 / n, -(8 * (n - 1)) / n, 1, 0)
+    for i, spec in ipairs(buttons) do
+        local item = type(spec) == "string" and { Name = spec } or spec
+        local style = item.Style or (i == n and n > 1 and "Accent") or (n == 1 and "Accent") or "Default"
+
+        local btn = Create("TextButton", {
+            Name = "Button_" .. tostring(item.Name),
+            LayoutOrder = i,
+            ClipsDescendants = true,
+            Size = btnSize,
+            Parent = row,
+        })
+        self:Round(btn, 0.6)
+        local press = Create("UIScale", { Scale = 1, Parent = btn })
+
+        if style == "Accent" then
+            AccentFill(self, btn, tostring(item.Name or "OK"), M.Text)
+            primary = primary or item
+        elseif style == "Danger" then
+            btn.BackgroundTransparency = 0
+            self:Bind(btn, { BackgroundColor3 = "Danger" })
+            Create("TextLabel", {
+                Text = tostring(item.Name or "OK"),
+                Font = Enum.Font.GothamBold,
+                TextSize = M.Text,
+                Size = UDim2.fromScale(1, 1),
+                TextColor3 = Color3.fromRGB(44, 10, 10),
+                Fit = true,
+                ZIndex = 3,
+                Parent = btn,
+            })
+            primary = primary or item
+        else
+            btn.BackgroundTransparency = 0
+            self:Bind(btn, { BackgroundColor3 = "Elevated" })
+            local btnStroke = self:Stroke(btn, "Stroke", 1, 0.1)
+            local label = Create("TextLabel", {
+                Text = tostring(item.Name or "OK"),
+                TextSize = M.Text,
+                Size = UDim2.fromScale(1, 1),
+                Fit = true,
+                ZIndex = 3,
+                Parent = btn,
+            })
+            self:Bind(label, { TextColor3 = "Text" })
+
+            btn.MouseEnter:Connect(function()
+                local T = self.Theme
+                Tween(btn, { BackgroundColor3 = T.Hover }, 0.15)
+                Tween(btnStroke, { Color = T.Accent }, 0.2)
+            end)
+
+            btn.MouseLeave:Connect(function()
+                local T = self.Theme
+                Tween(btn, { BackgroundColor3 = T.Elevated }, 0.2)
+                Tween(btnStroke, { Color = T.Stroke }, 0.2)
+            end)
+        end
+
+        btn.MouseButton1Down:Connect(function()
+            Tween(press, { Scale = 0.96 }, 0.08)
+        end)
+
+        btn.MouseButton1Up:Connect(function()
+            Tween(press, { Scale = 1 }, 0.22)
+        end)
+
+        btn.MouseLeave:Connect(function()
+            Tween(press, { Scale = 1 }, 0.2)
+        end)
+
+        item._Fire = function()
+            Fire("dialog button", item.Name, item.Callback, box and box.Text or nil)
+            if not item.Keep then
+                close(true)
+            end
+        end
+
+        btn.Activated:Connect(item._Fire)
+    end
+
+    if box then
+        box.FocusLost:Connect(function(enter)
+            if enter and primary and primary._Fire then
+                primary._Fire()
+            end
+        end)
+    end
+
+    if dismissible then
+        scrim.Activated:Connect(function()
+            close()
+        end)
+    end
+
+    dialog.Esc = self:Connect(UserInputService.InputBegan, function(input)
+        if input.KeyCode == Enum.KeyCode.Escape and dismissible and self.DialogStack[#self.DialogStack] == dialog then
+            close()
+        end
+    end)
+    self.DialogStack[#self.DialogStack + 1] = dialog
+
+    function dialog:SetContent(value)
+        if not dialog.Closed and body.Parent then
+            body.Text = tostring(value or "")
+        end
+    end
+
+    function dialog:GetInput()
+        return box and box.Text or nil
+    end
+
+    Tween(scrim, { BackgroundTransparency = 0.5 }, 0.28, Enum.EasingStyle.Quad)
+    Tween(card, { GroupTransparency = 0 }, 0.32, Enum.EasingStyle.Quint)
+    Tween(stroke, { Transparency = 0.45 }, 0.4, Enum.EasingStyle.Quint)
+    Tween(scale, { Scale = 1 }, 0.5, Enum.EasingStyle.Quint)
+
+    if box then
+        task.delay(0.2, function()
+            if not dialog.Closed and box.Parent then
+                pcall(function()
+                    box:CaptureFocus()
+                end)
+            end
+        end)
+    end
+
+    return dialog
+end
+
+--// Dropdown \\--
+local Dropdown = {}
+Dropdown.__index = Dropdown
+
+local function Normalize(option)
+    if type(option) == "table" then
+        local text = option.Text or option.Name or tostring(option.Value)
+        local value = option.Value
+        if value == nil then value = text end
+        local strText = tostring(text)
+        return {
+            Text = strText,
+            LowerText = string.lower(strText),
+            Value = value,
+            Disabled = option.Disabled == true,
+        }
+    end
+    local strText = tostring(option)
+    return {
+        Text = strText,
+        LowerText = string.lower(strText),
+        Value = option,
+        Disabled = false,
+    }
+end
+
+function Dropdown.new(root, parent, opts, clip)
+    opts = opts or {}
+    local self = setmetatable({}, Dropdown)
+    local M = root.Metrics
+
+    self.Root, self.Clip = root, clip
+    self.Name = tostring(opts.Name or "Dropdown")
+    self.Multi = opts.Multi == true
+    self.Callback = opts.Callback
+    self.Placeholder = opts.Placeholder or "Select..."
+    self.MaxVisible = opts.MaxVisible or 5
+    self.Max = opts.Max
+    self.Search = opts.Search
+    self.SearchThreshold = opts.SearchThreshold or 7
+    if opts.AllowNone ~= nil then
+        self.AllowNone = opts.AllowNone
+    else
+        self.AllowNone = self.Multi
+    end
+
+    self.Options, self.Selected, self.Items, self.Listeners = {}, {}, {}, {}
+    self.PosConns = {}
+    self.IsOpen, self.Disabled, self.Tick = false, false, 0
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder)
+
+    local field = Create("TextButton", {
+        Name = "Field",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, 0, 0.5, 0),
+        Size = UDim2.new(0.58, 0, 0, M.Field),
+        BackgroundTransparency = 0,
+        Parent = self.Row,
+    })
+    Create("UISizeConstraint", { MinSize = Vector2.new(116, 0), Parent = field })
+    root:Bind(field, { BackgroundColor3 = "Elevated" })
+    root:Round(field, 0.6)
+    self.FieldStroke = root:Stroke(field, "Stroke", 1, 0.1)
+    self.Field = field
+    self.Rim = MakeRim(root, field, 0.6)
+
+    self.ValueLabel = Create("TextLabel", {
+        TextSize = M.Text - 1,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(10, 0),
+        Size = UDim2.new(1, -32, 1, 0),
+        Parent = field,
+    })
+
+    local chevron = Create("Frame", {
+        Name = "Chevron",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -8, 0.5, 0),
+        Size = UDim2.fromOffset(14, 14),
+        Parent = field,
+    })
+    self.Chevron = chevron
+    self.ChevronBars = {
+        Bar(root, chevron, 4.6, 7, 7, 2, 45, "SubText"),
+        Bar(root, chevron, 9.4, 7, 7, 2, -45, "SubText"),
+    }
+
+    field.MouseEnter:Connect(function()
+        if not self.Disabled then Tween(field, { BackgroundColor3 = root.Theme.Hover }, 0.15) end
+    end)
+    field.MouseLeave:Connect(function()
+        Tween(field, { BackgroundColor3 = root.Theme.Elevated }, 0.2)
+    end)
+    field.MouseButton1Down:Connect(function()
+        if not self.Disabled then Tween(field, { BackgroundColor3 = root.Theme.Hover }, 0.08) end
+    end)
+    field.Activated:Connect(function()
+        self:Toggle()
+    end)
+
+    local rawOptions = opts.Options
+    if rawOptions and #rawOptions > 0 then
+        local normalized = table.create(#rawOptions)
+        for i, option in ipairs(rawOptions) do
+            normalized[i] = Normalize(option)
+        end
+        self.Options = normalized
+    end
+
+    if opts.Default ~= nil then
+        self:Set(opts.Default, true)
+    end
+    self:_UpdateDisplay(true)
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+    return self
+end
+
+function Dropdown:_Count()
+    local n = 0
+    for _ in pairs(self.Selected) do
+        n += 1
+    end
+    return n
+end
+
+function Dropdown:Get()
+    local selected = self.Selected
+    if self.Multi then
+        local out = {}
+        for _, option in ipairs(self.Options) do
+            local val = option.Value
+            if selected[val] then
+                out[#out + 1] = val
+            end
+        end
+        return out
+    end
+    for _, option in ipairs(self.Options) do
+        local val = option.Value
+        if selected[val] then
+            return val
+        end
+    end
+    return nil
+end
+
+function Dropdown:Set(value, silent)
+    local exists = {}
+    for _, option in ipairs(self.Options) do
+        exists[option.Value] = true
+    end
+
+    local selected = {}
+    if self.Multi then
+        if type(value) == "table" then
+            for key, v in pairs(value) do
+                if v == true and exists[key] then
+                    selected[key] = true
+                elseif exists[v] then
+                    selected[v] = true
+                end
+            end
+        elseif value ~= nil and exists[value] then
+            selected[value] = true
+        end
+
+        if self.Max then
+            local kept = 0
+            for _, option in ipairs(self.Options) do
+                local val = option.Value
+                if selected[val] then
+                    kept += 1
+                    if kept > self.Max then
+                        selected[val] = nil
+                    end
+                end
+            end
+        end
+    elseif value ~= nil and exists[value] then
+        selected[value] = true
+    end
+
+    self.Selected = selected
+    self:_Commit(silent)
+end
+
+function Dropdown:Clear(silent)
+    self.Selected = {}
+    self:_Commit(silent)
+end
+
+function Dropdown:_Commit(silent)
+    self:_UpdateDisplay()
+    for _, rec in ipairs(self.Items) do
+        self:_StyleItem(rec)
+    end
+    local value = self:Get()
+    if self.Flag then
+        Library.Flags[self.Flag] = value
+    end
+    if silent then return end
+    Fire("callback", self.Name, self.Callback, value)
+    for _, fn in ipairs(self.Listeners) do
+        Fire("callback", self.Name, fn, value)
+    end
+end
+
+function Dropdown:OnChanged(fn)
+    self.Listeners[#self.Listeners + 1] = fn
+    return function()
+        for i, listener in ipairs(self.Listeners) do
+            if listener == fn then
+                table.remove(self.Listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Dropdown:_Pick(option)
+    if option.Disabled then return end
+    local value = option.Value
+    if self.Multi then
+        if self.Selected[value] then
+            if not self.AllowNone and self:_Count() <= 1 then return end
+            self.Selected[value] = nil
+        else
+            if self.Max and self:_Count() >= self.Max then
+                self.Root:Notify({
+                    Title = self.Name,
+                    Type = "Warning",
+                    Duration = 2.5,
+                    Content = "You can select up to " .. self.Max .. " options.",
+                })
+                return
+            end
+            self.Selected[value] = true
+        end
+        self:_Commit()
+    else
+        if self.Selected[value] then
+            if self.AllowNone then self.Selected = {} end
+        else
+            self.Selected = { [value] = true }
+        end
+        self:_Commit()
+        self:Close()
+    end
+end
+
+function Dropdown:_UpdateDisplay(instant)
+    local T = self.Root.Theme
+    local selected = self.Selected
+    local texts = {}
+    for _, option in ipairs(self.Options) do
+        if selected[option.Value] then
+            texts[#texts + 1] = option.Text
+        end
+    end
+
+    local count = #texts
+    local label
+    if count == 0 then
+        label = self.Placeholder
+    elseif count <= 2 then
+        label = table.concat(texts, ", ")
+    else
+        label = texts[1] .. ", " .. texts[2] .. "  +" .. (count - 2)
+    end
+
+    self.ValueLabel.Text = label
+    Apply(self.ValueLabel, { TextColor3 = (count == 0) and T.Muted or T.Text }, instant, 0.2)
+end
+
+function Dropdown:Refresh(options, keepSelection)
+    local before = self:_Count()
+    local newOptions = {}
+    local exists = {}
+
+    if options then
+        for i, option in ipairs(options) do
+            local norm = Normalize(option)
+            newOptions[i] = norm
+            exists[norm.Value] = true
+        end
+    end
+    self.Options = newOptions
+
+    if keepSelection ~= false then
+        local keep = {}
+        for value in pairs(self.Selected) do
+            if exists[value] then
+                keep[value] = true
+            end
+        end
+        self.Selected = keep
+    else
+        self.Selected = {}
+    end
+
+    if self.Popup then
+        if self:_WantsSearch() ~= self.HasSearch then
+            self:Close()
+            self:_DestroyPopup()
+        else
+            self:_Render()
+        end
+    end
+    self:_Commit(before == self:_Count())
+end
+
+function Dropdown:Add(option)
+    local list = table.create(#self.Options + 1)
+    for i, o in ipairs(self.Options) do
+        list[i] = o
+    end
+    list[#list + 1] = option
+    self:Refresh(list, true)
+end
+
+function Dropdown:Remove(value)
+    local list = {}
+    for _, o in ipairs(self.Options) do
+        if o.Value ~= value then
+            list[#list + 1] = o
+        end
+    end
+    self:Refresh(list, true)
+end
+
+function Dropdown:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Dropdown:SetVisible(state)
+    self.Row.Visible = state
+end
+
+function Dropdown:SetDisabled(state)
+    self.Disabled = state
+    if state then self:Close() end
+    self.Field.Active = not state
+    local alpha = state and 0.5 or 0
+    local textAlpha = state and 0.55 or 0
+    Tween(self.Field, { BackgroundTransparency = alpha }, 0.2)
+    Tween(self.Label, { TextTransparency = textAlpha }, 0.2)
+    Tween(self.ValueLabel, { TextTransparency = textAlpha }, 0.2)
+end
+
+function Dropdown:_WantsSearch()
+    if self.Search ~= nil then return self.Search == true end
+    return #self.Options > self.SearchThreshold
+end
+
+function Dropdown:_Top()
+    if self.HasSearch then return self.Root.Metrics.Item + 12 end
+    return 0
+end
+
+function Dropdown:_ListHeight()
+    local M = self.Root.Metrics
+    local n = self.Shown or #self.Options
+    local rows = math.max(1, math.min(n, self.MaxVisible))
+    return rows * (M.Item + 2) - 2 + 10
+end
+
+function Dropdown:_BuildPopup()
+    if self.Popup then return end
+    local root, M = self.Root, self.Root.Metrics
+    self.HasSearch = self:_WantsSearch()
+
+    local holder = Create("Frame", {
+        Name = "NutriexLibraryDropdown",
+        BackgroundTransparency = 1,
+        Visible = false,
+        Size = UDim2.fromOffset(200, 0),
+        Parent = root.Overlay,
+    })
+    self.Holder = holder
+    self.Shadow = root:Shadow(holder, 1, 20)
+
+    local popup = Create("CanvasGroup", {
+        Name = "Popup",
+        Size = UDim2.fromScale(1, 1),
+        GroupTransparency = 1,
+        ZIndex = 1,
+        Parent = holder,
+    })
+    root:Bind(popup, { BackgroundColor3 = "Surface" })
+    popup.BackgroundTransparency = root.Alpha.Popup
+    root:Round(popup, 0.75)
+    self.Popup = popup
+
+    local border = Create("Frame", {
+        Name = "Border",
+        BackgroundTransparency = 1,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 3,
+        Parent = holder,
+    })
+    root:Round(border, 0.75)
+    self.BorderStroke = root:Stroke(border, "Stroke", 1, 1)
+    self.Border = border
+
+    local content = Create("Frame", {
+        Name = "Content",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 100),
+        Parent = popup,
+    })
+    self.Content = content
+
+    if self.HasSearch then
+        local box = Create("Frame", {
+            Name = "SearchBox",
+            Position = UDim2.fromOffset(6, 6),
+            Size = UDim2.new(1, -12, 0, M.Item),
+            Parent = content,
+        })
+        root:Bind(box, { BackgroundColor3 = "Elevated" })
+        root:Round(box, 0.55)
+        root:Stroke(box, "Stroke", 1, 0.2)
+        local input = Create("TextBox", {
+            Name = "Input",
+            PlaceholderText = "Search...",
+            TextSize = M.Text - 1,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            Position = UDim2.fromOffset(10, 0),
+            Size = UDim2.new(1, -20, 1, 0),
+            Parent = box,
+        })
+        root:Bind(input, { TextColor3 = "Text", PlaceholderColor3 = "Muted" })
+        input:GetPropertyChangedSignal("Text"):Connect(function()
+            self:_Filter(input.Text)
+        end)
+        self.SearchBox = input
+    end
+
+    local list = Create("ScrollingFrame", {
+        Name = "List",
+        CanvasSize = UDim2.new(),
+        AutomaticCanvasSize = Enum.AutomaticSize.Y,
+        ScrollBarThickness = 2,
+        ScrollingDirection = Enum.ScrollingDirection.Y,
+        Parent = content,
+    })
+    root:Bind(list, { ScrollBarImageColor3 = "Muted" })
+    Create("UIListLayout", { Padding = UDim.new(0, 2), SortOrder = Enum.SortOrder.LayoutOrder, Parent = list })
+    Pad(list, 5, 5, 5, 5)
+    self.List = list
+
+    self.Empty = Create("TextLabel", {
+        Text = "No results",
+        TextSize = M.Text - 1,
+        LayoutOrder = 1000000,
+        Visible = false,
+        Size = UDim2.new(1, 0, 0, M.Item),
+        Parent = list,
+    })
+    root:Bind(self.Empty, { TextColor3 = "Muted" })
+
+    self:_Render()
+end
+
+function Dropdown:_DestroyPopup()
+    if self.Holder then self.Holder:Destroy() end
+    self.Holder, self.Popup, self.Content, self.List, self.SearchBox, self.Empty = nil, nil, nil, nil, nil, nil
+    self.Shadow, self.Border, self.BorderStroke = nil, nil, nil
+    self.Items, self.Shown = {}, nil
+end
+
+function Dropdown:_Render()
+    if not self.List then return end
+    local root, M, T = self.Root, self.Root.Metrics, self.Root.Theme
+
+    for _, rec in ipairs(self.Items) do
+        rec.Button:Destroy()
+    end
+    self.Items = table.create(#self.Options)
+
+    for i, option in ipairs(self.Options) do
+        local rec = { Opt = option, Hover = false }
+        local button = Create("TextButton", {
+            Name = "Item",
+            BackgroundColor3 = T.Hover,
+            BackgroundTransparency = 1,
+            Size = UDim2.new(1, 0, 0, M.Item),
+            LayoutOrder = i,
+            Parent = self.List,
+        })
+        root:Round(button, 0.55)
+        rec.Button = button
+
+        rec.Fill = Create("Frame", {
+            Name = "Fill",
+            Size = UDim2.fromScale(1, 1),
+            BackgroundColor3 = Color3.new(1, 1, 1),
+            BackgroundTransparency = 1,
+            Parent = button,
+        })
+        root:Round(rec.Fill, 0.55)
+        local _, fillAnim = root:Gradient(rec.Fill, "Soft", {
+            Transparency = NumberSequence.new({
+                NumberSequenceKeypoint.new(0, 0.74),
+                NumberSequenceKeypoint.new(1, 0.9),
+            }),
+        }, { Sweep = 1.4, Range = 0.5, Phase = i * 0.6, On = false })
+        rec.FillAnim = fillAnim
+
+        rec.Bar = Create("Frame", {
+            Name = "Bar",
+            AnchorPoint = Vector2.new(0, 0.5),
+            Position = UDim2.new(0, 0, 0.5, 0),
+            Size = UDim2.fromOffset(3, 0),
+            BackgroundColor3 = Color3.new(1, 1, 1),
+            Parent = button,
+        }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+        root:Gradient(rec.Bar, "Soft", { Rotation = 90 })
+
+        rec.Text = Create("TextLabel", {
+            Text = option.Text,
+            TextSize = M.Text - 1,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            TextTruncate = Enum.TextTruncate.AtEnd,
+            Position = UDim2.fromOffset(12, 0),
+            Size = UDim2.new(1, -42, 1, 0),
+            Parent = button,
+        })
+
+        local mark = Create("Frame", {
+            Name = "Mark",
+            BackgroundTransparency = 1,
+            AnchorPoint = Vector2.new(1, 0.5),
+            Position = UDim2.new(1, -9, 0.5, 0),
+            Size = UDim2.fromOffset(18, 18),
+            Parent = button,
+        })
+        if self.Multi then
+            rec.Box = Create("Frame", {
+                Name = "Box",
+                Size = UDim2.fromScale(1, 1),
+                BackgroundColor3 = Color3.new(1, 1, 1),
+                BackgroundTransparency = 1,
+                Parent = mark,
+            })
+            root:Round(rec.Box, 0.35)
+            root:Gradient(rec.Box, "Soft", { Rotation = 45 })
+            rec.BoxStroke = Create("UIStroke", {
+                Color = T.Stroke,
+                Thickness = 1.5,
+                ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+                Parent = rec.Box,
+            })
+        end
+        local tickA = Create("Frame", {
+            AnchorPoint = Vector2.new(0.5, 0.5),
+            Position = UDim2.fromOffset(6, 10.75),
+            Size = UDim2.fromOffset(4.5, 2),
+            Rotation = 45,
+            BackgroundTransparency = 1,
+            ZIndex = 2,
+            Parent = mark,
+        }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+        local tickB = Create("Frame", {
+            AnchorPoint = Vector2.new(0.5, 0.5),
+            Position = UDim2.fromOffset(10.5, 9.25),
+            Size = UDim2.fromOffset(8.5, 2),
+            Rotation = -45,
+            BackgroundTransparency = 1,
+            ZIndex = 2,
+            Parent = mark,
+        }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+        rec.Ticks = { tickA, tickB }
+
+        button.MouseEnter:Connect(function()
+            rec.Hover = true
+            self:_StyleItem(rec)
+        end)
+        button.MouseLeave:Connect(function()
+            rec.Hover = false
+            self:_StyleItem(rec)
+        end)
+        button.Activated:Connect(function()
+            self:_Pick(option)
+        end)
+
+        self.Items[i] = rec
+        self:_StyleItem(rec, true)
+    end
+
+    self:_Filter(self.SearchBox and self.SearchBox.Text or "")
+end
+
+function Dropdown:_StyleItem(rec, instant)
+    local M, T = self.Root.Metrics, self.Root.Theme
+    local selected = self.Selected[rec.Opt.Value] == true
+    local hovered = rec.Hover and not rec.Opt.Disabled
+
+    local textColor = T.SubText
+    if rec.Opt.Disabled then
+        textColor = T.Muted
+    elseif selected or hovered then
+        textColor = T.Text
+    end
+
+    Apply(rec.Button, {
+        BackgroundColor3 = T.Hover,
+        BackgroundTransparency = hovered and (selected and 0.55 or 0) or 1,
+    }, instant, 0.18)
+    Apply(rec.Fill, { BackgroundTransparency = selected and 0 or 1 }, instant, 0.22)
+    rec.FillAnim.On = selected
+    Apply(rec.Text, { TextColor3 = textColor }, instant, 0.18)
+    Apply(rec.Bar, {
+        Size = UDim2.fromOffset(3, (selected and not self.Multi) and math.floor(M.Item * 0.5) or 0),
+    }, instant, 0.25)
+
+    local tickColor = self.Multi and T.OnAccent or T.Accent
+    for _, tick in ipairs(rec.Ticks) do
+        Apply(tick, { BackgroundTransparency = selected and 0 or 1, BackgroundColor3 = tickColor }, instant, 0.18)
+    end
+    if rec.Box then
+        Apply(rec.Box, { BackgroundTransparency = selected and 0 or 1 }, instant, 0.18)
+        Apply(rec.BoxStroke, { Color = selected and T.Accent or T.Stroke }, instant, 0.18)
+    end
+end
+
+function Dropdown:_Filter(query)
+    if not self.List then return end
+    local q = (query and query ~= "") and string.lower(query) or nil
+    local prevShown = self.Shown
+    local shown = 0
+
+    for _, rec in ipairs(self.Items) do
+        local visible = (q == nil) or (string.find(rec.Opt.LowerText, q, 1, true) ~= nil)
+        rec.Button.Visible = visible
+        if visible then
+            shown += 1
+        end
+    end
+
+    self.Shown = shown
+    self.Empty.Text = (#self.Options == 0) and "No options" or "No results"
+    self.Empty.Visible = shown == 0
+
+    if prevShown ~= shown then
+        self:_Layout(true)
+    end
+end
+
+function Dropdown:_Layout(animate)
+    if not self.Popup then return end
+    local top = self:_Top()
+    local wanted = top + self:_ListHeight()
+    local height = math.max(top + 36, math.min(wanted, self.MaxH or wanted))
+    self.TargetH = height
+    self.Content.Size = UDim2.new(1, 0, 0, height)
+    self.List.Position = UDim2.fromOffset(0, top)
+    self.List.Size = UDim2.new(1, 0, 0, height - top)
+    if self.IsOpen then
+        Apply(self.Holder, { Size = UDim2.fromOffset(self.PopupWidth, height) }, not animate, 0.34)
+    end
+end
+
+function Dropdown:_Restyle(instant)
+    self:_UpdateDisplay(instant)
+    for _, rec in ipairs(self.Items) do
+        self:_StyleItem(rec, instant)
+    end
+    local T = self.Root.Theme
+    for _, bar in ipairs(self.ChevronBars) do
+        Apply(bar, { BackgroundColor3 = self.IsOpen and T.Accent or T.SubText }, instant, 0.25)
+    end
+end
+
+function Dropdown:_DisconnectPosConns()
+    for _, conn in ipairs(self.PosConns) do
+        conn:Disconnect()
+    end
+    table.clear(self.PosConns)
+end
+
+function Dropdown:_ConnectPosConns()
+    self:_DisconnectPosConns()
+    local field = self.Field
+    self.PosConns[#self.PosConns + 1] = field:GetPropertyChangedSignal("AbsolutePosition"):Connect(function()
+        self:_UpdatePosition()
+    end)
+    self.PosConns[#self.PosConns + 1] = field:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+        self:_UpdatePosition()
+    end)
+    if self.Clip then
+        self.PosConns[#self.PosConns + 1] = self.Clip:GetPropertyChangedSignal("AbsolutePosition"):Connect(function()
+            self:_UpdatePosition()
+        end)
+        self.PosConns[#self.PosConns + 1] = self.Clip:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+            self:_UpdatePosition()
+        end)
+    end
+end
+
+function Dropdown:_UpdatePosition()
+    local field = self.Field
+    if not field.Parent or not self.Holder then
+        return self:Close()
+    end
+    local pos, size = field.AbsolutePosition, field.AbsoluteSize
+    local viewport = self.Root.Gui.AbsoluteSize
+    local x = math.clamp(pos.X + size.X - self.PopupWidth, 8, math.max(8, viewport.X - self.PopupWidth - 8))
+    local y = self.Flip and (pos.Y - 5) or (pos.Y + size.Y + 5)
+    self.Holder.Position = UDim2.fromOffset(x, y)
+
+    if self.Clip then
+        local clipPos, clipSize = self.Clip.AbsolutePosition, self.Clip.AbsoluteSize
+        local centerY = pos.Y + size.Y * 0.5
+        if centerY < clipPos.Y or centerY > clipPos.Y + clipSize.Y then
+            self:Close()
+        end
+    end
+end
+
+function Dropdown:Open()
+    if self.IsOpen or self.Disabled then return end
+    local root = self.Root
+    root:CloseDropdown()
+    self:_BuildPopup()
+
+    self.Tick += 1
+    self.IsOpen = true
+    root.OpenDropdown = self
+    root.Catcher.Visible = true
+
+    local pos, size = self.Field.AbsolutePosition, self.Field.AbsoluteSize
+    local viewport = root.Gui.AbsoluteSize
+    self.PopupWidth = math.min(math.max(size.X, 170), viewport.X - 16)
+
+    local below = viewport.Y - (pos.Y + size.Y) - 16
+    local above = pos.Y - 16
+    local natural = self:_Top() + self:_ListHeight()
+    self.Flip = natural > below and above > below
+    self.MaxH = math.max(100, self.Flip and above or below)
+
+    local anchorY = self.Flip and 1 or 0
+    self.Holder.AnchorPoint = Vector2.new(0, anchorY)
+    self.Content.AnchorPoint = Vector2.new(0, anchorY)
+    self.Content.Position = UDim2.new(0, 0, anchorY, 0)
+    self.Holder.Size = UDim2.fromOffset(self.PopupWidth, 0)
+    self.Holder.Visible = true
+
+    self.Shown = nil
+    self:_Filter(self.SearchBox and self.SearchBox.Text or "")
+    self:_Layout(true)
+    self:_UpdatePosition()
+    self:_ConnectPosConns()
+
+    Tween(self.Popup, { GroupTransparency = 0 }, 0.26)
+    Tween(self.Shadow, { ImageTransparency = 0.55 }, 0.38)
+    Tween(self.BorderStroke, { Transparency = 0.05 }, 0.25)
+    Tween(self.Chevron, { Rotation = 180 }, 0.4)
+    self.Rim.Set(true)
+    for _, bar in ipairs(self.ChevronBars) do
+        Tween(bar, { BackgroundColor3 = root.Theme.Accent }, 0.25)
+    end
+
+    if self.SearchBox and not root.Mobile then
+        task.defer(function()
+            if self.IsOpen and self.SearchBox then
+                self.SearchBox:CaptureFocus()
+            end
+        end)
+    end
+end
+
+function Dropdown:Close()
+    if not self.IsOpen then return end
+    local root, T = self.Root, self.Root.Theme
+    self.IsOpen = false
+    self.Tick += 1
+    local tick = self.Tick
+
+    if root.OpenDropdown == self then
+        root.OpenDropdown = nil
+        root.Catcher.Visible = false
+    end
+    self:_DisconnectPosConns()
+    if self.SearchBox then
+        self.SearchBox:ReleaseFocus()
+        self.SearchBox.Text = ""
+    end
+
+    if self.Holder then
+        Tween(self.Holder, { Size = UDim2.fromOffset(self.PopupWidth, 0) }, 0.26, Motion.In, Enum.EasingDirection.In)
+        Tween(self.Popup, { GroupTransparency = 1 }, 0.22, Motion.Smooth)
+        Tween(self.Shadow, { ImageTransparency = 1 }, 0.2)
+        Tween(self.BorderStroke, { Transparency = 1 }, 0.18)
+        task.delay(0.28, function()
+            if self.Tick == tick and self.Holder then
+                self.Holder.Visible = false
+            end
+        end)
+    end
+    Tween(self.Chevron, { Rotation = 0 }, 0.4)
+    self.Rim.Set(false)
+    for _, bar in ipairs(self.ChevronBars) do
+        Tween(bar, { BackgroundColor3 = T.SubText }, 0.25)
+    end
+end
+
+function Dropdown:Toggle()
+    if self.IsOpen then self:Close() else self:Open() end
+end
+
+function Dropdown:_Cleanup()
+    self:_DisconnectPosConns()
+end
+
+function Dropdown:Destroy()
+    self:Close()
+    self:_Cleanup()
+    Unregister(self.Root, self)
+    if self.Holder then self.Holder:Destroy() end
+    self.Row:Destroy()
+end
+
+--// Toggle \\--
+local Toggle = {}
+Toggle.__index = Toggle
+
+function Toggle.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Toggle)
+    local M, T = root.Metrics, root.Theme
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Toggle")
+    self.Callback = opts.Callback
+    self.Value = opts.Default == true
+    self.Listeners = {}
+    self.Disabled = false
+    self.Hovered = false
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder, 0.72)
+
+    local isMobile = root.Mobile == true
+    local w = isMobile and 44 or 36
+    local h = isMobile and 24 or 20
+    local k = h - 6
+
+    self.W, self.H, self.K = w, h, k
+    self.OffPos = UDim2.new(0, 3, 0.5, 0)
+    self.OnPos = UDim2.new(0, w - k - 3, 0.5, 0)
+    self.BaseSize = UDim2.fromOffset(k, k)
+    self.PressSize = UDim2.fromOffset(k + 4, k)
+    self.White = Color3.new(1, 1, 1)
+
+    local track = Create("Frame", {
+        Name = "Track",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -1, 0.5, 0),
+        Size = UDim2.fromOffset(w, h),
+        Parent = self.Row,
+    })
+    root:Bind(track, { BackgroundColor3 = "Elevated" })
+    Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
+    self.Track = track
+    self.TrackStroke = root:Stroke(track, "Stroke", 1, 0.1)
+
+    self.OnFill = Create("Frame", {
+        Name = "On",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = self.White,
+        BackgroundTransparency = 1,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    local _, anim = root:Gradient(self.OnFill, "Flow", nil, { Sweep = 1.6, Range = 0.6, On = false })
+    self.Anim = anim
+
+    self.Knob = Create("Frame", {
+        Name = "Knob",
+        AnchorPoint = Vector2.new(0, 0.5),
+        Size = self.BaseSize,
+        Position = self.OffPos,
+        BackgroundColor3 = T.SubText,
+        ZIndex = 2,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+
+    local hit = Create("TextButton", {
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 5,
+        Parent = self.Row,
+    })
+    self.Hit = hit
+
+    hit.MouseEnter:Connect(function()
+        self.Hovered = true
+        if not self.Disabled then
+            Tween(self.TrackStroke, { Color = self.Root.Theme.Accent }, 0.2)
+        end
+    end)
+
+    hit.MouseLeave:Connect(function()
+        self.Hovered = false
+        Tween(self.Knob, { Size = self.BaseSize }, 0.15)
+        Tween(self.TrackStroke, { Color = self.Root.Theme.Stroke }, 0.2)
+    end)
+
+    hit.MouseButton1Down:Connect(function()
+        if not self.Disabled then
+            Tween(self.Knob, { Size = self.PressSize }, 0.1)
+        end
+    end)
+
+    hit.MouseButton1Up:Connect(function()
+        Tween(self.Knob, { Size = self.BaseSize }, 0.15)
+    end)
+
+    hit.Activated:Connect(function()
+        if not self.Disabled then
+            self:Set(not self.Value)
+        end
+    end)
+
+    self:_Paint(true)
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+    return self
+end
+
+function Toggle:_Paint(instant)
+    local T = self.Root.Theme
+    local on = self.Value
+    Apply(self.Knob, {
+        Position = on and self.OnPos or self.OffPos,
+        BackgroundColor3 = on and self.White or T.SubText,
+    }, instant, 0.3, Enum.EasingStyle.Back)
+    Apply(self.OnFill, { BackgroundTransparency = on and 0 or 1 }, instant, 0.25)
+    self.Anim.On = on
+    if not self.Disabled then
+        Apply(self.TrackStroke, { Color = self.Hovered and T.Accent or T.Stroke }, instant, 0.2)
+    end
+end
+
+function Toggle:_Restyle(instant)
+    self:_Paint(instant)
+end
+
+function Toggle:Get()
+    return self.Value
+end
+
+function Toggle:Set(value, silent)
+    local nextVal = value == true
+    if nextVal == self.Value then return end
+    self.Value = nextVal
+    self:_Paint()
+
+    if self.Flag then
+        Library.Flags[self.Flag] = nextVal
+    end
+    if silent then return end
+
+    Fire("callback", self.Name, self.Callback, nextVal)
+    for _, fn in ipairs(self.Listeners) do
+        Fire("callback", self.Name, fn, nextVal)
+    end
+end
+
+function Toggle:Toggle()
+    self:Set(not self.Value)
+end
+
+function Toggle:OnChanged(fn)
+    local listeners = self.Listeners
+    listeners[#listeners + 1] = fn
+    return function()
+        for i = #listeners, 1, -1 do
+            if listeners[i] == fn then
+                table.remove(listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Toggle:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Toggle:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Toggle:SetDisabled(state)
+    local disabled = state == true
+    self.Disabled = disabled
+    self.Hit.Active = not disabled
+
+    local textAlpha = disabled and 0.55 or 0
+    local knobAlpha = disabled and 0.5 or 0
+    Tween(self.Label, { TextTransparency = textAlpha }, 0.2)
+    Tween(self.Knob, { BackgroundTransparency = knobAlpha, Size = self.BaseSize }, 0.2)
+    Tween(self.TrackStroke, { Color = (not disabled and self.Hovered) and self.Root.Theme.Accent or self.Root.Theme.Stroke }, 0.2)
+end
+
+function Toggle:Destroy()
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// Slider \\--
+local Slider = {}
+Slider.__index = Slider
+
+function Slider.new(root, parent, opts, scroll)
+	opts = opts or {}
+	local self = setmetatable({}, Slider)
+	local M = root.Metrics
+
+	self.Root, self.Scroll = root, scroll
+	self.Name = tostring(opts.Name or "Slider")
+	self.Callback = opts.Callback
+
+	local minVal = tonumber(opts.Min) or 0
+	local maxVal = tonumber(opts.Max) or 100
+	if maxVal <= minVal then
+		maxVal = minVal + 1
+	end
+	self.Min, self.Max = minVal, maxVal
+	self.Range = maxVal - minVal
+	self.InvRange = 1 / self.Range
+
+	local step = tonumber(opts.Step or opts.Increment) or 1
+	if step <= 0 then
+		step = 1
+	end
+	self.Step = step
+	self.InvStep = 1 / step
+	self.Suffix = tostring(opts.Suffix or "")
+	self.Digits = (typeof(Decimals) == "function" and Decimals(step)) or 0
+	self.Fmt = "%." .. self.Digits .. "f"
+
+	self.Listeners = {}
+	self.Disabled = false
+	self.Dragging = false
+
+	local isMobile = root.Mobile == true
+	local baseHeight = M.Row + (isMobile and 20 or 16)
+	self.BaseHeight = baseHeight
+
+	self.Row = Create("Frame", {
+		Name = "Row_" .. self.Name,
+		BackgroundTransparency = 1,
+		LayoutOrder = opts.LayoutOrder or 0,
+		Size = UDim2.new(1, 0, 0, baseHeight),
+		Parent = parent,
+	})
+
+	self.Label = Create("TextLabel", {
+		Name = "Label",
+		Text = self.Name,
+		TextSize = M.Text,
+		TextXAlignment = Enum.TextXAlignment.Left,
+		TextTruncate = Enum.TextTruncate.AtEnd,
+		BackgroundTransparency = 1,
+		Position = UDim2.fromOffset(2, 2),
+		Size = UDim2.new(0.62, -8, 0, 20),
+		Parent = self.Row,
+		Grow = function(h)
+			local lh = h and math.max(20, h + 2) or 20
+			if self.Label.Size.Y.Offset ~= lh then
+				self.Label.Size = UDim2.new(0.62, -8, 0, lh)
+				self.Row.Size = UDim2.new(1, 0, 0, self.BaseHeight + lh - 20)
+			end
+		end,
+	})
+	root:Bind(self.Label, { TextColor3 = "Text" })
+
+	self.ValueLabel = Create("TextLabel", {
+		Name = "ValueLabel",
+		Font = Enum.Font.GothamBold,
+		TextSize = math.max(10, M.Text - 1),
+		TextXAlignment = Enum.TextXAlignment.Right,
+		BackgroundTransparency = 1,
+		AnchorPoint = Vector2.new(1, 0),
+		Position = UDim2.new(1, -4, 0, 2),
+		Size = UDim2.new(0.38, -2, 0, 20),
+		Parent = self.Row,
+	})
+	root:Bind(self.ValueLabel, { TextColor3 = "SubText" })
+
+	local hitHeight = isMobile and 28 or 20
+	local hit = Create("TextButton", {
+		Name = "Hit",
+		Text = "",
+		AutoButtonColor = false,
+		BackgroundTransparency = 1,
+		AnchorPoint = Vector2.new(0, 1),
+		Position = UDim2.new(0, 0, 1, -2),
+		Size = UDim2.new(1, 0, 0, hitHeight),
+		Parent = self.Row,
+	})
+	self.Hit = hit
+
+	local trackInset = isMobile and 8 or 6
+	local track = Create("Frame", {
+		Name = "Track",
+		AnchorPoint = Vector2.new(0, 0.5),
+		Position = UDim2.new(0, trackInset, 0.5, 0),
+		Size = UDim2.new(1, -(trackInset * 2), 0, 5),
+		Parent = hit,
+	})
+	root:Bind(track, { BackgroundColor3 = "Elevated" })
+	Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
+	root:Stroke(track, "Stroke", 1, 0.4)
+	self.Track = track
+
+	self.Ticks = {}
+	if opts.Ticks == true then
+		local steps = math.floor(self.Range * self.InvStep + 0.5)
+		if steps >= 1 and steps <= 40 then
+			local ticks = table.create(steps + 1)
+			for i = 0, steps do
+				local alpha = math.clamp((i * step) * self.InvRange, 0, 1)
+				local tick = Create("Frame", {
+					Name = "Tick",
+					AnchorPoint = Vector2.new(0.5, 0),
+					Position = UDim2.new(alpha, 0, 1, 4),
+					Size = UDim2.fromOffset(1, (i == 0 or i == steps) and 4 or 3),
+					BackgroundTransparency = 0.5,
+					Parent = track,
+				})
+				root:Bind(tick, { BackgroundColor3 = "Muted" })
+				ticks[i + 1] = { Frame = tick, Alpha = alpha, On = false }
+			end
+			self.Ticks = ticks
+		end
+	end
+
+	local white = Color3.new(1, 1, 1)
+	self.Fill = Create("Frame", {
+		Name = "Fill",
+		Size = UDim2.fromScale(0, 1),
+		BackgroundColor3 = white,
+		Parent = track,
+	}, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+	root:Gradient(self.Fill, "Flow", nil, { Sweep = 1.3, Range = 0.5 })
+
+	local knobIdle = UDim2.fromOffset(12, 12)
+	local knobDrag = UDim2.fromOffset(16, 16)
+	self.KnobIdle = knobIdle
+	self.KnobDrag = knobDrag
+
+	self.Knob = Create("Frame", {
+		Name = "Knob",
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		Position = UDim2.fromScale(0, 0.5),
+		Size = knobIdle,
+		BackgroundColor3 = white,
+		ZIndex = 2,
+		Parent = track,
+	}, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+	self.KnobStroke = Create("UIStroke", { Thickness = 2, ApplyStrokeMode = Enum.ApplyStrokeMode.Border, Parent = self.Knob })
+	root:Bind(self.KnobStroke, { Color = "Accent" })
+
+	local function fromInput(position)
+		local trackWidth = track.AbsoluteSize.X
+		if trackWidth <= 0 then return end
+		local alpha = math.clamp((position.X - track.AbsolutePosition.X) / trackWidth, 0, 1)
+		self:Set(minVal + alpha * self.Range, false, true)
+	end
+
+	local endConn
+	local function stopDrag()
+		if endConn then
+			endConn:Disconnect()
+			endConn = nil
+		end
+		if not self.Dragging then return end
+		self.Dragging = false
+		if self.Scroll then
+			self.Scroll.ScrollingEnabled = true
+		end
+		Tween(self.Knob, { Size = self.KnobIdle }, 0.15)
+	end
+	self._StopDrag = stopDrag
+
+	hit.InputBegan:Connect(function(input)
+		if self.Disabled or not IsPointerDown(input) then return end
+		self.Dragging = true
+		if self.Scroll then
+			self.Scroll.ScrollingEnabled = false
+		end
+		Tween(self.Knob, { Size = self.KnobDrag }, 0.12)
+		fromInput(input.Position)
+
+		if endConn then
+			endConn:Disconnect()
+		end
+		endConn = input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End then
+				stopDrag()
+			end
+		end)
+	end)
+
+	self.MoveConn = UserInputService.InputChanged:Connect(function(input)
+		if self.Dragging and IsPointerMove(input) then
+			fromInput(input.Position)
+		end
+	end)
+
+	local default = opts.Default
+	if default == nil then
+		default = minVal
+	end
+	self.Value = self:_Snap(default)
+	self:_Paint(true)
+	Register(root, self, opts.Flag)
+	if opts.Disabled then
+		self:SetDisabled(true)
+	end
+	return self
+end
+
+function Slider:_Snap(value)
+	local snapped = self.Min + math.floor((value - self.Min) * self.InvStep + 0.5) * self.Step
+	return math.clamp(snapped, self.Min, self.Max)
+end
+
+function Slider:_Paint(instant, quick)
+	local alpha = math.clamp((self.Value - self.Min) * self.InvRange, 0, 1)
+	self.ValueLabel.Text = string.format(self.Fmt, self.Value) .. self.Suffix
+
+	local time = quick and 0.12 or 0.25
+	Apply(self.Fill, { Size = UDim2.new(alpha, 0, 1, 0) }, instant, time)
+	Apply(self.Knob, { Position = UDim2.new(alpha, 0, 0.5, 0) }, instant, time)
+
+	local T = self.Root.Theme
+	for _, t in ipairs(self.Ticks) do
+		local on = t.Alpha <= alpha + 1e-6
+		if on ~= t.On or instant then
+			t.On = on
+			Apply(t.Frame, {
+				BackgroundColor3 = on and T.Accent or T.Muted,
+				BackgroundTransparency = on and 0.1 or 0.5,
+			}, instant, 0.18)
+		end
+	end
+end
+
+function Slider:_Restyle()
+	local T = self.Root.Theme
+	for _, t in ipairs(self.Ticks) do
+		Apply(t.Frame, {
+			BackgroundColor3 = t.On and T.Accent or T.Muted,
+			BackgroundTransparency = t.On and 0.1 or 0.5,
+		}, true)
+	end
+end
+
+function Slider:Get()
+	return self.Value
+end
+
+function Slider:Set(value, silent, quick)
+	if type(value) ~= "number" then return end
+	value = self:_Snap(value)
+	if value == self.Value then return end
+	self.Value = value
+	self:_Paint(false, quick)
+
+	if self.Flag then
+		Library.Flags[self.Flag] = value
+	end
+	if silent then return end
+
+	Fire("callback", self.Name, self.Callback, value)
+	for _, fn in ipairs(self.Listeners) do
+		Fire("callback", self.Name, fn, value)
+	end
+end
+
+function Slider:OnChanged(fn)
+	local listeners = self.Listeners
+	listeners[#listeners + 1] = fn
+	return function()
+		for i = #listeners, 1, -1 do
+			if listeners[i] == fn then
+				table.remove(listeners, i)
+				break
+			end
+		end
+	end
+end
+
+function Slider:SetName(name)
+	self.Name = tostring(name)
+	self.Label.Text = self.Name
+end
+
+function Slider:SetVisible(state)
+	self.Row.Visible = state == true
+end
+
+function Slider:SetDisabled(state)
+	local disabled = state == true
+	self.Disabled = disabled
+	self.Hit.Active = not disabled
+	if disabled and self.Dragging and self._StopDrag then
+		self._StopDrag()
+	end
+
+	local textAlpha = disabled and 0.55 or 0
+	local fillAlpha = disabled and 0.6 or 0
+	Tween(self.Label, { TextTransparency = textAlpha }, 0.2)
+	Tween(self.ValueLabel, { TextTransparency = textAlpha }, 0.2)
+	Tween(self.Fill, { BackgroundTransparency = fillAlpha }, 0.2)
+end
+
+function Slider:_Cleanup()
+	if self._StopDrag then
+		self._StopDrag()
+	end
+	if self.MoveConn then
+		self.MoveConn:Disconnect()
+		self.MoveConn = nil
+	end
+end
+
+function Slider:Destroy()
+	self:_Cleanup()
+	Unregister(self.Root, self)
+	self.Row:Destroy()
+end
+
+--// Input \\--
+local Input = {}
+Input.__index = Input
+
+function Input.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Input)
+    local M = root.Metrics
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Input")
+    self.Callback = opts.Callback
+    self.Numeric = opts.Numeric == true
+    self.Listeners = {}
+    self.Disabled = false
+    self._Sanitizing = false
+    self.Value = tostring(opts.Default or "")
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder)
+
+    local field = Create("Frame", {
+        Name = "Field",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, 0, 0.5, 0),
+        Size = UDim2.new(0.58, 0, 0, M.Field),
+        Parent = self.Row,
+    })
+    Create("UISizeConstraint", { MinSize = Vector2.new(116, 0), Parent = field })
+    root:Bind(field, { BackgroundColor3 = "Elevated" })
+    root:Round(field, 0.6)
+    root:Stroke(field, "Stroke", 1, 0.1)
+    self.Field = field
+    self.Rim = MakeRim(root, field, 0.6)
+
+    local box = Create("TextBox", {
+        Name = "Box",
+        PlaceholderText = opts.Placeholder or "Type here...",
+        Text = self.Value,
+        TextSize = M.Text - 1,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        ClearTextOnFocus = false,
+        Position = UDim2.fromOffset(10, 0),
+        Size = UDim2.new(1, -20, 1, 0),
+        Parent = field,
+    })
+    root:Bind(box, { TextColor3 = "Text", PlaceholderColor3 = "Muted" })
+    self.Box = box
+
+    box:GetPropertyChangedSignal("Text"):Connect(function()
+        if not self.Numeric or self._Sanitizing then return end
+        local current = box.Text
+        local cleaned = string.gsub(current, "[^%d%.%-]", "")
+        if cleaned ~= current then
+            self._Sanitizing = true
+            box.Text = cleaned
+            self._Sanitizing = false
+        end
+    end)
+
+    box.Focused:Connect(function()
+        if self.Disabled then
+            box:ReleaseFocus()
+            return
+        end
+        self.Rim.Set(true)
+    end)
+
+    box.FocusLost:Connect(function(enter)
+        self.Rim.Set(false)
+        self:_Commit(box.Text, enter)
+    end)
+
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+    return self
+end
+
+function Input:_Commit(text, enter, silent)
+    local str = tostring(text or "")
+    if self.Numeric and str ~= "" and tonumber(str) == nil then
+        str = self.Value
+    end
+
+    if self.Box.Text ~= str then
+        self._Sanitizing = true
+        self.Box.Text = str
+        self._Sanitizing = false
+    end
+
+    if str == self.Value and not enter then
+        return
+    end
+
+    self.Value = str
+    local out = self:Get()
+
+    if self.Flag then
+        Library.Flags[self.Flag] = out
+    end
+    if silent then return end
+
+    Fire("callback", self.Name, self.Callback, out, enter)
+    for _, fn in ipairs(self.Listeners) do
+        Fire("callback", self.Name, fn, out)
+    end
+end
+
+function Input:Get()
+    if self.Numeric then
+        return tonumber(self.Value)
+    end
+    return self.Value
+end
+
+function Input:Set(value, silent)
+    self:_Commit(value == nil and "" or tostring(value), false, silent)
+end
+
+function Input:OnChanged(fn)
+    local listeners = self.Listeners
+    listeners[#listeners + 1] = fn
+    return function()
+        for i = #listeners, 1, -1 do
+            if listeners[i] == fn then
+                table.remove(listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Input:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Input:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Input:SetDisabled(state)
+    local disabled = state == true
+    self.Disabled = disabled
+    self.Box.TextEditable = not disabled
+    if disabled and self.Box:IsFocused() then
+        self.Box:ReleaseFocus()
+    end
+
+    local alpha = disabled and 0.55 or 0
+    Tween(self.Label, { TextTransparency = alpha }, 0.2)
+    Tween(self.Box, { TextTransparency = alpha }, 0.2)
+end
+
+function Input:Destroy()
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// Keybind \\--
+local Keybind = {}
+Keybind.__index = Keybind
+
+local function ResolveKey(key)
+    if typeof(key) == "EnumItem" and key.EnumType == Enum.KeyCode then
+        return key
+    end
+    if type(key) == "string" then
+        local ok, resolved = pcall(function()
+            return Enum.KeyCode[key]
+        end)
+        if ok and typeof(resolved) == "EnumItem" and resolved.EnumType == Enum.KeyCode then
+            return resolved
+        end
+    end
+    return nil
+end
+
+local function KeyName(key)
+    return key and key.Name or "None"
+end
+
+function Keybind.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Keybind)
+    local M = root.Metrics
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Keybind")
+    self.Callback = opts.Callback
+    self.OnPress = opts.OnPress
+    self.Listeners = {}
+    self.Disabled = false
+    self.Listening = false
+    self.Key = nil
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder)
+
+    local field = Create("TextButton", {
+        Name = "Field",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, 0, 0.5, 0),
+        Size = UDim2.new(0, root.Mobile and 112 or 100, 0, M.Field),
+        BackgroundTransparency = 0,
+        TextSize = M.Text - 1,
+        Parent = self.Row,
+    })
+    root:Bind(field, { BackgroundColor3 = "Elevated", TextColor3 = "Text" })
+    root:Round(field, 0.6)
+    root:Stroke(field, "Stroke", 1, 0.1)
+    self.Field = field
+    self.Rim = MakeRim(root, field, 0.6)
+
+    field.MouseEnter:Connect(function()
+        if not self.Disabled then
+            Tween(field, { BackgroundColor3 = self.Root.Theme.Hover }, 0.15)
+        end
+    end)
+
+    field.MouseLeave:Connect(function()
+        Tween(field, { BackgroundColor3 = self.Root.Theme.Elevated }, 0.2)
+    end)
+
+    field.Activated:Connect(function()
+        if not self.Disabled then
+            self:_Listen(not self.Listening)
+        end
+    end)
+
+    self.InputConn = root:Connect(UserInputService.InputBegan, function(input, processed)
+        if self.Disabled then return end
+
+        if self.Listening then
+            if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
+            local code = input.KeyCode
+            if code == Enum.KeyCode.Escape then
+                self:_Listen(false)
+            elseif code == Enum.KeyCode.Backspace then
+                self:Set(nil)
+                self:_Listen(false)
+            else
+                self:Set(code)
+                self:_Listen(false)
+            end
+            return
+        end
+
+        if not processed then
+            local boundKey = self.Key
+            if boundKey and input.KeyCode == boundKey then
+                Fire("press", self.Name, self.OnPress, boundKey)
+            end
+        end
+    end)
+
+    self.Key = ResolveKey(opts.Default)
+    self:_Paint()
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+    return self
+end
+
+function Keybind:_Listen(state)
+    local nextState = state == true and not self.Disabled
+    if self.Listening == nextState then return end
+    self.Listening = nextState
+    self.Rim.Set(nextState)
+    self:_Paint()
+end
+
+function Keybind:_Paint()
+    local listening = self.Listening
+    local key = self.Key
+    self.Field.Text = listening and "Press a key..." or KeyName(key)
+    Tween(self.Field, { TextTransparency = (not listening and not key) and 0.45 or 0 }, 0.15)
+end
+
+function Keybind:_Restyle() end
+
+function Keybind:Get()
+    return self.Key
+end
+
+function Keybind:Set(key, silent)
+    local resolved = ResolveKey(key)
+    self.Key = resolved
+    self:_Paint()
+
+    if self.Flag then
+        Library.Flags[self.Flag] = resolved and resolved.Name or nil
+    end
+    if silent then return end
+
+    Fire("callback", self.Name, self.Callback, resolved)
+    for _, fn in ipairs(self.Listeners) do
+        Fire("callback", self.Name, fn, resolved)
+    end
+end
+
+function Keybind:Save()
+    return self.Key and self.Key.Name or nil
+end
+
+function Keybind:Load(value)
+    self:Set(value)
+end
+
+function Keybind:OnChanged(fn)
+    local listeners = self.Listeners
+    listeners[#listeners + 1] = fn
+    return function()
+        for i = #listeners, 1, -1 do
+            if listeners[i] == fn then
+                table.remove(listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Keybind:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Keybind:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Keybind:SetDisabled(state)
+    local disabled = state == true
+    self.Disabled = disabled
+    self.Field.Active = not disabled
+    if disabled then
+        self:_Listen(false)
+        Tween(self.Field, { BackgroundColor3 = self.Root.Theme.Elevated }, 0.2)
+    end
+    Tween(self.Label, { TextTransparency = disabled and 0.55 or 0 }, 0.2)
+end
+
+function Keybind:_Cleanup()
+    if self.InputConn then
+        self.InputConn:Disconnect()
+        self.InputConn = nil
+    end
+end
+
+function Keybind:Destroy()
+    self:_Cleanup()
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// ColorPicker \\--
+local ColorPicker = {}
+ColorPicker.__index = ColorPicker
+
+local function ToHex(c)
+	return string.format(
+		"#%02X%02X%02X",
+		math.floor(c.R * 255 + 0.5),
+		math.floor(c.G * 255 + 0.5),
+		math.floor(c.B * 255 + 0.5)
+	)
+end
+
+local function FromHex(text)
+	if type(text) ~= "string" then
+		text = tostring(text or "")
+	end
+	local cleaned = string.gsub(text, "#", "")
+	if #cleaned ~= 6 then return nil end
+	local r = tonumber(string.sub(cleaned, 1, 2), 16)
+	local g = tonumber(string.sub(cleaned, 3, 4), 16)
+	local b = tonumber(string.sub(cleaned, 5, 6), 16)
+	if not (r and g and b) then return nil end
+	return Color3.fromRGB(r, g, b)
+end
+
+function ColorPicker.new(root, parent, opts, scroll)
+	opts = opts or {}
+	local self = setmetatable({}, ColorPicker)
+	local M = root.Metrics
+
+	self.Root, self.Scroll = root, scroll
+	self.Name = tostring(opts.Name or "Color")
+	self.Callback = opts.Callback
+	self.Listeners = {}
+	self.Disabled = false
+	self.Expanded = false
+	self.PickerH = root.Mobile and 136 or 120
+	self.Drag = nil
+
+	self.Holder = Create("Frame", {
+		Name = "ColorPicker",
+		BackgroundTransparency = 1,
+		ClipsDescendants = true,
+		LayoutOrder = opts.LayoutOrder or 0,
+		Size = UDim2.new(1, 0, 0, M.Row),
+		Parent = parent,
+	})
+
+	self.Row, self.Label = MakeRow(root, self.Holder, self.Name, M.Row, 0, 0.5)
+
+	local isMobile = root.Mobile == true
+	local swatchW = isMobile and 46 or 40
+	local swatch = Create("TextButton", {
+		Name = "Swatch",
+		AnchorPoint = Vector2.new(1, 0.5),
+		Position = UDim2.new(1, 0, 0.5, 0),
+		Size = UDim2.fromOffset(swatchW, math.max(16, M.Field - 4)),
+		BackgroundTransparency = 0,
+		AutoButtonColor = false,
+		Text = "",
+		ZIndex = 2,
+		Parent = self.Row,
+	})
+	root:Round(swatch, 0.6)
+	self.SwatchStroke = root:Stroke(swatch, "Stroke", 1, 0.1)
+	self.Swatch = swatch
+
+	self.HexLabel = Create("TextLabel", {
+		Name = "HexLabel",
+		Font = Enum.Font.Code,
+		TextSize = math.max(10, M.Text - 2),
+		TextXAlignment = Enum.TextXAlignment.Right,
+		AnchorPoint = Vector2.new(1, 0.5),
+		Position = UDim2.new(1, -(swatchW + 8), 0.5, 0),
+		Size = UDim2.fromOffset(66, M.Row),
+		BackgroundTransparency = 1,
+		Parent = self.Row,
+	})
+	root:Bind(self.HexLabel, { TextColor3 = "SubText" })
+
+	local area = Create("Frame", {
+		Name = "Area",
+		Visible = false,
+		BackgroundTransparency = 1,
+		Position = UDim2.fromOffset(0, M.Row + 2),
+		Size = UDim2.new(1, 0, 0, self.PickerH - 8),
+		Parent = self.Holder,
+	})
+	self.Area = area
+
+	local sv = Create("TextButton", {
+		Name = "SV",
+		Size = UDim2.new(1, 0, 1, -20),
+		BackgroundTransparency = 0,
+		AutoButtonColor = false,
+		Text = "",
+		Parent = area,
+	})
+	root:Round(sv, 0.6)
+	root:Stroke(sv, "Stroke", 1, 0.2)
+
+	local white = Create("Frame", {
+		Name = "SatOverlay",
+		Size = UDim2.fromScale(1, 1),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		ZIndex = 2,
+		Parent = sv,
+	}, {
+		Create("UIGradient", { Transparency = NumberSequence.new(0, 1) }),
+	})
+	root:Round(white, 0.6)
+
+	local black = Create("Frame", {
+		Name = "ValOverlay",
+		Size = UDim2.fromScale(1, 1),
+		BackgroundColor3 = Color3.new(0, 0, 0),
+		ZIndex = 3,
+		Parent = sv,
+	}, {
+		Create("UIGradient", { Rotation = 90, Transparency = NumberSequence.new(1, 0) }),
+	})
+	root:Round(black, 0.6)
+
+	local cursor = Create("Frame", {
+		Name = "SVCursor",
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		Size = UDim2.fromOffset(12, 12),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		ZIndex = 5,
+		Parent = sv,
+	}, {
+		Create("UICorner", { CornerRadius = UDim.new(1, 0) }),
+		Create("UIStroke", { Thickness = 2, Color = Color3.new(0, 0, 0), Transparency = 0.35 }),
+	})
+
+	local hue = Create("TextButton", {
+		Name = "Hue",
+		AnchorPoint = Vector2.new(0, 1),
+		Position = UDim2.fromScale(0, 1),
+		Size = UDim2.new(1, 0, 0, 12),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		BackgroundTransparency = 0,
+		AutoButtonColor = false,
+		Text = "",
+		Parent = area,
+	}, {
+		Create("UICorner", { CornerRadius = UDim.new(1, 0) }),
+	})
+
+	local stops = table.create(7)
+	for i = 0, 6 do
+		local ratio = i / 6
+		local hueVal = (i == 6) and 0.9999 or (ratio % 1)
+		stops[i + 1] = KP(ratio, Color3.fromHSV(hueVal, 1, 1))
+	end
+	Create("UIGradient", { Color = ColorSequence.new(stops), Parent = hue })
+
+	local hueCursor = Create("Frame", {
+		Name = "HueCursor",
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		Position = UDim2.fromScale(0, 0.5),
+		Size = UDim2.fromOffset(6, 16),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		ZIndex = 3,
+		Parent = hue,
+	}, {
+		Create("UICorner", { CornerRadius = UDim.new(1, 0) }),
+		Create("UIStroke", { Thickness = 1.5, Color = Color3.new(0, 0, 0), Transparency = 0.4 }),
+	})
+
+	self.SV, self.Hue, self.Cursor, self.HueCursor = sv, hue, cursor, hueCursor
+
+	local endConn
+	local function stopDrag()
+		if endConn then
+			endConn:Disconnect()
+			endConn = nil
+		end
+		if not self.Drag then return end
+		self.Drag = nil
+		if self.Scroll then
+			self.Scroll.ScrollingEnabled = true
+		end
+	end
+	self._StopDrag = stopDrag
+
+	local function begin(kind, input)
+		if self.Disabled or not IsPointerDown(input) then return end
+		self.Drag = kind
+		if self.Scroll then
+			self.Scroll.ScrollingEnabled = false
+		end
+		self:_FromInput(input.Position)
+
+		if endConn then
+			endConn:Disconnect()
+		end
+		endConn = input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End then
+				stopDrag()
+			end
+		end)
+	end
+
+	sv.InputBegan:Connect(function(input)
+		begin("SV", input)
+	end)
+
+	hue.InputBegan:Connect(function(input)
+		begin("Hue", input)
+	end)
+
+	self.MoveConn = UserInputService.InputChanged:Connect(function(input)
+		if self.Drag and IsPointerMove(input) then
+			self:_FromInput(input.Position)
+		end
+	end)
+
+	swatch.MouseEnter:Connect(function()
+		if not self.Disabled then
+			Tween(self.SwatchStroke, { Color = self.Root.Theme.Accent }, 0.2)
+		end
+	end)
+
+	swatch.MouseLeave:Connect(function()
+		if not self.Expanded then
+			Tween(self.SwatchStroke, { Color = self.Root.Theme.Stroke }, 0.2)
+		end
+	end)
+
+	swatch.Activated:Connect(function()
+		if not self.Disabled then
+			self:SetExpanded(not self.Expanded)
+		end
+	end)
+
+	local default = opts.Default
+	if type(default) == "string" then
+		default = FromHex(default)
+	end
+	if typeof(default) ~= "Color3" then
+		default = Color3.fromRGB(139, 108, 255)
+	end
+
+	local h, s, v = default:ToHSV()
+	self.H, self.S, self.V = h, s, v
+	self._PureHue = Color3.fromHSV(h, 1, 1)
+	self.Value = Color3.fromHSV(h, s, v)
+	self:_Paint(true)
+
+	Register(root, self, opts.Flag)
+	if opts.Disabled then
+		self:SetDisabled(true)
+	end
+	return self
+end
+
+function ColorPicker:_FromInput(position)
+	local drag = self.Drag
+	if drag == "SV" then
+		local sv = self.SV
+		local p, s = sv.AbsolutePosition, sv.AbsoluteSize
+		local w = math.max(1, s.X)
+		local h = math.max(1, s.Y)
+		local x = math.clamp((position.X - p.X) / w, 0, 1)
+		local y = math.clamp((position.Y - p.Y) / h, 0, 1)
+		self:_SetHSV(self.H, x, 1 - y)
+	elseif drag == "Hue" then
+		local hue = self.Hue
+		local p, s = hue.AbsolutePosition, hue.AbsoluteSize
+		local w = math.max(1, s.X)
+		local hVal = math.clamp((position.X - p.X) / w, 0, 0.9999)
+		self:_SetHSV(hVal, self.S, self.V)
+	end
+end
+
+function ColorPicker:_SetHSV(h, s, v, silent)
+	local hueChanged = h ~= self.H
+	self.H, self.S, self.V = h, s, v
+	if hueChanged or not self._PureHue then
+		self._PureHue = Color3.fromHSV(h, 1, 1)
+	end
+	self.Value = Color3.fromHSV(h, s, v)
+	self:_Paint(false)
+
+	if self.Flag then
+		Library.Flags[self.Flag] = self.Value
+	end
+	if silent then return end
+
+	Fire("callback", self.Name, self.Callback, self.Value)
+	for _, fn in ipairs(self.Listeners) do
+		Fire("callback", self.Name, fn, self.Value)
+	end
+end
+
+function ColorPicker:_Paint(instant)
+	local dragging = self.Drag ~= nil
+	Apply(self.Swatch, { BackgroundColor3 = self.Value }, instant or dragging, 0.12)
+	self.HexLabel.Text = ToHex(self.Value)
+	self.SV.BackgroundColor3 = self._PureHue
+	self.Cursor.Position = UDim2.fromScale(self.S, 1 - self.V)
+	self.HueCursor.Position = UDim2.fromScale(self.H, 0.5)
+end
+
+function ColorPicker:_Restyle() end
+
+function ColorPicker:SetExpanded(state)
+	local expanded = state == true
+	self.Expanded = expanded
+	local M = self.Root.Metrics
+
+	if self.Area then
+		if expanded then
+			self.Area.Visible = true
+		else
+			local expectedExpanded = false
+			task.delay(0.35, function()
+				if not self.Expanded and self.Area and self.Expanded == expectedExpanded then
+					self.Area.Visible = false
+				end
+			end)
+		end
+	end
+
+	Tween(self.Holder, { Size = UDim2.new(1, 0, 0, M.Row + (expanded and self.PickerH or 0)) }, 0.35, Enum.EasingStyle.Quint)
+	Tween(self.SwatchStroke, { Color = expanded and self.Root.Theme.Accent or self.Root.Theme.Stroke }, 0.2)
+end
+
+function ColorPicker:Get()
+	return self.Value
+end
+
+function ColorPicker:Set(value, silent)
+	if type(value) == "string" then
+		value = FromHex(value)
+	end
+	if typeof(value) ~= "Color3" then return end
+	local h, s, v = value:ToHSV()
+	self:_SetHSV(h, s, v, silent)
+end
+
+function ColorPicker:Save()
+	return ToHex(self.Value)
+end
+
+function ColorPicker:Load(value)
+	self:Set(value)
+end
+
+function ColorPicker:OnChanged(fn)
+	local listeners = self.Listeners
+	listeners[#listeners + 1] = fn
+	return function()
+		for i = #listeners, 1, -1 do
+			if listeners[i] == fn then
+				table.remove(listeners, i)
+				break
+			end
+		end
+	end
+end
+
+function ColorPicker:SetName(name)
+	self.Name = tostring(name)
+	self.Label.Text = self.Name
+end
+
+function ColorPicker:SetVisible(state)
+	self.Holder.Visible = state == true
+end
+
+function ColorPicker:SetDisabled(state)
+	local disabled = state == true
+	self.Disabled = disabled
+	self.Swatch.Active = not disabled
+	self.SV.Active = not disabled
+	self.Hue.Active = not disabled
+
+	if disabled then
+		if self._StopDrag then
+			self._StopDrag()
+		end
+		if self.Expanded then
+			self:SetExpanded(false)
+		end
+	end
+
+	Tween(self.Label, { TextTransparency = disabled and 0.55 or 0 }, 0.2)
+	Tween(self.SwatchStroke, { Color = self.Root.Theme.Stroke }, 0.2)
+end
+
+function ColorPicker:_Cleanup()
+	if self._StopDrag then
+		self._StopDrag()
+	end
+	if self.MoveConn then
+		self.MoveConn:Disconnect()
+		self.MoveConn = nil
+	end
+end
+
+function ColorPicker:Destroy()
+	self:_Cleanup()
+	Unregister(self.Root, self)
+	self.Holder:Destroy()
+end
+
+--// Segmented \\--
+local Segmented = {}
+Segmented.__index = Segmented
+
+local WidthCache = {}
+
+local function TextWidth(text, size, font)
+    local key = tostring(text) .. "\0" .. tostring(size) .. "\0" .. tostring(font)
+    local cached = WidthCache[key]
+    if cached then
+        return cached
+    end
+
+    local ok, bounds = pcall(function()
+        local params = Instance.new("GetTextBoundsParams")
+        params.Text = text
+        params.Font = font
+        params.Size = size
+        params.Width = 100000
+        return TextService:GetTextBoundsAsync(params)
+    end)
+
+    local width = ok and bounds.X or (#tostring(text) * size * 0.62)
+    WidthCache[key] = width
+    return width
+end
+
+function Segmented.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Segmented)
+    local M = root.Metrics
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Mode")
+    self.Callback = opts.Callback
+    self.Listeners = {}
+    self.Disabled = false
+    self._LayingOut = false
+    self._AdjustingSize = false
+
+    local rawOptions = opts.Options or {}
+    local options = table.create(#rawOptions)
+    for i, option in ipairs(rawOptions) do
+        options[i] = Normalize(option)
+    end
+    self.Options = options
+    local n = math.max(1, #options)
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder, 0.34)
+    self.Base = M.Row
+
+    local bar = Create("Frame", {
+        Name = "Bar",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, 0, 0.5, 0),
+        Size = UDim2.new(0.66, 0, 0, M.Field + 2),
+        Parent = self.Row,
+    })
+    root:Bind(bar, { BackgroundColor3 = "Elevated" })
+    root:Round(bar, 0.7)
+    root:Stroke(bar, "Stroke", 1, 0.1)
+    self.Bar = bar
+
+    self.Pill = Create("Frame", {
+        Name = "Pill",
+        Size = UDim2.new(1 / n, -4, 1, -4),
+        Position = UDim2.new(0, 2, 0, 2),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 2,
+        Parent = bar,
+    })
+    root:Round(self.Pill, 0.5)
+    root:Gradient(self.Pill, "Flow", nil, { Sweep = 1.3, Range = 0.5 })
+
+    local buttons = table.create(#options)
+    local textSize = M.Text - 2
+    for i, option in ipairs(options) do
+        local button = Create("TextButton", {
+            Text = option.Text,
+            TextSize = textSize,
+            Font = Enum.Font.GothamBold,
+            Size = UDim2.new(1 / n, 0, 1, 0),
+            Position = UDim2.new((i - 1) / n, 0, 0, 0),
+            ZIndex = 3,
+            Parent = bar,
+        })
+        Create("UITextSizeConstraint", { MaxTextSize = textSize, MinTextSize = 6, Parent = button })
+        button.Activated:Connect(function()
+            if not self.Disabled then
+                self:Set(option.Value)
+            end
+        end)
+        button:GetPropertyChangedSignal("FontFace"):Connect(function()
+            if not self._LayingOut then
+                self:_Layout()
+            end
+        end)
+        buttons[i] = button
+    end
+    self.Buttons = buttons
+
+    local default = opts.Default
+    self.Index = 1
+    for i, option in ipairs(options) do
+        if option.Value == default then
+            self.Index = i
+            break
+        end
+    end
+
+    self:_Paint(true)
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+
+    local lastWidth
+    self.Row:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+        if self._LayingOut then return end
+        local width = self.Row.AbsoluteSize.X
+        if width ~= lastWidth then
+            lastWidth = width
+            self:_Layout()
+        end
+    end)
+
+    self.Row:GetPropertyChangedSignal("Size"):Connect(function()
+        if self._AdjustingSize then return end
+        local h = self.WantH
+        if h and self.Row.Size.Y.Offset ~= h then
+            self._AdjustingSize = true
+            self.Row.Size = UDim2.new(1, 0, 0, h)
+            self._AdjustingSize = false
+        end
+    end)
+
+    self.Label:GetPropertyChangedSignal("Text"):Connect(function()
+        if not self._LayingOut then
+            self:_Layout()
+        end
+    end)
+
+    task.defer(function()
+        if self.Row and self.Row.Parent then
+            self:_Layout()
+        end
+    end)
+
+    return self
+end
+
+function Segmented:_Layout()
+    if self._LayingOut then return end
+    local row, bar, label, M = self.Row, self.Bar, self.Label, self.Root.Metrics
+    local buttons = self.Buttons
+    local count = #buttons
+    local width = row.AbsoluteSize.X
+    if width < 40 or count == 0 then return end
+
+    self._LayingOut = true
+
+    local size = M.Text - 2
+    local widths = table.create(count)
+    local total = 0
+    for i, button in ipairs(buttons) do
+        local w = math.ceil(TextWidth(button.Text, size, button.FontFace)) + 18
+        widths[i] = w
+        total += w
+    end
+
+    local labelWidth = math.ceil(TextWidth(label.Text, M.Text, label.FontFace)) + 12
+    local room = width - math.min(labelWidth, width * 0.4) - 6
+    local stacked = (total + 4) > room
+    local base = self.Base
+    local fieldH = M.Field + 2
+
+    self.WantH = stacked and (base + fieldH + 2) or nil
+    local barWidth = stacked and width or math.min(room, math.max(total + 4, width * 0.5))
+
+    self._AdjustingSize = true
+    if stacked then
+        label.AnchorPoint = Vector2.new(0, 0)
+        label.Position = UDim2.fromOffset(2, 0)
+        label.Size = UDim2.new(1, -8, 0, base)
+
+        bar.AnchorPoint = Vector2.new(0, 0)
+        bar.Position = UDim2.fromOffset(0, base - 2)
+        bar.Size = UDim2.new(1, 0, 0, fieldH)
+        row.Size = UDim2.new(1, 0, 0, base + fieldH + 2)
+    else
+        label.AnchorPoint = Vector2.new(0, 0.5)
+        label.Position = UDim2.new(0, 2, 0.5, 0)
+        label.Size = UDim2.new(1, -(barWidth + 10), 1, 0)
+
+        bar.AnchorPoint = Vector2.new(1, 0.5)
+        bar.Position = UDim2.new(1, 0, 0.5, 0)
+        bar.Size = UDim2.new(0, barWidth, 0, fieldH)
+        if self.Stacked then
+            row.Size = UDim2.new(1, 0, 0, base)
+        end
+    end
+    self._AdjustingSize = false
+    self.Stacked = stacked
+
+    local scaled = total > barWidth
+    local invTotal = total > 0 and (barWidth / total) or 0
+    local geo = table.create(count)
+    local x = 0
+    for i, button in ipairs(buttons) do
+        local w = widths[i] * invTotal
+        geo[i] = { x = x, w = w }
+        button.Position = UDim2.fromOffset(x, 0)
+        button.Size = UDim2.new(0, w, 1, 0)
+        button.TextScaled = scaled
+        if not scaled then
+            button.TextSize = size
+        end
+        x += w
+    end
+
+    self.Geo = geo
+    self:_Paint(true)
+    self._LayingOut = false
+end
+
+function Segmented:_Paint(instant)
+    local n = math.max(1, #self.Options)
+    local T = self.Root.Theme
+    local idx = self.Index
+    local g = self.Geo and self.Geo[idx]
+
+    if g then
+        Apply(self.Pill, {
+            Position = UDim2.fromOffset(g.x + 2, 2),
+            Size = UDim2.new(0, math.max(2, g.w - 4), 1, -4),
+        }, instant, 0.4)
+    else
+        Apply(self.Pill, {
+            Position = UDim2.new((idx - 1) / n, 2, 0, 2),
+        }, instant, 0.4)
+    end
+
+    for i, button in ipairs(self.Buttons) do
+        Apply(button, { TextColor3 = (i == idx) and T.OnAccent or T.SubText }, instant, 0.25)
+    end
+end
+
+function Segmented:_Restyle(instant)
+    self:_Paint(instant)
+end
+
+function Segmented:Get()
+    local option = self.Options[self.Index]
+    return option and option.Value
+end
+
+function Segmented:Set(value, silent)
+    for i, option in ipairs(self.Options) do
+        if option.Value == value then
+            if i == self.Index then return end
+            self.Index = i
+            self:_Paint()
+
+            if self.Flag then
+                Library.Flags[self.Flag] = value
+            end
+            if silent then return end
+
+            Fire("callback", self.Name, self.Callback, value)
+            for _, fn in ipairs(self.Listeners) do
+                Fire("callback", self.Name, fn, value)
+            end
+            return
+        end
+    end
+end
+
+function Segmented:OnChanged(fn)
+    local listeners = self.Listeners
+    listeners[#listeners + 1] = fn
+    return function()
+        for i = #listeners, 1, -1 do
+            if listeners[i] == fn then
+                table.remove(listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Segmented:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Segmented:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Segmented:SetDisabled(state)
+    local disabled = state == true
+    self.Disabled = disabled
+    for _, button in ipairs(self.Buttons) do
+        button.Active = not disabled
+    end
+    Tween(self.Label, { TextTransparency = disabled and 0.55 or 0 }, 0.2)
+    Tween(self.Bar, { BackgroundTransparency = disabled and 0.5 or 0 }, 0.2)
+end
+
+function Segmented:Destroy()
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// Progress \\--
+local Progress = {}
+Progress.__index = Progress
+
+function Progress.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Progress)
+    local M = root.Metrics
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Progress")
+
+    local minVal = tonumber(opts.Min) or 0
+    local maxVal = tonumber(opts.Max) or 100
+    self.Min, self.Max = minVal, maxVal
+
+    local span = maxVal - minVal
+    self.Span = span
+    self.InvSpan = span > 0 and (1 / span) or 0
+
+    self.Format = opts.Format
+    self.Suffix = opts.Suffix or ""
+    self.IsDefaultPercent = (minVal == 0 and maxVal == 100 and opts.Suffix == nil)
+
+    local digits = Decimals(span > 1 and 1 or 0.01)
+    self.Fmt = "%." .. digits .. "f"
+
+    local initial = tonumber(opts.Default)
+    if initial == nil then
+        initial = tonumber(opts.Value)
+    end
+    self.Value = math.clamp(initial or minVal, minVal, maxVal)
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row + 8, opts.LayoutOrder, 0.6)
+    self.Label.AnchorPoint = Vector2.new(0, 0)
+    self.Label.Position = UDim2.fromOffset(2, 3)
+    self.Label.Size = UDim2.new(0.62, -8, 0, M.Row - 8)
+
+    self.ValueLabel = Create("TextLabel", {
+        AnchorPoint = Vector2.new(1, 0),
+        Position = UDim2.new(1, -2, 0, 3),
+        Size = UDim2.new(0.38, -4, 0, M.Row - 8),
+        TextSize = M.Text - 1,
+        TextXAlignment = Enum.TextXAlignment.Right,
+        Fit = true,
+        Parent = self.Row,
+    })
+    root:Bind(self.ValueLabel, { TextColor3 = "SubText" })
+
+    local track = Create("Frame", {
+        Name = "Track",
+        AnchorPoint = Vector2.new(0, 1),
+        Position = UDim2.new(0, 2, 1, -5),
+        Size = UDim2.new(1, -4, 0, 5),
+        ClipsDescendants = true,
+        Parent = self.Row,
+    })
+    root:Bind(track, { BackgroundColor3 = "Elevated" })
+    Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
+    root:Stroke(track, "Stroke", 1, 0.3)
+
+    self.Fill = Create("Frame", {
+        Name = "Fill",
+        Size = UDim2.fromScale(0, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Gradient(self.Fill, "Flow", nil, { Sweep = 1.3, Range = 0.5 })
+
+    self:_Paint(true)
+    Register(root, self, opts.Flag)
+    return self
+end
+
+function Progress:_Fraction()
+    if self.Span <= 0 then
+        return 0
+    end
+    return math.clamp((self.Value - self.Min) * self.InvSpan, 0, 1)
+end
+
+function Progress:_Paint(instant)
+    local val = self.Value
+    local fraction = self:_Fraction()
+    local text
+
+    if self.Format then
+        local ok, result = pcall(self.Format, val, fraction)
+        text = ok and tostring(result) or tostring(val)
+    elseif self.IsDefaultPercent then
+        text = string.format("%d%%", math.floor(val + 0.5))
+    else
+        text = string.format(self.Fmt, val) .. self.Suffix
+    end
+
+    self.ValueLabel.Text = text
+    Apply(self.Fill, { Size = UDim2.fromScale(fraction, 1) }, instant, 0.45, Enum.EasingStyle.Quint)
+end
+
+function Progress:_Restyle() end
+
+function Progress:Get()
+    return self.Value
+end
+
+function Progress:Set(value, silent)
+    local num = tonumber(value)
+    local nextVal = math.clamp(num or self.Min, self.Min, self.Max)
+    if nextVal == self.Value then return end
+
+    self.Value = nextVal
+    self:_Paint(silent == true and false or false)
+
+    if self.Flag then
+        Library.Flags[self.Flag] = nextVal
+    end
+end
+
+function Progress:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Progress:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Progress:SetDisabled() end
+
+function Progress:Destroy()
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// Stepper \\--
+local Stepper = {}
+Stepper.__index = Stepper
+
+function Stepper.new(root, parent, opts)
+    opts = opts or {}
+    local self = setmetatable({}, Stepper)
+    local M = root.Metrics
+
+    self.Root = root
+    self.Name = tostring(opts.Name or "Stepper")
+    self.Callback = opts.Callback
+
+    local minVal = tonumber(opts.Min) or 0
+    local maxVal = tonumber(opts.Max) or 100
+    if maxVal < minVal then
+        maxVal = minVal
+    end
+    self.Min, self.Max = minVal, maxVal
+
+    local step = tonumber(opts.Step) or 1
+    if step <= 0 then
+        step = 1
+    end
+    self.Step = step
+    self.InvStep = 1 / step
+    self.Suffix = opts.Suffix or ""
+    self.Listeners = {}
+    self.Disabled = false
+    self.Hold = 0
+
+    local digits = Decimals(step)
+    self.Decimals = digits
+    self.Fmt = "%." .. digits .. "f"
+
+    local initial = opts.Default
+    if initial == nil then
+        initial = minVal
+    end
+    self.Value = self:_Clean(initial)
+
+    self.Row, self.Label = MakeRow(root, parent, self.Name, M.Row, opts.LayoutOrder, 0.5)
+
+    local h = M.Field
+    local group = Create("Frame", {
+        Name = "Group",
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -1, 0.5, 0),
+        Size = UDim2.new(0.5, -4, 0, h),
+        Parent = self.Row,
+    })
+    root:Bind(group, { BackgroundColor3 = "Elevated" })
+    root:Round(group, 0.6)
+    root:Stroke(group, "Stroke", 1, 0.1)
+    self.Group = group
+
+    local buttons = {}
+    local function makeButton(symbol, side, direction)
+        local delta = direction * step
+        local button = Create("TextButton", {
+            Text = symbol,
+            Font = Enum.Font.GothamBold,
+            TextSize = M.Text + 3,
+            AnchorPoint = Vector2.new(side, 0),
+            Position = UDim2.fromScale(side, 0),
+            Size = UDim2.new(0, h, 1, 0),
+            Parent = group,
+        })
+        root:Bind(button, { TextColor3 = "SubText" })
+
+        button.MouseEnter:Connect(function()
+            if not self.Disabled then
+                Tween(button, { TextColor3 = self.Root.Theme.Accent }, 0.15)
+            end
+        end)
+
+        button.MouseLeave:Connect(function()
+            self.Hold += 1
+            Tween(button, { TextColor3 = self.Root.Theme.SubText }, 0.2)
+        end)
+
+        button.MouseButton1Down:Connect(function()
+            if self.Disabled then return end
+            self.Hold += 1
+            local id = self.Hold
+            self:Set(self.Value + delta)
+
+            task.spawn(function()
+                task.wait(0.4)
+                local interval = 0.12
+                while self.Hold == id and not self.Disabled and group.Parent do
+                    self:Set(self.Value + delta)
+                    task.wait(interval)
+                    interval = math.max(0.03, interval * 0.9)
+                end
+            end)
+        end)
+
+        button.MouseButton1Up:Connect(function()
+            self.Hold += 1
+        end)
+
+        buttons[#buttons + 1] = button
+        return button
+    end
+
+    makeButton("-", 0, -1)
+    makeButton("+", 1, 1)
+    self.Buttons = buttons
+
+    self.ValueLabel = Create("TextLabel", {
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromScale(0.5, 0.5),
+        Size = UDim2.new(1, -h * 2, 1, 0),
+        TextSize = M.Text,
+        Fit = true,
+        Parent = group,
+    })
+    root:Bind(self.ValueLabel, { TextColor3 = "Text" })
+
+    self:_Paint()
+    Register(root, self, opts.Flag)
+    if opts.Disabled then
+        self:SetDisabled(true)
+    end
+    return self
+end
+
+function Stepper:_Clean(value)
+    local num = tonumber(value)
+    local clamped = math.clamp(num or self.Min, self.Min, self.Max)
+    local steps = math.floor((clamped - self.Min) * self.InvStep + 0.5)
+    local snapped = self.Min + steps * self.Step
+    local formatted = tonumber(string.format(self.Fmt, snapped)) or snapped
+    return math.clamp(formatted, self.Min, self.Max)
+end
+
+function Stepper:_Paint()
+    self.ValueLabel.Text = string.format(self.Fmt, self.Value) .. self.Suffix
+end
+
+function Stepper:_Restyle() end
+
+function Stepper:Get()
+    return self.Value
+end
+
+function Stepper:Set(value, silent)
+    local nextVal = self:_Clean(value)
+    if nextVal == self.Value then return end
+    self.Value = nextVal
+    self:_Paint()
+
+    if self.Flag then
+        Library.Flags[self.Flag] = nextVal
+    end
+    if silent then return end
+
+    Fire("callback", self.Name, self.Callback, nextVal)
+    for _, fn in ipairs(self.Listeners) do
+        Fire("callback", self.Name, fn, nextVal)
+    end
+end
+
+function Stepper:OnChanged(fn)
+    local listeners = self.Listeners
+    listeners[#listeners + 1] = fn
+    return function()
+        for i = #listeners, 1, -1 do
+            if listeners[i] == fn then
+                table.remove(listeners, i)
+                break
+            end
+        end
+    end
+end
+
+function Stepper:SetName(name)
+    self.Name = tostring(name)
+    self.Label.Text = self.Name
+end
+
+function Stepper:SetVisible(state)
+    self.Row.Visible = state == true
+end
+
+function Stepper:SetDisabled(state)
+    local disabled = state == true
+    self.Disabled = disabled
+    if disabled then
+        self.Hold += 1
+    end
+    for _, button in ipairs(self.Buttons) do
+        button.Active = not disabled
+        if disabled then
+            Tween(button, { TextColor3 = self.Root.Theme.SubText }, 0.2)
+        end
+    end
+    local alpha = disabled and 0.55 or 0
+    Tween(self.Label, { TextTransparency = alpha }, 0.2)
+    Tween(self.ValueLabel, { TextTransparency = alpha }, 0.2)
+end
+
+function Stepper:Destroy()
+    self.Hold += 1
+    Unregister(self.Root, self)
+    self.Row:Destroy()
+end
+
+--// Image Loader & Cache \\--
+Library.ImageCache = Library.ImageCache or {}
+local ImageWaiting = {}
+
+local function ImageKind(bytes)
+    if type(bytes) ~= "string" or #bytes < 3 then
+        return nil, "not a PNG or JPG image"
+    end
+    if #bytes >= 8 and string.sub(bytes, 1, 8) == "\137PNG\r\n\26\n" then
+        return "png"
+    end
+    if string.sub(bytes, 1, 3) == "\255\216\255" then
+        return "jpg"
+    end
+    if #bytes >= 12 and string.sub(bytes, 1, 4) == "RIFF" and string.sub(bytes, 9, 12) == "WEBP" then
+        return nil, "WEBP is not supported by Roblox, use PNG or JPG"
+    end
+    if string.sub(bytes, 1, 3) == "GIF" then
+        return nil, "GIF is not supported by Roblox, use PNG or JPG"
+    end
+    return nil, "not a PNG or JPG image"
+end
+
+function Library:LoadImage(source, done)
+    local callback = type(done) == "function" and done or nil
+
+    if type(source) == "number" then
+        local assetId = "rbxassetid://" .. tostring(source)
+        self.ImageCache[assetId] = assetId
+        if callback then callback(assetId) end
+        return
+    end
+
+    local key = tostring(source or "")
+    local cached = self.ImageCache[key]
+    if cached then
+        if callback then callback(cached) end
+        return
+    end
+
+    if key == "" then
+        if callback then callback(nil, "no image set") end
+        return
+    end
+
+    if string.match(key, "^rbxassetid://")
+        or string.match(key, "^rbxasset://")
+        or string.match(key, "^https?://[%w%.]*roblox%.com/asset") then
+        self.ImageCache[key] = key
+        if callback then callback(key) end
+        return
+    end
+
+    local waiting = ImageWaiting[key]
+    if waiting then
+        if callback then
+            waiting[#waiting + 1] = callback
+        end
+        return
+    end
+
+    waiting = callback and { callback } or {}
+    ImageWaiting[key] = waiting
+
+    local function finish(content, reason)
+        ImageWaiting[key] = nil
+        if content then
+            self.ImageCache[key] = content
+        end
+        for _, fn in ipairs(waiting) do
+            pcall(fn, content, reason)
+        end
+    end
+
+    task.spawn(function()
+        local hasAssetFn = (getcustomasset or getsynasset) ~= nil
+        if not (writefile and hasAssetFn) then
+            return finish(nil, "this executor has no writefile / getcustomasset")
+        end
+
+        local isUrl = string.match(key, "^https?://") ~= nil
+        local checkFile = isfile
+
+        if not isUrl then
+            if checkFile and checkFile(key) then
+                local asset = AssetOf(key)
+                return finish(asset, asset == nil and "getcustomasset failed" or nil)
+            end
+            return finish(nil, "file not found")
+        end
+
+        EnsureFolder("NutriexLibrary")
+        EnsureFolder("NutriexLibrary/cache")
+
+        local base = "NutriexLibrary/cache/img_" .. tostring(Hash(key))
+        if checkFile then
+            local pngPath = base .. ".png"
+            if checkFile(pngPath) then
+                local asset = AssetOf(pngPath)
+                if asset then
+                    return finish(asset)
+                end
+            end
+
+            local jpgPath = base .. ".jpg"
+            if checkFile(jpgPath) then
+                local asset = AssetOf(jpgPath)
+                if asset then
+                    return finish(asset)
+                end
+            end
+        end
+
+        local body, err = Http(key)
+        if not body then
+            return finish(nil, "download failed: " .. tostring(err))
+        end
+
+        local ext, why = ImageKind(body)
+        if not ext then
+            return finish(nil, why)
+        end
+
+        local outPath = base .. "." .. ext
+        local ok = pcall(writefile, outPath, body)
+        if not ok then
+            return finish(nil, "could not save the image")
+        end
+
+        local asset = AssetOf(outPath)
+        finish(asset, asset == nil and "getcustomasset failed" or nil)
+    end)
+end
+
+--// Section Extensions (Paragraph, Divider, Label, Button, Image/Collage, Collapse) \\--
+local Section = {}
+Section.__index = Section
+
+local CalloutPalette = {
+    Success = "Success",
+    Warning = "Warning",
+    Error = "Danger",
+}
+
+function Section:_Next()
+    local nextOrder = (self.Order or 0) + 1
+    self.Order = nextOrder
+    return nextOrder
+end
+
+function Section:_Add(ctor, opts, useClip)
+    local config = opts or {}
+    config.LayoutOrder = self:_Next()
+    if useClip then
+        return ctor(self.Root, self.Body, config, self.Clip)
+    end
+    return ctor(self.Root, self.Body, config)
+end
+
+function Section:AddDropdown(opts)
+    return self:_Add(Dropdown.new, opts, true)
+end
+
+function Section:AddToggle(opts)
+    return self:_Add(Toggle.new, opts, false)
+end
+
+function Section:AddSlider(opts)
+    return self:_Add(Slider.new, opts, true)
+end
+
+function Section:AddInput(opts)
+    return self:_Add(Input.new, opts, false)
+end
+
+function Section:AddKeybind(opts)
+    return self:_Add(Keybind.new, opts, false)
+end
+
+function Section:AddColorPicker(opts)
+    return self:_Add(ColorPicker.new, opts, true)
+end
+
+function Section:AddSegmented(opts)
+    return self:_Add(Segmented.new, opts, false)
+end
+
+function Section:AddProgress(opts)
+    return self:_Add(Progress.new, opts, false)
+end
+
+function Section:AddStepper(opts)
+    return self:_Add(Stepper.new, opts, false)
+end
+
+function Section:AddCallout(opts)
+    local config = opts
+    if type(config) == "string" then
+        config = { Content = config }
+    elseif type(config) ~= "table" then
+        config = {}
+    end
+
+    local root, M = self.Root, self.Root.Metrics
+    local key = CalloutPalette[config.Type or "Info"] or "Accent"
+
+    local card = Create("Frame", {
+        Name = "Callout",
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = self:_Next(),
+        BackgroundTransparency = 0.45,
+        Parent = self.Body,
+    })
+    root:Bind(card, { BackgroundColor3 = "Elevated" })
+    root:Round(card, 0.6)
+    root:Stroke(card, key, 1, 0.55)
+
+    local tint = Create("Frame", {
+        Name = "Tint",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundTransparency = 0.9,
+        ZIndex = 0,
+        Parent = card,
+    })
+    root:Bind(tint, { BackgroundColor3 = key })
+    root:Round(tint, 0.6)
+
+    local content = Create("Frame", {
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Parent = card,
+    }, {
+        Create("UIListLayout", {
+            Padding = UDim.new(0, 5),
+            SortOrder = Enum.SortOrder.LayoutOrder,
+        }),
+    })
+    Pad(content, 13, 10, 12, 11)
+
+    local hasTitle = config.Title ~= nil
+    local title = Create("TextLabel", {
+        Text = hasTitle and tostring(config.Title) or "",
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 1,
+        Visible = hasTitle,
+        Parent = content,
+    })
+    root:Bind(title, { TextColor3 = key })
+
+    local text = Create("TextLabel", {
+        Text = tostring(config.Content or ""),
+        TextSize = M.Text - 1,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 2,
+        RichText = config.RichText == true,
+        Parent = content,
+    })
+    root:Bind(text, { TextColor3 = "Text" })
+
+    return {
+        Instance = card,
+        Set = function(_, newTitle, newContent)
+            if not card.Parent then return end
+            if newContent == nil then
+                newContent, newTitle = newTitle, nil
+            end
+            if newTitle ~= nil then
+                local titleStr = tostring(newTitle)
+                if title.Text ~= titleStr then
+                    title.Text = titleStr
+                end
+                if not title.Visible then
+                    title.Visible = true
+                end
+            end
+            if newContent ~= nil then
+                local contentStr = tostring(newContent)
+                if text.Text ~= contentStr then
+                    text.Text = contentStr
+                end
+            end
+        end,
+    }
+end
+
+function Section:AddParagraph(opts)
+    local config = opts
+    if type(config) == "string" then
+        config = { Content = config }
+    elseif type(config) ~= "table" then
+        config = {}
+    end
+
+    local root, M = self.Root, self.Root.Metrics
+
+    local card = Create("Frame", {
+        Name = "Paragraph",
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = self:_Next(),
+        BackgroundTransparency = 0.4,
+        Parent = self.Body,
+    })
+    root:Bind(card, { BackgroundColor3 = "Elevated" })
+    root:Round(card, 0.6)
+    root:Stroke(card, "Stroke", 1, 0.35)
+
+    local content = Create("Frame", {
+        Name = "Content",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Parent = card,
+    }, {
+        Create("UIListLayout", { Padding = UDim.new(0, 5), SortOrder = Enum.SortOrder.LayoutOrder }),
+    })
+    Pad(content, 13, 10, 12, 11)
+
+    local bar = Create("Frame", {
+        Name = "Accent",
+        Position = UDim2.fromOffset(5, 10),
+        Size = UDim2.fromOffset(2, 16),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 2,
+        Parent = card,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Gradient(bar, "Soft", { Rotation = 90 })
+
+    content:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+        if not bar.Parent then return end
+        local h = math.max(10, math.floor(content.AbsoluteSize.Y - 20))
+        if bar.Size.Y.Offset ~= h then
+            bar.Size = UDim2.fromOffset(2, h)
+        end
+    end)
+
+    local hasTitle = config.Title ~= nil
+    local title = Create("TextLabel", {
+        Text = hasTitle and tostring(config.Title) or "",
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextWrapped = true,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 1,
+        Visible = hasTitle,
+        Parent = content,
+    })
+    root:Bind(title, { TextColor3 = "Text" })
+
+    local text = Create("TextLabel", {
+        Text = tostring(config.Content or ""),
+        TextSize = M.Text - 1,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 2,
+        RichText = config.RichText == true,
+        Parent = content,
+    })
+    root:Bind(text, { TextColor3 = "SubText" })
+
+    return {
+        Instance = card,
+        Set = function(_, newTitle, newContent)
+            if not card.Parent then return end
+            if newContent == nil then
+                newContent, newTitle = newTitle, nil
+            end
+            if newTitle ~= nil then
+                local tStr = tostring(newTitle)
+                if title.Text ~= tStr then title.Text = tStr end
+                if not title.Visible then title.Visible = true end
+            end
+            if newContent ~= nil then
+                local cStr = tostring(newContent)
+                if text.Text ~= cStr then text.Text = cStr end
+            end
+        end,
+    }
+end
+
+function Section:AddDivider()
+    local root = self.Root
+    local holder = Create("Frame", {
+        Name = "Divider",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 9),
+        LayoutOrder = self:_Next(),
+        Parent = self.Body,
+    })
+    local line = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.fromScale(0, 0.5),
+        Size = UDim2.new(1, 0, 0, 1),
+        BackgroundTransparency = 0.2,
+        Parent = holder,
+    })
+    root:Bind(line, { BackgroundColor3 = "Stroke" })
+    Create("UIGradient", {
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 1),
+            NumberSequenceKeypoint.new(0.2, 0),
+            NumberSequenceKeypoint.new(0.8, 0),
+            NumberSequenceKeypoint.new(1, 1),
+        }),
+        Parent = line,
+    })
+    return holder
+end
+
+function Section:AddLabel(text)
+    local root, M = self.Root, self.Root.Metrics
+    local label = Create("TextLabel", {
+        Text = tostring(text or ""),
+        TextSize = M.Text - 1,
+        TextWrapped = true,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextYAlignment = Enum.TextYAlignment.Top,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = self:_Next(),
+        Parent = self.Body,
+    })
+    root:Bind(label, { TextColor3 = "SubText" })
+    Pad(label, 4, 5, 4, 5)
+    return {
+        Instance = label,
+        Set = function(_, value)
+            if not label.Parent then return end
+            local str = tostring(value or "")
+            if label.Text ~= str then label.Text = str end
+        end,
+    }
+end
+
+function Section:AddButton(opts)
+    local config = opts or {}
+    local root, M = self.Root, self.Root.Metrics
+    local accent = config.Style == "Accent" or config.Accent == true
+    local height = M.Field + 4
+    local idleSize = UDim2.new(1, 0, 0, height)
+    local pressSize = UDim2.new(1, -6, 0, height - 2)
+    local btnName = tostring(config.Name or "Button")
+
+    local holder = Create("Frame", {
+        Name = "Button",
+        BackgroundTransparency = 1,
+        LayoutOrder = self:_Next(),
+        Size = UDim2.new(1, 0, 0, height + 6),
+        Parent = self.Body,
+    })
+
+    local button = Create("TextButton", {
+        Text = btnName,
+        TextSize = M.Text,
+        BackgroundTransparency = 0,
+        ClipsDescendants = true,
+        Fit = true,
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromScale(0.5, 0.5),
+        Size = idleSize,
+        Parent = holder,
+    })
+    root:Round(button, 0.6)
+    local stroke = root:Stroke(button, "Stroke", 1, 0.1)
+
+    if accent then
+        AccentFill(root, button, btnName, M.Text)
+        stroke.Transparency = 1
+    else
+        root:Bind(button, { BackgroundColor3 = "Elevated", TextColor3 = "Text" })
+    end
+
+    local shine = Create("Frame", {
+        Name = "Shine",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 2,
+        Parent = button,
+    })
+    root:Round(shine, 0.6)
+    local shineGradient = Create("UIGradient", {
+        Rotation = 20,
+        Offset = Vector2.new(-1, 0),
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 1),
+            NumberSequenceKeypoint.new(0.5, 0.86),
+            NumberSequenceKeypoint.new(1, 1),
+        }),
+        Parent = shine,
+    })
+
+    button.MouseEnter:Connect(function()
+        if not accent then
+            local T = self.Root.Theme
+            Tween(button, { BackgroundColor3 = T.Hover }, 0.22)
+            Tween(stroke, { Color = T.Accent }, 0.2)
+        end
+        shineGradient.Offset = Vector2.new(-1, 0)
+        Tween(shineGradient, { Offset = Vector2.new(1, 0) }, 0.8)
+    end)
+
+    button.MouseLeave:Connect(function()
+        if not accent then
+            local T = self.Root.Theme
+            Tween(button, { BackgroundColor3 = T.Elevated }, 0.2)
+            Tween(stroke, { Color = T.Stroke }, 0.2)
+        end
+        Tween(button, { Size = idleSize }, 0.3)
+    end)
+
+    button.MouseButton1Down:Connect(function()
+        Tween(button, { Size = pressSize }, 0.12)
+    end)
+
+    button.MouseButton1Up:Connect(function()
+        Tween(button, { Size = idleSize }, 0.4)
+    end)
+
+    button.Activated:Connect(function()
+        Fire("button", btnName, config.Callback)
+    end)
+
+    return button
+end
+
+local ImageFormats = {
+    horizontal = { ratio = 16 / 9, width = 1 },
+    vertical = { ratio = 3 / 4, width = 0.6 },
+    square = { ratio = 1, width = 0.72 },
+}
+
+local FormatAlias = {
+    horizontal = "horizontal", wide = "horizontal", banner = "horizontal", landscape = "horizontal", ["16:9"] = "horizontal",
+    vertical = "vertical", tall = "vertical", portrait = "vertical", ["3:4"] = "vertical", ["9:16"] = "vertical",
+    square = "square", ["1:1"] = "square",
+}
+
+local FitMap = {
+    crop = Enum.ScaleType.Crop,
+    fit = Enum.ScaleType.Fit,
+    stretch = Enum.ScaleType.Stretch,
+}
+
+local function CollageLayout(n, aspect)
+    if n <= 1 then return { { 0, 0, 1, 1 } } end
+    local wide, tall = aspect > 1.2, aspect < 0.85
+    if n == 2 then
+        if tall then return { { 0, 0, 1, 0.5 }, { 0, 0.5, 1, 0.5 } } end
+        return { { 0, 0, 0.5, 1 }, { 0.5, 0, 0.5, 1 } }
+    end
+    if n == 3 then
+        if tall then return { { 0, 0, 1, 0.56 }, { 0, 0.56, 0.5, 0.44 }, { 0.5, 0.56, 0.5, 0.44 } } end
+        return { { 0, 0, 0.56, 1 }, { 0.56, 0, 0.44, 0.5 }, { 0.56, 0.5, 0.44, 0.5 } }
+    end
+    if n == 5 then
+        if wide then
+            return { { 0, 0, 0.4, 1 }, { 0.4, 0, 0.3, 0.5 }, { 0.7, 0, 0.3, 0.5 }, { 0.4, 0.5, 0.3, 0.5 }, { 0.7, 0.5, 0.3, 0.5 } }
+        elseif tall then
+            return { { 0, 0, 1, 0.4 }, { 0, 0.4, 0.5, 0.3 }, { 0.5, 0.4, 0.5, 0.3 }, { 0, 0.7, 0.5, 0.3 }, { 0.5, 0.7, 0.5, 0.3 } }
+        end
+        return { { 0, 0, 0.5, 0.5 }, { 0.5, 0, 0.5, 0.5 }, { 0, 0.5, 1 / 3, 0.5 }, { 1 / 3, 0.5, 1 / 3, 0.5 }, { 2 / 3, 0.5, 1 / 3, 0.5 } }
+    end
+
+    local rows = math.max(1, math.min(n, math.floor(math.sqrt(n / aspect) + 0.5)))
+    local base, extra = math.floor(n / rows), n % rows
+    local rects = table.create(n)
+    local index = 0
+    for r = 1, rows do
+        local count = base + ((r > rows - extra) and 1 or 0)
+        local invCount = 1 / count
+        local invRows = 1 / rows
+        local y = (r - 1) * invRows
+        for c = 1, count do
+            index += 1
+            rects[index] = { (c - 1) * invCount, y, invCount, invRows }
+        end
+    end
+    return rects
+end
+
+local MAX_TILES = 9
+
+local function ImageTile(root, parent, mult)
+    local M = root.Metrics
+    local tile = Create("TextButton", {
+        Name = "Tile",
+        BackgroundTransparency = 0,
+        ClipsDescendants = true,
+        Parent = parent,
+    })
+    root:Bind(tile, { BackgroundColor3 = "Elevated" })
+    if mult and mult > 0 then root:Round(tile, mult) end
+
+    local stroke = root:Stroke(tile, "Stroke", 1, 0.65)
+    local shimmer = Create("Frame", {
+        Name = "Shimmer",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 1,
+        Parent = tile,
+    })
+    local shimmerGradient = Create("UIGradient", {
+        Rotation = 20,
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 1),
+            NumberSequenceKeypoint.new(0.5, 0.88),
+            NumberSequenceKeypoint.new(1, 1),
+        }),
+        Parent = shimmer,
+    })
+    local shimmerEntry = root:Animate(shimmerGradient, { Sweep = 2.2, Range = 1 })
+
+    local image = Create("ImageLabel", {
+        Name = "Image",
+        Size = UDim2.fromScale(1, 1),
+        ImageTransparency = 1,
+        ScaleType = Enum.ScaleType.Crop,
+        ZIndex = 2,
+        Parent = tile,
+    })
+
+    local note = Create("TextLabel", {
+        Name = "Note",
+        Text = "",
+        TextSize = M.Text - 2,
+        TextWrapped = true,
+        Visible = false,
+        ZIndex = 3,
+        Size = UDim2.new(1, -16, 1, -8),
+        Position = UDim2.fromOffset(8, 4),
+        Parent = tile,
+    })
+    root:Bind(note, { TextColor3 = "Muted" })
+
+    local over = Create("TextLabel", {
+        Name = "More",
+        Text = "",
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text + 4,
+        TextColor3 = Color3.new(1, 1, 1),
+        Visible = false,
+        BackgroundTransparency = 0.45,
+        BackgroundColor3 = Color3.new(0, 0, 0),
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 4,
+        Parent = tile,
+    })
+
+    local control = {
+        Tile = tile,
+        Image = image,
+        Stroke = stroke,
+        Source = nil,
+        Fit = nil,
+        Token = 0,
+        Failed = false,
+    }
+
+    function control:Cancel()
+        self.Token += 1
+        shimmerEntry.On = false
+        shimmer.Visible = false
+    end
+
+    function control:Load(source, scaleType)
+        self.Source = source
+        self.Failed = false
+        self.Token += 1
+        local token = self.Token
+
+        if scaleType then
+            image.ScaleType = scaleType
+        end
+        note.Visible = false
+        shimmer.Visible = true
+        shimmerEntry.On = true
+        Tween(image, { ImageTransparency = 1 }, 0.1)
+
+        Library:LoadImage(source, function(content, reason)
+            if token ~= self.Token or not tile.Parent then return end
+            shimmerEntry.On = false
+            if content then
+                image.Image = content
+                shimmer.Visible = false
+                Tween(image, { ImageTransparency = 0 }, 0.6)
+            else
+                shimmer.Visible = false
+                note.Text = "Couldn't load image\n" .. tostring(reason or "")
+                note.Visible = true
+                self.Failed = true
+            end
+        end)
+    end
+
+    function control:SetMore(count)
+        local hasMore = count ~= nil and count > 0
+        over.Visible = hasMore
+        over.Text = hasMore and ("+" .. tostring(count)) or ""
+    end
+
+    tile.MouseEnter:Connect(function()
+        Tween(stroke, { Transparency = 0.2 }, 0.2)
+    end)
+
+    tile.MouseLeave:Connect(function()
+        Tween(stroke, { Transparency = 0.65 }, 0.25)
+    end)
+
+    return control
+end
+
+function Section:AddImage(source, format)
+    local opts
+    if type(source) == "table" and (source.Url or source.Urls or source.Image or source.Format or source.Caption or source.Ratio) then
+        opts = source
+    else
+        opts = { Url = source, Format = format }
+        if type(source) == "table" then
+            opts.Urls, opts.Url = source, nil
+        end
+    end
+    if opts.Image and not opts.Url then
+        opts.Url = opts.Image
+    end
+
+    local root, M = self.Root, self.Root.Metrics
+
+    local holder = Create("Frame", {
+        Name = "Image",
+        BackgroundTransparency = 1,
+        LayoutOrder = self:_Next(),
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Parent = self.Body,
+    }, {
+        Create("UIListLayout", {
+            Padding = UDim.new(0, 5),
+            SortOrder = Enum.SortOrder.LayoutOrder,
+            HorizontalAlignment = Enum.HorizontalAlignment.Center,
+        }),
+    })
+    Pad(holder, 0, 3, 0, 3)
+
+    local row = Create("Frame", {
+        Name = "Row",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 120),
+        LayoutOrder = 1,
+        Parent = holder,
+    })
+
+    local frame = Create("Frame", {
+        Name = "Frame",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(0.5, 0),
+        Position = UDim2.fromScale(0.5, 0),
+        Parent = row,
+    })
+
+    local gap = 3
+    local halfGap = gap * 0.5
+    local tilesHolder = Create("Frame", {
+        Name = "Tiles",
+        BackgroundTransparency = 1,
+        Position = UDim2.fromOffset(-halfGap, -halfGap),
+        Size = UDim2.new(1, gap, 1, gap),
+        Parent = frame,
+    })
+
+    local cornerMult = tonumber(opts.Corner) or 0
+    local border = Create("Frame", {
+        Name = "Border",
+        BackgroundTransparency = 1,
+        Size = UDim2.fromScale(1, 1),
+        ZIndex = 8,
+        Active = false,
+        Parent = frame,
+    })
+    if cornerMult > 0 then root:Round(border, cornerMult) end
+
+    local borderStroke = Create("UIStroke", {
+        Thickness = 1.75,
+        Transparency = 0.15,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = border,
+    })
+    root:Gradient(borderStroke, "Rim", nil, { Spin = 30 })
+
+    local hasCaption = opts.Caption ~= nil
+    local caption = Create("TextLabel", {
+        Name = "Caption",
+        Text = hasCaption and tostring(opts.Caption) or "",
+        TextSize = M.Text - 2,
+        TextWrapped = true,
+        Visible = hasCaption,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = 2,
+        Parent = holder,
+    })
+    root:Bind(caption, { TextColor3 = "SubText" })
+
+    local object = { Instance = holder, Tiles = {}, Opts = opts }
+    local state = {
+        format = "horizontal",
+        ratio = 16 / 9,
+        width = 1,
+        urls = {},
+        fit = Enum.ScaleType.Crop,
+        callback = opts.Callback,
+    }
+
+    local function resolveFormat(name)
+        local key = string.lower(tostring(name or "horizontal"))
+        local f = FormatAlias[key] or "horizontal"
+        local spec = ImageFormats[f]
+        state.format = f
+        state.ratio = opts.Ratio or spec.ratio
+        state.width = opts.Width or spec.width
+    end
+
+    local function layout()
+        if not row.Parent then return end
+        local available = row.AbsoluteSize.X
+        if available < 20 then
+            available = M.Width - 2 * (M.Pad + 10)
+        end
+        local w = math.floor(available * state.width)
+        local h = math.floor(w / state.ratio + 0.5)
+        frame.Size = UDim2.fromOffset(w, h)
+        if row.Size.Y.Offset ~= h then
+            row.Size = UDim2.new(1, 0, 0, h)
+        end
+    end
+
+    row:GetPropertyChangedSignal("AbsoluteSize"):Connect(layout)
+
+    local function place()
+        local totalUrls = #state.urls
+        local count = math.min(totalUrls, MAX_TILES)
+        local activeSlots = math.max(count, 1)
+        local rects = CollageLayout(activeSlots, state.ratio)
+        local hidden = totalUrls - count
+
+        for i = 1, activeSlots do
+            local tile = object.Tiles[i]
+            if not tile then
+                tile = ImageTile(root, tilesHolder, cornerMult)
+                local idx = i
+                tile.Tile.Activated:Connect(function()
+                    if state.callback then
+                        Fire("image", "AddImage", state.callback, tile.Source, idx)
+                    end
+                end)
+                object.Tiles[i] = tile
+            end
+
+            local r = rects[i]
+            tile.Tile.Visible = true
+            tile.Tile.Position = UDim2.new(r[1], halfGap, r[2], halfGap)
+            tile.Tile.Size = UDim2.new(r[3], -gap, r[4], -gap)
+
+            local nextSource = state.urls[i]
+            if tile.Source ~= nextSource or tile.Fit ~= state.fit then
+                tile.Fit = state.fit
+                tile:Load(nextSource, state.fit)
+            end
+            tile:SetMore((i == count and hidden > 0) and hidden or nil)
+        end
+
+        for i = activeSlots + 1, #object.Tiles do
+            local extraTile = object.Tiles[i]
+            extraTile:Cancel()
+            extraTile.Tile.Visible = false
+            extraTile.Source = nil
+        end
+
+        layout()
+    end
+
+    function object:Set(url, newFormat)
+        state.urls = { url }
+        if newFormat then resolveFormat(newFormat) end
+        place()
+        return self
+    end
+
+    function object:Collage(urls, newFormat)
+        if type(urls) == "table" then
+            local copy = table.create(#urls)
+            for i, u in ipairs(urls) do copy[i] = u end
+            state.urls = copy
+        else
+            state.urls = { urls }
+        end
+        if newFormat then resolveFormat(newFormat) end
+        place()
+        return self
+    end
+
+    function object:SetFormat(newFormat)
+        resolveFormat(newFormat)
+        place()
+        return self
+    end
+
+    function object:SetCaption(text)
+        local hasText = text ~= nil and tostring(text) ~= ""
+        caption.Text = hasText and tostring(text) or ""
+        caption.Visible = hasText
+        return self
+    end
+
+    function object:OnClick(fn)
+        state.callback = fn
+        return self
+    end
+
+    function object:SetVisible(on)
+        holder.Visible = on == true
+        return self
+    end
+
+    function object:Destroy()
+        for _, tile in ipairs(object.Tiles) do
+            tile:Cancel()
+        end
+        holder:Destroy()
+    end
+
+    resolveFormat(opts.Format)
+    local fitKey = string.lower(tostring(opts.Fit or "crop"))
+    state.fit = FitMap[fitKey] or Enum.ScaleType.Crop
+
+    if opts.Urls then
+        local initialUrls = table.create(#opts.Urls)
+        for i, u in ipairs(opts.Urls) do initialUrls[i] = u end
+        state.urls = initialUrls
+    elseif opts.Url ~= nil then
+        state.urls = { opts.Url }
+    end
+
+    place()
+    return object
+end
+
+function Section:AddCollage(urls, format)
+    if type(urls) == "table" and (urls.Urls or urls.Url or urls.Format) then
+        return self:AddImage(urls)
+    end
+    local list = type(urls) == "table" and urls or { urls }
+    return self:AddImage({ Urls = list, Format = format })
+end
+
+function Section:SetCollapsed(state, instant)
+    if not self.Collapsible and state then return end
+    self.Expanded = not state
+    self.Root:CloseDropdown()
+    Tween(self.ChevronHolder, { Rotation = self.Expanded and 180 or 0 }, instant and 0 or 0.3)
+    self:_Sync(not instant)
+end
+
+function Section:Toggle()
+    self:SetCollapsed(self.Expanded)
+end
+
+function Section:_Sync(animate)
+    if not self.Clipper or not self.Clipper.Parent then return end
+    local target = self.Expanded and self.Body.AbsoluteSize.Y or 0
+    if animate then
+        self.Animating = os.clock() + 0.44
+        Tween(self.Clipper, { Size = UDim2.new(1, 0, 0, target) }, 0.4, Enum.EasingStyle.Quint)
+        task.delay(0.46, function()
+            if self.Clipper and self.Clipper.Parent then
+                self:_Sync(false)
+            end
+        end)
+    else
+        self.Clipper.Size = UDim2.new(1, 0, 0, target)
+    end
+end
+
+--// Dock \\--
+local Dock = {}
+Dock.__index = Dock
+
+local EdgeInward = {
+    Left = Vector2.new(1, 0),
+    Right = Vector2.new(-1, 0),
+    Top = Vector2.new(0, 1),
+    Bottom = Vector2.new(0, -1),
+}
+
+local EdgeList = { "Left", "Right", "Top", "Bottom" }
+
+local function ScreenSize(root)
+    local size = root.Gui.AbsoluteSize
+    if size.X < 10 or size.Y < 10 then
+        local camera = workspace.CurrentCamera
+        return camera and camera.ViewportSize or Vector2.new(1280, 720)
+    end
+    return size
+end
+
+function Dock.new(seed)
+    local self = setmetatable({}, Dock)
+    local root = Root.new({
+        Theme = seed.Root.ThemeName,
+        Corner = seed.Root.CornerName,
+        Mobile = seed.Root.Mobile,
+        Animated = seed.Root.Animated,
+    })
+    root.Gui.DisplayOrder = 1001
+    local M = root.Metrics
+    local cfg = seed.SwipeCfg or {}
+
+    self.Root = root
+    self.Rows = {}
+    self.Open = false
+    self.Tick = 0
+    self.RowH = M.Item + 6
+    self.PW = root.Mobile and 216 or 204
+
+    self.T, self.TH = 5, 7
+    self.L = 134
+    self.LH = self.L + 14
+    self.Pad = root.Mobile and 20 or 12
+    self.Gap = 7
+    self.Peel, self.PeelTarget, self.PeelVel = 0, 0, 0
+    self.TopExtra = root.Mobile and 34 or 48
+    self.Edge = EdgeInward[cfg.Edge] and cfg.Edge or "Bottom"
+    self.Along = math.clamp(tonumber(cfg.Along) or 0.5, 0, 1)
+    self.Vertical = self.Edge == "Left" or self.Edge == "Right"
+
+    local hit = Create("TextButton", {
+        Name = "Swipebar",
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        BackgroundTransparency = 1,
+        ZIndex = 40,
+        Visible = false,
+        Parent = root.Gui,
+    })
+    self.Fab = hit
+
+    local holder = Create("Frame", {
+        Name = "Handle",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromScale(0.5, 0.5),
+        ZIndex = 41,
+        Parent = hit,
+    })
+    self.PillHolder = holder
+    self.Shadow = root:Shadow(holder, 0.9, 9)
+
+    local pill = Create("Frame", {
+        Name = "Pill",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundTransparency = 0.4,
+        ZIndex = 42,
+        Parent = holder,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Bind(pill, { BackgroundColor3 = "Background" })
+    self.Pill = pill
+
+    self.PillStroke = Create("UIStroke", {
+        Thickness = 1.25,
+        Transparency = 0.5,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = pill,
+    })
+    root:Gradient(self.PillStroke, "Metal", nil, { Spin = 24 })
+
+    local glow = Create("Frame", {
+        Name = "Glow",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 0.82,
+        ZIndex = 43,
+        Parent = pill,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    self.Glow = glow
+    self.GlowGradient, self.GlowEntry = root:Gradient(glow, "Flow", { Rotation = 90 }, { Sweep = 1.1, Range = 0.5, Axis = "Y" })
+
+    local panel = Create("CanvasGroup", {
+        Name = "Panel",
+        Size = UDim2.fromOffset(self.PW, 80),
+        GroupTransparency = 1,
+        Visible = false,
+        ZIndex = 62,
+        Parent = root.Gui,
+    })
+    root:Bind(panel, { BackgroundColor3 = "Background" })
+    panel.BackgroundTransparency = math.min(root.Alpha.Popup, 0.1)
+    root:Round(panel, 0.9)
+    self.PanelScale = Create("UIScale", { Scale = 0.94, Parent = panel })
+
+    self.PanelStroke = Create("UIStroke", {
+        Thickness = 1.25,
+        Transparency = 1,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = panel,
+    })
+    root:Gradient(self.PanelStroke, "Metal", nil, { Spin = 30 })
+    self.Panel = panel
+
+    local head = Create("TextLabel", {
+        Text = "WINDOWS",
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text - 3,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        Position = UDim2.fromOffset(14, 6),
+        Size = UDim2.new(1, -28, 0, 18),
+        Parent = panel,
+    })
+    root:Bind(head, { TextColor3 = "SubText" })
+
+    self.List = Create("Frame", {
+        Name = "List",
+        BackgroundTransparency = 1,
+        Position = UDim2.fromOffset(6, 26),
+        Size = UDim2.new(1, -12, 0, 0),
+        Parent = panel,
+    }, { Create("UIListLayout", { Padding = UDim.new(0, 2), SortOrder = Enum.SortOrder.LayoutOrder }) })
+
+    local footer = Create("TextButton", {
+        Name = "Footer",
+        AnchorPoint = Vector2.new(0.5, 1),
+        Position = UDim2.new(0.5, 0, 1, -6),
+        Size = UDim2.new(1, -12, 0, 26),
+        BackgroundTransparency = 0,
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text - 2,
+        Parent = panel,
+    })
+    root:Bind(footer, { BackgroundColor3 = "Elevated", TextColor3 = "Accent" })
+    root:Round(footer, 0.6)
+    root:Stroke(footer, "Stroke", 1, 0.2)
+
+    footer.MouseEnter:Connect(function()
+        Tween(footer, { BackgroundColor3 = self.Root.Theme.Hover }, 0.15)
+    end)
+
+    footer.MouseLeave:Connect(function()
+        Tween(footer, { BackgroundColor3 = self.Root.Theme.Elevated }, 0.2)
+    end)
+
+    footer.Activated:Connect(function()
+        local anyHidden = false
+        for _, w in ipairs(Library.Windows) do
+            if not w.Visible then
+                anyHidden = true
+                break
+            end
+        end
+        for _, w in ipairs(Library.Windows) do
+            if anyHidden then w:Show() else w:Hide() end
+        end
+    end)
+    self.Footer = footer
+
+    root:Connect(root.Catcher.InputBegan, function(input)
+        if IsPointerDown(input) and self.Open then
+            self:SetOpen(false)
+        end
+    end)
+
+    root:Connect(UserInputService.InputBegan, function(input)
+        if input.KeyCode == Enum.KeyCode.Escape and self.Open then
+            self:SetOpen(false)
+        end
+    end)
+
+    self:_OrientHit()
+    self.Goal = self:_Anchor(self.Edge, self.Along)
+    self.Pos = self.Goal
+    hit.Position = UDim2.fromOffset(math.round(self.Goal.X), math.round(self.Goal.Y))
+    self:_PaintPill(true)
+
+    self.SX = NewSpring(self.Goal.X, 26, 1)
+    self.SY = NewSpring(self.Goal.Y, 26, 1)
+
+    root:Connect(RunService.RenderStepped, function(dt)
+        if not hit.Parent then return end
+        dt = math.min(dt, 1 / 20)
+        if self.SpringOn then self:_Spring(dt) end
+
+        if self.Dragging then
+            return
+        end
+
+        local sx, sy = self.SX, self.SY
+        local goal = self.Goal
+        sx.g, sy.g = goal.X, goal.Y
+        local w = self.Held and 34 or 18
+        sx.w, sy.w = w, w
+
+        local dx = sx.g - sx.x
+        local dy = sy.g - sy.y
+        local speed = math.abs(sx.v) + math.abs(sy.v)
+
+        if math.abs(dx) < 0.15 and math.abs(dy) < 0.15 and speed < 2 then
+            sx.x, sy.x, sx.v, sy.v = sx.g, sy.g, 0, 0
+            self.Pos = Vector2.new(sx.x, sy.y)
+            hit.Position = UDim2.fromOffset(math.round(sx.x), math.round(sy.y))
+            return
+        end
+
+        StepSpring(sx, dt)
+        StepSpring(sy, dt)
+        self.Pos = Vector2.new(sx.x, sy.y)
+        hit.Position = UDim2.fromOffset(math.round(sx.x), math.round(sy.y))
+    end)
+
+    local lastVp = ScreenSize(self.Root)
+    root:Connect(root.Gui:GetPropertyChangedSignal("AbsoluteSize"), function()
+        local nowVp = ScreenSize(self.Root)
+        if math.abs(nowVp.X - lastVp.X) < 2 and math.abs(nowVp.Y - lastVp.Y) < 2 then
+            return
+        end
+        lastVp = nowVp
+        if not self.Dragging and not self.Held then
+            self.Goal = self:_Anchor(self.Edge, self.Along)
+        end
+        if self.Open then self:_Place() end
+    end)
+
+    local drag = { active = false, input = nil }
+    local COMMIT = root.Mobile and 34 or 28
+    local FLICK = 520
+
+    local function finishDrag()
+        if not drag.active then return end
+        local mode = drag.mode
+        local n = drag.n or 0
+        local vel = drag.vel or 0
+
+        drag.active = false
+        drag.input = nil
+        self.Held = false
+        self.Dragging = false
+
+        if mode == nil then
+            self:_Click()
+        elseif mode == "swipe" then
+            if n >= COMMIT or vel >= FLICK then
+                self:_Reveal(true)
+            elseif n <= -COMMIT * 0.6 or vel <= -FLICK then
+                self:_Reveal(false)
+            end
+        end
+
+        self.PeelTarget = 0
+        self.SpringOn = true
+        self.Goal = self:_Anchor(self.Edge, self.Along)
+        self:_PaintPill(false)
+        self:_Wake()
+    end
+
+    hit.MouseEnter:Connect(function()
+        self.Hover = true
+        self:_PaintPill(false)
+        self:_PaintState()
+    end)
+
+    hit.MouseLeave:Connect(function()
+        self.Hover = false
+        self:_PaintPill(false)
+        self:_Wake()
+    end)
+
+    hit.InputBegan:Connect(function(input)
+        if not IsPointerDown(input) or drag.active then return end
+        local now = os.clock()
+        drag.active = true
+        drag.input = input
+        drag.mode = nil
+        drag.n = 0
+        drag.vel = 0
+        drag.start = Vector2.new(input.Position.X, input.Position.Y)
+        drag.grab = self.Pos
+        drag.t = now
+        drag.s0 = 0
+        drag.t0 = now
+        self.Held = true
+        self:_PaintPill(false)
+        self:_PaintState()
+
+        local changedConn
+        local endedConn
+
+        local function cleanup()
+            if changedConn then changedConn:Disconnect() changedConn = nil end
+            if endedConn then endedConn:Disconnect() endedConn = nil end
+            finishDrag()
+        end
+
+        changedConn = input.Changed:Connect(function()
+            if input.UserInputState == Enum.UserInputState.End or input.UserInputState == Enum.UserInputState.Cancel then
+                cleanup()
+            end
+        end)
+
+        endedConn = UserInputService.InputEnded:Connect(function(endInput)
+            if endInput == input then
+                cleanup()
+            end
+        end)
+    end)
+
+    root:Connect(UserInputService.InputChanged, function(input)
+        if not drag.active or input ~= drag.input or not IsPointerMove(input) then return end
+        local currentPos = Vector2.new(input.Position.X, input.Position.Y)
+        local delta = currentPos - drag.start
+        local inward = EdgeInward[self.Edge]
+        local n = delta.X * inward.X + delta.Y * inward.Y
+        local a = self.Vertical and delta.Y or delta.X
+
+        if not drag.mode and delta.Magnitude > 8 then
+            local lifted = (os.clock() - drag.t) >= 0.25
+            drag.mode = (lifted or math.abs(a) > math.abs(n) * 1.25) and "slide" or "swipe"
+            if drag.mode == "slide" then
+                self.Dragging = true
+                if self.Open then self:SetOpen(false) end
+            else
+                self.SpringOn = true
+            end
+        end
+
+        if drag.mode == "slide" then
+            local targetPos = drag.grab + delta
+            local edge, along = self:_Resolve(targetPos)
+            if edge ~= self.Edge then
+                self.Edge = edge
+                self:_OrientHit()
+                self:_PaintPill(false)
+            end
+            self.Along = along
+            self.Goal = self:_Anchor(edge, along)
+        elseif drag.mode == "swipe" then
+            local now = os.clock()
+            local dt = math.max(0.001, now - drag.t0)
+            if dt >= 0.04 then
+                drag.vel = drag.vel * 0.5 + ((n - drag.s0) / dt) * 0.5
+                drag.s0 = n
+                drag.t0 = now
+            end
+            drag.n = n
+            local R = n >= 0 and 40 or 12
+            self.PeelTarget = (n >= 0 and 1 or -1) * R * (1 - math.exp(-math.abs(n) / R))
+            self.Glow.BackgroundTransparency = 0.6 - 0.5 * math.clamp(n / COMMIT, 0, 1)
+        end
+    end)
+
+    self:_Wake()
+    return self
+end
+
+function Dock:_Anchor(edge, along)
+    local vp = ScreenSize(self.Root)
+    local half = self.LH * 0.5 + 12
+    local inset = self.Gap + self.TH * 0.5
+    local clampedAlong = math.clamp(along, 0, 1)
+
+    if edge == "Left" or edge == "Right" then
+        local top = half + (self.TopExtra or 0)
+        local y = top + clampedAlong * math.max(0, vp.Y - half - top)
+        return Vector2.new(edge == "Left" and inset or (vp.X - inset), y)
+    end
+
+    local x = half + clampedAlong * math.max(0, vp.X - half * 2)
+    local y = edge == "Top" and (inset + self.TopExtra) or (vp.Y - inset)
+    return Vector2.new(x, y)
+end
+
+function Dock:_Resolve(p)
+    local vp = ScreenSize(self.Root)
+    local d = {
+        Left = p.X,
+        Right = vp.X - p.X,
+        Top = p.Y - self.TopExtra,
+        Bottom = vp.Y - p.Y,
+    }
+    d[self.Edge] = d[self.Edge] - 80
+
+    local best, bestD = self.Edge, math.huge
+    for _, edge in ipairs(EdgeList) do
+        local dist = d[edge]
+        if dist < bestD then
+            best, bestD = edge, dist
+        end
+    end
+
+    local half = self.LH * 0.5 + 12
+    local along
+    if best == "Left" or best == "Right" then
+        local top = half + self.TopExtra
+        along = (p.Y - top) / math.max(1, vp.Y - half - top)
+    else
+        along = (p.X - half) / math.max(1, vp.X - half * 2)
+    end
+
+    return best, math.clamp(along, 0, 1)
+end
+
+function Dock:_OrientHit()
+    local vertical = (self.Edge == "Left" or self.Edge == "Right")
+    self.Vertical = vertical
+    local w, h = self.TH + self.Pad * 2, self.LH + self.Pad * 2
+    self.Fab.Size = vertical and UDim2.fromOffset(w, h) or UDim2.fromOffset(h, w)
+    self.GlowGradient.Rotation = vertical and 90 or 0
+    if self.GlowEntry then
+        self.GlowEntry.Axis = vertical and "Y" or "X"
+    end
+end
+
+function Dock:_PaintPill(instant)
+    local big = self.Hover or self.Held or self.Open
+    local peel = self.Peel or 0
+    local T = big and self.TH or self.T
+    local L = (big and self.LH or self.L) + math.abs(peel) * 0.6
+    local size = self.Vertical and Vector2.new(T, L) or Vector2.new(L, T)
+    local off = EdgeInward[self.Edge] * (-(self.TH - T) * 0.5 + peel)
+
+    Apply(self.PillHolder, {
+        Size = UDim2.fromOffset(size.X, size.Y),
+        Position = UDim2.new(0.5, off.X, 0.5, off.Y),
+    }, instant or self.SpringOn, 0.45)
+end
+
+function Dock:_Spring(dt)
+    local sp = self.PeelSpring
+    if not sp then
+        sp = NewSpring(0, 20, 0.7)
+        self.PeelSpring = sp
+    end
+    sp.x = self.Peel or 0
+    sp.v = self.PeelVel or 0
+    sp.g = self.PeelTarget or 0
+
+    if self.Held then
+        sp.w, sp.z = 36, 1
+    else
+        sp.w, sp.z = 19, 0.66
+    end
+
+    local n = math.max(1, math.ceil(dt / (1 / 240)))
+    local h = dt / n
+    local k = sp.w * sp.w
+    local c = 2 * sp.z * sp.w
+
+    for _ = 1, n do
+        sp.v = sp.v + (-k * (sp.x - sp.g) - c * sp.v) * h
+        sp.x = sp.x + sp.v * h
+    end
+
+    local settled = not self.Held and math.abs(sp.x - sp.g) < 0.04 and math.abs(sp.v) < 0.4
+    if settled then
+        sp.x, sp.v, self.SpringOn = sp.g, 0, false
+    end
+
+    self.Peel, self.PeelVel = sp.x, sp.v
+    self:_PaintPill(true)
+    if settled then
+        self:_PaintPill(false)
+        self:_PaintState()
+    end
+end
+
+function Dock:_PaintState()
+    local lit = self.Open
+    if not lit then
+        for _, window in ipairs(Library.Windows) do
+            if window.Visible then
+                lit = true
+                break
+            end
+        end
+    end
+
+    local awake = self.Hover or self.Held or self.Open or self.Awake
+    Tween(self.Glow, { BackgroundTransparency = lit and 0.1 or (awake and 0.55 or 0.84) }, 0.5)
+    Tween(self.Pill, { BackgroundTransparency = awake and 0.12 or 0.42 }, 0.35)
+    Tween(self.PillStroke, { Transparency = awake and 0.05 or 0.55 }, 0.35)
+    Tween(self.Shadow, { ImageTransparency = awake and 0.62 or 0.92 }, 0.35)
+end
+
+function Dock:_Wake()
+    self.Awake = true
+    self.WakeTick = (self.WakeTick or 0) + 1
+    local tick = self.WakeTick
+    self:_PaintState()
+
+    task.delay(2.4, function()
+        if self.WakeTick == tick and self.Awake then
+            self.Awake = false
+            if self.Root.Gui and self.Root.Gui.Parent then
+                self:_PaintState()
+            end
+        end
+    end)
+end
+
+function Dock:SetEdge(edge, along)
+    if not EdgeInward[edge] then return false end
+    self.Edge = edge
+    if along ~= nil then
+        self.Along = math.clamp(tonumber(along) or 0.5, 0, 1)
+    end
+    self:_OrientHit()
+    self.Goal = self:_Anchor(self.Edge, self.Along)
+    self:_PaintPill(false)
+    if self.Open then self:SetOpen(false) end
+    self:_Wake()
+    return true
+end
+
+function Dock:_Click()
+    local wins = Library.Windows
+    if #wins == 0 then return end
+    if #wins == 1 then
+        wins[1]:Toggle()
+    else
+        self:SetOpen(not self.Open)
+    end
+end
+
+function Dock:_Reveal(state)
+    local wins = Library.Windows
+    if #wins == 0 then return end
+    if #wins == 1 then
+        if state then wins[1]:Show() else wins[1]:Hide() end
+    else
+        self:SetOpen(state)
+    end
+end
+
+function Dock:_MakeRow(window)
+    local root = self.Root
+    local M = root.Metrics
+
+    local frame = Create("TextButton", {
+        Name = "Row",
+        Size = UDim2.new(1, 0, 0, self.RowH),
+        BackgroundTransparency = 1,
+        Parent = self.List,
+    })
+    root:Bind(frame, { BackgroundColor3 = "Hover" })
+    root:Round(frame, 0.7)
+
+    local label = Create("TextLabel", {
+        Font = Enum.Font.GothamMedium,
+        TextSize = M.Text,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(10, 0),
+        Size = UDim2.new(1, -60, 1, 0),
+        Parent = frame,
+    })
+
+    local track = Create("Frame", {
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -8, 0.5, 0),
+        Size = UDim2.fromOffset(30, 16),
+        Parent = frame,
+    })
+    root:Bind(track, { BackgroundColor3 = "Elevated" })
+    Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
+    root:Stroke(track, "Stroke", 1, 0.2)
+
+    local fill = Create("Frame", {
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 1,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Gradient(fill, "Flow", nil, { Sweep = 1.6, Range = 0.6 })
+
+    local knob = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 3, 0.5, 0),
+        Size = UDim2.fromOffset(10, 10),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 2,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+
+    frame.MouseEnter:Connect(function()
+        Tween(frame, { BackgroundTransparency = 0.6 }, 0.15)
+    end)
+
+    frame.MouseLeave:Connect(function()
+        Tween(frame, { BackgroundTransparency = 1 }, 0.2)
+    end)
+
+    frame.Activated:Connect(function()
+        window:Toggle()
+    end)
+
+    local record = { Frame = frame, Label = label, Fill = fill, Knob = knob }
+    self.Rows[window] = record
+    return record
+end
+
+function Dock:Update()
+    local wins = Library.Windows
+    local T = self.Root.Theme
+    self.Fab.Visible = true
+
+    for window, record in pairs(self.Rows) do
+        if not table.find(wins, window) then
+            record.Frame:Destroy()
+            self.Rows[window] = nil
+        end
+    end
+
+    local anyHidden = false
+    for i, window in ipairs(wins) do
+        local record = self.Rows[window] or self:_MakeRow(window)
+        record.Frame.LayoutOrder = i
+        record.Label.Text = window.TitleLabel.Text
+        local on = window.Visible == true
+        if not on then anyHidden = true end
+
+        Tween(record.Label, { TextColor3 = on and T.Text or T.SubText }, 0.2)
+        Tween(record.Fill, { BackgroundTransparency = on and 0 or 1 }, 0.25)
+        Tween(record.Knob, { Position = UDim2.new(0, on and 17 or 3, 0.5, 0) }, 0.3)
+    end
+
+    self.Footer.Text = anyHidden and "Show all" or "Hide all"
+
+    if #wins < 2 and self.Open then
+        self:SetOpen(false)
+    end
+
+    local listH = #wins * (self.RowH + 2)
+    self.PH = 26 + listH + 40
+    self.List.Size = UDim2.new(1, -12, 0, listH)
+
+    if self.Open then
+        Tween(self.Panel, { Size = UDim2.fromOffset(self.PW, self.PH) }, 0.3)
+        self:_Place()
+    else
+        self.Panel.Size = UDim2.fromOffset(self.PW, self.PH)
+    end
+
+    self:_PaintState()
+end
+
+function Dock:_Place()
+    local vp = ScreenSize(self.Root)
+    local pw, ph = self.PW, self.PH or 80
+    local c = self.Goal
+    local gap = self.TH * 0.5 + self.Gap + 12
+    local x, y
+
+    if self.Edge == "Left" then
+        x, y = c.X + gap, c.Y - ph * 0.5
+    elseif self.Edge == "Right" then
+        x, y = c.X - gap - pw, c.Y - ph * 0.5
+    elseif self.Edge == "Top" then
+        x, y = c.X - pw * 0.5, c.Y + gap
+    else
+        x, y = c.X - pw * 0.5, c.Y - gap - ph
+    end
+
+    self.Panel.AnchorPoint = Vector2.new(0, 0)
+    self.Panel.Position = UDim2.fromOffset(
+        math.clamp(x, 8, math.max(8, vp.X - pw - 8)),
+        math.clamp(y, 8, math.max(8, vp.Y - ph - 8))
+    )
+end
+
+function Dock:SetOpen(state)
+    local nextState = state == true
+    if nextState == self.Open then return end
+    if nextState and #Library.Windows < 2 then return end
+
+    self.Open = nextState
+    self.Tick += 1
+    local tick = self.Tick
+    self.Root.Catcher.Visible = nextState
+
+    if nextState then
+        self:Update()
+        self.Panel.Visible = true
+        self:_Place()
+        Tween(self.Panel, { GroupTransparency = 0 }, 0.28)
+        Tween(self.PanelStroke, { Transparency = 0.15 }, 0.28)
+        Tween(self.PanelScale, { Scale = 1 }, 0.45, Enum.EasingStyle.Quint)
+    else
+        Tween(self.Panel, { GroupTransparency = 1 }, 0.2)
+        Tween(self.PanelStroke, { Transparency = 1 }, 0.12)
+        Tween(self.PanelScale, { Scale = 0.94 }, 0.25)
+        task.delay(0.28, function()
+            if self.Tick == tick and not self.Open and self.Panel.Parent then
+                self.Panel.Visible = false
+            end
+        end)
+    end
+
+    self:_PaintPill(false)
+    self:_PaintState()
+end
+
+function Library._DockRefresh(seed)
+    local wins = Library.Windows
+    local want = false
+    for _, w in ipairs(wins) do
+        if w.WantsButton then
+            want = true
+            break
+        end
+    end
+
+    local dock = Library.DockObj
+    if not want or #wins == 0 then
+        if dock and dock.Root.Gui and dock.Root.Gui.Parent then
+            dock.Fab.Visible = false
+            if dock.Open then dock:SetOpen(false) end
+        end
+        return
+    end
+
+    if not dock or not dock.Root.Gui or not dock.Root.Gui.Parent then
+        dock = Dock.new(seed or wins[1])
+        Library.DockObj = dock
+    end
+    dock:Update()
+end
+
+--// Window \\--
+local Window = {}
+Window.__index = Window
+
+local function Viewport(root)
+    local size = root.Gui.AbsoluteSize
+    if size.X < 10 or size.Y < 10 then
+        local camera = workspace.CurrentCamera
+        return camera and camera.ViewportSize or Vector2.new(1280, 720)
+    end
+    return size
+end
+
+local function IconButton(root, parent, position, size, draw, callback)
+    local button = Create("TextButton", {
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = position,
+        Size = UDim2.fromOffset(size, size),
+        BackgroundTransparency = 1,
+        Parent = parent,
+    })
+    root:Bind(button, { BackgroundColor3 = "Elevated" })
+    root:Round(button, 0.6)
+    draw(button)
+
+    button.MouseEnter:Connect(function()
+        Tween(button, { BackgroundTransparency = 0 }, 0.15)
+    end)
+
+    button.MouseLeave:Connect(function()
+        Tween(button, { BackgroundTransparency = 1 }, 0.2)
+    end)
+
+    button.Activated:Connect(callback)
+    return button
+end
+
+local Transitions = {
+    Drop  = { scale = 0.976, drop = -10, reveal = true,  freq = 9.5,  damp = 0.92 },
+    Scale = { scale = 0.9,   drop = 0,   reveal = false, freq = 10.5, damp = 0.84 },
+    Slide = { scale = 0.99,  drop = -44, reveal = false, freq = 9,    damp = 0.94 },
+    Fade  = { scale = 1,     drop = 0,   reveal = false, freq = 12,   damp = 1 },
+}
+Library.Transitions = Transitions
+
+function Library._Arrange(fresh)
+    local auto = {}
+    for _, w in ipairs(Library.Windows) do
+        if not w.Moved and w.Move and w.Holder then
+            auto[#auto + 1] = w
+        end
+    end
+
+    local n = #auto
+    if n == 0 then return end
+
+    local first = auto[1]
+    local vp = Viewport(first.Root)
+    local gap = first.Root.Mobile and 8 or 16
+    local avail = vp.X - 16
+    local gaps = gap * (n - 1)
+
+    local base = 0
+    for _, w in ipairs(auto) do
+        base += w.DefaultW
+    end
+
+    local fit = (base + gaps > avail) and math.max(0, (avail - gaps) / math.max(1, base)) or 1
+    local widths = table.create(n)
+    local sum = gaps
+    local widest = 0
+
+    for i, w in ipairs(auto) do
+        local width = math.max(w.MinW, math.floor(w.DefaultW * fit))
+        widths[i] = width
+        sum += width
+        if width > widest then widest = width end
+    end
+
+    local centers = table.create(n)
+    if sum <= avail then
+        local x = -sum * 0.5
+        for i = 1, n do
+            local w = widths[i]
+            centers[i] = x + w * 0.5
+            x += w + gap
+        end
+    else
+        local span = avail - widest
+        for i = 1, n do
+            centers[i] = (n == 1) and 0 or (-span * 0.5 + span * (i - 1) / (n - 1))
+        end
+    end
+
+    for i, w in ipairs(auto) do
+        local width = widths[i]
+        w.Width = width
+        w.Holder.Size = UDim2.fromOffset(width, w.Holder.Size.Y.Offset)
+        w.Move.gx = centers[i]
+        if w == fresh then
+            w.Move.x = centers[i]
+        end
+    end
+end
+
+function Library:CreateWindow(opts)
+    local config = opts or {}
+    local root = Root.new(config)
+    local M = root.Metrics
+    local self = setmetatable({}, Window)
+
+    self.Root = root
+    self.Order = 0
+    self.Tick = 0
+    self.Visible = false
+    self.Collapsed = false
+    self.ToggleKey = config.ToggleKey or Enum.KeyCode.RightShift
+    root.Animating = false
+
+    if config.Font then
+        local ok, err = Library:SetFont(config.Font, { Name = config.FontName, Bold = config.FontBold })
+        if not ok then
+            warn("Nutriex Hub | font: " .. tostring(err))
+        end
+    end
+
+    local viewport = Viewport(root)
+    local width = math.min(config.Width or (config.Size and config.Size.X) or M.Width, viewport.X - 16)
+    local maxHeight = config.MaxHeight or (root.Mobile and math.min(380, viewport.Y - 120) or 420)
+    self.Width = width
+    self.MaxHeight = math.max(120, maxHeight)
+    self.BaseY = root.Mobile and 58 or 64
+    self.H = M.Title
+    self.ContentH = 0
+
+    local holder = Create("Frame", {
+        Name = "Window",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(0.5, 0),
+        Position = UDim2.new(0.5, 0, 0, self.BaseY),
+        Size = UDim2.fromOffset(width, M.Title + 1),
+        Visible = false,
+        ZIndex = 1,
+        Parent = root.Gui,
+    })
+    self.Holder = holder
+
+    local transName = Transitions[config.Transition] and config.Transition or "Drop"
+    self.TransitionName = transName
+    self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
+
+    local main = Create("CanvasGroup", {
+        Name = "Main",
+        Size = UDim2.fromScale(1, 1),
+        GroupTransparency = 1,
+        ZIndex = 1,
+        Parent = holder,
+    })
+    root:Bind(main, { BackgroundColor3 = "Background" })
+    main.BackgroundTransparency = root.Alpha.Main
+    root:Round(main, 1)
+    self.Main = main
+
+    self.Glare = Create("Frame", {
+        Name = "Glare",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 999,
+        ZIndex = 2,
+        Parent = main,
+    })
+    self.GlareGradient = Create("UIGradient", { Rotation = 28, Parent = self.Glare })
+    root:Animate(self.GlareGradient, { Sweep = 0.22, Range = 0.95 })
+    self.Reflective = true
+    self.ReflectStrength = 1
+
+    do
+        local function layer(name, kind, rotation, fade, anim)
+            local frame = Create("Frame", {
+                Name = name,
+                Size = UDim2.fromScale(1, 1),
+                BackgroundColor3 = Color3.new(1, 1, 1),
+                ZIndex = 0,
+                Parent = main,
+            })
+            root:Gradient(frame, kind, {
+                Rotation = rotation,
+                Transparency = NumberSequence.new({
+                    NumberSequenceKeypoint.new(0, fade[1]),
+                    NumberSequenceKeypoint.new(0.5, fade[2]),
+                    NumberSequenceKeypoint.new(1, fade[3]),
+                }),
+            }, anim)
+        end
+
+        layer("AuroraA", "Flow", 115, { 0.8, 0.92, 0.86 }, { Sweep = 0.7, Range = 0.7, Spin = 12, Base = 115 })
+        layer("AuroraB", "Soft", 65, { 0.9, 0.84, 0.94 }, { Sweep = -0.45, Range = 0.9, Phase = 1.7, Spin = -8, Base = 65 })
+        layer("AuroraC", "Flow", 200, { 0.93, 0.88, 0.8 }, { Sweep = 0.3, Range = 0.8, Phase = 3.1, Spin = 5, Base = 200 })
+    end
+
+    self.FrameLayers = {}
+    local function frameLayer(name, inset, mult, thickness, on, kind, anim, props)
+        local holderFrame = Create("Frame", {
+            Name = name,
+            BackgroundTransparency = 1,
+            Position = UDim2.fromOffset(inset, inset),
+            Size = UDim2.new(1, -inset * 2, 1, -inset * 2),
+            ZIndex = 4,
+            Parent = holder,
+        })
+        root:Round(holderFrame, mult)
+
+        local stroke = Create("UIStroke", {
+            Thickness = thickness,
+            Transparency = 1,
+            Color = Color3.new(1, 1, 1),
+            ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+            Parent = holderFrame,
+        })
+
+        local gradient
+        if kind then
+            gradient = root:Gradient(stroke, kind, props, anim)
+        else
+            gradient = Create("UIGradient", { Parent = stroke })
+            for key, value in pairs(props or {}) do
+                gradient[key] = value
+            end
+            if anim then root:Animate(gradient, anim) end
+        end
+
+        local layer = {
+            Frame = holderFrame,
+            Stroke = stroke,
+            Gradient = gradient,
+            On = on,
+            Base = on,
+        }
+        self.FrameLayers[#self.FrameLayers + 1] = layer
+        return layer
+    end
+
+    local function ramp(...)
+        local args = { ... }
+        local points = table.create(#args * 0.5)
+        local idx = 0
+        for i = 1, #args, 2 do
+            idx += 1
+            points[idx] = NumberSequenceKeypoint.new(args[i], args[i + 1])
+        end
+        return NumberSequence.new(points)
+    end
+
+    self.BorderStroke = frameLayer("Border", 0, 1, 1.5, 0.04, "Metal", { Spin = 16 }).Stroke
+    self.RimStroke = frameLayer("Rim", 2, 0.86, 1, 0.55, "Rim", { Spin = 40 }).Stroke
+    self.FrameGlare = frameLayer("FrameGlare", 0, 1, 2.25, 0.08, nil, { Spin = 52, Base = 20 }, {
+        Rotation = 20,
+        Transparency = ramp(0, 1, 0.38, 1, 0.47, 0.5, 0.5, 0.08, 0.53, 0.5, 0.62, 1, 1, 1),
+    })
+    self.FrameGlare2 = frameLayer("FrameGlare2", 0, 1, 1.5, 0.4, nil, { Spin = -31, Base = 200 }, {
+        Rotation = 200,
+        Transparency = ramp(0, 1, 0.42, 1, 0.5, 0.35, 0.58, 1, 1, 1),
+    })
+    self.FrameGlints = frameLayer("FrameGlints", 0, 1, 2, 0.1, nil, nil, {
+        Rotation = 45,
+        Transparency = ramp(0, 0, 0.14, 0.7, 0.3, 1, 0.7, 1, 0.86, 0.8, 1, 0.3),
+    })
+    self.FrameBevel = frameLayer("FrameBevel", 2.5, 0.84, 1, 0.35, nil, nil, {
+        Rotation = 90,
+        Color = ColorSequence.new({
+            KP(0, Color3.new(1, 1, 1)),
+            KP(0.45, Color3.new(1, 1, 1)),
+            KP(0.55, Color3.fromRGB(20, 20, 28)),
+            KP(1, Color3.fromRGB(20, 20, 28)),
+        }),
+        Transparency = ramp(0, 0, 0.3, 0.7, 0.5, 1, 0.75, 0.82, 1, 0.5),
+    })
+
+    local inner = Create("Frame", {
+        Name = "InnerEdge",
+        BackgroundTransparency = 1,
+        Position = UDim2.fromOffset(3, 3),
+        Size = UDim2.new(1, -6, 1, -6),
+        ZIndex = 1,
+        Parent = main,
+    })
+    root:Round(inner, 0.8)
+    Create("UIStroke", {
+        Thickness = 1,
+        Transparency = 0.9,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = inner,
+    })
+
+    local titlebar = Create("Frame", {
+        Name = "TitleBar",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, M.Title),
+        Active = true,
+        Parent = main,
+    })
+
+    local strip = Create("Frame", {
+        Name = "SteelStrip",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 0.9,
+        ZIndex = 0,
+        Parent = titlebar,
+    })
+    root:Gradient(strip, "Metal", {
+        Rotation = 0,
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 0.55),
+            NumberSequenceKeypoint.new(0.5, 0.8),
+            NumberSequenceKeypoint.new(1, 0.6),
+        }),
+    }, { Sweep = 0.35, Range = 0.25 })
+
+    local logo = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 14, 0.5, 0),
+        Size = UDim2.fromOffset(12, 12),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        Parent = titlebar,
+    })
+    root:Round(logo, 0.4)
+    root:Gradient(logo, "Soft", nil, { Spin = 90, Base = 0 })
+
+    local logoRing = Create("UIStroke", {
+        Thickness = 3,
+        Transparency = 0.78,
+        Color = Color3.new(1, 1, 1),
+        Parent = logo,
+    })
+    root:Gradient(logoRing, "Soft", nil, { Spin = -90, Base = 0 })
+
+    local hasSubtitle = config.Subtitle ~= nil and config.Subtitle ~= ""
+    self.TitleLabel = Create("TextLabel", {
+        Text = tostring(config.Title or "Nutriex"),
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text + 1,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        Position = UDim2.new(0, 34, 0, hasSubtitle and 6 or 0),
+        Size = UDim2.new(1, -112, 0, hasSubtitle and 18 or M.Title),
+        Fit = true,
+        Parent = titlebar,
+    })
+    root:Bind(self.TitleLabel, { TextColor3 = "Text" })
+
+    if hasSubtitle then
+        local sub = Create("TextLabel", {
+            Text = tostring(config.Subtitle),
+            TextSize = M.Text - 3,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            Position = UDim2.new(0, 34, 0, M.Title - 19),
+            Size = UDim2.new(1, -112, 0, 14),
+            Fit = true,
+            Parent = titlebar,
+        })
+        root:Bind(sub, { TextColor3 = "SubText" })
+    end
+
+    local btn = M.Title - 14
+    IconButton(root, titlebar, UDim2.new(1, -8, 0.5, 0), btn, function(b)
+        Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, 45, "SubText")
+        Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, -45, "SubText")
+    end, function()
+        self:Hide()
+    end)
+
+    self.CollapseBtn = IconButton(root, titlebar, UDim2.new(1, -8 - btn - 4, 0.5, 0), btn, function(b)
+        local holderC = Create("Frame", {
+            BackgroundTransparency = 1,
+            AnchorPoint = Vector2.new(0.5, 0.5),
+            Position = UDim2.fromScale(0.5, 0.5),
+            Size = UDim2.fromOffset(14, 14),
+            Parent = b,
+        })
+        self.CollapseIcon = holderC
+        Bar(root, holderC, 4.6, 7, 7, 2, 45, "SubText")
+        Bar(root, holderC, 9.4, 7, 7, 2, -45, "SubText")
+        holderC.Rotation = 180
+    end, function()
+        self:SetCollapsed(not self.Collapsed)
+    end)
+
+    local divider = Create("Frame", {
+        Name = "Divider",
+        Position = UDim2.new(0, 0, 0, M.Title),
+        Size = UDim2.new(1, 0, 0, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        Parent = main,
+    })
+    root:Gradient(divider, "Flow", {
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 1),
+            NumberSequenceKeypoint.new(0.5, 0.45),
+            NumberSequenceKeypoint.new(1, 1),
+        }),
+    }, { Sweep = 0.9, Range = 0.55 })
+
+    local content = Create("ScrollingFrame", {
+        Name = "Content",
+        Position = UDim2.fromOffset(0, M.Title + 1),
+        Size = UDim2.new(1, 0, 1, -(M.Title + 1)),
+        CanvasSize = UDim2.new(),
+        AutomaticCanvasSize = Enum.AutomaticSize.Y,
+        ScrollBarThickness = 2,
+        ScrollingDirection = Enum.ScrollingDirection.Y,
+        Parent = main,
+    })
+    root:Bind(content, { ScrollBarImageColor3 = "Muted" })
+
+    local layout = Create("UIListLayout", {
+        Padding = UDim.new(0, 10),
+        SortOrder = Enum.SortOrder.LayoutOrder,
+        Parent = content,
+    })
+    Pad(content, 10, 10, 10, 12)
+    self.Content = content
+
+    local function measure()
+        self.ContentH = layout.AbsoluteContentSize.Y + 18
+    end
+    layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(measure)
+
+    local tr = Transitions[self.TransitionName]
+    self.Spring = NewSpring(0, tr.freq, tr.damp)
+    local move = { x = 0, y = 0, gx = 0, gy = 0 }
+    local drop = { v = tr.drop }
+    self.Move, self.Drop = move, drop
+    local first = true
+
+    local function clampMove(gx, gy)
+        local vp = Viewport(root)
+        local w = holder.Size.X.Offset
+        local maxX = math.max(0, 60 - w * 0.5 + vp.X * 0.5)
+        local minX = -maxX
+        local clampedX = math.clamp(gx, minX, maxX)
+        local clampedY = math.clamp(gy, -self.BaseY, vp.Y - self.BaseY - M.Title)
+        return clampedX, clampedY
+    end
+
+    root:Connect(RunService.RenderStepped, function(dt)
+        if not holder.Parent then return end
+        local sp = self.Spring
+        local active = self.Visible or not SpringRest(sp) or sp.x > 0.0006
+        if not active and not first then return end
+
+        dt = math.min(dt, 1 / 20)
+        measure()
+
+        local settled = SpringRest(sp)
+        if not settled then
+            StepSpring(sp, dt)
+            if sp.g == 0 and sp.x < 0.004 then
+                sp.x, sp.v = 0, 0
+            elseif SpringRest(sp) then
+                sp.x, sp.v = sp.g, 0
+            end
+        end
+
+        local p = sp.x
+        local reach = math.clamp(p, 0, 1)
+        local fade = Smooth(reach / 0.55)
+
+        if not self.Visible and p <= 0 and holder.Visible and not first then
+            holder.Visible = false
+            root.Animating = false
+            return
+        end
+
+        local target = self.Collapsed and M.Title or (self.FixedH or (M.Title + 1 + math.min(self.ContentH, self.MaxHeight)))
+        if first and self.ContentH > 18 then
+            self.H = target
+            first = false
+        end
+
+        local hs = self.HSpring
+        if not hs then
+            hs = NewSpring(self.H, 15, 1)
+            self.HSpring = hs
+        end
+        hs.x, hs.g = self.H, target
+
+        if math.abs(target - self.H) < 0.25 and math.abs(hs.v) < 3 then
+            self.H, hs.v = target, 0
+        else
+            StepSpring(hs, dt)
+            self.H = hs.x
+        end
+
+        local style = Transitions[self.TransitionName]
+        local reveal = style.reveal and math.clamp(p, 0, 1.025) or 1
+        local h = math.floor(M.Title + (self.H - M.Title) * reveal + 0.5)
+        if holder.Size.Y.Offset ~= h then
+            holder.Size = UDim2.fromOffset(holder.Size.X.Offset, h)
+        end
+
+        local scale = style.scale + (1 - style.scale) * p
+        if self.Scale.Scale ~= scale then
+            self.Scale.Scale = scale
+        end
+
+        drop.v = style.drop * (1 - p)
+        local wantAlpha = 1 - fade
+        if self.Main.GroupTransparency ~= wantAlpha then
+            self.Main.GroupTransparency = wantAlpha
+        end
+
+        for _, layer in ipairs(self.FrameLayers) do
+            if layer.Frame.Visible then
+                local t = 1 - (1 - layer.On) * fade
+                if layer.Stroke.Transparency ~= t then
+                    layer.Stroke.Transparency = t
+                end
+            end
+        end
+
+        local alpha = 1 - math.exp(-dt * 30)
+        local dx = move.gx - move.x
+        local dy = move.gy - move.y
+        move.x = (math.abs(dx) < 0.05) and move.gx or (move.x + dx * alpha)
+        move.y = (math.abs(dy) < 0.05) and move.gy or (move.y + dy * alpha)
+
+        holder.Position = UDim2.new(0.5, move.x, 0, self.BaseY + move.y + drop.v)
+    end)
+
+    local drag = { active = false }
+    titlebar.InputBegan:Connect(function(input)
+        if not IsPointerDown(input) then return end
+        drag.active = true
+        drag.start = input.Position
+        drag.gx = move.gx
+        drag.gy = move.gy
+        self.Moved = true
+
+        local connection
+        connection = input.Changed:Connect(function()
+            if input.UserInputState == Enum.UserInputState.End then
+                drag.active = false
+                connection:Disconnect()
+            end
+        end)
+    end)
+
+    root:Connect(UserInputService.InputChanged, function(input)
+        if drag.active and IsPointerMove(input) then
+            local delta = input.Position - drag.start
+            move.gx, move.gy = clampMove(drag.gx + delta.X, drag.gy + delta.Y)
+        end
+    end)
+
+    self.Resizable = config.Resizable ~= false
+    self.MinW = config.MinWidth or 220
+    self.MinH = config.MinHeight or (M.Title + 90)
+    self.DefaultW = width
+
+    local gripSize = M.Knob - 14
+    local grip = Create("TextButton", {
+        Name = "Grip",
+        AnchorPoint = Vector2.new(1, 1),
+        Position = UDim2.new(1, -4, 1, -4),
+        Size = UDim2.fromOffset(gripSize, gripSize),
+        ZIndex = 8,
+        Visible = self.Resizable,
+        Parent = holder,
+    })
+    Bar(root, grip, gripSize - 4, gripSize - 4, 4, 1.5, -45, "Muted")
+    Bar(root, grip, gripSize - 8, gripSize - 8, 9, 1.5, -45, "Muted")
+    Bar(root, grip, gripSize - 12, gripSize - 12, 14, 1.5, -45, "Muted")
+    self.Grip = grip
+
+    local rs = { active = false, last = 0 }
+    grip.InputBegan:Connect(function(input)
+        if not IsPointerDown(input) then return end
+        local now = os.clock()
+        if (now - rs.last) < 0.35 then
+            self:ResetSize()
+            rs.last = 0
+            return
+        end
+        rs.last = now
+        rs.active = true
+        rs.start = input.Position
+        rs.w = self.Width
+        rs.h = holder.Size.Y.Offset
+
+        local connection
+        connection = input.Changed:Connect(function()
+            if input.UserInputState == Enum.UserInputState.End then
+                rs.active = false
+                connection:Disconnect()
+            end
+        end)
+    end)
+
+    root:Connect(UserInputService.InputChanged, function(input)
+        if rs.active and IsPointerMove(input) then
+            local delta = input.Position - rs.start
+            self:SetSize(rs.w + delta.X, rs.h + delta.Y)
+        end
+    end)
+
+    root:Connect(UserInputService.InputBegan, function(input, processed)
+        if processed then return end
+        if input.KeyCode == self.ToggleKey then
+            self:Toggle()
+        end
+    end)
+
+    local want = config.Swipebar
+    if want == nil then want = config.ToggleButton end
+    if want == nil and config.MobileButton == false then want = false end
+    if want == nil then want = true end
+    if type(want) == "table" then
+        self.SwipeCfg = want
+        want = true
+    end
+    self.WantsButton = want == true
+
+    Library.Windows[#Library.Windows + 1] = self
+
+    root.Gui.Destroying:Connect(function()
+        local list = Library.Windows
+        for i = #list, 1, -1 do
+            if list[i] == self then
+                table.remove(list, i)
+            end
+        end
+        if Library._DockRefresh then Library._DockRefresh() end
+        if Library._Arrange then Library._Arrange() end
+    end)
+
+    root.Gui:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+        if Library._Arrange then Library._Arrange() end
+    end)
+
+    self:SetReflective(config.Reflective ~= false, config.ReflectStrength)
+    Library._Arrange(self)
+    if not config.Hidden then
+        self:Show()
+    end
+    Library._DockRefresh(self)
+    return self
+end
+
+function Window:Show()
+    if self.Visible then return end
+    self.Visible = true
+    local style = Transitions[self.TransitionName]
+    local sp = self.Spring
+    sp.g, sp.w, sp.z = 1, style.freq, style.damp
+    self.Root.Animating = true
+    self.Holder.Visible = true
+    if Library._DockRefresh then Library._DockRefresh() end
+end
+
+function Window:Hide()
+    if not self.Visible then return end
+    self.Visible = false
+    self.Root:CloseDropdown()
+    local sp = self.Spring
+    sp.g, sp.w, sp.z = 0, 15, 1
+    if Library._DockRefresh then Library._DockRefresh() end
+end
+
+function Window:SetTransition(name)
+    local style = Transitions[name]
+    if not style then return false end
+    self.TransitionName = name
+    if self.Visible then
+        self.Spring.w, self.Spring.z = style.freq, style.damp
+    end
+    return true
+end
+
+function Window:Toggle()
+    if self.Visible then self:Hide() else self:Show() end
+end
+
+function Window:SetCollapsed(state)
+    local nextCollapsed = state == true
+    if nextCollapsed == self.Collapsed then return end
+    self.Collapsed = nextCollapsed
+    self.Grip.Visible = self.Resizable and not nextCollapsed
+    self.Root:CloseDropdown()
+    Tween(self.CollapseIcon, { Rotation = nextCollapsed and 0 or 180 }, 0.45)
+end
+
+function Window:SetSize(w, h)
+    local vp = Viewport(self.Root)
+    local targetW = math.clamp(w or self.Width, self.MinW, vp.X - 16)
+    local targetH = math.clamp(h or self.Holder.Size.Y.Offset, self.MinH, math.max(self.MinH, vp.Y - self.BaseY - 12))
+    local dw = targetW - self.Width
+
+    self.Width = targetW
+    self.FixedH = targetH
+    self.Move.gx += dw * 0.5
+    self.Move.x += dw * 0.5
+
+    self.Holder.Position = UDim2.new(0.5, self.Move.x, 0, self.BaseY + self.Move.y + self.Drop.v)
+    self.Holder.Size = UDim2.fromOffset(targetW, math.floor(targetH + 0.5))
+    self.H = targetH
+end
+
+function Window:ResetSize()
+    local dw = self.DefaultW - self.Width
+    self.FixedH = nil
+    self.Width = self.DefaultW
+    self.Move.gx += dw * 0.5
+    self.Move.x += dw * 0.5
+    self.Holder.Position = UDim2.new(0.5, self.Move.x, 0, self.BaseY + self.Move.y + self.Drop.v)
+    self.Holder.Size = UDim2.fromOffset(self.Width, self.Holder.Size.Y.Offset)
+    Library._Arrange()
+end
+
+function Window:SetResizable(state)
+    self.Resizable = state ~= false
+    self.Grip.Visible = self.Resizable and not self.Collapsed
+end
+
+function Window:SetFont(font, opts)
+    return Library:SetFont(font, opts)
+end
+
+function Window:SetToggleKey(key)
+    self.ToggleKey = key
+end
+
+function Window:SetTitle(text)
+    self.TitleLabel.Text = tostring(text or "")
+    if Library._DockRefresh then Library._DockRefresh() end
+end
+
+function Window:SetSwipebar(state)
+    if type(state) == "table" then
+        self.SwipeCfg = state
+        local dock = Library.DockObj
+        if dock and dock.Root.Gui and dock.Root.Gui.Parent and state.Edge then
+            dock:SetEdge(state.Edge, state.Along)
+        end
+        state = true
+    end
+    self.WantsButton = state == true
+    if Library._DockRefresh then Library._DockRefresh(self) end
+end
+Window.SetToggleButton = Window.SetSwipebar
+
+function Window:SetReflective(state, strength)
+    self.Reflective = state ~= false
+    if strength then
+        self.ReflectStrength = math.clamp(strength, 0, 1.5)
+    end
+
+    local k = self.ReflectStrength
+    local visible = self.Reflective and k > 0
+    local function t(v)
+        return math.clamp(1 - (1 - v) * k, 0, 1)
+    end
+
+    self.GlareGradient.Transparency = NumberSequence.new({
+        NumberSequenceKeypoint.new(0, 1),
+        NumberSequenceKeypoint.new(0.3, 1),
+        NumberSequenceKeypoint.new(0.4, t(0.95)),
+        NumberSequenceKeypoint.new(0.47, t(0.9)),
+        NumberSequenceKeypoint.new(0.5, t(0.93)),
+        NumberSequenceKeypoint.new(0.535, t(0.8)),
+        NumberSequenceKeypoint.new(0.55, t(0.93)),
+        NumberSequenceKeypoint.new(0.575, t(0.88)),
+        NumberSequenceKeypoint.new(0.6, 1),
+        NumberSequenceKeypoint.new(1, 1),
+    })
+    self.Glare.Visible = visible
+
+    local clampedK = math.min(k, 1.5)
+    for _, layer in ipairs({ self.FrameGlare, self.FrameGlare2, self.FrameGlints, self.FrameBevel }) do
+        layer.Frame.Visible = visible
+        layer.On = math.clamp(1 - (1 - layer.Base) * clampedK, 0, 1)
+    end
+
+    if self.Spring and SpringRest(self.Spring) then
+        local fade = Smooth(math.clamp(self.Spring.x, 0, 1) / 0.55)
+        for _, layer in ipairs(self.FrameLayers) do
+            layer.Stroke.Transparency = 1 - (1 - layer.On) * fade
+        end
+    end
+end
+
+function Window:SetTheme(name)
+    if Library.DockObj and Library.DockObj.Root then
+        Library.DockObj.Root:SetTheme(name)
+    end
+    return self.Root:SetTheme(name)
+end
+
+function Window:SetCorner(name)
+    if Library.DockObj and Library.DockObj.Root then
+        Library.DockObj.Root:SetCorner(name)
+    end
+    return self.Root:SetCorner(name)
+end
+
+function Window:Notify(opts)
+    self.Root:Notify(opts)
+end
+
+function Window:Dialog(opts)
+    return self.Root:Dialog(opts)
+end
+
+function Window:Confirm(title, content, callback, opts)
+    local config = opts or {}
+    local done = false
+    local function answer(value)
+        if not done then
+            done = true
+            Fire("confirm", title, callback, value)
+        end
+    end
+
+    return self.Root:Dialog({
+        Title = title,
+        Content = content,
+        Type = config.Type or "Warning",
+        RichText = config.RichText,
+        Buttons = {
+            { Name = config.Cancel or "Cancel", Callback = function() answer(false) end },
+            { Name = config.Confirm or "Confirm", Style = config.Danger and "Danger" or "Accent", Callback = function() answer(true) end },
+        },
+        OnClose = function() answer(false) end,
+    })
+end
+
+function Window:Prompt(title, content, callback, opts)
+    local config = opts or {}
+    local done = false
+    local function answer(value)
+        if not done then
+            done = true
+            Fire("prompt", title, callback, value)
+        end
+    end
+
+    return self.Root:Dialog({
+        Title = title,
+        Content = content,
+        Type = config.Type or "Info",
+        Input = { Placeholder = config.Placeholder, Default = config.Default },
+        Buttons = {
+            { Name = config.Cancel or "Cancel", Callback = function() answer(nil) end },
+            { Name = config.Confirm or "OK", Style = "Accent", Callback = function(text) answer(text) end },
+        },
+        OnClose = function() answer(nil) end,
+    })
+end
+
+function Window:Destroy()
+    self.Root:Destroy()
+end
+
+function Window:AddConfigSection(opts)
+    local config = opts or {}
+    local section = self:AddSection(config.Title or "Configuration", { Collapsed = config.Collapsed })
+    local autoload = Library:GetAutoload()
+    local input = section:AddInput({
+        Name = "Name",
+        Placeholder = "config name",
+        Default = autoload or "default",
+    })
+
+    local list
+    local function refresh()
+        list:Refresh(Library:ListConfigs(), true)
+    end
+
+    list = section:AddDropdown({
+        Name = "Saved",
+        Options = Library:ListConfigs(),
+        Placeholder = "Select a config",
+        Search = true,
+        Callback = function(value)
+            if value then
+                input:Set(value, true)
+            end
+        end,
+    })
+
+    local function report(ok, err, good)
+        self:Notify({
+            Title = "Config",
+            Content = ok and good or tostring(err),
+            Type = ok and "Success" or "Error",
+            Duration = 3,
+        })
+    end
+
+    section:AddButton({
+        Name = "Save config",
+        Style = "Accent",
+        Callback = function()
+            local cfgName = input:Get()
+            local ok, err = Library:SaveConfig(cfgName)
+            report(ok, err, "Saved '" .. tostring(cfgName) .. "'")
+            if ok then refresh() end
+        end,
+    })
+
+    section:AddButton({
+        Name = "Load config",
+        Callback = function()
+            local cfgName = input:Get()
+            local ok, err = Library:LoadConfig(cfgName)
+            report(ok, err, "Loaded '" .. tostring(cfgName) .. "'")
+        end,
+    })
+
+    section:AddButton({
+        Name = "Delete config",
+        Callback = function()
+            local cfgName = input:Get()
+            local ok, err = Library:DeleteConfig(cfgName)
+            report(ok, err, "Deleted '" .. tostring(cfgName) .. "'")
+            if ok then refresh() end
+        end,
+    })
+
+    section:AddButton({
+        Name = "Refresh list",
+        Callback = refresh,
+    })
+
+    section:AddToggle({
+        Name = "Autoload this config",
+        Default = autoload ~= nil,
+        Callback = function(on)
+            local ok, err = Library:SetAutoload(on and input:Get() or nil)
+            if not ok then report(false, err) end
+        end,
+    })
+
+    return section
+end
+
+function Window:AddInterfaceSection(opts)
+    local config = opts or {}
+    local section = self:AddSection(config.Title or "Interface", { Collapsed = config.Collapsed })
+
+    local themes = {}
+    for name in pairs(Library.Themes) do
+        themes[#themes + 1] = name
+    end
+    table.sort(themes)
+
+    section:AddDropdown({
+        Name = "Theme",
+        Options = themes,
+        Default = self.Root.ThemeName,
+        Flag = config.ThemeFlag or "UI_Theme",
+        Callback = function(name)
+            Library:SetTheme(name)
+        end,
+    })
+
+    section:AddSegmented({
+        Name = "Corners",
+        Options = { "Rounded", "Soft", "Sharp", "Square" },
+        Default = self.Root.CornerName,
+        Flag = config.CornerFlag or "UI_Corner",
+        Callback = function(name)
+            Library:SetCorner(name)
+        end,
+    })
+
+    section:AddSegmented({
+        Name = "Transition",
+        Options = { "Drop", "Scale", "Slide", "Fade" },
+        Default = self.TransitionName,
+        Flag = config.TransitionFlag or "UI_Transition",
+        Callback = function(name)
+            self:SetTransition(name)
+        end,
+    })
+
+    local fontDropdown = section:AddDropdown({
+        Name = "Font",
+        Options = Library:GetFonts(),
+        Default = Library:GetFont(),
+        Callback = function(name)
+            local ok, err = Library:SetFont(name)
+            if not ok then
+                self:Notify({ Title = "Font", Content = tostring(err), Type = "Error" })
+            end
+        end,
+    })
+
+    local fontUrl = ""
+    section:AddInput({
+        Name = "Custom font",
+        Placeholder = "URL to a .ttf / .otf",
+        Callback = function(text)
+            fontUrl = tostring(text or "")
+        end,
+    })
+
+    section:AddButton({
+        Name = "Apply custom font",
+        Callback = function()
+            if fontUrl == "" then return end
+            local name = string.match(fontUrl, "([^/\\]+)%.%a+[%?#]?.*$") or "Custom"
+            local ok, err = Library:SetFont(fontUrl, { Name = name })
+            if ok then
+                fontDropdown:Refresh(Library:GetFonts(), true)
+                fontDropdown:Set(name, true)
+            end
+            self:Notify({
+                Title = "Font",
+                Content = ok and ("Applied " .. name) or tostring(err),
+                Type = ok and "Success" or "Error",
+            })
+        end,
+    })
+
+    section:AddKeybind({
+        Name = "Menu key",
+        Default = self.ToggleKey,
+        Flag = config.KeyFlag or "UI_MenuKey",
+        Callback = function(key)
+            if key then
+                self:SetToggleKey(key)
+            end
+        end,
+    })
+
+    section:AddToggle({
+        Name = "Swipebar",
+        Default = self.WantsButton,
+        Flag = config.ButtonFlag or "UI_Swipebar",
+        Callback = function(on)
+            self:SetSwipebar(on)
+        end,
+    })
+
+    section:AddSegmented({
+        Name = "Swipebar edge",
+        Options = { "Left", "Right", "Top", "Bottom" },
+        Default = (Library.DockObj and Library.DockObj.Edge) or (self.SwipeCfg and self.SwipeCfg.Edge) or "Bottom",
+        Flag = config.EdgeFlag or "UI_SwipebarEdge",
+        Callback = function(edge)
+            if Library.DockObj then
+                Library.DockObj:SetEdge(edge)
+            end
+        end,
+    })
+
+    section:AddDivider()
+    section:AddButton({
+        Name = "Unload UI",
+        Callback = function()
+            Library:Destroy()
+        end,
+    })
+
+    return section
+end
+
+local function Commas(n)
+    local text = tostring(math.floor(tonumber(n) or 0))
+    local out = string.reverse(string.gsub(string.reverse(text), "(%d%d%d)", "%1,"))
+    return (string.gsub(out, "^,", ""))
+end
+
+local function SetClipboard(text)
+    local fn = setclipboard or toclipboard or set_clipboard or (Clipboard and Clipboard.set)
+    if not fn then return false end
+    return pcall(fn, text)
+end
+
+local function ExtractInviteCode(raw)
+    local str = tostring(raw or "")
+    return string.match(str, "discord%.gg/([%w%-_]+)")
+        or string.match(str, "discord%.com/invite/([%w%-_]+)")
+        or string.match(str, "^([%w%-_]+)$")
+end
+
+function Window:AddDiscord(title, desc, invite)
+    local opts = type(title) == "table" and title or { Title = title, Desc = desc, Invite = invite }
+    local root, M = self.Root, self.Root.Metrics
+    self.Order += 1
+
+    local code = ExtractInviteCode(opts.Invite)
+    local link = code and ("https://discord.gg/" .. code) or nil
+
+    local frame = Create("Frame", {
+        Name = "Discord",
+        Size = UDim2.new(1, 0, 0, 62),
+        LayoutOrder = self.Order,
+        Parent = self.Content,
+    })
+    root:Bind(frame, { BackgroundColor3 = "Surface" })
+    frame.BackgroundTransparency = root.Alpha.Section
+    root:Round(frame, 0.8)
+    root:Stroke(frame, "Stroke", 1, 0.3)
+
+    local icon = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 10, 0.5, 0),
+        Size = UDim2.fromOffset(40, 40),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ClipsDescendants = true,
+        Parent = frame,
+    })
+    Create("UICorner", { CornerRadius = UDim.new(0, 12), Parent = icon })
+    root:Gradient(icon, "Soft", { Rotation = 45 })
+
+    local letter = Create("TextLabel", {
+        Text = "D",
+        Font = Enum.Font.GothamBold,
+        TextSize = 18,
+        Size = UDim2.fromScale(1, 1),
+        Parent = icon,
+    })
+    root:Bind(letter, { TextColor3 = "OnAccent" })
+
+    local image = Create("ImageLabel", {
+        Size = UDim2.fromScale(1, 1),
+        ImageTransparency = 1,
+        ZIndex = 2,
+        Parent = icon,
+    })
+
+    local nameLabel = Create("TextLabel", {
+        Text = tostring(opts.Title or "Discord"),
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(60, 9),
+        Size = UDim2.new(1, -140, 0, 16),
+        Parent = frame,
+    })
+    root:Bind(nameLabel, { TextColor3 = "Text" })
+
+    local descLabel = Create("TextLabel", {
+        Text = tostring(opts.Desc or ""),
+        TextSize = M.Text - 3,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(60, 26),
+        Size = UDim2.new(1, -140, 0, 14),
+        Parent = frame,
+    })
+    root:Bind(descLabel, { TextColor3 = "SubText" })
+
+    local stats = Create("TextLabel", {
+        Text = link and "Contacting Discord..." or "No invite set",
+        TextSize = M.Text - 3,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(60, 41),
+        Size = UDim2.new(1, -140, 0, 14),
+        Parent = frame,
+    })
+    root:Bind(stats, { TextColor3 = "Muted" })
+
+    local join = Create("TextButton", {
+        BackgroundTransparency = 1,
+        ClipsDescendants = true,
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -10, 0.5, 0),
+        Size = UDim2.fromOffset(62, M.Field),
+        Parent = frame,
+    })
+    root:Round(join, 0.6)
+    local joinLabel = AccentFill(root, join, "Join", M.Text - 1)
+
+    local card = { Frame = frame, Invite = link, FetchToken = 0 }
+    local resetTick = 0
+
+    join.Activated:Connect(function()
+        if not card.Invite then return end
+        local ok = SetClipboard(card.Invite)
+        joinLabel.Text = ok and "Copied" or "No clip"
+        resetTick += 1
+        local tick = resetTick
+        self:Notify({
+            Title = "Discord",
+            Content = ok and "Invite link copied to your clipboard." or card.Invite,
+            Type = ok and "Success" or "Info",
+            Duration = 3,
+        })
+        task.delay(1.6, function()
+            if resetTick == tick and join.Parent then
+                joinLabel.Text = "Join"
+            end
+        end)
+    end)
+
+    function card:Refresh()
+        self.FetchToken += 1
+        local token = self.FetchToken
+        if not self.Invite then return end
+
+        task.spawn(function()
+            local code2 = string.match(self.Invite, "([%w%-_]+)$")
+            if not code2 or token ~= self.FetchToken or not frame.Parent then return end
+
+            local body, err = Http("https://discord.com/api/v10/invites/" .. code2 .. "?with_counts=true")
+            if token ~= self.FetchToken or not frame.Parent then return end
+
+            local ok, data = pcall(function()
+                return HttpService:JSONDecode(body or "")
+            end)
+            if not body or not ok or type(data) ~= "table" or not data.guild then
+                if frame.Parent then
+                    stats.Text = body and "Invite not found" or ("Couldn't reach Discord" .. (err and (" (" .. tostring(err) .. ")") or ""))
+                end
+                return
+            end
+
+            local guild = data.guild
+            if not opts.Title or opts.Title == "" then
+                nameLabel.Text = tostring(guild.name or "")
+            end
+            if (not opts.Desc or opts.Desc == "") and guild.description then
+                descLabel.Text = tostring(guild.description)
+            end
+
+            local guildName = tostring(guild.name or "D")
+            letter.Text = string.upper(string.sub(guildName, 1, 1))
+            stats.Text = string.format(
+                "%s members  \xC2\xB7  %s online",
+                Commas(data.approximate_member_count),
+                Commas(data.approximate_presence_count)
+            )
+            root:Bind(stats, { TextColor3 = "SubText" })
+            stats.TextColor3 = self.Root.Theme.SubText
+
+            if guild.icon and writefile and (getcustomasset or getsynasset) then
+                local iconUrl = string.format("https://cdn.discordapp.com/icons/%s/%s.png?size=128", tostring(guild.id), tostring(guild.icon))
+                EnsureFolder("NutriexLibrary")
+                EnsureFolder("NutriexLibrary/cache")
+                local path = string.format("NutriexLibrary/cache/discord_%s_%s.png", tostring(guild.id), tostring(guild.icon))
+                local hasFile = isfile and isfile(path)
+                if not hasFile then
+                    local bytes = Http(iconUrl)
+                    if bytes and token == self.FetchToken and frame.Parent then
+                        if pcall(writefile, path, bytes) then
+                            hasFile = isfile and isfile(path)
+                        end
+                    end
+                end
+
+                if token == self.FetchToken and frame.Parent and hasFile then
+                    local asset = AssetOf(path)
+                    if asset and frame.Parent then
+                        image.Image = asset
+                        letter.Visible = false
+                        Tween(image, { ImageTransparency = 0 }, 0.35)
+                    end
+                end
+            end
+        end)
+    end
+
+    function card:SetInvite(value)
+        local c = ExtractInviteCode(value)
+        self.Invite = c and ("https://discord.gg/" .. c) or nil
+        self:Refresh()
+    end
+
+    function card:Destroy()
+        self.FetchToken += 1
+        frame:Destroy()
+    end
+
+    card:Refresh()
+    return card
+end
+
+function Window:AddSection(title, sopts)
+    local config = sopts or {}
+    local root, M = self.Root, self.Root.Metrics
+    self.Order += 1
+
+    local frame = Create("Frame", {
+        Name = "Section",
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        LayoutOrder = self.Order,
+        Parent = self.Content,
+    })
+
+    frame.BackgroundColor3 = Color3.new(1, 1, 1)
+    root:Gradient(frame, "Pane", { Rotation = 90 })
+    frame.BackgroundTransparency = root.Alpha.Section
+    root:Round(frame, 0.8)
+
+    local cardStroke = root:Stroke(frame, "Stroke", 1, 0.2)
+    Create("UIGradient", {
+        Rotation = 90,
+        Parent = cardStroke,
+        Transparency = NumberSequence.new({
+            NumberSequenceKeypoint.new(0, 0),
+            NumberSequenceKeypoint.new(0.4, 0.45),
+            NumberSequenceKeypoint.new(1, 0.85),
+        }),
+    })
+    Pad(frame, M.Pad, 5, M.Pad, 8)
+    Create("UIListLayout", { Padding = UDim.new(0, 0), SortOrder = Enum.SortOrder.LayoutOrder, Parent = frame })
+
+    local section = setmetatable({
+        Root = root,
+        Clip = self.Content,
+        Order = 0,
+        Expanded = config.Collapsed ~= true,
+        Collapsible = config.Collapsible ~= false,
+    }, Section)
+
+    local header = Create("TextButton", {
+        Name = "Header",
+        Size = UDim2.new(1, 0, 0, M.Header),
+        LayoutOrder = 0,
+        Parent = frame,
+    })
+
+    Create("Frame", {
+        Name = "Highlight",
+        Size = UDim2.new(1, 2 * M.Pad - 16, 0, 1),
+        Position = UDim2.fromOffset(-(M.Pad - 8), -4),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 0.88,
+        ZIndex = 2,
+        Parent = header,
+    }, {
+        Create("UIGradient", {
+            Transparency = NumberSequence.new({
+                NumberSequenceKeypoint.new(0, 1),
+                NumberSequenceKeypoint.new(0.5, 0),
+                NumberSequenceKeypoint.new(1, 1),
+            }),
+        }),
+    })
+
+    local accent = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 0, 0.5, 0),
+        Size = UDim2.fromOffset(3, 12),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        Parent = header,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Gradient(accent, "Soft", { Rotation = 90 })
+
+    local text = Create("TextLabel", {
+        Text = tostring(title or "Section"),
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text - 2,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        Position = UDim2.fromOffset(12, 0),
+        Size = UDim2.new(1, -40, 1, 0),
+        Fit = true,
+        Parent = header,
+    })
+    root:Bind(text, { TextColor3 = "SubText" })
+
+    header.MouseEnter:Connect(function()
+        local T = root.Theme
+        Tween(text, { TextColor3 = T.Text }, 0.15)
+        Tween(accent, { Size = UDim2.fromOffset(3, 18) }, 0.3, Enum.EasingStyle.Back)
+    end)
+
+    header.MouseLeave:Connect(function()
+        local T = root.Theme
+        Tween(text, { TextColor3 = T.SubText }, 0.2)
+        Tween(accent, { Size = UDim2.fromOffset(3, 12) }, 0.25)
+    end)
+
+    local chevron = Create("Frame", {
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -2, 0.5, 0),
+        Size = UDim2.fromOffset(14, 14),
+        Rotation = section.Expanded and 180 or 0,
+        Parent = header,
+    })
+    Bar(root, chevron, 4.6, 7, 7, 2, 45, "Muted")
+    Bar(root, chevron, 9.4, 7, 7, 2, -45, "Muted")
+    section.ChevronHolder = chevron
+    chevron.Visible = section.Collapsible
+
+    local clipper = Create("Frame", {
+        Name = "Clipper",
+        BackgroundTransparency = 1,
+        ClipsDescendants = true,
+        LayoutOrder = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        Parent = frame,
+    })
+
+    local body = Create("Frame", {
+        Name = "Body",
+        BackgroundTransparency = 1,
+        Size = UDim2.new(1, 0, 0, 0),
+        AutomaticSize = Enum.AutomaticSize.Y,
+        Parent = clipper,
+    })
+    Create("UIListLayout", { Padding = UDim.new(0, 5), SortOrder = Enum.SortOrder.LayoutOrder, Parent = body })
+    section.Body = body
+    section.Clipper = clipper
+    section.Frame = frame
+
+    body:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+        if section.Expanded and os.clock() > (section.Animating or 0) then
+            clipper.Size = UDim2.new(1, 0, 0, body.AbsoluteSize.Y)
+        end
+    end)
+
+    if section.Collapsible then
+        header.Activated:Connect(function()
+            section:SetCollapsed(section.Expanded)
+        end)
+    end
+
+    return section
+end
+
+--// Library Standalone, Theme, Config & Teardown \\--
+local function StandaloneRoot()
+    if not Library.Standalone or not Library.Standalone.Gui or not Library.Standalone.Gui.Parent then
+        Library.Standalone = Root.new({})
+    end
+    return Library.Standalone
+end
+
+function Library:CreateDropdown(parent, opts)
+    return Dropdown.new(StandaloneRoot(), parent, opts, nil)
+end
+
+function Library:Notify(opts)
+    StandaloneRoot():Notify(opts)
+end
+
+function Library:Dialog(opts)
+    return StandaloneRoot():Dialog(opts)
+end
+
+function Library:SetSwipebar(edge, along)
+    local dock = Library.DockObj
+    if not (dock and dock.Root.Gui and dock.Root.Gui.Parent) then return false end
+    return dock:SetEdge(edge, along)
+end
+
+function Library:SetTheme(name)
+    for _, root in ipairs(self.Roots) do
+        root:SetTheme(name)
+    end
+    if self.DockObj and self.DockObj.Root.Gui and self.DockObj.Root.Gui.Parent then
+        self.DockObj:Update()
+    end
+end
+
+function Library:SetCorner(name)
+    for _, root in ipairs(self.Roots) do
+        root:SetCorner(name)
+    end
+end
+
+local CONFIG_DIR = "NutriexLibrary"
+
+local function ConfigName(name)
+    return (string.gsub(tostring(name or ""), "[^%w%-_ ]", ""))
+end
+
+function Library:SaveConfig(name)
+    local clean = ConfigName(name)
+    if clean == "" then return false, "Enter A Config Name" end
+    if not (writefile and isfolder and makefolder) then return false, "Executor Has No File Api" end
+
+    local data = {}
+    for flag, object in pairs(self.FlagObjects) do
+        data[flag] = object.Save and object:Save() or object:Get()
+    end
+
+    return pcall(function()
+        if not isfolder(CONFIG_DIR) then makefolder(CONFIG_DIR) end
+        writefile(CONFIG_DIR .. "/" .. clean .. ".json", HttpService:JSONEncode(data))
+    end)
+end
+
+function Library:LoadConfig(name)
+    local clean = ConfigName(name)
+    if not (readfile and isfile) then return false, "executor has no file API" end
+    if clean == "" then return false, "config not found" end
+
+    local path = CONFIG_DIR .. "/" .. clean .. ".json"
+    if not isfile(path) then return false, "config not found" end
+
+    local ok, data = pcall(function()
+        return HttpService:JSONDecode(readfile(path))
+    end)
+    if not ok or type(data) ~= "table" then
+        return false, data
+    end
+
+    for flag, value in pairs(data) do
+        local object = self.FlagObjects[flag]
+        if object then
+            if object.Load then
+                object:Load(value)
+            else
+                object:Set(value)
+            end
+        end
+    end
+    return true
+end
+
+function Library:ListConfigs()
+    local names = {}
+    if listfiles and isfolder and isfolder(CONFIG_DIR) then
+        local ok, files = pcall(listfiles, CONFIG_DIR)
+        if ok and type(files) == "table" then
+            for _, path in ipairs(files) do
+                local n = string.match(tostring(path), "([^/\\]+)%.json$")
+                if n then
+                    names[#names + 1] = n
+                end
+            end
+        end
+    end
+    table.sort(names)
+    return names
+end
+
+function Library:DeleteConfig(name)
+    local clean = ConfigName(name)
+    if not (delfile and isfile) then return false, "executor has no file API" end
+    if clean == "" then return false, "config not found" end
+
+    local path = CONFIG_DIR .. "/" .. clean .. ".json"
+    if not isfile(path) then return false, "config not found" end
+
+    return pcall(delfile, path)
+end
+
+function Library:SetAutoload(name)
+    if not (writefile and isfolder and makefolder) then return false, "executor has no file API" end
+    local clean = name and ConfigName(name) or ""
+    local autoPath = CONFIG_DIR .. "/autoload.txt"
+
+    return pcall(function()
+        if not isfolder(CONFIG_DIR) then makefolder(CONFIG_DIR) end
+        if clean ~= "" then
+            writefile(autoPath, clean)
+        elseif isfile and isfile(autoPath) and delfile then
+            delfile(autoPath)
+        end
+    end)
+end
+
+function Library:GetAutoload()
+    local autoPath = CONFIG_DIR .. "/autoload.txt"
+    if not (readfile and isfile) or not isfile(autoPath) then return nil end
+    local ok, text = pcall(readfile, autoPath)
+    if ok and text then
+        local clean = ConfigName(text)
+        if clean ~= "" then return clean end
+    end
+    return nil
+end
+
+function Library:AutoLoad()
+    local name = self:GetAutoload()
+    if name then
+        return self:LoadConfig(name)
+    end
+    return false, "no autoload config"
+end
+
+function Library:Destroy()
+    if type(self._StopSecurity) == "function" then
+        pcall(self._StopSecurity)
+        self._StopSecurity = nil
+    end
+
+    for i = #self.Roots, 1, -1 do
+        local root = self.Roots[i]
+        if root and root.Destroy then
+            pcall(function()
+                root:Destroy()
+            end)
+        end
+    end
+
+    self.Roots = {}
+    self.Windows = {}
+    self.DockObj = nil
+    self.Standalone = nil
+
+    if type(genv) == "table" and genv.__NutriexLibrary == self then
+        genv.__NutriexLibrary = nil
+    end
+end
+
+return Library
