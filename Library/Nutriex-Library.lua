@@ -5755,27 +5755,6 @@ function Section:_Sync(animate)
 end
 
 --// Dock \\--
-local Dock = {}
-Dock.__index = Dock
-
-local EdgeInward = {
-    Left = Vector2.new(1, 0),
-    Right = Vector2.new(-1, 0),
-    Top = Vector2.new(0, 1),
-    Bottom = Vector2.new(0, -1),
-}
-
-local EdgeList = { "Left", "Right", "Top", "Bottom" }
-
-local function ScreenSize(root)
-    local size = root.Gui.AbsoluteSize
-    if size.X < 10 or size.Y < 10 then
-        local camera = workspace.CurrentCamera
-        return camera and camera.ViewportSize or Vector2.new(1280, 720)
-    end
-    return size
-end
-
 function Dock.new(seed)
     local self = setmetatable({}, Dock)
     local root = Root.new({
@@ -5950,7 +5929,7 @@ function Dock.new(seed)
     self:_OrientHit()
     self.Goal = self:_Anchor(self.Edge, self.Along)
     self.Pos = self.Goal
-    hit.Position = UDim2.fromOffset(math.round(self.Goal.X), math.round(self.Goal.Y))
+    hit.Position = UDim2.fromOffset(self.Goal.X, self.Goal.Y)
     self:_PaintPill(true)
 
     self.SX = NewSpring(self.Goal.X, 26, 1)
@@ -5961,77 +5940,33 @@ function Dock.new(seed)
         dt = math.min(dt, 1 / 20)
         if self.SpringOn then self:_Spring(dt) end
 
-        if self.Dragging then
-            return
-        end
-
         local sx, sy = self.SX, self.SY
         local goal = self.Goal
         sx.g, sy.g = goal.X, goal.Y
-        local w = self.Held and 34 or 18
+        local w = self.Dragging and 34 or 17
         sx.w, sy.w = w, w
 
-        local dx = sx.g - sx.x
-        local dy = sy.g - sy.y
-        local speed = math.abs(sx.v) + math.abs(sy.v)
-
-        if math.abs(dx) < 0.15 and math.abs(dy) < 0.15 and speed < 2 then
+        if math.abs(sx.x - sx.g) < 0.05 and math.abs(sy.x - sy.g) < 0.05 and (math.abs(sx.v) + math.abs(sy.v)) < 1.5 then
             sx.x, sy.x, sx.v, sy.v = sx.g, sy.g, 0, 0
-            self.Pos = Vector2.new(sx.x, sy.y)
-            hit.Position = UDim2.fromOffset(math.round(sx.x), math.round(sy.y))
-            return
+            if self.Pos == goal then return end
+            self.Pos = goal
+        else
+            StepSpring(sx, dt)
+            StepSpring(sy, dt)
+            self.Pos = Vector2.new(sx.x, sy.x)
         end
 
-        StepSpring(sx, dt)
-        StepSpring(sy, dt)
-        self.Pos = Vector2.new(sx.x, sy.y)
-        hit.Position = UDim2.fromOffset(math.round(sx.x), math.round(sy.y))
+        hit.Position = UDim2.fromOffset(math.floor(sx.x * 2 + 0.5) * 0.5, math.floor(sy.x * 2 + 0.5) * 0.5)
     end)
 
-    local lastVp = ScreenSize(self.Root)
     root:Connect(root.Gui:GetPropertyChangedSignal("AbsoluteSize"), function()
-        local nowVp = ScreenSize(self.Root)
-        if math.abs(nowVp.X - lastVp.X) < 2 and math.abs(nowVp.Y - lastVp.Y) < 2 then
-            return
-        end
-        lastVp = nowVp
-        if not self.Dragging and not self.Held then
-            self.Goal = self:_Anchor(self.Edge, self.Along)
-        end
+        self.Goal = self:_Anchor(self.Edge, self.Along)
         if self.Open then self:_Place() end
     end)
 
-    local drag = { active = false, input = nil }
+    local drag = { active = false }
     local COMMIT = root.Mobile and 34 or 28
     local FLICK = 520
-
-    local function finishDrag()
-        if not drag.active then return end
-        local mode = drag.mode
-        local n = drag.n or 0
-        local vel = drag.vel or 0
-
-        drag.active = false
-        drag.input = nil
-        self.Held = false
-        self.Dragging = false
-
-        if mode == nil then
-            self:_Click()
-        elseif mode == "swipe" then
-            if n >= COMMIT or vel >= FLICK then
-                self:_Reveal(true)
-            elseif n <= -COMMIT * 0.6 or vel <= -FLICK then
-                self:_Reveal(false)
-            end
-        end
-
-        self.PeelTarget = 0
-        self.SpringOn = true
-        self.Goal = self:_Anchor(self.Edge, self.Along)
-        self:_PaintPill(false)
-        self:_Wake()
-    end
 
     hit.MouseEnter:Connect(function()
         self.Hover = true
@@ -6046,14 +5981,13 @@ function Dock.new(seed)
     end)
 
     hit.InputBegan:Connect(function(input)
-        if not IsPointerDown(input) or drag.active then return end
+        if not IsPointerDown(input) then return end
         local now = os.clock()
         drag.active = true
-        drag.input = input
         drag.mode = nil
         drag.n = 0
         drag.vel = 0
-        drag.start = Vector2.new(input.Position.X, input.Position.Y)
+        drag.start = input.Position
         drag.grab = self.Pos
         drag.t = now
         drag.s0 = 0
@@ -6062,39 +5996,42 @@ function Dock.new(seed)
         self:_PaintPill(false)
         self:_PaintState()
 
-        local changedConn
-        local endedConn
+        local connection
+        connection = input.Changed:Connect(function()
+            if input.UserInputState ~= Enum.UserInputState.End then return end
+            connection:Disconnect()
+            drag.active = false
+            self.Held = false
+            self.Dragging = false
 
-        local function cleanup()
-            if changedConn then changedConn:Disconnect() changedConn = nil end
-            if endedConn then endedConn:Disconnect() endedConn = nil end
-            finishDrag()
-        end
-
-        changedConn = input.Changed:Connect(function()
-            if input.UserInputState == Enum.UserInputState.End or input.UserInputState == Enum.UserInputState.Cancel then
-                cleanup()
+            if drag.mode == nil then
+                self:_Click()
+            elseif drag.mode == "swipe" then
+                if drag.n >= COMMIT or drag.vel >= FLICK then
+                    self:_Reveal(true)
+                elseif drag.n <= -COMMIT * 0.6 or drag.vel <= -FLICK then
+                    self:_Reveal(false)
+                end
             end
-        end)
 
-        endedConn = UserInputService.InputEnded:Connect(function(endInput)
-            if endInput == input then
-                cleanup()
-            end
+            self.PeelTarget = 0
+            self.SpringOn = true
+            self.Goal = self:_Anchor(self.Edge, self.Along)
+            self:_PaintPill(false)
+            self:_Wake()
         end)
     end)
 
     root:Connect(UserInputService.InputChanged, function(input)
-        if not drag.active or input ~= drag.input or not IsPointerMove(input) then return end
-        local currentPos = Vector2.new(input.Position.X, input.Position.Y)
-        local delta = currentPos - drag.start
+        if not (drag.active and IsPointerMove(input)) then return end
+        local delta = Vector2.new(input.Position.X - drag.start.X, input.Position.Y - drag.start.Y)
         local inward = EdgeInward[self.Edge]
         local n = delta.X * inward.X + delta.Y * inward.Y
         local a = self.Vertical and delta.Y or delta.X
 
-        if not drag.mode and delta.Magnitude > 8 then
-            local lifted = (os.clock() - drag.t) >= 0.25
-            drag.mode = (lifted or math.abs(a) > math.abs(n) * 1.25) and "slide" or "swipe"
+        if not drag.mode and delta.Magnitude > 6 then
+            local lifted = (os.clock() - drag.t) >= 0.3
+            drag.mode = (lifted or math.abs(a) > math.abs(n) * 1.3) and "slide" or "swipe"
             if drag.mode == "slide" then
                 self.Dragging = true
                 if self.Open then self:SetOpen(false) end
@@ -6104,8 +6041,7 @@ function Dock.new(seed)
         end
 
         if drag.mode == "slide" then
-            local targetPos = drag.grab + delta
-            local edge, along = self:_Resolve(targetPos)
+            local edge, along = self:_Resolve(drag.grab + delta)
             if edge ~= self.Edge then
                 self.Edge = edge
                 self:_OrientHit()
@@ -6115,7 +6051,7 @@ function Dock.new(seed)
             self.Goal = self:_Anchor(edge, along)
         elseif drag.mode == "swipe" then
             local now = os.clock()
-            local dt = math.max(0.001, now - drag.t0)
+            local dt = now - drag.t0
             if dt >= 0.04 then
                 drag.vel = drag.vel * 0.5 + ((n - drag.s0) / dt) * 0.5
                 drag.s0 = n
@@ -6510,1067 +6446,1103 @@ local Window = {}
 Window.__index = Window
 
 local function Viewport(root)
-    local size = root.Gui.AbsoluteSize
-    if size.X < 10 or size.Y < 10 then
-        local camera = workspace.CurrentCamera
-        return camera and camera.ViewportSize or Vector2.new(1280, 720)
-    end
-    return size
+	local size = root.Gui.AbsoluteSize
+	if size.X < 10 or size.Y < 10 then
+		local camera = workspace.CurrentCamera
+		return camera and camera.ViewportSize or Vector2.new(1280, 720)
+	end
+	return size
 end
 
 local function IconButton(root, parent, position, size, draw, callback)
-    local button = Create("TextButton", {
-        AnchorPoint = Vector2.new(1, 0.5),
-        Position = position,
-        Size = UDim2.fromOffset(size, size),
-        BackgroundTransparency = 1,
-        Parent = parent,
-    })
-    root:Bind(button, { BackgroundColor3 = "Elevated" })
-    root:Round(button, 0.6)
-    draw(button)
+	local button = Create("TextButton", {
+		AnchorPoint = Vector2.new(1, 0.5),
+		Position = position,
+		Size = UDim2.fromOffset(size, size),
+		BackgroundTransparency = 1,
+		Parent = parent,
+	})
+	root:Bind(button, { BackgroundColor3 = "Elevated" })
+	root:Round(button, 0.6)
+	draw(button)
 
-    button.MouseEnter:Connect(function()
-        Tween(button, { BackgroundTransparency = 0 }, 0.15)
-    end)
+	button.MouseEnter:Connect(function()
+		Tween(button, { BackgroundTransparency = 0 }, 0.15)
+	end)
 
-    button.MouseLeave:Connect(function()
-        Tween(button, { BackgroundTransparency = 1 }, 0.2)
-    end)
+	button.MouseLeave:Connect(function()
+		Tween(button, { BackgroundTransparency = 1 }, 0.2)
+	end)
 
-    button.Activated:Connect(callback)
-    return button
+	button.Activated:Connect(callback)
+	return button
 end
 
 local Transitions = {
-    Drop  = { scale = 0.976, drop = -10, reveal = true,  freq = 9.5,  damp = 0.92 },
-    Scale = { scale = 0.9,   drop = 0,   reveal = false, freq = 10.5, damp = 0.84 },
-    Slide = { scale = 0.99,  drop = -44, reveal = false, freq = 9,    damp = 0.94 },
-    Fade  = { scale = 1,     drop = 0,   reveal = false, freq = 12,   damp = 1 },
+	Drop  = { scale = 0.976, drop = -10, reveal = true,  freq = 9.5,  damp = 0.92 },
+	Scale = { scale = 0.9,   drop = 0,   reveal = false, freq = 10.5, damp = 0.84 },
+	Slide = { scale = 0.99,  drop = -44, reveal = false, freq = 9,    damp = 0.94 },
+	Fade  = { scale = 1,     drop = 0,   reveal = false, freq = 12,   damp = 1 },
 }
 Library.Transitions = Transitions
 
 function Library._Arrange(fresh)
-    local auto = {}
-    for _, w in ipairs(Library.Windows) do
-        if not w.Moved and w.Move and w.Holder then
-            auto[#auto + 1] = w
-        end
-    end
+	local auto = {}
+	for _, w in ipairs(Library.Windows) do
+		if not w.Moved and w.Move and w.Holder then
+			auto[#auto + 1] = w
+		end
+	end
 
-    local n = #auto
-    if n == 0 then return end
+	local n = #auto
+	if n == 0 then return end
 
-    local first = auto[1]
-    local vp = Viewport(first.Root)
-    local gap = first.Root.Mobile and 8 or 16
-    local avail = vp.X - 16
-    local gaps = gap * (n - 1)
+	local first = auto[1]
+	local vp = Viewport(first.Root)
+	local gap = first.Root.Mobile and 8 or 16
+	local avail = math.max(180, vp.X - 16)
+	local gaps = gap * (n - 1)
 
-    local base = 0
-    for _, w in ipairs(auto) do
-        base += w.DefaultW
-    end
+	local base = 0
+	for _, w in ipairs(auto) do
+		base += w.DefaultW
+	end
 
-    local fit = (base + gaps > avail) and math.max(0, (avail - gaps) / math.max(1, base)) or 1
-    local widths = table.create(n)
-    local sum = gaps
-    local widest = 0
+	local fit = (base + gaps > avail) and math.max(0, (avail - gaps) / math.max(1, base)) or 1
+	local widths = table.create(n)
+	local sum = gaps
+	local widest = 0
 
-    for i, w in ipairs(auto) do
-        local width = math.max(w.MinW, math.floor(w.DefaultW * fit))
-        widths[i] = width
-        sum += width
-        if width > widest then widest = width end
-    end
+	for i, w in ipairs(auto) do
+		local width = math.max(w.MinW, math.floor(w.DefaultW * fit))
+		widths[i] = width
+		sum += width
+		if width > widest then widest = width end
+	end
 
-    local centers = table.create(n)
-    if sum <= avail then
-        local x = -sum * 0.5
-        for i = 1, n do
-            local w = widths[i]
-            centers[i] = x + w * 0.5
-            x += w + gap
-        end
-    else
-        local span = avail - widest
-        for i = 1, n do
-            centers[i] = (n == 1) and 0 or (-span * 0.5 + span * (i - 1) / (n - 1))
-        end
-    end
+	local centers = table.create(n)
+	if sum <= avail then
+		local x = -sum * 0.5
+		for i = 1, n do
+			local w = widths[i]
+			centers[i] = x + w * 0.5
+			x += w + gap
+		end
+	else
+		local span = math.max(0, avail - widest)
+		for i = 1, n do
+			centers[i] = (n == 1) and 0 or (-span * 0.5 + span * (i - 1) / (n - 1))
+		end
+	end
 
-    for i, w in ipairs(auto) do
-        local width = widths[i]
-        w.Width = width
-        w.Holder.Size = UDim2.fromOffset(width, w.Holder.Size.Y.Offset)
-        w.Move.gx = centers[i]
-        if w == fresh then
-            w.Move.x = centers[i]
-        end
-    end
+	for i, w in ipairs(auto) do
+		local width = widths[i]
+		w.Width = width
+		w.Holder.Size = UDim2.fromOffset(width, w.Holder.Size.Y.Offset)
+		w.Move.gx = centers[i]
+		if w == fresh then
+			w.Move.x = centers[i]
+		end
+	end
 end
 
 function Library:CreateWindow(opts)
-    local config = opts or {}
-    local root = Root.new(config)
-    local M = root.Metrics
-    local self = setmetatable({}, Window)
+	local config = opts or {}
+	local root = Root.new(config)
+	local M = root.Metrics
+	local self = setmetatable({}, Window)
 
-    self.Root = root
-    self.Order = 0
-    self.Tick = 0
-    self.Visible = false
-    self.Collapsed = false
-    self.ToggleKey = config.ToggleKey or Enum.KeyCode.RightShift
-    root.Animating = false
+	self.Root = root
+	self.Order = 0
+	self.Tick = 0
+	self.Visible = false
+	self.Collapsed = false
+	self.ToggleKey = config.ToggleKey or Enum.KeyCode.RightShift
+	root.Animating = false
 
-    if config.Font then
-        local ok, err = Library:SetFont(config.Font, { Name = config.FontName, Bold = config.FontBold })
-        if not ok then
-            warn("Nutriex Hub | font: " .. tostring(err))
-        end
-    end
+	if config.Font then
+		local ok, err = Library:SetFont(config.Font, { Name = config.FontName, Bold = config.FontBold })
+		if not ok then
+			warn("Nutriex Hub | font: " .. tostring(err))
+		end
+	end
 
-    local viewport = Viewport(root)
-    local width = math.min(config.Width or (config.Size and config.Size.X) or M.Width, viewport.X - 16)
-    local maxHeight = config.MaxHeight or (root.Mobile and math.min(380, viewport.Y - 120) or 420)
-    self.Width = width
-    self.MaxHeight = math.max(120, maxHeight)
-    self.BaseY = root.Mobile and 58 or 64
-    self.H = M.Title
-    self.ContentH = 0
+	local viewport = Viewport(root)
+	local width = math.min(config.Width or (config.Size and config.Size.X) or M.Width, math.max(180, viewport.X - 16))
+	local maxHeight = config.MaxHeight or (root.Mobile and math.min(380, viewport.Y - 120) or 420)
+	self.Width = width
+	self.MaxHeight = math.max(120, maxHeight)
+	self.BaseY = root.Mobile and 58 or 64
+	self.H = M.Title
+	self.ContentH = 0
 
-    local holder = Create("Frame", {
-        Name = "Window",
-        BackgroundTransparency = 1,
-        AnchorPoint = Vector2.new(0.5, 0),
-        Position = UDim2.new(0.5, 0, 0, self.BaseY),
-        Size = UDim2.fromOffset(width, M.Title + 1),
-        Visible = false,
-        ZIndex = 1,
-        Parent = root.Gui,
-    })
-    self.Holder = holder
+	local holder = Create("Frame", {
+		Name = "Window",
+		BackgroundTransparency = 1,
+		AnchorPoint = Vector2.new(0.5, 0),
+		Position = UDim2.new(0.5, 0, 0, self.BaseY),
+		Size = UDim2.fromOffset(width, M.Title + 1),
+		Visible = false,
+		ZIndex = 1,
+		Parent = root.Gui,
+	})
+	self.Holder = holder
 
-    local transName = Transitions[config.Transition] and config.Transition or "Drop"
-    self.TransitionName = transName
-    self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
+	local transName = Transitions[config.Transition] and config.Transition or "Drop"
+	self.TransitionName = transName
+	self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
 
-    local main = Create("CanvasGroup", {
-        Name = "Main",
-        Size = UDim2.fromScale(1, 1),
-        GroupTransparency = 1,
-        ZIndex = 1,
-        Parent = holder,
-    })
-    root:Bind(main, { BackgroundColor3 = "Background" })
-    main.BackgroundTransparency = root.Alpha.Main
-    root:Round(main, 1)
-    self.Main = main
+	local main = Create("CanvasGroup", {
+		Name = "Main",
+		Size = UDim2.fromScale(1, 1),
+		GroupTransparency = 1,
+		ZIndex = 1,
+		Parent = holder,
+	})
+	root:Bind(main, { BackgroundColor3 = "Background" })
+	main.BackgroundTransparency = root.Alpha.Main
+	root:Round(main, 1)
+	self.Main = main
 
-    self.Glare = Create("Frame", {
-        Name = "Glare",
-        Size = UDim2.fromScale(1, 1),
-        BackgroundColor3 = Color3.new(1, 1, 1),
-        BackgroundTransparency = 999,
-        ZIndex = 2,
-        Parent = main,
-    })
-    self.GlareGradient = Create("UIGradient", { Rotation = 28, Parent = self.Glare })
-    root:Animate(self.GlareGradient, { Sweep = 0.22, Range = 0.95 })
-    self.Reflective = true
-    self.ReflectStrength = 1
+	self.Glare = Create("Frame", {
+		Name = "Glare",
+		Size = UDim2.fromScale(1, 1),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		BackgroundTransparency = 999,
+		ZIndex = 2,
+		Parent = main,
+	})
+	self.GlareGradient = Create("UIGradient", { Rotation = 28, Parent = self.Glare })
+	root:Animate(self.GlareGradient, { Sweep = 0.22, Range = 0.95 })
+	self.Reflective = true
+	self.ReflectStrength = 1
 
-    do
-        local function layer(name, kind, rotation, fade, anim)
-            local frame = Create("Frame", {
-                Name = name,
-                Size = UDim2.fromScale(1, 1),
-                BackgroundColor3 = Color3.new(1, 1, 1),
-                ZIndex = 0,
-                Parent = main,
-            })
-            root:Gradient(frame, kind, {
-                Rotation = rotation,
-                Transparency = NumberSequence.new({
-                    NumberSequenceKeypoint.new(0, fade[1]),
-                    NumberSequenceKeypoint.new(0.5, fade[2]),
-                    NumberSequenceKeypoint.new(1, fade[3]),
-                }),
-            }, anim)
-        end
+	do
+		local function layer(name, kind, rotation, fade, anim)
+			local frame = Create("Frame", {
+				Name = name,
+				Size = UDim2.fromScale(1, 1),
+				BackgroundColor3 = Color3.new(1, 1, 1),
+				ZIndex = 0,
+				Parent = main,
+			})
+			root:Gradient(frame, kind, {
+				Rotation = rotation,
+				Transparency = NumberSequence.new({
+					NumberSequenceKeypoint.new(0, fade[1]),
+					NumberSequenceKeypoint.new(0.5, fade[2]),
+					NumberSequenceKeypoint.new(1, fade[3]),
+				}),
+			}, anim)
+		end
 
-        layer("AuroraA", "Flow", 115, { 0.8, 0.92, 0.86 }, { Sweep = 0.7, Range = 0.7, Spin = 12, Base = 115 })
-        layer("AuroraB", "Soft", 65, { 0.9, 0.84, 0.94 }, { Sweep = -0.45, Range = 0.9, Phase = 1.7, Spin = -8, Base = 65 })
-        layer("AuroraC", "Flow", 200, { 0.93, 0.88, 0.8 }, { Sweep = 0.3, Range = 0.8, Phase = 3.1, Spin = 5, Base = 200 })
-    end
+		layer("AuroraA", "Flow", 115, { 0.8, 0.92, 0.86 }, { Sweep = 0.7, Range = 0.7, Spin = 12, Base = 115 })
+		layer("AuroraB", "Soft", 65, { 0.9, 0.84, 0.94 }, { Sweep = -0.45, Range = 0.9, Phase = 1.7, Spin = -8, Base = 65 })
+		layer("AuroraC", "Flow", 200, { 0.93, 0.88, 0.8 }, { Sweep = 0.3, Range = 0.8, Phase = 3.1, Spin = 5, Base = 200 })
+	end
 
-    self.FrameLayers = {}
-    local function frameLayer(name, inset, mult, thickness, on, kind, anim, props)
-        local holderFrame = Create("Frame", {
-            Name = name,
-            BackgroundTransparency = 1,
-            Position = UDim2.fromOffset(inset, inset),
-            Size = UDim2.new(1, -inset * 2, 1, -inset * 2),
-            ZIndex = 4,
-            Parent = holder,
-        })
-        root:Round(holderFrame, mult)
+	self.FrameLayers = {}
+	local function frameLayer(name, inset, mult, thickness, on, kind, anim, props)
+		local holderFrame = Create("Frame", {
+			Name = name,
+			BackgroundTransparency = 1,
+			Position = UDim2.fromOffset(inset, inset),
+			Size = UDim2.new(1, -inset * 2, 1, -inset * 2),
+			ZIndex = 4,
+			Parent = holder,
+		})
+		root:Round(holderFrame, mult)
 
-        local stroke = Create("UIStroke", {
-            Thickness = thickness,
-            Transparency = 1,
-            Color = Color3.new(1, 1, 1),
-            ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
-            Parent = holderFrame,
-        })
+		local stroke = Create("UIStroke", {
+			Thickness = thickness,
+			Transparency = 1,
+			Color = Color3.new(1, 1, 1),
+			ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+			Parent = holderFrame,
+		})
 
-        local gradient
-        if kind then
-            gradient = root:Gradient(stroke, kind, props, anim)
-        else
-            gradient = Create("UIGradient", { Parent = stroke })
-            for key, value in pairs(props or {}) do
-                gradient[key] = value
-            end
-            if anim then root:Animate(gradient, anim) end
-        end
+		local gradient
+		if kind then
+			gradient = root:Gradient(stroke, kind, props, anim)
+		else
+			gradient = Create("UIGradient", { Parent = stroke })
+			for key, value in pairs(props or {}) do
+				gradient[key] = value
+			end
+			if anim then root:Animate(gradient, anim) end
+		end
 
-        local layer = {
-            Frame = holderFrame,
-            Stroke = stroke,
-            Gradient = gradient,
-            On = on,
-            Base = on,
-        }
-        self.FrameLayers[#self.FrameLayers + 1] = layer
-        return layer
-    end
+		local layer = {
+			Frame = holderFrame,
+			Stroke = stroke,
+			Gradient = gradient,
+			On = on,
+			Base = on,
+		}
+		self.FrameLayers[#self.FrameLayers + 1] = layer
+		return layer
+	end
 
-    local function ramp(...)
-        local args = { ... }
-        local points = table.create(#args * 0.5)
-        local idx = 0
-        for i = 1, #args, 2 do
-            idx += 1
-            points[idx] = NumberSequenceKeypoint.new(args[i], args[i + 1])
-        end
-        return NumberSequence.new(points)
-    end
+	local function ramp(...)
+		local args = { ... }
+		local points = table.create(#args * 0.5)
+		local idx = 0
+		for i = 1, #args, 2 do
+			idx += 1
+			points[idx] = NumberSequenceKeypoint.new(args[i], args[i + 1])
+		end
+		return NumberSequence.new(points)
+	end
 
-    self.BorderStroke = frameLayer("Border", 0, 1, 1.5, 0.04, "Metal", { Spin = 16 }).Stroke
-    self.RimStroke = frameLayer("Rim", 2, 0.86, 1, 0.55, "Rim", { Spin = 40 }).Stroke
-    self.FrameGlare = frameLayer("FrameGlare", 0, 1, 2.25, 0.08, nil, { Spin = 52, Base = 20 }, {
-        Rotation = 20,
-        Transparency = ramp(0, 1, 0.38, 1, 0.47, 0.5, 0.5, 0.08, 0.53, 0.5, 0.62, 1, 1, 1),
-    })
-    self.FrameGlare2 = frameLayer("FrameGlare2", 0, 1, 1.5, 0.4, nil, { Spin = -31, Base = 200 }, {
-        Rotation = 200,
-        Transparency = ramp(0, 1, 0.42, 1, 0.5, 0.35, 0.58, 1, 1, 1),
-    })
-    self.FrameGlints = frameLayer("FrameGlints", 0, 1, 2, 0.1, nil, nil, {
-        Rotation = 45,
-        Transparency = ramp(0, 0, 0.14, 0.7, 0.3, 1, 0.7, 1, 0.86, 0.8, 1, 0.3),
-    })
-    self.FrameBevel = frameLayer("FrameBevel", 2.5, 0.84, 1, 0.35, nil, nil, {
-        Rotation = 90,
-        Color = ColorSequence.new({
-            KP(0, Color3.new(1, 1, 1)),
-            KP(0.45, Color3.new(1, 1, 1)),
-            KP(0.55, Color3.fromRGB(20, 20, 28)),
-            KP(1, Color3.fromRGB(20, 20, 28)),
-        }),
-        Transparency = ramp(0, 0, 0.3, 0.7, 0.5, 1, 0.75, 0.82, 1, 0.5),
-    })
+	self.BorderStroke = frameLayer("Border", 0, 1, 1.5, 0.04, "Metal", { Spin = 16 }).Stroke
+	self.RimStroke = frameLayer("Rim", 2, 0.86, 1, 0.55, "Rim", { Spin = 40 }).Stroke
+	self.FrameGlare = frameLayer("FrameGlare", 0, 1, 2.25, 0.08, nil, { Spin = 52, Base = 20 }, {
+		Rotation = 20,
+		Transparency = ramp(0, 1, 0.38, 1, 0.47, 0.5, 0.5, 0.08, 0.53, 0.5, 0.62, 1, 1, 1),
+	})
+	self.FrameGlare2 = frameLayer("FrameGlare2", 0, 1, 1.5, 0.4, nil, { Spin = -31, Base = 200 }, {
+		Rotation = 200,
+		Transparency = ramp(0, 1, 0.42, 1, 0.5, 0.35, 0.58, 1, 1, 1),
+	})
+	self.FrameGlints = frameLayer("FrameGlints", 0, 1, 2, 0.1, nil, nil, {
+		Rotation = 45,
+		Transparency = ramp(0, 0, 0.14, 0.7, 0.3, 1, 0.7, 1, 0.86, 0.8, 1, 0.3),
+	})
+	self.FrameBevel = frameLayer("FrameBevel", 2.5, 0.84, 1, 0.35, nil, nil, {
+		Rotation = 90,
+		Color = ColorSequence.new({
+			KP(0, Color3.new(1, 1, 1)),
+			KP(0.45, Color3.new(1, 1, 1)),
+			KP(0.55, Color3.fromRGB(20, 20, 28)),
+			KP(1, Color3.fromRGB(20, 20, 28)),
+		}),
+		Transparency = ramp(0, 0, 0.3, 0.7, 0.5, 1, 0.75, 0.82, 1, 0.5),
+	})
 
-    local inner = Create("Frame", {
-        Name = "InnerEdge",
-        BackgroundTransparency = 1,
-        Position = UDim2.fromOffset(3, 3),
-        Size = UDim2.new(1, -6, 1, -6),
-        ZIndex = 1,
-        Parent = main,
-    })
-    root:Round(inner, 0.8)
-    Create("UIStroke", {
-        Thickness = 1,
-        Transparency = 0.9,
-        Color = Color3.new(1, 1, 1),
-        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
-        Parent = inner,
-    })
+	local inner = Create("Frame", {
+		Name = "InnerEdge",
+		BackgroundTransparency = 1,
+		Position = UDim2.fromOffset(3, 3),
+		Size = UDim2.new(1, -6, 1, -6),
+		ZIndex = 1,
+		Parent = main,
+	})
+	root:Round(inner, 0.8)
+	Create("UIStroke", {
+		Thickness = 1,
+		Transparency = 0.9,
+		Color = Color3.new(1, 1, 1),
+		ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+		Parent = inner,
+	})
 
-    local titlebar = Create("Frame", {
-        Name = "TitleBar",
-        BackgroundTransparency = 1,
-        Size = UDim2.new(1, 0, 0, M.Title),
-        Active = true,
-        Parent = main,
-    })
+	local titlebar = Create("Frame", {
+		Name = "TitleBar",
+		BackgroundTransparency = 1,
+		Size = UDim2.new(1, 0, 0, M.Title),
+		Active = true,
+		Parent = main,
+	})
 
-    local strip = Create("Frame", {
-        Name = "SteelStrip",
-        Size = UDim2.fromScale(1, 1),
-        BackgroundColor3 = Color3.new(1, 1, 1),
-        BackgroundTransparency = 0.9,
-        ZIndex = 0,
-        Parent = titlebar,
-    })
-    root:Gradient(strip, "Metal", {
-        Rotation = 0,
-        Transparency = NumberSequence.new({
-            NumberSequenceKeypoint.new(0, 0.55),
-            NumberSequenceKeypoint.new(0.5, 0.8),
-            NumberSequenceKeypoint.new(1, 0.6),
-        }),
-    }, { Sweep = 0.35, Range = 0.25 })
+	local strip = Create("Frame", {
+		Name = "SteelStrip",
+		Size = UDim2.fromScale(1, 1),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		BackgroundTransparency = 0.9,
+		ZIndex = 0,
+		Parent = titlebar,
+	})
+	root:Gradient(strip, "Metal", {
+		Rotation = 0,
+		Transparency = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.55),
+			NumberSequenceKeypoint.new(0.5, 0.8),
+			NumberSequenceKeypoint.new(1, 0.6),
+		}),
+	}, { Sweep = 0.35, Range = 0.25 })
 
-    local logo = Create("Frame", {
-        AnchorPoint = Vector2.new(0, 0.5),
-        Position = UDim2.new(0, 14, 0.5, 0),
-        Size = UDim2.fromOffset(12, 12),
-        BackgroundColor3 = Color3.new(1, 1, 1),
-        Parent = titlebar,
-    })
-    root:Round(logo, 0.4)
-    root:Gradient(logo, "Soft", nil, { Spin = 90, Base = 0 })
+	local logo = Create("Frame", {
+		AnchorPoint = Vector2.new(0, 0.5),
+		Position = UDim2.new(0, 14, 0.5, 0),
+		Size = UDim2.fromOffset(12, 12),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		Parent = titlebar,
+	})
+	root:Round(logo, 0.4)
+	root:Gradient(logo, "Soft", nil, { Spin = 90, Base = 0 })
 
-    local logoRing = Create("UIStroke", {
-        Thickness = 3,
-        Transparency = 0.78,
-        Color = Color3.new(1, 1, 1),
-        Parent = logo,
-    })
-    root:Gradient(logoRing, "Soft", nil, { Spin = -90, Base = 0 })
+	local logoRing = Create("UIStroke", {
+		Thickness = 3,
+		Transparency = 0.78,
+		Color = Color3.new(1, 1, 1),
+		Parent = logo,
+	})
+	root:Gradient(logoRing, "Soft", nil, { Spin = -90, Base = 0 })
 
-    local hasSubtitle = config.Subtitle ~= nil and config.Subtitle ~= ""
-    self.TitleLabel = Create("TextLabel", {
-        Text = tostring(config.Title or "Nutriex"),
-        Font = Enum.Font.GothamBold,
-        TextSize = M.Text + 1,
-        TextXAlignment = Enum.TextXAlignment.Left,
-        Position = UDim2.new(0, 34, 0, hasSubtitle and 6 or 0),
-        Size = UDim2.new(1, -112, 0, hasSubtitle and 18 or M.Title),
-        Fit = true,
-        Parent = titlebar,
-    })
-    root:Bind(self.TitleLabel, { TextColor3 = "Text" })
+	local hasSubtitle = config.Subtitle ~= nil and config.Subtitle ~= ""
+	self.TitleLabel = Create("TextLabel", {
+		Text = tostring(config.Title or "Nutriex"),
+		Font = Enum.Font.GothamBold,
+		TextSize = M.Text + 1,
+		TextXAlignment = Enum.TextXAlignment.Left,
+		Position = UDim2.new(0, 34, 0, hasSubtitle and 6 or 0),
+		Size = UDim2.new(1, -112, 0, hasSubtitle and 18 or M.Title),
+		Fit = true,
+		Parent = titlebar,
+	})
+	root:Bind(self.TitleLabel, { TextColor3 = "Text" })
 
-    if hasSubtitle then
-        local sub = Create("TextLabel", {
-            Text = tostring(config.Subtitle),
-            TextSize = M.Text - 3,
-            TextXAlignment = Enum.TextXAlignment.Left,
-            Position = UDim2.new(0, 34, 0, M.Title - 19),
-            Size = UDim2.new(1, -112, 0, 14),
-            Fit = true,
-            Parent = titlebar,
-        })
-        root:Bind(sub, { TextColor3 = "SubText" })
-    end
+	if hasSubtitle then
+		local sub = Create("TextLabel", {
+			Text = tostring(config.Subtitle),
+			TextSize = M.Text - 3,
+			TextXAlignment = Enum.TextXAlignment.Left,
+			Position = UDim2.new(0, 34, 0, M.Title - 19),
+			Size = UDim2.new(1, -112, 0, 14),
+			Fit = true,
+			Parent = titlebar,
+		})
+		root:Bind(sub, { TextColor3 = "SubText" })
+	end
 
-    local btn = M.Title - 14
-    IconButton(root, titlebar, UDim2.new(1, -8, 0.5, 0), btn, function(b)
-        Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, 45, "SubText")
-        Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, -45, "SubText")
-    end, function()
-        self:Hide()
-    end)
+	local btn = M.Title - 14
+	IconButton(root, titlebar, UDim2.new(1, -8, 0.5, 0), btn, function(b)
+		Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, 45, "SubText")
+		Bar(root, b, btn * 0.5, btn * 0.5, 11, 2, -45, "SubText")
+	end, function()
+		self:Hide()
+	end)
 
-    self.CollapseBtn = IconButton(root, titlebar, UDim2.new(1, -8 - btn - 4, 0.5, 0), btn, function(b)
-        local holderC = Create("Frame", {
-            BackgroundTransparency = 1,
-            AnchorPoint = Vector2.new(0.5, 0.5),
-            Position = UDim2.fromScale(0.5, 0.5),
-            Size = UDim2.fromOffset(14, 14),
-            Parent = b,
-        })
-        self.CollapseIcon = holderC
-        Bar(root, holderC, 4.6, 7, 7, 2, 45, "SubText")
-        Bar(root, holderC, 9.4, 7, 7, 2, -45, "SubText")
-        holderC.Rotation = 180
-    end, function()
-        self:SetCollapsed(not self.Collapsed)
-    end)
+	self.CollapseBtn = IconButton(root, titlebar, UDim2.new(1, -8 - btn - 4, 0.5, 0), btn, function(b)
+		local holderC = Create("Frame", {
+			BackgroundTransparency = 1,
+			AnchorPoint = Vector2.new(0.5, 0.5),
+			Position = UDim2.fromScale(0.5, 0.5),
+			Size = UDim2.fromOffset(14, 14),
+			Parent = b,
+		})
+		self.CollapseIcon = holderC
+		Bar(root, holderC, 4.6, 7, 7, 2, 45, "SubText")
+		Bar(root, holderC, 9.4, 7, 7, 2, -45, "SubText")
+		holderC.Rotation = 180
+	end, function()
+		self:SetCollapsed(not self.Collapsed)
+	end)
 
-    local divider = Create("Frame", {
-        Name = "Divider",
-        Position = UDim2.new(0, 0, 0, M.Title),
-        Size = UDim2.new(1, 0, 0, 1),
-        BackgroundColor3 = Color3.new(1, 1, 1),
-        Parent = main,
-    })
-    root:Gradient(divider, "Flow", {
-        Transparency = NumberSequence.new({
-            NumberSequenceKeypoint.new(0, 1),
-            NumberSequenceKeypoint.new(0.5, 0.45),
-            NumberSequenceKeypoint.new(1, 1),
-        }),
-    }, { Sweep = 0.9, Range = 0.55 })
+	local divider = Create("Frame", {
+		Name = "Divider",
+		Position = UDim2.new(0, 0, 0, M.Title),
+		Size = UDim2.new(1, 0, 0, 1),
+		BackgroundColor3 = Color3.new(1, 1, 1),
+		Parent = main,
+	})
+	root:Gradient(divider, "Flow", {
+		Transparency = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 1),
+			NumberSequenceKeypoint.new(0.5, 0.45),
+			NumberSequenceKeypoint.new(1, 1),
+		}),
+	}, { Sweep = 0.9, Range = 0.55 })
 
-    local content = Create("ScrollingFrame", {
-        Name = "Content",
-        Position = UDim2.fromOffset(0, M.Title + 1),
-        Size = UDim2.new(1, 0, 1, -(M.Title + 1)),
-        CanvasSize = UDim2.new(),
-        AutomaticCanvasSize = Enum.AutomaticSize.Y,
-        ScrollBarThickness = 2,
-        ScrollingDirection = Enum.ScrollingDirection.Y,
-        Parent = main,
-    })
-    root:Bind(content, { ScrollBarImageColor3 = "Muted" })
+	local content = Create("ScrollingFrame", {
+		Name = "Content",
+		Position = UDim2.fromOffset(0, M.Title + 1),
+		Size = UDim2.new(1, 0, 1, -(M.Title + 1)),
+		CanvasSize = UDim2.new(),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
+		ScrollBarThickness = 2,
+		ScrollingDirection = Enum.ScrollingDirection.Y,
+		Parent = main,
+	})
+	root:Bind(content, { ScrollBarImageColor3 = "Muted" })
 
-    local layout = Create("UIListLayout", {
-        Padding = UDim.new(0, 10),
-        SortOrder = Enum.SortOrder.LayoutOrder,
-        Parent = content,
-    })
-    Pad(content, 10, 10, 10, 12)
-    self.Content = content
+	local layout = Create("UIListLayout", {
+		Padding = UDim.new(0, 10),
+		SortOrder = Enum.SortOrder.LayoutOrder,
+		Parent = content,
+	})
+	Pad(content, 10, 10, 10, 12)
+	self.Content = content
 
-    local function measure()
-        self.ContentH = layout.AbsoluteContentSize.Y + 18
-    end
-    layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(measure)
+	local function measure()
+		self.ContentH = layout.AbsoluteContentSize.Y + 18
+	end
+	layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(measure)
 
-    local tr = Transitions[self.TransitionName]
-    self.Spring = NewSpring(0, tr.freq, tr.damp)
-    local move = { x = 0, y = 0, gx = 0, gy = 0 }
-    local drop = { v = tr.drop }
-    self.Move, self.Drop = move, drop
-    local first = true
+	local tr = Transitions[self.TransitionName]
+	self.Spring = NewSpring(0, tr.freq, tr.damp)
+	local move = { x = 0, y = 0, gx = 0, gy = 0 }
+	local drop = { v = tr.drop }
+	self.Move, self.Drop = move, drop
+	local first = true
 
-    local function clampMove(gx, gy)
-        local vp = Viewport(root)
-        local w = holder.Size.X.Offset
-        local maxX = math.max(0, 60 - w * 0.5 + vp.X * 0.5)
-        local minX = -maxX
-        local clampedX = math.clamp(gx, minX, maxX)
-        local clampedY = math.clamp(gy, -self.BaseY, vp.Y - self.BaseY - M.Title)
-        return clampedX, clampedY
-    end
+	local function clampMove(gx, gy)
+		local vp = Viewport(root)
+		local w = holder.Size.X.Offset
+		local maxX = math.max(0, 60 - w * 0.5 + vp.X * 0.5)
+		local minX = -maxX
+		local clampedX = math.clamp(gx, minX, maxX)
+		local clampedY = math.clamp(gy, -self.BaseY, math.max(-self.BaseY, vp.Y - self.BaseY - M.Title - 8))
+		return clampedX, clampedY
+	end
 
-    root:Connect(RunService.RenderStepped, function(dt)
-        if not holder.Parent then return end
-        local sp = self.Spring
-        local active = self.Visible or not SpringRest(sp) or sp.x > 0.0006
-        if not active and not first then return end
+	root:Connect(RunService.RenderStepped, function(dt)
+		if not holder.Parent then return end
+		local sp = self.Spring
+		local active = self.Visible or not SpringRest(sp) or sp.x > 0.0006
+		if not active and not first then return end
 
-        dt = math.min(dt, 1 / 20)
-        measure()
+		dt = math.min(dt, 1 / 20)
+		measure()
 
-        local settled = SpringRest(sp)
-        if not settled then
-            StepSpring(sp, dt)
-            if sp.g == 0 and sp.x < 0.004 then
-                sp.x, sp.v = 0, 0
-            elseif SpringRest(sp) then
-                sp.x, sp.v = sp.g, 0
-            end
-        end
+		local settled = SpringRest(sp)
+		if not settled then
+			StepSpring(sp, dt)
+			if sp.g == 0 and sp.x < 0.004 then
+				sp.x, sp.v = 0, 0
+			elseif SpringRest(sp) then
+				sp.x, sp.v = sp.g, 0
+			end
+		end
 
-        local p = sp.x
-        local reach = math.clamp(p, 0, 1)
-        local fade = Smooth(reach / 0.55)
+		local p = sp.x
+		local reach = math.clamp(p, 0, 1)
+		local fade = Smooth(reach / 0.55)
 
-        if not self.Visible and p <= 0 and holder.Visible and not first then
-            holder.Visible = false
-            root.Animating = false
-            return
-        end
+		if not self.Visible and p <= 0 and holder.Visible and not first then
+			holder.Visible = false
+			root.Animating = false
+			return
+		end
 
-        local target = self.Collapsed and M.Title or (self.FixedH or (M.Title + 1 + math.min(self.ContentH, self.MaxHeight)))
-        if first and self.ContentH > 18 then
-            self.H = target
-            first = false
-        end
+		local target = self.Collapsed and M.Title or (self.FixedH or (M.Title + 1 + math.min(self.ContentH, self.MaxHeight)))
+		if first and self.ContentH > 18 then
+			self.H = target
+			first = false
+		end
 
-        local hs = self.HSpring
-        if not hs then
-            hs = NewSpring(self.H, 15, 1)
-            self.HSpring = hs
-        end
-        hs.x, hs.g = self.H, target
+		local hs = self.HSpring
+		if not hs then
+			hs = NewSpring(self.H, 15, 1)
+			self.HSpring = hs
+		end
+		hs.x, hs.g = self.H, target
 
-        if math.abs(target - self.H) < 0.25 and math.abs(hs.v) < 3 then
-            self.H, hs.v = target, 0
-        else
-            StepSpring(hs, dt)
-            self.H = hs.x
-        end
+		if math.abs(target - self.H) < 0.25 and math.abs(hs.v) < 3 then
+			self.H, hs.v = target, 0
+		else
+			StepSpring(hs, dt)
+			self.H = hs.x
+		end
 
-        local style = Transitions[self.TransitionName]
-        local reveal = style.reveal and math.clamp(p, 0, 1.025) or 1
-        local h = math.floor(M.Title + (self.H - M.Title) * reveal + 0.5)
-        if holder.Size.Y.Offset ~= h then
-            holder.Size = UDim2.fromOffset(holder.Size.X.Offset, h)
-        end
+		local style = Transitions[self.TransitionName]
+		local reveal = style.reveal and math.clamp(p, 0, 1.025) or 1
+		local h = math.floor(M.Title + (self.H - M.Title) * reveal + 0.5)
+		if holder.Size.Y.Offset ~= h then
+			holder.Size = UDim2.fromOffset(holder.Size.X.Offset, h)
+		end
 
-        local scale = style.scale + (1 - style.scale) * p
-        if self.Scale.Scale ~= scale then
-            self.Scale.Scale = scale
-        end
+		local scale = style.scale + (1 - style.scale) * p
+		if self.Scale.Scale ~= scale then
+			self.Scale.Scale = scale
+		end
 
-        drop.v = style.drop * (1 - p)
-        local wantAlpha = 1 - fade
-        if self.Main.GroupTransparency ~= wantAlpha then
-            self.Main.GroupTransparency = wantAlpha
-        end
+		drop.v = style.drop * (1 - p)
+		local wantAlpha = 1 - fade
+		if self.Main.GroupTransparency ~= wantAlpha then
+			self.Main.GroupTransparency = wantAlpha
+		end
 
-        for _, layer in ipairs(self.FrameLayers) do
-            if layer.Frame.Visible then
-                local t = 1 - (1 - layer.On) * fade
-                if layer.Stroke.Transparency ~= t then
-                    layer.Stroke.Transparency = t
-                end
-            end
-        end
+		for _, layer in ipairs(self.FrameLayers) do
+			if layer.Frame.Visible then
+				local t = 1 - (1 - layer.On) * fade
+				if layer.Stroke.Transparency ~= t then
+					layer.Stroke.Transparency = t
+				end
+			end
+		end
 
-        local alpha = 1 - math.exp(-dt * 30)
-        local dx = move.gx - move.x
-        local dy = move.gy - move.y
-        move.x = (math.abs(dx) < 0.05) and move.gx or (move.x + dx * alpha)
-        move.y = (math.abs(dy) < 0.05) and move.gy or (move.y + dy * alpha)
+		local alpha = 1 - math.exp(-dt * 30)
+		local dx = move.gx - move.x
+		local dy = move.gy - move.y
+		move.x = (math.abs(dx) < 0.05) and move.gx or (move.x + dx * alpha)
+		move.y = (math.abs(dy) < 0.05) and move.gy or (move.y + dy * alpha)
 
-        holder.Position = UDim2.new(0.5, move.x, 0, self.BaseY + move.y + drop.v)
-    end)
+		holder.Position = UDim2.new(0.5, math.round(move.x), 0, math.round(self.BaseY + move.y + drop.v))
+	end)
 
-    local drag = { active = false }
-    titlebar.InputBegan:Connect(function(input)
-        if not IsPointerDown(input) then return end
-        drag.active = true
-        drag.start = input.Position
-        drag.gx = move.gx
-        drag.gy = move.gy
-        self.Moved = true
+	local drag = { active = false, input = nil }
+	titlebar.InputBegan:Connect(function(input)
+		if not IsPointerDown(input) or drag.active then return end
+		drag.active = true
+		drag.input = input
+		drag.start = Vector2.new(input.Position.X, input.Position.Y)
+		drag.gx = move.gx
+		drag.gy = move.gy
+		self.Moved = true
 
-        local connection
-        connection = input.Changed:Connect(function()
-            if input.UserInputState == Enum.UserInputState.End then
-                drag.active = false
-                connection:Disconnect()
-            end
-        end)
-    end)
+		local changedConn
+		local endedConn
+		local function endDrag()
+			if changedConn then changedConn:Disconnect() changedConn = nil end
+			if endedConn then endedConn:Disconnect() endedConn = nil end
+			drag.active = false
+			drag.input = nil
+		end
 
-    root:Connect(UserInputService.InputChanged, function(input)
-        if drag.active and IsPointerMove(input) then
-            local delta = input.Position - drag.start
-            move.gx, move.gy = clampMove(drag.gx + delta.X, drag.gy + delta.Y)
-        end
-    end)
+		changedConn = input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End or input.UserInputState == Enum.UserInputState.Cancel then
+				endDrag()
+			end
+		end)
 
-    self.Resizable = config.Resizable ~= false
-    self.MinW = config.MinWidth or 220
-    self.MinH = config.MinHeight or (M.Title + 90)
-    self.DefaultW = width
+		endedConn = UserInputService.InputEnded:Connect(function(endInput)
+			if endInput == input then
+				endDrag()
+			end
+		end)
+	end)
 
-    local gripSize = M.Knob - 14
-    local grip = Create("TextButton", {
-        Name = "Grip",
-        AnchorPoint = Vector2.new(1, 1),
-        Position = UDim2.new(1, -4, 1, -4),
-        Size = UDim2.fromOffset(gripSize, gripSize),
-        ZIndex = 8,
-        Visible = self.Resizable,
-        Parent = holder,
-    })
-    Bar(root, grip, gripSize - 4, gripSize - 4, 4, 1.5, -45, "Muted")
-    Bar(root, grip, gripSize - 8, gripSize - 8, 9, 1.5, -45, "Muted")
-    Bar(root, grip, gripSize - 12, gripSize - 12, 14, 1.5, -45, "Muted")
-    self.Grip = grip
+	root:Connect(UserInputService.InputChanged, function(input)
+		if drag.active and input == drag.input and IsPointerMove(input) then
+			local currentPos = Vector2.new(input.Position.X, input.Position.Y)
+			local delta = currentPos - drag.start
+			move.gx, move.gy = clampMove(drag.gx + delta.X, drag.gy + delta.Y)
+		end
+	end)
 
-    local rs = { active = false, last = 0 }
-    grip.InputBegan:Connect(function(input)
-        if not IsPointerDown(input) then return end
-        local now = os.clock()
-        if (now - rs.last) < 0.35 then
-            self:ResetSize()
-            rs.last = 0
-            return
-        end
-        rs.last = now
-        rs.active = true
-        rs.start = input.Position
-        rs.w = self.Width
-        rs.h = holder.Size.Y.Offset
+	self.Resizable = config.Resizable ~= false
+	self.MinW = config.MinWidth or 220
+	self.MinH = config.MinHeight or (M.Title + 90)
+	self.DefaultW = width
 
-        local connection
-        connection = input.Changed:Connect(function()
-            if input.UserInputState == Enum.UserInputState.End then
-                rs.active = false
-                connection:Disconnect()
-            end
-        end)
-    end)
+	local gripSize = math.max(18, M.Knob - 14)
+	local grip = Create("TextButton", {
+		Name = "Grip",
+		AnchorPoint = Vector2.new(1, 1),
+		Position = UDim2.new(1, -4, 1, -4),
+		Size = UDim2.fromOffset(gripSize, gripSize),
+		ZIndex = 8,
+		Visible = self.Resizable,
+		Parent = holder,
+	})
+	Bar(root, grip, gripSize - 4, gripSize - 4, 4, 1.5, -45, "Muted")
+	Bar(root, grip, gripSize - 8, gripSize - 8, 9, 1.5, -45, "Muted")
+	Bar(root, grip, gripSize - 12, gripSize - 12, 14, 1.5, -45, "Muted")
+	self.Grip = grip
 
-    root:Connect(UserInputService.InputChanged, function(input)
-        if rs.active and IsPointerMove(input) then
-            local delta = input.Position - rs.start
-            self:SetSize(rs.w + delta.X, rs.h + delta.Y)
-        end
-    end)
+	local rs = { active = false, input = nil, last = 0 }
+	grip.InputBegan:Connect(function(input)
+		if not IsPointerDown(input) or rs.active then return end
+		local now = os.clock()
+		if (now - rs.last) < 0.35 then
+			self:ResetSize()
+			rs.last = 0
+			return
+		end
+		rs.last = now
+		rs.active = true
+		rs.input = input
+		rs.start = Vector2.new(input.Position.X, input.Position.Y)
+		rs.w = self.Width
+		rs.h = holder.Size.Y.Offset
 
-    root:Connect(UserInputService.InputBegan, function(input, processed)
-        if processed then return end
-        if input.KeyCode == self.ToggleKey then
-            self:Toggle()
-        end
-    end)
+		local changedConn
+		local endedConn
+		local function endResize()
+			if changedConn then changedConn:Disconnect() changedConn = nil end
+			if endedConn then endedConn:Disconnect() endedConn = nil end
+			rs.active = false
+			rs.input = nil
+		end
 
-    local want = config.Swipebar
-    if want == nil then want = config.ToggleButton end
-    if want == nil and config.MobileButton == false then want = false end
-    if want == nil then want = true end
-    if type(want) == "table" then
-        self.SwipeCfg = want
-        want = true
-    end
-    self.WantsButton = want == true
+		changedConn = input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End or input.UserInputState == Enum.UserInputState.Cancel then
+				endResize()
+			end
+		end)
 
-    Library.Windows[#Library.Windows + 1] = self
+		endedConn = UserInputService.InputEnded:Connect(function(endInput)
+			if endInput == input then
+				endResize()
+			end
+		end)
+	end)
 
-    root.Gui.Destroying:Connect(function()
-        local list = Library.Windows
-        for i = #list, 1, -1 do
-            if list[i] == self then
-                table.remove(list, i)
-            end
-        end
-        if Library._DockRefresh then Library._DockRefresh() end
-        if Library._Arrange then Library._Arrange() end
-    end)
+	root:Connect(UserInputService.InputChanged, function(input)
+		if rs.active and input == rs.input and IsPointerMove(input) then
+			local currentPos = Vector2.new(input.Position.X, input.Position.Y)
+			local delta = currentPos - rs.start
+			self:SetSize(rs.w + delta.X, rs.h + delta.Y)
+		end
+	end)
 
-    root.Gui:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
-        if Library._Arrange then Library._Arrange() end
-    end)
+	root:Connect(UserInputService.InputBegan, function(input, processed)
+		if processed then return end
+		if input.KeyCode == self.ToggleKey then
+			self:Toggle()
+		end
+	end)
 
-    self:SetReflective(config.Reflective ~= false, config.ReflectStrength)
-    Library._Arrange(self)
-    if not config.Hidden then
-        self:Show()
-    end
-    Library._DockRefresh(self)
-    return self
+	local want = config.Swipebar
+	if want == nil then want = config.ToggleButton end
+	if want == nil and config.MobileButton == false then want = false end
+	if want == nil then want = true end
+	if type(want) == "table" then
+		self.SwipeCfg = want
+		want = true
+	end
+	self.WantsButton = want == true
+
+	Library.Windows[#Library.Windows + 1] = self
+
+	root.Gui.Destroying:Connect(function()
+		local list = Library.Windows
+		for i = #list, 1, -1 do
+			if list[i] == self then
+				table.remove(list, i)
+			end
+		end
+		if Library._DockRefresh then Library._DockRefresh() end
+		if Library._Arrange then Library._Arrange() end
+	end)
+
+	local lastVp = Viewport(root)
+	root.Gui:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
+		local nowVp = Viewport(root)
+		if math.abs(nowVp.X - lastVp.X) < 2 and math.abs(nowVp.Y - lastVp.Y) < 2 then
+			return
+		end
+		lastVp = nowVp
+		if Library._Arrange then Library._Arrange() end
+	end)
+
+	self:SetReflective(config.Reflective ~= false, config.ReflectStrength)
+	Library._Arrange(self)
+	if not config.Hidden then
+		self:Show()
+	end
+	Library._DockRefresh(self)
+	return self
 end
 
 function Window:Show()
-    if self.Visible then return end
-    self.Visible = true
-    local style = Transitions[self.TransitionName]
-    local sp = self.Spring
-    sp.g, sp.w, sp.z = 1, style.freq, style.damp
-    self.Root.Animating = true
-    self.Holder.Visible = true
-    if Library._DockRefresh then Library._DockRefresh() end
+	if self.Visible then return end
+	self.Visible = true
+	local style = Transitions[self.TransitionName]
+	local sp = self.Spring
+	sp.g, sp.w, sp.z = 1, style.freq, style.damp
+	self.Root.Animating = true
+	self.Holder.Visible = true
+	if Library._DockRefresh then Library._DockRefresh() end
 end
 
 function Window:Hide()
-    if not self.Visible then return end
-    self.Visible = false
-    self.Root:CloseDropdown()
-    local sp = self.Spring
-    sp.g, sp.w, sp.z = 0, 15, 1
-    if Library._DockRefresh then Library._DockRefresh() end
+	if not self.Visible then return end
+	self.Visible = false
+	self.Root:CloseDropdown()
+	local sp = self.Spring
+	sp.g, sp.w, sp.z = 0, 15, 1
+	if Library._DockRefresh then Library._DockRefresh() end
 end
 
 function Window:SetTransition(name)
-    local style = Transitions[name]
-    if not style then return false end
-    self.TransitionName = name
-    if self.Visible then
-        self.Spring.w, self.Spring.z = style.freq, style.damp
-    end
-    return true
+	local style = Transitions[name]
+	if not style then return false end
+	self.TransitionName = name
+	if self.Visible then
+		self.Spring.w, self.Spring.z = style.freq, style.damp
+	end
+	return true
 end
 
 function Window:Toggle()
-    if self.Visible then self:Hide() else self:Show() end
+	if self.Visible then self:Hide() else self:Show() end
 end
 
 function Window:SetCollapsed(state)
-    local nextCollapsed = state == true
-    if nextCollapsed == self.Collapsed then return end
-    self.Collapsed = nextCollapsed
-    self.Grip.Visible = self.Resizable and not nextCollapsed
-    self.Root:CloseDropdown()
-    Tween(self.CollapseIcon, { Rotation = nextCollapsed and 0 or 180 }, 0.45)
+	local nextCollapsed = state == true
+	if nextCollapsed == self.Collapsed then return end
+	self.Collapsed = nextCollapsed
+	self.Grip.Visible = self.Resizable and not nextCollapsed
+	self.Root:CloseDropdown()
+	Tween(self.CollapseIcon, { Rotation = nextCollapsed and 0 or 180 }, 0.45)
 end
 
 function Window:SetSize(w, h)
-    local vp = Viewport(self.Root)
-    local targetW = math.clamp(w or self.Width, self.MinW, vp.X - 16)
-    local targetH = math.clamp(h or self.Holder.Size.Y.Offset, self.MinH, math.max(self.MinH, vp.Y - self.BaseY - 12))
-    local dw = targetW - self.Width
+	local vp = Viewport(self.Root)
+	local targetW = math.clamp(w or self.Width, self.MinW, math.max(self.MinW, vp.X - 16))
+	local targetH = math.clamp(h or self.Holder.Size.Y.Offset, self.MinH, math.max(self.MinH, vp.Y - self.BaseY - 12))
+	local dw = targetW - self.Width
 
-    self.Width = targetW
-    self.FixedH = targetH
-    self.Move.gx += dw * 0.5
-    self.Move.x += dw * 0.5
+	self.Width = targetW
+	self.FixedH = targetH
+	self.Move.gx += dw * 0.5
+	self.Move.x += dw * 0.5
 
-    self.Holder.Position = UDim2.new(0.5, self.Move.x, 0, self.BaseY + self.Move.y + self.Drop.v)
-    self.Holder.Size = UDim2.fromOffset(targetW, math.floor(targetH + 0.5))
-    self.H = targetH
+	self.Holder.Position = UDim2.new(0.5, math.round(self.Move.x), 0, math.round(self.BaseY + self.Move.y + self.Drop.v))
+	self.Holder.Size = UDim2.fromOffset(targetW, math.floor(targetH + 0.5))
+	self.H = targetH
 end
 
 function Window:ResetSize()
-    local dw = self.DefaultW - self.Width
-    self.FixedH = nil
-    self.Width = self.DefaultW
-    self.Move.gx += dw * 0.5
-    self.Move.x += dw * 0.5
-    self.Holder.Position = UDim2.new(0.5, self.Move.x, 0, self.BaseY + self.Move.y + self.Drop.v)
-    self.Holder.Size = UDim2.fromOffset(self.Width, self.Holder.Size.Y.Offset)
-    Library._Arrange()
+	local dw = self.DefaultW - self.Width
+	self.FixedH = nil
+	self.Width = self.DefaultW
+	self.Move.gx += dw * 0.5
+	self.Move.x += dw * 0.5
+	self.Holder.Position = UDim2.new(0.5, math.round(self.Move.x), 0, math.round(self.BaseY + self.Move.y + self.Drop.v))
+	self.Holder.Size = UDim2.fromOffset(self.Width, self.Holder.Size.Y.Offset)
+	Library._Arrange()
 end
 
 function Window:SetResizable(state)
-    self.Resizable = state ~= false
-    self.Grip.Visible = self.Resizable and not self.Collapsed
+	self.Resizable = state ~= false
+	self.Grip.Visible = self.Resizable and not self.Collapsed
 end
 
 function Window:SetFont(font, opts)
-    return Library:SetFont(font, opts)
+	return Library:SetFont(font, opts)
 end
 
 function Window:SetToggleKey(key)
-    self.ToggleKey = key
+	self.ToggleKey = key
 end
 
 function Window:SetTitle(text)
-    self.TitleLabel.Text = tostring(text or "")
-    if Library._DockRefresh then Library._DockRefresh() end
+	self.TitleLabel.Text = tostring(text or "")
+	if Library._DockRefresh then Library._DockRefresh() end
 end
 
 function Window:SetSwipebar(state)
-    if type(state) == "table" then
-        self.SwipeCfg = state
-        local dock = Library.DockObj
-        if dock and dock.Root.Gui and dock.Root.Gui.Parent and state.Edge then
-            dock:SetEdge(state.Edge, state.Along)
-        end
-        state = true
-    end
-    self.WantsButton = state == true
-    if Library._DockRefresh then Library._DockRefresh(self) end
+	if type(state) == "table" then
+		self.SwipeCfg = state
+		local dock = Library.DockObj
+		if dock and dock.Root.Gui and dock.Root.Gui.Parent and state.Edge then
+			dock:SetEdge(state.Edge, state.Along)
+		end
+		state = true
+	end
+	self.WantsButton = state == true
+	if Library._DockRefresh then Library._DockRefresh(self) end
 end
 Window.SetToggleButton = Window.SetSwipebar
 
 function Window:SetReflective(state, strength)
-    self.Reflective = state ~= false
-    if strength then
-        self.ReflectStrength = math.clamp(strength, 0, 1.5)
-    end
+	self.Reflective = state ~= false
+	if strength then
+		self.ReflectStrength = math.clamp(strength, 0, 1.5)
+	end
 
-    local k = self.ReflectStrength
-    local visible = self.Reflective and k > 0
-    local function t(v)
-        return math.clamp(1 - (1 - v) * k, 0, 1)
-    end
+	local k = self.ReflectStrength
+	local visible = self.Reflective and k > 0
+	local function t(v)
+		return math.clamp(1 - (1 - v) * k, 0, 1)
+	end
 
-    self.GlareGradient.Transparency = NumberSequence.new({
-        NumberSequenceKeypoint.new(0, 1),
-        NumberSequenceKeypoint.new(0.3, 1),
-        NumberSequenceKeypoint.new(0.4, t(0.95)),
-        NumberSequenceKeypoint.new(0.47, t(0.9)),
-        NumberSequenceKeypoint.new(0.5, t(0.93)),
-        NumberSequenceKeypoint.new(0.535, t(0.8)),
-        NumberSequenceKeypoint.new(0.55, t(0.93)),
-        NumberSequenceKeypoint.new(0.575, t(0.88)),
-        NumberSequenceKeypoint.new(0.6, 1),
-        NumberSequenceKeypoint.new(1, 1),
-    })
-    self.Glare.Visible = visible
+	self.GlareGradient.Transparency = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, 1),
+		NumberSequenceKeypoint.new(0.3, 1),
+		NumberSequenceKeypoint.new(0.4, t(0.95)),
+		NumberSequenceKeypoint.new(0.47, t(0.9)),
+		NumberSequenceKeypoint.new(0.5, t(0.93)),
+		NumberSequenceKeypoint.new(0.535, t(0.8)),
+		NumberSequenceKeypoint.new(0.55, t(0.93)),
+		NumberSequenceKeypoint.new(0.575, t(0.88)),
+		NumberSequenceKeypoint.new(0.6, 1),
+		NumberSequenceKeypoint.new(1, 1),
+	})
+	self.Glare.Visible = visible
 
-    local clampedK = math.min(k, 1.5)
-    for _, layer in ipairs({ self.FrameGlare, self.FrameGlare2, self.FrameGlints, self.FrameBevel }) do
-        layer.Frame.Visible = visible
-        layer.On = math.clamp(1 - (1 - layer.Base) * clampedK, 0, 1)
-    end
+	local clampedK = math.min(k, 1.5)
+	for _, layer in ipairs({ self.FrameGlare, self.FrameGlare2, self.FrameGlints, self.FrameBevel }) do
+		layer.Frame.Visible = visible
+		layer.On = math.clamp(1 - (1 - layer.Base) * clampedK, 0, 1)
+	end
 
-    if self.Spring and SpringRest(self.Spring) then
-        local fade = Smooth(math.clamp(self.Spring.x, 0, 1) / 0.55)
-        for _, layer in ipairs(self.FrameLayers) do
-            layer.Stroke.Transparency = 1 - (1 - layer.On) * fade
-        end
-    end
+	if self.Spring and SpringRest(self.Spring) then
+		local fade = Smooth(math.clamp(self.Spring.x, 0, 1) / 0.55)
+		for _, layer in ipairs(self.FrameLayers) do
+			layer.Stroke.Transparency = 1 - (1 - layer.On) * fade
+		end
+	end
 end
 
 function Window:SetTheme(name)
-    if Library.DockObj and Library.DockObj.Root then
-        Library.DockObj.Root:SetTheme(name)
-    end
-    return self.Root:SetTheme(name)
+	if Library.DockObj and Library.DockObj.Root then
+		Library.DockObj.Root:SetTheme(name)
+	end
+	return self.Root:SetTheme(name)
 end
 
 function Window:SetCorner(name)
-    if Library.DockObj and Library.DockObj.Root then
-        Library.DockObj.Root:SetCorner(name)
-    end
-    return self.Root:SetCorner(name)
+	if Library.DockObj and Library.DockObj.Root then
+		Library.DockObj.Root:SetCorner(name)
+	end
+	return self.Root:SetCorner(name)
 end
 
 function Window:Notify(opts)
-    self.Root:Notify(opts)
+	self.Root:Notify(opts)
 end
 
 function Window:Dialog(opts)
-    return self.Root:Dialog(opts)
+	return self.Root:Dialog(opts)
 end
 
 function Window:Confirm(title, content, callback, opts)
-    local config = opts or {}
-    local done = false
-    local function answer(value)
-        if not done then
-            done = true
-            Fire("confirm", title, callback, value)
-        end
-    end
+	local config = opts or {}
+	local done = false
+	local function answer(value)
+		if not done then
+			done = true
+			Fire("confirm", title, callback, value)
+		end
+	end
 
-    return self.Root:Dialog({
-        Title = title,
-        Content = content,
-        Type = config.Type or "Warning",
-        RichText = config.RichText,
-        Buttons = {
-            { Name = config.Cancel or "Cancel", Callback = function() answer(false) end },
-            { Name = config.Confirm or "Confirm", Style = config.Danger and "Danger" or "Accent", Callback = function() answer(true) end },
-        },
-        OnClose = function() answer(false) end,
-    })
+	return self.Root:Dialog({
+		Title = title,
+		Content = content,
+		Type = config.Type or "Warning",
+		RichText = config.RichText,
+		Buttons = {
+			{ Name = config.Cancel or "Cancel", Callback = function() answer(false) end },
+			{ Name = config.Confirm or "Confirm", Style = config.Danger and "Danger" or "Accent", Callback = function() answer(true) end },
+		},
+		OnClose = function() answer(false) end,
+	})
 end
 
 function Window:Prompt(title, content, callback, opts)
-    local config = opts or {}
-    local done = false
-    local function answer(value)
-        if not done then
-            done = true
-            Fire("prompt", title, callback, value)
-        end
-    end
+	local config = opts or {}
+	local done = false
+	local function answer(value)
+		if not done then
+			done = true
+			Fire("prompt", title, callback, value)
+		end
+	end
 
-    return self.Root:Dialog({
-        Title = title,
-        Content = content,
-        Type = config.Type or "Info",
-        Input = { Placeholder = config.Placeholder, Default = config.Default },
-        Buttons = {
-            { Name = config.Cancel or "Cancel", Callback = function() answer(nil) end },
-            { Name = config.Confirm or "OK", Style = "Accent", Callback = function(text) answer(text) end },
-        },
-        OnClose = function() answer(nil) end,
-    })
+	return self.Root:Dialog({
+		Title = title,
+		Content = content,
+		Type = config.Type or "Info",
+		Input = { Placeholder = config.Placeholder, Default = config.Default },
+		Buttons = {
+			{ Name = config.Cancel or "Cancel", Callback = function() answer(nil) end },
+			{ Name = config.Confirm or "OK", Style = "Accent", Callback = function(text) answer(text) end },
+		},
+		OnClose = function() answer(nil) end,
+	})
 end
 
 function Window:Destroy()
-    self.Root:Destroy()
+	self.Root:Destroy()
 end
 
 function Window:AddConfigSection(opts)
-    local config = opts or {}
-    local section = self:AddSection(config.Title or "Configuration", { Collapsed = config.Collapsed })
-    local autoload = Library:GetAutoload()
-    local input = section:AddInput({
-        Name = "Name",
-        Placeholder = "config name",
-        Default = autoload or "default",
-    })
+	local config = opts or {}
+	local section = self:AddSection(config.Title or "Configuration", { Collapsed = config.Collapsed })
+	local autoload = Library:GetAutoload()
+	local input = section:AddInput({
+		Name = "Name",
+		Placeholder = "config name",
+		Default = autoload or "default",
+	})
 
-    local list
-    local function refresh()
-        list:Refresh(Library:ListConfigs(), true)
-    end
+	local list
+	local function refresh()
+		list:Refresh(Library:ListConfigs(), true)
+	end
 
-    list = section:AddDropdown({
-        Name = "Saved",
-        Options = Library:ListConfigs(),
-        Placeholder = "Select a config",
-        Search = true,
-        Callback = function(value)
-            if value then
-                input:Set(value, true)
-            end
-        end,
-    })
+	list = section:AddDropdown({
+		Name = "Saved",
+		Options = Library:ListConfigs(),
+		Placeholder = "Select a config",
+		Search = true,
+		Callback = function(value)
+			if value then
+				input:Set(value, true)
+			end
+		end,
+	})
 
-    local function report(ok, err, good)
-        self:Notify({
-            Title = "Config",
-            Content = ok and good or tostring(err),
-            Type = ok and "Success" or "Error",
-            Duration = 3,
-        })
-    end
+	local function report(ok, err, good)
+		self:Notify({
+			Title = "Config",
+			Content = ok and good or tostring(err),
+			Type = ok and "Success" or "Error",
+			Duration = 3,
+		})
+	end
 
-    section:AddButton({
-        Name = "Save config",
-        Style = "Accent",
-        Callback = function()
-            local cfgName = input:Get()
-            local ok, err = Library:SaveConfig(cfgName)
-            report(ok, err, "Saved '" .. tostring(cfgName) .. "'")
-            if ok then refresh() end
-        end,
-    })
+	section:AddButton({
+		Name = "Save config",
+		Style = "Accent",
+		Callback = function()
+			local cfgName = input:Get()
+			local ok, err = Library:SaveConfig(cfgName)
+			report(ok, err, "Saved '" .. tostring(cfgName) .. "'")
+			if ok then refresh() end
+		end,
+	})
 
-    section:AddButton({
-        Name = "Load config",
-        Callback = function()
-            local cfgName = input:Get()
-            local ok, err = Library:LoadConfig(cfgName)
-            report(ok, err, "Loaded '" .. tostring(cfgName) .. "'")
-        end,
-    })
+	section:AddButton({
+		Name = "Load config",
+		Callback = function()
+			local cfgName = input:Get()
+			local ok, err = Library:LoadConfig(cfgName)
+			report(ok, err, "Loaded '" .. tostring(cfgName) .. "'")
+		end,
+	})
 
-    section:AddButton({
-        Name = "Delete config",
-        Callback = function()
-            local cfgName = input:Get()
-            local ok, err = Library:DeleteConfig(cfgName)
-            report(ok, err, "Deleted '" .. tostring(cfgName) .. "'")
-            if ok then refresh() end
-        end,
-    })
+	section:AddButton({
+		Name = "Delete config",
+		Callback = function()
+			local cfgName = input:Get()
+			local ok, err = Library:DeleteConfig(cfgName)
+			report(ok, err, "Deleted '" .. tostring(cfgName) .. "'")
+			if ok then refresh() end
+		end,
+	})
 
-    section:AddButton({
-        Name = "Refresh list",
-        Callback = refresh,
-    })
+	section:AddButton({
+		Name = "Refresh list",
+		Callback = refresh,
+	})
 
-    section:AddToggle({
-        Name = "Autoload this config",
-        Default = autoload ~= nil,
-        Callback = function(on)
-            local ok, err = Library:SetAutoload(on and input:Get() or nil)
-            if not ok then report(false, err) end
-        end,
-    })
+	section:AddToggle({
+		Name = "Autoload this config",
+		Default = autoload ~= nil,
+		Callback = function(on)
+			local ok, err = Library:SetAutoload(on and input:Get() or nil)
+			if not ok then report(false, err) end
+		end,
+	})
 
-    return section
+	return section
 end
 
 function Window:AddInterfaceSection(opts)
-    local config = opts or {}
-    local section = self:AddSection(config.Title or "Interface", { Collapsed = config.Collapsed })
+	local config = opts or {}
+	local section = self:AddSection(config.Title or "Interface", { Collapsed = config.Collapsed })
 
-    local themes = {}
-    for name in pairs(Library.Themes) do
-        themes[#themes + 1] = name
-    end
-    table.sort(themes)
+	local themes = {}
+	for name in pairs(Library.Themes) do
+		themes[#themes + 1] = name
+	end
+	table.sort(themes)
 
-    section:AddDropdown({
-        Name = "Theme",
-        Options = themes,
-        Default = self.Root.ThemeName,
-        Flag = config.ThemeFlag or "UI_Theme",
-        Callback = function(name)
-            Library:SetTheme(name)
-        end,
-    })
+	section:AddDropdown({
+		Name = "Theme",
+		Options = themes,
+		Default = self.Root.ThemeName,
+		Flag = config.ThemeFlag or "UI_Theme",
+		Callback = function(name)
+			Library:SetTheme(name)
+		end,
+	})
 
-    section:AddSegmented({
-        Name = "Corners",
-        Options = { "Rounded", "Soft", "Sharp", "Square" },
-        Default = self.Root.CornerName,
-        Flag = config.CornerFlag or "UI_Corner",
-        Callback = function(name)
-            Library:SetCorner(name)
-        end,
-    })
+	section:AddSegmented({
+		Name = "Corners",
+		Options = { "Rounded", "Soft", "Sharp", "Square" },
+		Default = self.Root.CornerName,
+		Flag = config.CornerFlag or "UI_Corner",
+		Callback = function(name)
+			Library:SetCorner(name)
+		end,
+	})
 
-    section:AddSegmented({
-        Name = "Transition",
-        Options = { "Drop", "Scale", "Slide", "Fade" },
-        Default = self.TransitionName,
-        Flag = config.TransitionFlag or "UI_Transition",
-        Callback = function(name)
-            self:SetTransition(name)
-        end,
-    })
+	section:AddSegmented({
+		Name = "Transition",
+		Options = { "Drop", "Scale", "Slide", "Fade" },
+		Default = self.TransitionName,
+		Flag = config.TransitionFlag or "UI_Transition",
+		Callback = function(name)
+			self:SetTransition(name)
+		end,
+	})
 
-    local fontDropdown = section:AddDropdown({
-        Name = "Font",
-        Options = Library:GetFonts(),
-        Default = Library:GetFont(),
-        Callback = function(name)
-            local ok, err = Library:SetFont(name)
-            if not ok then
-                self:Notify({ Title = "Font", Content = tostring(err), Type = "Error" })
-            end
-        end,
-    })
+	local fontDropdown = section:AddDropdown({
+		Name = "Font",
+		Options = Library:GetFonts(),
+		Default = Library:GetFont(),
+		Callback = function(name)
+			local ok, err = Library:SetFont(name)
+			if not ok then
+				self:Notify({ Title = "Font", Content = tostring(err), Type = "Error" })
+			end
+		end,
+	})
 
-    local fontUrl = ""
-    section:AddInput({
-        Name = "Custom font",
-        Placeholder = "URL to a .ttf / .otf",
-        Callback = function(text)
-            fontUrl = tostring(text or "")
-        end,
-    })
+	local fontUrl = ""
+	section:AddInput({
+		Name = "Custom font",
+		Placeholder = "URL to a .ttf / .otf",
+		Callback = function(text)
+			fontUrl = tostring(text or "")
+		end,
+	})
 
-    section:AddButton({
-        Name = "Apply custom font",
-        Callback = function()
-            if fontUrl == "" then return end
-            local name = string.match(fontUrl, "([^/\\]+)%.%a+[%?#]?.*$") or "Custom"
-            local ok, err = Library:SetFont(fontUrl, { Name = name })
-            if ok then
-                fontDropdown:Refresh(Library:GetFonts(), true)
-                fontDropdown:Set(name, true)
-            end
-            self:Notify({
-                Title = "Font",
-                Content = ok and ("Applied " .. name) or tostring(err),
-                Type = ok and "Success" or "Error",
-            })
-        end,
-    })
+	section:AddButton({
+		Name = "Apply custom font",
+		Callback = function()
+			if fontUrl == "" then return end
+			local name = string.match(fontUrl, "([^/\\]+)%.%a+[%?#]?.*$") or "Custom"
+			local ok, err = Library:SetFont(fontUrl, { Name = name })
+			if ok then
+				fontDropdown:Refresh(Library:GetFonts(), true)
+				fontDropdown:Set(name, true)
+			end
+			self:Notify({
+				Title = "Font",
+				Content = ok and ("Applied " .. name) or tostring(err),
+				Type = ok and "Success" or "Error",
+			})
+		end,
+	})
 
-    section:AddKeybind({
-        Name = "Menu key",
-        Default = self.ToggleKey,
-        Flag = config.KeyFlag or "UI_MenuKey",
-        Callback = function(key)
-            if key then
-                self:SetToggleKey(key)
-            end
-        end,
-    })
+	section:AddKeybind({
+		Name = "Menu key",
+		Default = self.ToggleKey,
+		Flag = config.KeyFlag or "UI_MenuKey",
+		Callback = function(key)
+			if key then
+				self:SetToggleKey(key)
+			end
+		end,
+	})
 
-    section:AddToggle({
-        Name = "Swipebar",
-        Default = self.WantsButton,
-        Flag = config.ButtonFlag or "UI_Swipebar",
-        Callback = function(on)
-            self:SetSwipebar(on)
-        end,
-    })
+	section:AddToggle({
+		Name = "Swipebar",
+		Default = self.WantsButton,
+		Flag = config.ButtonFlag or "UI_Swipebar",
+		Callback = function(on)
+			self:SetSwipebar(on)
+		end,
+	})
 
-    section:AddSegmented({
-        Name = "Swipebar edge",
-        Options = { "Left", "Right", "Top", "Bottom" },
-        Default = (Library.DockObj and Library.DockObj.Edge) or (self.SwipeCfg and self.SwipeCfg.Edge) or "Bottom",
-        Flag = config.EdgeFlag or "UI_SwipebarEdge",
-        Callback = function(edge)
-            if Library.DockObj then
-                Library.DockObj:SetEdge(edge)
-            end
-        end,
-    })
+	section:AddSegmented({
+		Name = "Swipebar edge",
+		Options = { "Left", "Right", "Top", "Bottom" },
+		Default = (Library.DockObj and Library.DockObj.Edge) or (self.SwipeCfg and self.SwipeCfg.Edge) or "Bottom",
+		Flag = config.EdgeFlag or "UI_SwipebarEdge",
+		Callback = function(edge)
+			if Library.DockObj then
+				Library.DockObj:SetEdge(edge)
+			end
+		end,
+	})
 
-    section:AddDivider()
-    section:AddButton({
-        Name = "Unload UI",
-        Callback = function()
-            Library:Destroy()
-        end,
-    })
+	section:AddDivider()
+	section:AddButton({
+		Name = "Unload UI",
+		Callback = function()
+			Library:Destroy()
+		end,
+	})
 
-    return section
+	return section
 end
 
 local function Commas(n)
@@ -8022,23 +7994,6 @@ function Library:LoadConfig(name)
         end
     end
     return true
-end
-
-function Library:ListConfigs()
-    local names = {}
-    if listfiles and isfolder and isfolder(CONFIG_DIR) then
-        local ok, files = pcall(listfiles, CONFIG_DIR)
-        if ok and type(files) == "table" then
-            for _, path in ipairs(files) do
-                local n = string.match(tostring(path), "([^/\\]+)%.json$")
-                if n then
-                    names[#names + 1] = n
-                end
-            end
-        end
-    end
-    table.sort(names)
-    return names
 end
 
 function Library:DeleteConfig(name)
