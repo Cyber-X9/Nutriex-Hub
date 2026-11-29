@@ -5755,6 +5755,27 @@ function Section:_Sync(animate)
 end
 
 --// Dock \\--
+local Dock = {}
+Dock.__index = Dock
+
+local EdgeInward = {
+    Left = Vector2.new(1, 0),
+    Right = Vector2.new(-1, 0),
+    Top = Vector2.new(0, 1),
+    Bottom = Vector2.new(0, -1),
+}
+
+local EdgeList = { "Left", "Right", "Top", "Bottom" }
+
+local function ScreenSize(root)
+    local size = root.Gui.AbsoluteSize
+    if size.X < 10 or size.Y < 10 then
+        local camera = workspace.CurrentCamera
+        return camera and camera.ViewportSize or Vector2.new(1280, 720)
+    end
+    return size
+end
+
 function Dock.new(seed)
     local self = setmetatable({}, Dock)
     local root = Root.new({
