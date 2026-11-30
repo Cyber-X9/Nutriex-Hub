@@ -525,7 +525,7 @@ function Library:SetFont(font, opts)
 end
 
 function Library:GetFont()
-    return FontSys.Name or "Builder Sans"
+    return FontSys.Name or "Default"
 end
 
 function Library:GetFonts()
@@ -6609,7 +6609,7 @@ function Library:CreateWindow(opts)
 	})
 	self.Holder = holder
 
-	local transName = Transitions[config.Transition] and config.Transition or "fade"
+	local transName = Transitions[config.Transition] and config.Transition or "Drop"
 	self.TransitionName = transName
 	self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
 
@@ -7989,21 +7989,6 @@ function Library:SaveConfig(name)
     end)
 end
 
-function Library:ListConfigs()
-    local names = {}
-    if listfiles and isfolder and isfolder(CONFIG_DIR) then
-        local ok, files = pcall(listfiles, CONFIG_DIR)
-        if ok then
-            for _, path in ipairs(files) do
-                local n = tostring(path):match("([^/\\]+)%.json$")
-                if n then names[#names + 1] = n end
-            end
-        end
-    end
-    table.sort(names)
-    return names
-end
-
 function Library:LoadConfig(name)
     local clean = ConfigName(name)
     if not (readfile and isfile) then return false, "executor has no file API" end
@@ -8030,6 +8015,21 @@ function Library:LoadConfig(name)
         end
     end
     return true
+end
+
+function Library:ListConfigs()
+    local names = {}
+    if listfiles and isfolder and isfolder(CONFIG_DIR) then
+        local ok, files = pcall(listfiles, CONFIG_DIR)
+        if ok then
+            for _, path in ipairs(files) do
+                local n = tostring(path):match("([^/\\]+)%.json$")
+                if n then names[#names + 1] = n end
+            end
+        end
+    end
+    table.sort(names)
+    return names
 end
 
 function Library:DeleteConfig(name)
