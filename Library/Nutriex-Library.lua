@@ -525,7 +525,7 @@ function Library:SetFont(font, opts)
 end
 
 function Library:GetFont()
-    return FontSys.Name or "Default"
+    return FontSys.Name or "Builder Sans"
 end
 
 function Library:GetFonts()
@@ -6609,7 +6609,7 @@ function Library:CreateWindow(opts)
 	})
 	self.Holder = holder
 
-	local transName = Transitions[config.Transition] and config.Transition or "Drop"
+	local transName = Transitions[config.Transition] and config.Transition or "fade"
 	self.TransitionName = transName
 	self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
 
@@ -7987,6 +7987,21 @@ function Library:SaveConfig(name)
         if not isfolder(CONFIG_DIR) then makefolder(CONFIG_DIR) end
         writefile(CONFIG_DIR .. "/" .. clean .. ".json", HttpService:JSONEncode(data))
     end)
+end
+
+function Library:ListConfigs()
+    local names = {}
+    if listfiles and isfolder and isfolder(CONFIG_DIR) then
+        local ok, files = pcall(listfiles, CONFIG_DIR)
+        if ok then
+            for _, path in ipairs(files) do
+                local n = tostring(path):match("([^/\\]+)%.json$")
+                if n then names[#names + 1] = n end
+            end
+        end
+    end
+    table.sort(names)
+    return names
 end
 
 function Library:LoadConfig(name)
