@@ -53,19 +53,18 @@ local Semantic = {
 
 local Themes = {
     Darker = {
-  Background = RGB(0, 0, 0),
-  Surface = RGB(2, 2, 3),
-  Elevated = RGB(6, 7, 10),
-  Hover = RGB(12, 14, 19),
-  Stroke = RGB(24, 28, 36),
-  Accent = RGB(96, 165, 250),
-  Accent2 = RGB(196, 228, 255),
-  OnAccent = RGB(4, 7, 13),
-  Text = RGB(248, 250, 255),
-  SubText = RGB(138, 148, 168),
-  Muted = RGB(72, 80, 96),
-},
-
+        Background = RGB(0, 0, 0),
+        Surface = RGB(5, 6, 8),
+        Elevated = RGB(11, 13, 18),
+        Hover = RGB(18, 21, 28),
+        Stroke = RGB(32, 37, 48),
+        Accent = RGB(96, 165, 250),
+        Accent2 = RGB(196, 228, 255),
+        OnAccent = RGB(6, 10, 18),
+        Text = RGB(244, 246, 252),
+        SubText = RGB(144, 154, 174),
+        Muted = RGB(82, 90, 108),
+    },
         Midnight = {
         Background = RGB(11, 11, 15),
         Surface = RGB(18, 18, 24),
@@ -5760,798 +5759,654 @@ local Dock = {}
 Dock.__index = Dock
 
 local EdgeInward = {
-  Left = Vector2.new(1, 0),
-  Right = Vector2.new(-1, 0),
-  Top = Vector2.new(0, 1),
-  Bottom = Vector2.new(0, -1),
+    Left = Vector2.new(1, 0),
+    Right = Vector2.new(-1, 0),
+    Top = Vector2.new(0, 1),
+    Bottom = Vector2.new(0, -1),
 }
 
-local EdgeList = { "Left", "Right", "Top", "Bottom" }
-
-local function getScreenSize(root)
-  local size = root and root.Gui and root.Gui.AbsoluteSize
-  if not size or size.X < 10 or size.Y < 10 then
-    local camera = workspace.CurrentCamera
-    return camera and camera.ViewportSize or Vector2.new(1280, 720)
-  end
-  return size
-end
-
-local function connectSafe(list, signal, fn)
-  if not signal or type(fn) ~= "function" then
-    return nil
-  end
-  local conn = signal:Connect(fn)
-  if list then
-    table.insert(list, conn)
-  end
-  return conn
+local function ScreenSize(root)
+    local size = root.Gui.AbsoluteSize
+    if size.X < 10 or size.Y < 10 then
+        local camera = workspace.CurrentCamera
+        return camera and camera.ViewportSize or Vector2.new(1280, 720)
+    end
+    return size
 end
 
 function Dock.new(seed)
-  local self = setmetatable({}, Dock)
-  local sourceSeed = seed or {}
-  local rootSource = sourceSeed.Root or sourceSeed
+    local self = setmetatable({}, Dock)
+    local root = Root.new({
+        Theme = seed.Root.ThemeName,
+        Corner = seed.Root.CornerName,
+        Mobile = seed.Root.Mobile,
+        Animated = seed.Root.Animated,
+    })
+    root.Gui.DisplayOrder = 1001
+    local M = root.Metrics
+    local cfg = seed.SwipeCfg or {}
 
-  local root = Root.new({
-    Theme = rootSource.ThemeName,
-    Corner = rootSource.CornerName,
-    Mobile = rootSource.Mobile,
-    Animated = rootSource.Animated,
-  })
-  root.Gui.DisplayOrder = 1001
+    self.Root = root
+    self.Rows = {}
+    self.Open = false
+    self.Tick = 0
+    self.RowH = M.Item + 6
+    self.PW = root.Mobile and 216 or 204
 
-  local metrics = root.Metrics
-  local cfg = sourceSeed.SwipeCfg or {}
+    self.T, self.TH = 5, 7
+    self.L = 134
+    self.LH = self.L + 14
+    self.Pad = root.Mobile and 20 or 12
+    self.Gap = 7
+    self.Peel, self.PeelTarget, self.PeelVel = 0, 0, 0
+    self.TopExtra = root.Mobile and 34 or 48
+    self.Edge = EdgeInward[cfg.Edge] and cfg.Edge or "Bottom"
+    self.Along = math.clamp(tonumber(cfg.Along) or 0.5, 0, 1)
+    self.Vertical = self.Edge == "Left" or self.Edge == "Right"
 
-  self.Root = root
-  self.Connections = {}
-  self.Rows = {}
-  self.Open = false
-  self.Tick = 0
-  self.RowH = metrics.Item + 6
-  self.PW = root.Mobile and 220 or 206
+    local hit = Create("TextButton", {
+        Name = "Swipebar",
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        BackgroundTransparency = 1,
+        ZIndex = 40,
+        Visible = false,
+        Parent = root.Gui,
+    })
+    self.Fab = hit
 
-  self.T, self.TH = 5, 7
-  self.L = 136
-  self.LH = self.L + 14
-  self.Pad = root.Mobile and 22 or 14
-  self.Gap = 8
-  self.Peel, self.PeelTarget, self.PeelVel = 0, 0, 0
-  self.TopExtra = root.Mobile and 36 or 48
-  self.Edge = EdgeInward[cfg.Edge] and cfg.Edge or "Bottom"
-  self.Along = math.clamp(tonumber(cfg.Along) or 0.5, 0, 1)
-  self.Vertical = (self.Edge == "Left" or self.Edge == "Right")
-  self.Hover = false
-  self.Held = false
-  self.Dragging = false
-  self.SpringOn = false
-  self.Awake = false
+    local holder = Create("Frame", {
+        Name = "Handle",
+        BackgroundTransparency = 1,
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        Position = UDim2.fromScale(0.5, 0.5),
+        ZIndex = 41,
+        Parent = hit,
+    })
+    self.PillHolder = holder
+    self.Shadow = root:Shadow(holder, 0.9, 9)
 
-  local hit = Create("TextButton", {
-    Name = "Swipebar",
-    AnchorPoint = Vector2.new(0.5, 0.5),
-    BackgroundTransparency = 1,
-    ZIndex = 40,
-    Visible = false,
-    Parent = root.Gui,
-  })
-  self.Fab = hit
+    local pill = Create("Frame", {
+        Name = "Pill",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundTransparency = 0.4,
+        ZIndex = 42,
+        Parent = holder,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Bind(pill, { BackgroundColor3 = "Background" })
+    self.Pill = pill
 
-  local holder = Create("Frame", {
-    Name = "Handle",
-    BackgroundTransparency = 1,
-    AnchorPoint = Vector2.new(0.5, 0.5),
-    Position = UDim2.fromScale(0.5, 0.5),
-    ZIndex = 41,
-    Parent = hit,
-  })
-  self.PillHolder = holder
-  self.Shadow = root:Shadow(holder, 0.9, 10)
+    self.PillStroke = Create("UIStroke", {
+        Thickness = 1.25,
+        Transparency = 0.5,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = pill,
+    })
+    root:Gradient(self.PillStroke, "Metal", nil, { Spin = 24 })
 
-  local pill = Create("Frame", {
-    Name = "Pill",
-    Size = UDim2.fromScale(1, 1),
-    BackgroundTransparency = 0.4,
-    ZIndex = 42,
-    Parent = holder,
-  }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
-  root:Bind(pill, { BackgroundColor3 = "Background" })
-  self.Pill = pill
+    local glow = Create("Frame", {
+        Name = "Glow",
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 0.82,
+        ZIndex = 43,
+        Parent = pill,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    self.Glow = glow
+    self.GlowGradient, self.GlowEntry = root:Gradient(glow, "Flow", { Rotation = 90 }, { Sweep = 1.1, Range = 0.5, Axis = "Y" })
 
-  self.PillStroke = Create("UIStroke", {
-    Thickness = 1.25,
-    Transparency = 0.5,
-    Color = Color3.new(1, 1, 1),
-    ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
-    Parent = pill,
-  })
-  root:Gradient(self.PillStroke, "Metal", nil, { Spin = 24 })
+    local panel = Create("CanvasGroup", {
+        Name = "Panel",
+        Size = UDim2.fromOffset(self.PW, 80),
+        GroupTransparency = 1,
+        Visible = false,
+        ZIndex = 62,
+        Parent = root.Gui,
+    })
+    root:Bind(panel, { BackgroundColor3 = "Background" })
+    panel.BackgroundTransparency = math.min(root.Alpha.Popup, 0.1)
+    root:Round(panel, 0.9)
+    self.PanelScale = Create("UIScale", { Scale = 0.94, Parent = panel })
 
-  local glow = Create("Frame", {
-    Name = "Glow",
-    Size = UDim2.fromScale(1, 1),
-    BackgroundColor3 = Color3.new(1, 1, 1),
-    BackgroundTransparency = 0.82,
-    ZIndex = 43,
-    Parent = pill,
-  }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
-  self.Glow = glow
-  self.GlowGradient, self.GlowEntry = root:Gradient(glow, "Flow", { Rotation = 90 }, { Sweep = 1.1, Range = 0.5, Axis = "Y" })
+    self.PanelStroke = Create("UIStroke", {
+        Thickness = 1.25,
+        Transparency = 1,
+        Color = Color3.new(1, 1, 1),
+        ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+        Parent = panel,
+    })
+    root:Gradient(self.PanelStroke, "Metal", nil, { Spin = 30 })
+    self.Panel = panel
 
-  local panel = Create("CanvasGroup", {
-    Name = "Panel",
-    Size = UDim2.fromOffset(self.PW, 80),
-    GroupTransparency = 1,
-    Visible = false,
-    ZIndex = 62,
-    Parent = root.Gui,
-  })
-  root:Bind(panel, { BackgroundColor3 = "Background" })
-  panel.BackgroundTransparency = math.min(root.Alpha.Popup, 0.1)
-  root:Round(panel, 0.9)
-  self.PanelScale = Create("UIScale", { Scale = 0.94, Parent = panel })
+    local head = Create("TextLabel", {
+        Text = "WINDOWS",
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text - 3,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        Position = UDim2.fromOffset(14, 6),
+        Size = UDim2.new(1, -28, 0, 18),
+        Parent = panel,
+    })
+    root:Bind(head, { TextColor3 = "SubText" })
 
-  self.PanelStroke = Create("UIStroke", {
-    Thickness = 1.25,
-    Transparency = 1,
-    Color = Color3.new(1, 1, 1),
-    ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
-    Parent = panel,
-  })
-  root:Gradient(self.PanelStroke, "Metal", nil, { Spin = 30 })
-  self.Panel = panel
+    self.List = Create("Frame", {
+        Name = "List",
+        BackgroundTransparency = 1,
+        Position = UDim2.fromOffset(6, 26),
+        Size = UDim2.new(1, -12, 0, 0),
+        Parent = panel,
+    }, { Create("UIListLayout", { Padding = UDim.new(0, 2), SortOrder = Enum.SortOrder.LayoutOrder }) })
 
-  local head = Create("TextLabel", {
-    Text = "WINDOWS",
-    Font = Enum.Font.GothamBold,
-    TextSize = metrics.Text - 3,
-    TextXAlignment = Enum.TextXAlignment.Left,
-    Position = UDim2.fromOffset(14, 6),
-    Size = UDim2.new(1, -28, 0, 18),
-    Parent = panel,
-  })
-  root:Bind(head, { TextColor3 = "SubText" })
+    local footer = Create("TextButton", {
+        Name = "Footer",
+        AnchorPoint = Vector2.new(0.5, 1),
+        Position = UDim2.new(0.5, 0, 1, -6),
+        Size = UDim2.new(1, -12, 0, 26),
+        BackgroundTransparency = 0,
+        Font = Enum.Font.GothamBold,
+        TextSize = M.Text - 2,
+        Parent = panel,
+    })
+    root:Bind(footer, { BackgroundColor3 = "Elevated", TextColor3 = "Accent" })
+    root:Round(footer, 0.6)
+    root:Stroke(footer, "Stroke", 1, 0.2)
 
-  self.List = Create("Frame", {
-    Name = "List",
-    BackgroundTransparency = 1,
-    Position = UDim2.fromOffset(6, 26),
-    Size = UDim2.new(1, -12, 0, 0),
-    Parent = panel,
-  }, { Create("UIListLayout", { Padding = UDim.new(0, 2), SortOrder = Enum.SortOrder.LayoutOrder }) })
-
-  local footer = Create("TextButton", {
-    Name = "Footer",
-    AnchorPoint = Vector2.new(0.5, 1),
-    Position = UDim2.new(0.5, 0, 1, -6),
-    Size = UDim2.new(1, -12, 0, 26),
-    BackgroundTransparency = 0,
-    Font = Enum.Font.GothamBold,
-    TextSize = metrics.Text - 2,
-    Parent = panel,
-  })
-  root:Bind(footer, { BackgroundColor3 = "Elevated", TextColor3 = "Accent" })
-  root:Round(footer, 0.6)
-  root:Stroke(footer, "Stroke", 1, 0.2)
-
-  connectSafe(self.Connections, footer.MouseEnter, function()
-    Tween(footer, { BackgroundColor3 = self.Root.Theme.Hover }, 0.15)
-  end)
-
-  connectSafe(self.Connections, footer.MouseLeave, function()
-    Tween(footer, { BackgroundColor3 = self.Root.Theme.Elevated }, 0.2)
-  end)
-
-  connectSafe(self.Connections, footer.Activated, function()
-    local anyHidden = false
-    for _, w in ipairs(Library.Windows) do
-      if not w.Visible then
-        anyHidden = true
-        break
-      end
-    end
-    for _, w in ipairs(Library.Windows) do
-      if anyHidden then
-        w:Show()
-      else
-        w:Hide()
-      end
-    end
-  end)
-  self.Footer = footer
-
-  if root.Catcher then
-    connectSafe(self.Connections, root.Catcher.InputBegan, function(input)
-      if IsPointerDown(input) and self.Open then
-        self:SetOpen(false)
-      end
+    footer.MouseEnter:Connect(function()
+        Tween(footer, { BackgroundColor3 = self.Root.Theme.Hover }, 0.15)
     end)
-  end
 
-  connectSafe(self.Connections, UserInputService.InputBegan, function(input)
-    if input.KeyCode == Enum.KeyCode.Escape and self.Open then
-      self:SetOpen(false)
-    end
-  end)
+    footer.MouseLeave:Connect(function()
+        Tween(footer, { BackgroundColor3 = self.Root.Theme.Elevated }, 0.2)
+    end)
 
-  self:_OrientHit()
-  self.Goal = self:_Anchor(self.Edge, self.Along)
-  self.Pos = self.Goal
-  hit.Position = UDim2.fromOffset(self.Goal.X, self.Goal.Y)
-  self:_PaintPill(true)
+    footer.Activated:Connect(function()
+        local anyHidden = false
+        for _, w in ipairs(Library.Windows) do
+            if not w.Visible then
+                anyHidden = true
+                break
+            end
+        end
+        for _, w in ipairs(Library.Windows) do
+            if anyHidden then w:Show() else w:Hide() end
+        end
+    end)
+    self.Footer = footer
 
-  self.SX = NewSpring(self.Goal.X, 26, 1)
-  self.SY = NewSpring(self.Goal.Y, 26, 1)
+    root:Connect(root.Catcher.InputBegan, function(input)
+        if IsPointerDown(input) and self.Open then
+            self:SetOpen(false)
+        end
+    end)
 
-  connectSafe(self.Connections, RunService.RenderStepped, function(dt)
-    if not hit.Parent then
-      return
-    end
-    dt = math.min(dt, 1 / 20)
-    if self.SpringOn then
-      self:_Spring(dt)
-    end
+    root:Connect(UserInputService.InputBegan, function(input)
+        if input.KeyCode == Enum.KeyCode.Escape and self.Open then
+            self:SetOpen(false)
+        end
+    end)
 
-    local sx, sy = self.SX, self.SY
-    local goal = self.Goal
-    sx.g, sy.g = goal.X, goal.Y
-    local stiffness = self.Dragging and 34 or 17
-    sx.w, sy.w = stiffness, stiffness
-
-    if math.abs(sx.x - sx.g) < 0.05 and math.abs(sy.x - sy.g) < 0.05 and (math.abs(sx.v) + math.abs(sy.v)) < 1.5 then
-      sx.x, sx.x, sx.v, sy.v = sx.g, sy.g, 0, 0
-      if self.Pos ~= goal then
-        self.Pos = goal
-      end
-    else
-      StepSpring(sx, dt)
-      StepSpring(sy, dt)
-      self.Pos = Vector2.new(sx.x, sy.x)
-    end
-
-    local snapX = math.floor(sx.x * 2 + 0.5) * 0.5
-    local snapY = math.floor(sy.x * 2 + 0.5) * 0.5
-    hit.Position = UDim2.fromOffset(snapX, snapY)
-
-    if self.Open then
-      self:_Place()
-    end
-  end)
-
-  connectSafe(self.Connections, root.Gui:GetPropertyChangedSignal("AbsoluteSize"), function()
+    self:_OrientHit()
     self.Goal = self:_Anchor(self.Edge, self.Along)
-    if self.Open then
-      self:_Place()
-    end
-  end)
+    self.Pos = self.Goal
+    hit.Position = UDim2.fromOffset(self.Goal.X, self.Goal.Y)
+    self:_PaintPill(true)
 
-  local drag = { active = false }
-  local commitDist = root.Mobile and 34 or 28
-  local flickSpeed = 520
+    self.SX = NewSpring(self.Goal.X, 26, 1)
+    self.SY = NewSpring(self.Goal.Y, 26, 1)
 
-  connectSafe(self.Connections, hit.MouseEnter, function()
-    self.Hover = true
-    self:_PaintPill(false)
-    self:_PaintState()
-  end)
+    root:Connect(RunService.RenderStepped, function(dt)
+        if not hit.Parent then return end
+        dt = math.min(dt, 1 / 20)
+        if self.SpringOn then self:_Spring(dt) end
 
-  connectSafe(self.Connections, hit.MouseLeave, function()
-    self.Hover = false
-    self:_PaintPill(false)
-    self:_Wake()
-  end)
+        local sx, sy = self.SX, self.SY
+        local goal = self.Goal
+        sx.g, sy.g = goal.X, goal.Y
+        sx.w, sy.w = 17, 17
 
-  connectSafe(self.Connections, hit.InputBegan, function(input)
-    if not IsPointerDown(input) then
-      return
-    end
-    local now = os.clock()
-    drag.active = true
-    drag.mode = nil
-    drag.n = 0
-    drag.vel = 0
-    drag.start = input.Position
-    drag.grab = self.Pos
-    drag.t = now
-    drag.s0 = 0
-    drag.t0 = now
-    self.Held = true
-    self:_PaintPill(false)
-    self:_PaintState()
-
-    local endConn
-    endConn = input.Changed:Connect(function()
-      if input.UserInputState ~= Enum.UserInputState.End then
-        return
-      end
-      if endConn then
-        endConn:Disconnect()
-        endConn = nil
-      end
-      drag.active = false
-      self.Held = false
-      self.Dragging = false
-
-      if drag.mode == nil then
-        self:_Click()
-      elseif drag.mode == "swipe" then
-        if drag.n >= commitDist or drag.vel >= flickSpeed then
-          self:_Reveal(true)
-        elseif drag.n <= -commitDist * 0.6 or drag.vel <= -flickSpeed then
-          self:_Reveal(false)
+        if math.abs(sx.x - sx.g) < 0.05 and math.abs(sy.x - sy.g) < 0.05 and (math.abs(sx.v) + math.abs(sy.v)) < 1.5 then
+            sx.x, sy.x, sx.v, sy.v = sx.g, sy.g, 0, 0
+            if self.Pos == goal then return end
+            self.Pos = goal
+        else
+            StepSpring(sx, dt)
+            StepSpring(sy, dt)
+            self.Pos = Vector2.new(sx.x, sy.x)
         end
-      end
 
-      self.PeelTarget = 0
-      self.SpringOn = true
-      self.Goal = self:_Anchor(self.Edge, self.Along)
-      self:_PaintPill(false)
-      self:_Wake()
+        hit.Position = UDim2.fromOffset(math.floor(sx.x * 2 + 0.5) * 0.5, math.floor(sy.x * 2 + 0.5) * 0.5)
     end)
-  end)
 
-  connectSafe(self.Connections, UserInputService.InputChanged, function(input)
-    if not (drag.active and IsPointerMove(input)) then
-      return
-    end
-    local delta = Vector2.new(input.Position.X - drag.start.X, input.Position.Y - drag.start.Y)
-    local inward = EdgeInward[self.Edge]
-    local n = delta.X * inward.X + delta.Y * inward.Y
-    local a = self.Vertical and delta.Y or delta.X
+    root:Connect(root.Gui:GetPropertyChangedSignal("AbsoluteSize"), function()
+        self.Goal = self:_Anchor(self.Edge, self.Along)
+        if self.Open then self:_Place() end
+    end)
 
-    if not drag.mode and delta.Magnitude > 6 then
-      local lifted = (os.clock() - drag.t) >= 0.3
-      drag.mode = (lifted or math.abs(a) > math.abs(n) * 1.25) and "slide" or "swipe"
-      if drag.mode == "slide" then
-        self.Dragging = true
-        if self.Open then
-          self:SetOpen(false)
-        end
-      else
-        self.SpringOn = true
-      end
-    end
+    local swipe = { active = false }
+    local COMMIT = root.Mobile and 34 or 28
+    local FLICK = 520
 
-    if drag.mode == "slide" then
-      local edge, along = self:_Resolve(drag.grab + delta)
-      if edge ~= self.Edge then
-        self.Edge = edge
-        self:_OrientHit()
+    hit.MouseEnter:Connect(function()
+        self.Hover = true
         self:_PaintPill(false)
-      end
-      self.Along = along
-      self.Goal = self:_Anchor(edge, along)
-    elseif drag.mode == "swipe" then
-      local now = os.clock()
-      local dt = now - drag.t0
-      if dt >= 0.04 then
-        drag.vel = drag.vel * 0.5 + ((n - drag.s0) / dt) * 0.5
-        drag.s0 = n
-        drag.t0 = now
-      end
-      drag.n = n
-      local range = n >= 0 and 40 or 12
-      self.PeelTarget = (n >= 0 and 1 or -1) * range * (1 - math.exp(-math.abs(n) / range))
-      self.Glow.BackgroundTransparency = 0.6 - 0.5 * math.clamp(n / commitDist, 0, 1)
-    end
-  end)
+        self:_PaintState()
+    end)
 
-  self:_Wake()
-  return self
+    hit.MouseLeave:Connect(function()
+        self.Hover = false
+        self:_PaintPill(false)
+        self:_Wake()
+    end)
+
+    hit.InputBegan:Connect(function(input)
+        if not IsPointerDown(input) then return end
+        local now = os.clock()
+        swipe.active = true
+        swipe.swiping = false
+        swipe.n = 0
+        swipe.vel = 0
+        swipe.start = input.Position
+        swipe.s0 = 0
+        swipe.t0 = now
+        self.Held = true
+        self:_PaintPill(false)
+        self:_PaintState()
+
+        local connection
+        connection = input.Changed:Connect(function()
+            if input.UserInputState ~= Enum.UserInputState.End then return end
+            connection:Disconnect()
+            swipe.active = false
+            self.Held = false
+
+            if not swipe.swiping then
+                self:_Click()
+            else
+                if swipe.n >= COMMIT or swipe.vel >= FLICK then
+                    self:_Reveal(true)
+                elseif swipe.n <= -COMMIT * 0.6 or swipe.vel <= -FLICK then
+                    self:_Reveal(false)
+                end
+            end
+
+            self.PeelTarget = 0
+            self.SpringOn = true
+            self:_PaintPill(false)
+            self:_Wake()
+        end)
+    end)
+
+    root:Connect(UserInputService.InputChanged, function(input)
+        if not (swipe.active and IsPointerMove(input)) then return end
+        local delta = Vector2.new(input.Position.X - swipe.start.X, input.Position.Y - swipe.start.Y)
+        local inward = EdgeInward[self.Edge]
+        local n = delta.X * inward.X + delta.Y * inward.Y
+
+        if not swipe.swiping and math.abs(n) > 6 then
+            swipe.swiping = true
+            self.SpringOn = true
+        end
+
+        if swipe.swiping then
+            local now = os.clock()
+            local dt = now - swipe.t0
+            if dt >= 0.04 then
+                swipe.vel = swipe.vel * 0.5 + ((n - swipe.s0) / dt) * 0.5
+                swipe.s0 = n
+                swipe.t0 = now
+            end
+            swipe.n = n
+            local R = n >= 0 and 40 or 12
+            self.PeelTarget = (n >= 0 and 1 or -1) * R * (1 - math.exp(-math.abs(n) / R))
+            self.Glow.BackgroundTransparency = 0.6 - 0.5 * math.clamp(n / COMMIT, 0, 1)
+        end
+    end)
+
+    self:_Wake()
+    return self
 end
 
 function Dock:_Anchor(edge, along)
-  local vp = getScreenSize(self.Root)
-  local half = self.LH * 0.5 + 12
-  local inset = self.Gap + self.TH * 0.5
-  local clampedAlong = math.clamp(along, 0, 1)
+    local vp = ScreenSize(self.Root)
+    local half = self.LH * 0.5 + 12
+    local inset = self.Gap + self.TH * 0.5
+    local clampedAlong = math.clamp(along, 0, 1)
 
-  if edge == "Left" or edge == "Right" then
-    local top = half + (self.TopExtra or 0)
-    local y = top + clampedAlong * math.max(0, vp.Y - half - top)
-    return Vector2.new(edge == "Left" and inset or (vp.X - inset), y)
-  end
-
-  local x = half + clampedAlong * math.max(0, vp.X - half * 2)
-  local y = edge == "Top" and (inset + (self.TopExtra or 0)) or (vp.Y - inset)
-  return Vector2.new(x, y)
-end
-
-function Dock:_Resolve(p)
-  local vp = getScreenSize(self.Root)
-  local topMin = self.TopExtra or 0
-  local distMap = {
-    Left = math.max(0, p.X),
-    Right = math.max(0, vp.X - p.X),
-    Top = math.max(0, p.Y - topMin),
-    Bottom = math.max(0, vp.Y - p.Y),
-  }
-
-  local best = self.Edge
-  local bestDist = (distMap[self.Edge] or math.huge) - 24
-  for _, edge in ipairs(EdgeList) do
-    local dist = distMap[edge]
-    if dist < bestDist then
-      best = edge
-      bestDist = dist
+    if edge == "Left" or edge == "Right" then
+        local top = half + (self.TopExtra or 0)
+        local y = top + clampedAlong * math.max(0, vp.Y - half - top)
+        return Vector2.new(edge == "Left" and inset or (vp.X - inset), y)
     end
-  end
 
-  local half = self.LH * 0.5 + 12
-  local along
-  if best == "Left" or best == "Right" then
-    local top = half + topMin
-    along = (p.Y - top) / math.max(1, vp.Y - half - top)
-  else
-    along = (p.X - half) / math.max(1, vp.X - half * 2)
-  end
-
-  return best, math.clamp(along, 0, 1)
+    local x = half + clampedAlong * math.max(0, vp.X - half * 2)
+    local y = edge == "Top" and (inset + self.TopExtra) or (vp.Y - inset)
+    return Vector2.new(x, y)
 end
 
 function Dock:_OrientHit()
-  local vertical = (self.Edge == "Left" or self.Edge == "Right")
-  self.Vertical = vertical
-  local w, h = self.TH + self.Pad * 2, self.LH + self.Pad * 2
-  self.Fab.Size = vertical and UDim2.fromOffset(w, h) or UDim2.fromOffset(h, w)
-  self.GlowGradient.Rotation = vertical and 90 or 0
-  if self.GlowEntry then
-    self.GlowEntry.Axis = vertical and "Y" or "X"
-  end
+    local vertical = (self.Edge == "Left" or self.Edge == "Right")
+    self.Vertical = vertical
+    local w, h = self.TH + self.Pad * 2, self.LH + self.Pad * 2
+    self.Fab.Size = vertical and UDim2.fromOffset(w, h) or UDim2.fromOffset(h, w)
+    self.GlowGradient.Rotation = vertical and 90 or 0
+    if self.GlowEntry then
+        self.GlowEntry.Axis = vertical and "Y" or "X"
+    end
 end
 
 function Dock:_PaintPill(instant)
-  local big = self.Hover or self.Held or self.Open
-  local peel = self.Peel or 0
-  local thick = big and self.TH or self.T
-  local length = (big and self.LH or self.L) + math.abs(peel) * 0.6
-  local size = self.Vertical and Vector2.new(thick, length) or Vector2.new(length, thick)
-  local off = EdgeInward[self.Edge] * (-(self.TH - thick) * 0.5 + peel)
+    local big = self.Hover or self.Held or self.Open
+    local peel = self.Peel or 0
+    local T = big and self.TH or self.T
+    local L = (big and self.LH or self.L) + math.abs(peel) * 0.6
+    local size = self.Vertical and Vector2.new(T, L) or Vector2.new(L, T)
+    local off = EdgeInward[self.Edge] * (-(self.TH - T) * 0.5 + peel)
 
-  Apply(self.PillHolder, {
-    Size = UDim2.fromOffset(size.X, size.Y),
-    Position = UDim2.new(0.5, off.X, 0.5, off.Y),
-  }, instant or self.SpringOn, 0.45)
+    Apply(self.PillHolder, {
+        Size = UDim2.fromOffset(size.X, size.Y),
+        Position = UDim2.new(0.5, off.X, 0.5, off.Y),
+    }, instant or self.SpringOn, 0.45)
 end
 
 function Dock:_Spring(dt)
-  local sp = self.PeelSpring
-  if not sp then
-    sp = NewSpring(0, 20, 0.7)
-    self.PeelSpring = sp
-  end
-  sp.x = self.Peel or 0
-  sp.v = self.PeelVel or 0
-  sp.g = self.PeelTarget or 0
+    local sp = self.PeelSpring
+    if not sp then
+        sp = NewSpring(0, 20, 0.7)
+        self.PeelSpring = sp
+    end
+    sp.x = self.Peel or 0
+    sp.v = self.PeelVel or 0
+    sp.g = self.PeelTarget or 0
 
-  if self.Held then
-    sp.w, sp.z = 36, 1
-  else
-    sp.w, sp.z = 19, 0.66
-  end
+    if self.Held then
+        sp.w, sp.z = 36, 1
+    else
+        sp.w, sp.z = 19, 0.66
+    end
 
-  local steps = math.max(1, math.ceil(dt / (1 / 240)))
-  local h = dt / steps
-  local k = sp.w * sp.w
-  local c = 2 * sp.z * sp.w
+    local n = math.max(1, math.ceil(dt / (1 / 240)))
+    local h = dt / n
+    local k = sp.w * sp.w
+    local c = 2 * sp.z * sp.w
 
-  for _ = 1, steps do
-    sp.v = sp.v + (-k * (sp.x - sp.g) - c * sp.v) * h
-    sp.x = sp.x + sp.v * h
-  end
+    for _ = 1, n do
+        sp.v = sp.v + (-k * (sp.x - sp.g) - c * sp.v) * h
+        sp.x = sp.x + sp.v * h
+    end
 
-  local settled = not self.Held and math.abs(sp.x - sp.g) < 0.04 and math.abs(sp.v) < 0.4
-  if settled then
-    sp.x, sp.v, self.SpringOn = sp.g, 0, false
-  end
+    local settled = not self.Held and math.abs(sp.x - sp.g) < 0.04 and math.abs(sp.v) < 0.4
+    if settled then
+        sp.x, sp.v, self.SpringOn = sp.g, 0, false
+    end
 
-  self.Peel, self.PeelVel = sp.x, sp.v
-  self:_PaintPill(true)
-  if settled then
-    self:_PaintPill(false)
-    self:_PaintState()
-  end
+    self.Peel, self.PeelVel = sp.x, sp.v
+    self:_PaintPill(true)
+    if settled then
+        self:_PaintPill(false)
+        self:_PaintState()
+    end
 end
 
 function Dock:_PaintState()
-  local lit = self.Open
-  if not lit then
-    for _, window in ipairs(Library.Windows) do
-      if window.Visible then
-        lit = true
-        break
-      end
+    local lit = self.Open
+    if not lit then
+        for _, window in ipairs(Library.Windows) do
+            if window.Visible then
+                lit = true
+                break
+            end
+        end
     end
-  end
 
-  local awake = self.Hover or self.Held or self.Open or self.Awake
-  Tween(self.Glow, { BackgroundTransparency = lit and 0.1 or (awake and 0.55 or 0.84) }, 0.5)
-  Tween(self.Pill, { BackgroundTransparency = awake and 0.12 or 0.42 }, 0.35)
-  Tween(self.PillStroke, { Transparency = awake and 0.05 or 0.55 }, 0.35)
-  Tween(self.Shadow, { ImageTransparency = awake and 0.62 or 0.92 }, 0.35)
+    local awake = self.Hover or self.Held or self.Open or self.Awake
+    Tween(self.Glow, { BackgroundTransparency = lit and 0.1 or (awake and 0.55 or 0.84) }, 0.5)
+    Tween(self.Pill, { BackgroundTransparency = awake and 0.12 or 0.42 }, 0.35)
+    Tween(self.PillStroke, { Transparency = awake and 0.05 or 0.55 }, 0.35)
+    Tween(self.Shadow, { ImageTransparency = awake and 0.62 or 0.92 }, 0.35)
 end
 
 function Dock:_Wake()
-  self.Awake = true
-  self.WakeTick = (self.WakeTick or 0) + 1
-  local tick = self.WakeTick
-  self:_PaintState()
+    self.Awake = true
+    self.WakeTick = (self.WakeTick or 0) + 1
+    local tick = self.WakeTick
+    self:_PaintState()
 
-  task.delay(2.4, function()
-    if self.WakeTick == tick and self.Awake then
-      self.Awake = false
-      if self.Root and self.Root.Gui and self.Root.Gui.Parent then
-        self:_PaintState()
-      end
-    end
-  end)
+    task.delay(2.4, function()
+        if self.WakeTick == tick and self.Awake then
+            self.Awake = false
+            if self.Root.Gui and self.Root.Gui.Parent then
+                self:_PaintState()
+            end
+        end
+    end)
 end
 
 function Dock:SetEdge(edge, along)
-  if not EdgeInward[edge] then
-    return false
-  end
-  self.Edge = edge
-  if along ~= nil then
-    self.Along = math.clamp(tonumber(along) or 0.5, 0, 1)
-  end
-  self:_OrientHit()
-  self.Goal = self:_Anchor(self.Edge, self.Along)
-  self:_PaintPill(false)
-  if self.Open then
-    self:SetOpen(false)
-  end
-  self:_Wake()
-  return true
+    if not EdgeInward[edge] then return false end
+    self.Edge = edge
+    if along ~= nil then
+        self.Along = math.clamp(tonumber(along) or 0.5, 0, 1)
+    end
+    self:_OrientHit()
+    self.Goal = self:_Anchor(self.Edge, self.Along)
+    self:_PaintPill(false)
+    if self.Open then self:SetOpen(false) end
+    self:_Wake()
+    return true
 end
 
 function Dock:_Click()
-  local wins = Library.Windows
-  if #wins == 0 then
-    return
-  end
-  if #wins == 1 then
-    wins[1]:Toggle()
-  else
-    self:SetOpen(not self.Open)
-  end
+    local wins = Library.Windows
+    if #wins == 0 then return end
+    if #wins == 1 then
+        wins[1]:Toggle()
+    else
+        self:SetOpen(not self.Open)
+    end
 end
 
 function Dock:_Reveal(state)
-  local wins = Library.Windows
-  if #wins == 0 then
-    return
-  end
-  if #wins == 1 then
-    if state then
-      wins[1]:Show()
+    local wins = Library.Windows
+    if #wins == 0 then return end
+    if #wins == 1 then
+        if state then wins[1]:Show() else wins[1]:Hide() end
     else
-      wins[1]:Hide()
+        self:SetOpen(state)
     end
-  else
-    self:SetOpen(state)
-  end
 end
 
 function Dock:_MakeRow(window)
-  local root = self.Root
-  local metrics = root.Metrics
+    local root = self.Root
+    local M = root.Metrics
 
-  local frame = Create("TextButton", {
-    Name = "Row",
-    Size = UDim2.new(1, 0, 0, self.RowH),
-    BackgroundTransparency = 1,
-    Parent = self.List,
-  })
-  root:Bind(frame, { BackgroundColor3 = "Hover" })
-  root:Round(frame, 0.7)
+    local frame = Create("TextButton", {
+        Name = "Row",
+        Size = UDim2.new(1, 0, 0, self.RowH),
+        BackgroundTransparency = 1,
+        Parent = self.List,
+    })
+    root:Bind(frame, { BackgroundColor3 = "Hover" })
+    root:Round(frame, 0.7)
 
-  local label = Create("TextLabel", {
-    Font = Enum.Font.GothamMedium,
-    TextSize = metrics.Text,
-    TextXAlignment = Enum.TextXAlignment.Left,
-    TextTruncate = Enum.TextTruncate.AtEnd,
-    Position = UDim2.fromOffset(10, 0),
-    Size = UDim2.new(1, -60, 1, 0),
-    Parent = frame,
-  })
+    local label = Create("TextLabel", {
+        Font = Enum.Font.GothamMedium,
+        TextSize = M.Text,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        TextTruncate = Enum.TextTruncate.AtEnd,
+        Position = UDim2.fromOffset(10, 0),
+        Size = UDim2.new(1, -60, 1, 0),
+        Parent = frame,
+    })
 
-  local track = Create("Frame", {
-    AnchorPoint = Vector2.new(1, 0.5),
-    Position = UDim2.new(1, -8, 0.5, 0),
-    Size = UDim2.fromOffset(30, 16),
-    Parent = frame,
-  })
-  root:Bind(track, { BackgroundColor3 = "Elevated" })
-  Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
-  root:Stroke(track, "Stroke", 1, 0.2)
+    local track = Create("Frame", {
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -8, 0.5, 0),
+        Size = UDim2.fromOffset(30, 16),
+        Parent = frame,
+    })
+    root:Bind(track, { BackgroundColor3 = "Elevated" })
+    Create("UICorner", { CornerRadius = UDim.new(1, 0), Parent = track })
+    root:Stroke(track, "Stroke", 1, 0.2)
 
-  local fill = Create("Frame", {
-    Size = UDim2.fromScale(1, 1),
-    BackgroundColor3 = Color3.new(1, 1, 1),
-    BackgroundTransparency = 1,
-    Parent = track,
-  }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
-  root:Gradient(fill, "Flow", nil, { Sweep = 1.6, Range = 0.6 })
+    local fill = Create("Frame", {
+        Size = UDim2.fromScale(1, 1),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        BackgroundTransparency = 1,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    root:Gradient(fill, "Flow", nil, { Sweep = 1.6, Range = 0.6 })
 
-  local knob = Create("Frame", {
-    AnchorPoint = Vector2.new(0, 0.5),
-    Position = UDim2.new(0, 3, 0.5, 0),
-    Size = UDim2.fromOffset(10, 10),
-    BackgroundColor3 = Color3.new(1, 1, 1),
-    ZIndex = 2,
-    Parent = track,
-  }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
+    local knob = Create("Frame", {
+        AnchorPoint = Vector2.new(0, 0.5),
+        Position = UDim2.new(0, 3, 0.5, 0),
+        Size = UDim2.fromOffset(10, 10),
+        BackgroundColor3 = Color3.new(1, 1, 1),
+        ZIndex = 2,
+        Parent = track,
+    }, { Create("UICorner", { CornerRadius = UDim.new(1, 0) }) })
 
-  connectSafe(self.Connections, frame.MouseEnter, function()
-    Tween(frame, { BackgroundTransparency = 0.6 }, 0.15)
-  end)
+    frame.MouseEnter:Connect(function()
+        Tween(frame, { BackgroundTransparency = 0.6 }, 0.15)
+    end)
 
-  connectSafe(self.Connections, frame.MouseLeave, function()
-    Tween(frame, { BackgroundTransparency = 1 }, 0.2)
-  end)
+    frame.MouseLeave:Connect(function()
+        Tween(frame, { BackgroundTransparency = 1 }, 0.2)
+    end)
 
-  connectSafe(self.Connections, frame.Activated, function()
-    window:Toggle()
-  end)
+    frame.Activated:Connect(function()
+        window:Toggle()
+    end)
 
-  local record = { Frame = frame, Label = label, Fill = fill, Knob = knob }
-  self.Rows[window] = record
-  return record
+    local record = { Frame = frame, Label = label, Fill = fill, Knob = knob }
+    self.Rows[window] = record
+    return record
 end
 
 function Dock:Update()
-  local wins = Library.Windows
-  local theme = self.Root.Theme
-  self.Fab.Visible = true
+    local wins = Library.Windows
+    local T = self.Root.Theme
+    self.Fab.Visible = true
 
-  for window, record in pairs(self.Rows) do
-    if not table.find(wins, window) then
-      if record.Frame then
-        record.Frame:Destroy()
-      end
-      self.Rows[window] = nil
-    end
-  end
-
-  local anyHidden = false
-  for i, window in ipairs(wins) do
-    local record = self.Rows[window] or self:_MakeRow(window)
-    record.Frame.LayoutOrder = i
-    record.Label.Text = (window.TitleLabel and window.TitleLabel.Text) or window.Name or ("Window " .. tostring(i))
-    local isShown = window.Visible == true
-    if not isShown then
-      anyHidden = true
+    for window, record in pairs(self.Rows) do
+        if not table.find(wins, window) then
+            record.Frame:Destroy()
+            self.Rows[window] = nil
+        end
     end
 
-    Tween(record.Label, { TextColor3 = isShown and theme.Text or theme.SubText }, 0.2)
-    Tween(record.Fill, { BackgroundTransparency = isShown and 0 or 1 }, 0.25)
-    Tween(record.Knob, { Position = UDim2.new(0, isShown and 17 or 3, 0.5, 0) }, 0.3)
-  end
+    local anyHidden = false
+    for i, window in ipairs(wins) do
+        local record = self.Rows[window] or self:_MakeRow(window)
+        record.Frame.LayoutOrder = i
+        record.Label.Text = window.TitleLabel.Text
+        local on = window.Visible == true
+        if not on then anyHidden = true end
 
-  self.Footer.Text = anyHidden and "Show all" or "Hide all"
+        Tween(record.Label, { TextColor3 = on and T.Text or T.SubText }, 0.2)
+        Tween(record.Fill, { BackgroundTransparency = on and 0 or 1 }, 0.25)
+        Tween(record.Knob, { Position = UDim2.new(0, on and 17 or 3, 0.5, 0) }, 0.3)
+    end
 
-  if #wins < 2 and self.Open then
-    self:SetOpen(false)
-  end
+    self.Footer.Text = anyHidden and "Show all" or "Hide all"
 
-  local listH = #wins * (self.RowH + 2)
-  self.PH = 26 + listH + 40
-  self.List.Size = UDim2.new(1, -12, 0, listH)
+    if #wins < 2 and self.Open then
+        self:SetOpen(false)
+    end
 
-  if self.Open then
-    Tween(self.Panel, { Size = UDim2.fromOffset(self.PW, self.PH) }, 0.3)
-    self:_Place()
-  else
-    self.Panel.Size = UDim2.fromOffset(self.PW, self.PH)
-  end
+    local listH = #wins * (self.RowH + 2)
+    self.PH = 26 + listH + 40
+    self.List.Size = UDim2.new(1, -12, 0, listH)
 
-  self:_PaintState()
+    if self.Open then
+        Tween(self.Panel, { Size = UDim2.fromOffset(self.PW, self.PH) }, 0.3)
+        self:_Place()
+    else
+        self.Panel.Size = UDim2.fromOffset(self.PW, self.PH)
+    end
+
+    self:_PaintState()
 end
 
 function Dock:_Place()
-  local vp = getScreenSize(self.Root)
-  local pw, ph = self.PW, self.PH or 80
-  local anchor = self.Goal or self.Pos
-  local gap = self.TH * 0.5 + self.Gap + 12
-  local x, y
+    local vp = ScreenSize(self.Root)
+    local pw, ph = self.PW, self.PH or 80
+    local c = self.Goal
+    local gap = self.TH * 0.5 + self.Gap + 12
+    local x, y
 
-  if self.Edge == "Left" then
-    x, y = anchor.X + gap, anchor.Y - ph * 0.5
-  elseif self.Edge == "Right" then
-    x, y = anchor.X - gap - pw, anchor.Y - ph * 0.5
-  elseif self.Edge == "Top" then
-    x, y = anchor.X - pw * 0.5, anchor.Y + gap
-  else
-    x, y = anchor.X - pw * 0.5, anchor.Y - gap - ph
-  end
+    if self.Edge == "Left" then
+        x, y = c.X + gap, c.Y - ph * 0.5
+    elseif self.Edge == "Right" then
+        x, y = c.X - gap - pw, c.Y - ph * 0.5
+    elseif self.Edge == "Top" then
+        x, y = c.X - pw * 0.5, c.Y + gap
+    else
+        x, y = c.X - pw * 0.5, c.Y - gap - ph
+    end
 
-  self.Panel.AnchorPoint = Vector2.new(0, 0)
-  self.Panel.Position = UDim2.fromOffset(
-    math.clamp(x, 8, math.max(8, vp.X - pw - 8)),
-    math.clamp(y, 8, math.max(8, vp.Y - ph - 8))
-  )
+    self.Panel.AnchorPoint = Vector2.new(0, 0)
+    self.Panel.Position = UDim2.fromOffset(
+        math.clamp(x, 8, math.max(8, vp.X - pw - 8)),
+        math.clamp(y, 8, math.max(8, vp.Y - ph - 8))
+    )
 end
 
 function Dock:SetOpen(state)
-  local nextState = state == true
-  if nextState == self.Open then
-    return
-  end
-  if nextState and #Library.Windows < 2 then
-    return
-  end
+    local nextState = state == true
+    if nextState == self.Open then return end
+    if nextState and #Library.Windows < 2 then return end
 
-  self.Open = nextState
-  self.Tick += 1
-  local tick = self.Tick
-  if self.Root.Catcher then
+    self.Open = nextState
+    self.Tick += 1
+    local tick = self.Tick
     self.Root.Catcher.Visible = nextState
-  end
 
-  if nextState then
-    self:Update()
-    self.Panel.Visible = true
-    self:_Place()
-    Tween(self.Panel, { GroupTransparency = 0 }, 0.28)
-    Tween(self.PanelStroke, { Transparency = 0.15 }, 0.28)
-    Tween(self.PanelScale, { Scale = 1 }, 0.45, Enum.EasingStyle.Quint)
-  else
-    Tween(self.Panel, { GroupTransparency = 1 }, 0.2)
-    Tween(self.PanelStroke, { Transparency = 1 }, 0.12)
-    Tween(self.PanelScale, { Scale = 0.94 }, 0.25)
-    task.delay(0.28, function()
-      if self.Tick == tick and not self.Open and self.Panel and self.Panel.Parent then
-        self.Panel.Visible = false
-      end
-    end)
-  end
+    if nextState then
+        self:Update()
+        self.Panel.Visible = true
+        self:_Place()
+        Tween(self.Panel, { GroupTransparency = 0 }, 0.28)
+        Tween(self.PanelStroke, { Transparency = 0.15 }, 0.28)
+        Tween(self.PanelScale, { Scale = 1 }, 0.45, Enum.EasingStyle.Quint)
+    else
+        Tween(self.Panel, { GroupTransparency = 1 }, 0.2)
+        Tween(self.PanelStroke, { Transparency = 1 }, 0.12)
+        Tween(self.PanelScale, { Scale = 0.94 }, 0.25)
+        task.delay(0.28, function()
+            if self.Tick == tick and not self.Open and self.Panel.Parent then
+                self.Panel.Visible = false
+            end
+        end)
+    end
 
-  self:_PaintPill(false)
-  self:_PaintState()
-end
-
-function Dock:Destroy()
-  for _, conn in ipairs(self.Connections or {}) do
-    pcall(function()
-      conn:Disconnect()
-    end)
-  end
-  self.Connections = {}
-  if self.Root and self.Root.Gui then
-    pcall(function()
-      self.Root.Gui:Destroy()
-    end)
-  end
+    self:_PaintPill(false)
+    self:_PaintState()
 end
 
 function Library._DockRefresh(seed)
-  local wins = Library.Windows
-  local want = false
-  for _, w in ipairs(wins) do
-    if w.WantsButton then
-      want = true
-      break
+    local wins = Library.Windows
+    local want = false
+    for _, w in ipairs(wins) do
+        if w.WantsButton then
+            want = true
+            break
+        end
     end
-  end
 
-  local dock = Library.DockObj
-  if not want or #wins == 0 then
-    if dock and dock.Root and dock.Root.Gui and dock.Root.Gui.Parent then
-      dock.Fab.Visible = false
-      if dock.Open then
-        dock:SetOpen(false)
-      end
+    local dock = Library.DockObj
+    if not want or #wins == 0 then
+        if dock and dock.Root.Gui and dock.Root.Gui.Parent then
+            dock.Fab.Visible = false
+            if dock.Open then dock:SetOpen(false) end
+        end
+        return
     end
-    return
-  end
 
-  if not dock or not dock.Root or not dock.Root.Gui or not dock.Root.Gui.Parent then
-    dock = Dock.new(seed or wins[1])
-    Library.DockObj = dock
-  end
-  dock:Update()
+    if not dock or not dock.Root.Gui or not dock.Root.Gui.Parent then
+        dock = Dock.new(seed or wins[1])
+        Library.DockObj = dock
+    end
+    dock:Update()
 end
 
 --// Window \\--
