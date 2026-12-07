@@ -6556,7 +6556,7 @@ function Library:CreateWindow(opts)
 	})
 	self.Holder = holder
 
-	local transName = Transitions[config.Transition] and config.Transition or "Drop"
+	local transName = Transitions[config.Transition] and config.Transition or "Fade"
 	self.TransitionName = transName
 	self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
 
