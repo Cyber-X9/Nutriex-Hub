@@ -53,19 +53,19 @@ local Semantic = {
 
 local Themes = {
     Darker = {
-  Background = RGB(0, 0, 0),
-  Surface = RGB(4, 4, 5),
-  Elevated = RGB(9, 9, 11),
-  Hover = RGB(16, 16, 19),
-  Stroke = RGB(28, 28, 32),
-  Accent = RGB(240, 240, 245),
-  Accent2 = RGB(255, 255, 255),
-  OnAccent = RGB(8, 8, 10),
-  Text = RGB(246, 246, 250),
-  SubText = RGB(140, 140, 148),
-  Muted = RGB(74, 74, 82),
-},
-        Midnight = {
+        Background = RGB(0, 0, 0),
+        Surface = RGB(4, 5, 7),
+        Elevated = RGB(9, 11, 15),
+        Hover = RGB(15, 18, 24),
+        Stroke = RGB(26, 30, 40),
+        Accent = RGB(96, 165, 250),
+        Accent2 = RGB(196, 228, 255),
+        OnAccent = RGB(6, 10, 18),
+        Text = RGB(246, 248, 255),
+        SubText = RGB(136, 146, 168),
+        Muted = RGB(72, 80, 98),
+    },
+     Midnight = {
         Background = RGB(11, 11, 15),
         Surface = RGB(18, 18, 24),
         Elevated = RGB(25, 25, 33),
@@ -6473,7 +6473,7 @@ function Library._Arrange(fresh)
 
 	local base = 0
 	for _, w in ipairs(auto) do
-		base += w.DefaultW
+		base += (w.DefaultW or w.Width)
 	end
 
 	local fit = (base + gaps > avail) and math.max(0, (avail - gaps) / math.max(1, base)) or 1
@@ -6482,7 +6482,8 @@ function Library._Arrange(fresh)
 	local widest = 0
 
 	for i, w in ipairs(auto) do
-		local width = math.max(w.MinW, math.floor(w.DefaultW * fit))
+		local desired = w.DefaultW or w.Width
+		local width = (fit < 1) and math.max(w.MinW, math.floor(desired * fit)) or desired
 		widths[i] = width
 		sum += width
 		if width > widest then widest = width end
@@ -6536,8 +6537,9 @@ function Library:CreateWindow(opts)
 	end
 
 	local viewport = Viewport(root)
-	local width = math.min(config.Width or (config.Size and config.Size.X) or M.Width, math.max(180, viewport.X - 16))
-	local maxHeight = config.MaxHeight or (root.Mobile and math.min(380, viewport.Y - 120) or 420)
+	local sizeVec = typeof(config.Size) == "Vector2" and config.Size or nil
+	local width = math.min(config.Width or (sizeVec and sizeVec.X) or M.Width, math.max(180, viewport.X - 16))
+	local maxHeight = config.MaxHeight or config.Height or (sizeVec and sizeVec.Y) or (root.Mobile and math.min(380, viewport.Y - 120) or 420)
 	self.Width = width
 	self.MaxHeight = math.max(120, maxHeight)
 	self.BaseY = root.Mobile and 58 or 64
