@@ -53,18 +53,18 @@ local Semantic = {
 
 local Themes = {
     Darker = {
-        Background = RGB(0, 0, 0),
-        Surface = RGB(5, 6, 8),
-        Elevated = RGB(11, 13, 18),
-        Hover = RGB(18, 21, 28),
-        Stroke = RGB(32, 37, 48),
-        Accent = RGB(96, 165, 250),
-        Accent2 = RGB(196, 228, 255),
-        OnAccent = RGB(6, 10, 18),
-        Text = RGB(244, 246, 252),
-        SubText = RGB(144, 154, 174),
-        Muted = RGB(82, 90, 108),
-    },
+  Background = RGB(0, 0, 0),
+  Surface = RGB(4, 4, 5),
+  Elevated = RGB(9, 9, 11),
+  Hover = RGB(16, 16, 19),
+  Stroke = RGB(28, 28, 32),
+  Accent = RGB(240, 240, 245),
+  Accent2 = RGB(255, 255, 255),
+  OnAccent = RGB(8, 8, 10),
+  Text = RGB(246, 246, 250),
+  SubText = RGB(140, 140, 148),
+  Muted = RGB(74, 74, 82),
+},
         Midnight = {
         Background = RGB(11, 11, 15),
         Surface = RGB(18, 18, 24),
@@ -5765,8 +5765,6 @@ local EdgeInward = {
     Bottom = Vector2.new(0, -1),
 }
 
-local EdgeList = { "Left", "Right", "Top", "Bottom" }
-
 local function ScreenSize(root)
     local size = root.Gui.AbsoluteSize
     if size.X < 10 or size.Y < 10 then
@@ -5964,8 +5962,7 @@ function Dock.new(seed)
         local sx, sy = self.SX, self.SY
         local goal = self.Goal
         sx.g, sy.g = goal.X, goal.Y
-        local w = self.Dragging and 34 or 17
-        sx.w, sy.w = w, w
+        sx.w, sy.w = 17, 17
 
         if math.abs(sx.x - sx.g) < 0.05 and math.abs(sy.x - sy.g) < 0.05 and (math.abs(sx.v) + math.abs(sy.v)) < 1.5 then
             sx.x, sy.x, sx.v, sy.v = sx.g, sy.g, 0, 0
@@ -5985,7 +5982,7 @@ function Dock.new(seed)
         if self.Open then self:_Place() end
     end)
 
-    local drag = { active = false }
+    local swipe = { active = false }
     local COMMIT = root.Mobile and 34 or 28
     local FLICK = 520
 
@@ -6004,15 +6001,13 @@ function Dock.new(seed)
     hit.InputBegan:Connect(function(input)
         if not IsPointerDown(input) then return end
         local now = os.clock()
-        drag.active = true
-        drag.mode = nil
-        drag.n = 0
-        drag.vel = 0
-        drag.start = input.Position
-        drag.grab = self.Pos
-        drag.t = now
-        drag.s0 = 0
-        drag.t0 = now
+        swipe.active = true
+        swipe.swiping = false
+        swipe.n = 0
+        swipe.vel = 0
+        swipe.start = input.Position
+        swipe.s0 = 0
+        swipe.t0 = now
         self.Held = true
         self:_PaintPill(false)
         self:_PaintState()
@@ -6021,64 +6016,46 @@ function Dock.new(seed)
         connection = input.Changed:Connect(function()
             if input.UserInputState ~= Enum.UserInputState.End then return end
             connection:Disconnect()
-            drag.active = false
+            swipe.active = false
             self.Held = false
-            self.Dragging = false
 
-            if drag.mode == nil then
+            if not swipe.swiping then
                 self:_Click()
-            elseif drag.mode == "swipe" then
-                if drag.n >= COMMIT or drag.vel >= FLICK then
+            else
+                if swipe.n >= COMMIT or swipe.vel >= FLICK then
                     self:_Reveal(true)
-                elseif drag.n <= -COMMIT * 0.6 or drag.vel <= -FLICK then
+                elseif swipe.n <= -COMMIT * 0.6 or swipe.vel <= -FLICK then
                     self:_Reveal(false)
                 end
             end
 
             self.PeelTarget = 0
             self.SpringOn = true
-            self.Goal = self:_Anchor(self.Edge, self.Along)
             self:_PaintPill(false)
             self:_Wake()
         end)
     end)
 
     root:Connect(UserInputService.InputChanged, function(input)
-        if not (drag.active and IsPointerMove(input)) then return end
-        local delta = Vector2.new(input.Position.X - drag.start.X, input.Position.Y - drag.start.Y)
+        if not (swipe.active and IsPointerMove(input)) then return end
+        local delta = Vector2.new(input.Position.X - swipe.start.X, input.Position.Y - swipe.start.Y)
         local inward = EdgeInward[self.Edge]
         local n = delta.X * inward.X + delta.Y * inward.Y
-        local a = self.Vertical and delta.Y or delta.X
 
-        if not drag.mode and delta.Magnitude > 6 then
-            local lifted = (os.clock() - drag.t) >= 0.3
-            drag.mode = (lifted or math.abs(a) > math.abs(n) * 1.3) and "slide" or "swipe"
-            if drag.mode == "slide" then
-                self.Dragging = true
-                if self.Open then self:SetOpen(false) end
-            else
-                self.SpringOn = true
-            end
+        if not swipe.swiping and math.abs(n) > 6 then
+            swipe.swiping = true
+            self.SpringOn = true
         end
 
-        if drag.mode == "slide" then
-            local edge, along = self:_Resolve(drag.grab + delta)
-            if edge ~= self.Edge then
-                self.Edge = edge
-                self:_OrientHit()
-                self:_PaintPill(false)
-            end
-            self.Along = along
-            self.Goal = self:_Anchor(edge, along)
-        elseif drag.mode == "swipe" then
+        if swipe.swiping then
             local now = os.clock()
-            local dt = now - drag.t0
+            local dt = now - swipe.t0
             if dt >= 0.04 then
-                drag.vel = drag.vel * 0.5 + ((n - drag.s0) / dt) * 0.5
-                drag.s0 = n
-                drag.t0 = now
+                swipe.vel = swipe.vel * 0.5 + ((n - swipe.s0) / dt) * 0.5
+                swipe.s0 = n
+                swipe.t0 = now
             end
-            drag.n = n
+            swipe.n = n
             local R = n >= 0 and 40 or 12
             self.PeelTarget = (n >= 0 and 1 or -1) * R * (1 - math.exp(-math.abs(n) / R))
             self.Glow.BackgroundTransparency = 0.6 - 0.5 * math.clamp(n / COMMIT, 0, 1)
@@ -6104,36 +6081,6 @@ function Dock:_Anchor(edge, along)
     local x = half + clampedAlong * math.max(0, vp.X - half * 2)
     local y = edge == "Top" and (inset + self.TopExtra) or (vp.Y - inset)
     return Vector2.new(x, y)
-end
-
-function Dock:_Resolve(p)
-    local vp = ScreenSize(self.Root)
-    local d = {
-        Left = p.X,
-        Right = vp.X - p.X,
-        Top = p.Y - self.TopExtra,
-        Bottom = vp.Y - p.Y,
-    }
-    d[self.Edge] = d[self.Edge] - 80
-
-    local best, bestD = self.Edge, math.huge
-    for _, edge in ipairs(EdgeList) do
-        local dist = d[edge]
-        if dist < bestD then
-            best, bestD = edge, dist
-        end
-    end
-
-    local half = self.LH * 0.5 + 12
-    local along
-    if best == "Left" or best == "Right" then
-        local top = half + self.TopExtra
-        along = (p.Y - top) / math.max(1, vp.Y - half - top)
-    else
-        along = (p.X - half) / math.max(1, vp.X - half * 2)
-    end
-
-    return best, math.clamp(along, 0, 1)
 end
 
 function Dock:_OrientHit()
@@ -6609,7 +6556,7 @@ function Library:CreateWindow(opts)
 	})
 	self.Holder = holder
 
-	local transName = Transitions[config.Transition] and config.Transition or "Drop"
+	local transName = Transitions[config.Transition] and config.Transition or "Fade"
 	self.TransitionName = transName
 	self.Scale = Create("UIScale", { Scale = Transitions[transName].scale, Parent = holder })
 
