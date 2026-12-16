@@ -15,7 +15,7 @@ local Library = {
     Flags = {},
     FlagObjects = {},
     Roots = {},
-    Defaults = { Theme = "Aurora", Corner = "Rounded" },
+    Defaults = { Theme = "Darker", Corner = "Rounded" },
 }
 
 local genv = (getgenv and getgenv()) or _G
@@ -490,13 +490,13 @@ end
 
 function Library:SetFont(font, opts)
     local cfg = opts or {}
-    local target = font or "Builder Sans"
+    local target = font or "Default"
 
-    if target == "Builder Sans" then
+    if target == "Default" then
         FontSys.Active = false
         FontSys.Family = nil
         FontSys.Preset = nil
-        FontSys.Name = "Builder Sans"
+        FontSys.Name = "Default"
     elseif FontPresets[target] then
         FontSys.Active = true
         FontSys.Family = nil
@@ -525,11 +525,11 @@ function Library:SetFont(font, opts)
 end
 
 function Library:GetFont()
-    return FontSys.Name or "Builder Sans"
+    return FontSys.Name or "Default"
 end
 
 function Library:GetFonts()
-    local list = { "Builder Sans" }
+    local list = { "Default" }
     for name in pairs(FontPresets) do
         list[#list + 1] = name
     end
@@ -537,7 +537,7 @@ function Library:GetFonts()
         list[#list + 1] = name
     end
     table.sort(list, function(a, b)
-        if a == "Builder Sans" then return true end
+        if a == "Default" then return true end
         if b == "Default" then return false end
         return a < b
     end)
