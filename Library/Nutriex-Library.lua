@@ -30,19 +30,229 @@ local Mouse = LocalPlayer:GetMouse()
 local CoreGui = if typeof(gethui) == "function" then gethui() else Services.CoreGui
 
 local NutriexLibrary = {
-	Themes = {
-		Darker = {
-    ["Color Hub 1"] = ColorSequence.new({
-        ColorSequenceKeypoint.new(0.00, Color3.fromRGB(15, 15, 15)),
-        ColorSequenceKeypoint.new(0.50, Color3.fromRGB(0, 0, 0)),
-        ColorSequenceKeypoint.new(1.00, Color3.fromRGB(15, 15, 15))
-    }),
-    ["Color Hub 2"] = Color3.fromRGB(18, 18, 18),
-    ["Color Stroke"] = Color3.fromRGB(45, 45, 45), 
-    ["Color Theme"] = Color3.fromRGB(255, 255, 255),
-    ["Color Text"] = Color3.fromRGB(245, 245, 245),
-    ["Color Dark Text"] = Color3.fromRGB(120, 120, 120)
-},
+ Themes = {
+    Darker = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(15, 15, 15)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(0, 0, 0)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(15, 15, 15))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(18, 18, 18),
+        ["Color Stroke"] = Color3.fromRGB(45, 45, 45),
+        ["Color Theme"] = Color3.fromRGB(255, 255, 255),
+        ["Color Text"] = Color3.fromRGB(245, 245, 245),
+        ["Color Dark Text"] = Color3.fromRGB(120, 120, 120)
+    },
+
+    -- 1. Crimson Blood
+    CrimsonBlood = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(26, 8, 11)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(10, 3, 5)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(26, 8, 11))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(22, 10, 13),
+        ["Color Stroke"] = Color3.fromRGB(75, 22, 30),
+        ["Color Theme"] = Color3.fromRGB(255, 55, 80),
+        ["Color Text"] = Color3.fromRGB(250, 238, 240),
+        ["Color Dark Text"] = Color3.fromRGB(145, 95, 105)
+    },
+
+    -- 2. Cyber Neon
+    CyberNeon = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(16, 12, 32)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(7, 6, 16)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(16, 12, 32))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(18, 15, 34),
+        ["Color Stroke"] = Color3.fromRGB(68, 45, 115),
+        ["Color Theme"] = Color3.fromRGB(0, 235, 255),
+        ["Color Text"] = Color3.fromRGB(240, 248, 255),
+        ["Color Dark Text"] = Color3.fromRGB(125, 120, 165)
+    },
+
+    -- 3. Emerald Matrix
+    EmeraldMatrix = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(8, 22, 14)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(3, 10, 6)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(8, 22, 14))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(11, 24, 17),
+        ["Color Stroke"] = Color3.fromRGB(28, 72, 46),
+        ["Color Theme"] = Color3.fromRGB(45, 255, 125),
+        ["Color Text"] = Color3.fromRGB(235, 255, 242),
+        ["Color Dark Text"] = Color3.fromRGB(105, 150, 122)
+    },
+
+    -- 4. Midnight Ocean
+    MidnightOcean = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(10, 20, 34)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(5, 10, 18)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(10, 20, 34))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(13, 24, 38),
+        ["Color Stroke"] = Color3.fromRGB(32, 62, 95),
+        ["Color Theme"] = Color3.fromRGB(65, 175, 255),
+        ["Color Text"] = Color3.fromRGB(238, 247, 255),
+        ["Color Dark Text"] = Color3.fromRGB(110, 138, 165)
+    },
+
+    -- 5. Royal Amethyst
+    RoyalAmethyst = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(22, 12, 34)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(10, 5, 16)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(22, 12, 34))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(24, 15, 36),
+        ["Color Stroke"] = Color3.fromRGB(72, 38, 105),
+        ["Color Theme"] = Color3.fromRGB(185, 95, 255),
+        ["Color Text"] = Color3.fromRGB(248, 240, 255),
+        ["Color Dark Text"] = Color3.fromRGB(140, 115, 165)
+    },
+
+    -- 6. Solar Amber
+    SolarAmber = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(28, 18, 6)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(12, 8, 2)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(28, 18, 6))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(26, 19, 9),
+        ["Color Stroke"] = Color3.fromRGB(85, 58, 20),
+        ["Color Theme"] = Color3.fromRGB(255, 185, 45),
+        ["Color Text"] = Color3.fromRGB(255, 248, 232),
+        ["Color Dark Text"] = Color3.fromRGB(155, 132, 95)
+    },
+
+    -- 7. Sunset Coral
+    SunsetCoral = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(30, 13, 14)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(14, 6, 8)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(30, 13, 14))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(28, 15, 17),
+        ["Color Stroke"] = Color3.fromRGB(88, 40, 44),
+        ["Color Theme"] = Color3.fromRGB(255, 110, 90),
+        ["Color Text"] = Color3.fromRGB(255, 242, 240),
+        ["Color Dark Text"] = Color3.fromRGB(158, 112, 112)
+    },
+
+    -- 8. Sakura Rose
+    SakuraRose = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(28, 12, 20)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(13, 5, 10)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(28, 12, 20))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(26, 14, 21),
+        ["Color Stroke"] = Color3.fromRGB(85, 36, 62),
+        ["Color Theme"] = Color3.fromRGB(255, 115, 180),
+        ["Color Text"] = Color3.fromRGB(255, 242, 248),
+        ["Color Dark Text"] = Color3.fromRGB(155, 110, 132)
+    },
+
+    -- 9. Arctic Frost
+    ArcticFrost = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(14, 24, 30)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(7, 13, 17)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(14, 24, 30))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(17, 27, 34),
+        ["Color Stroke"] = Color3.fromRGB(45, 78, 95),
+        ["Color Theme"] = Color3.fromRGB(130, 225, 255),
+        ["Color Text"] = Color3.fromRGB(242, 251, 255),
+        ["Color Dark Text"] = Color3.fromRGB(120, 150, 165)
+    },
+
+    -- 10. Graphite Slate
+    GraphiteSlate = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(22, 25, 31)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(13, 15, 19)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(22, 25, 31))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(25, 28, 35),
+        ["Color Stroke"] = Color3.fromRGB(56, 62, 74),
+        ["Color Theme"] = Color3.fromRGB(155, 175, 215),
+        ["Color Text"] = Color3.fromRGB(240, 244, 250),
+        ["Color Dark Text"] = Color3.fromRGB(125, 133, 148)
+    },
+
+    -- 11. Toxic Lime
+    ToxicLime = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(17, 25, 8)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(8, 12, 3)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(17, 25, 8))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(20, 27, 11),
+        ["Color Stroke"] = Color3.fromRGB(56, 82, 24),
+        ["Color Theme"] = Color3.fromRGB(175, 255, 45),
+        ["Color Text"] = Color3.fromRGB(246, 255, 232),
+        ["Color Dark Text"] = Color3.fromRGB(132, 154, 102)
+    },
+
+    -- 12. Volcano Magma
+    VolcanoMagma = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(30, 11, 5)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(13, 4, 2)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(30, 11, 5))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(27, 13, 7),
+        ["Color Stroke"] = Color3.fromRGB(88, 34, 16),
+        ["Color Theme"] = Color3.fromRGB(255, 85, 25),
+        ["Color Text"] = Color3.fromRGB(255, 240, 232),
+        ["Color Dark Text"] = Color3.fromRGB(156, 106, 90)
+    },
+
+    -- 13. Synthwave Violet
+    SynthwaveViolet = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(25, 10, 32)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(11, 4, 15)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(25, 10, 32))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(27, 13, 35),
+        ["Color Stroke"] = Color3.fromRGB(82, 32, 105),
+        ["Color Theme"] = Color3.fromRGB(240, 65, 215),
+        ["Color Text"] = Color3.fromRGB(252, 238, 252),
+        ["Color Dark Text"] = Color3.fromRGB(148, 108, 155)
+    },
+
+    -- 14. Mocha Espresso
+    MochaEspresso = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(24, 17, 13)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(11, 8, 6)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(24, 17, 13))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(26, 19, 15),
+        ["Color Stroke"] = Color3.fromRGB(68, 49, 38),
+        ["Color Theme"] = Color3.fromRGB(215, 165, 125),
+        ["Color Text"] = Color3.fromRGB(248, 240, 234),
+        ["Color Dark Text"] = Color3.fromRGB(140, 120, 108)
+    },
+
+    -- 15. Carbon Gold
+    CarbonGold = {
+        ["Color Hub 1"] = ColorSequence.new({
+            ColorSequenceKeypoint.new(0.00, Color3.fromRGB(20, 18, 12)),
+            ColorSequenceKeypoint.new(0.50, Color3.fromRGB(6, 6, 4)),
+            ColorSequenceKeypoint.new(1.00, Color3.fromRGB(20, 18, 12))
+        }),
+        ["Color Hub 2"] = Color3.fromRGB(21, 19, 14),
+        ["Color Stroke"] = Color3.fromRGB(78, 64, 30),
+        ["Color Theme"] = Color3.fromRGB(255, 210, 75),
+        ["Color Text"] = Color3.fromRGB(252, 249, 236),
+        ["Color Dark Text"] = Color3.fromRGB(148, 136, 102)
+ },
 	},
 	Info = {
 		Version = "3.1.5"
@@ -884,31 +1094,42 @@ local NutriexLibrary = {
 	end)()
 }
 
-local b = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
-
-local Base64 = {}
-
-function Base64.Encode(data)
-    return ((data:gsub('.', function(x) 
-        local r, b = '', x:byte()
-        for i = 8, 1, -1 do r = r .. (b % 2^i - b % 2^(i-1) > 0 and '1' or '0') end
-        return r;
-    end) .. '0000'):gsub('%d%d%d?%d?%d?%d?', function(x)
-        if (#x < 6) then return '' end
-        local c = 0
-        for i = 1, 6 do c = c + (x:sub(i,i) == '1' and 2^(6-i) or 0) end
-        return b:sub(c+1, c+1)
-    end) .. ({ '', '==', '=' })[#data%3 + 1])
+local function genId(len)
+	len = len or 12
+	local chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+	local out = table.create(len)
+	for i = 1, len do
+		local idx = math.random(1, #chars)
+		out[i] = string.sub(chars, idx, idx)
+	end
+	return table.concat(out)
 end
 
-function Base64.Random(length)
-    length = length or 16
-    local bytes = {}
-    for i = 1, length do
-        bytes[i] = string.char(math.random(0, 255))
-    end
-    local rawString = table.concat(bytes)
-    return Base64.Encode(rawString):sub(1, length) 
+local function resolveUiRoot()
+	local okGethui, hui = pcall(function()
+		return (typeof(gethui) == "function" and gethui()) or nil
+	end)
+	if okGethui and typeof(hui) == "Instance" then
+		return hui
+	end
+
+	local okCore, core = pcall(function()
+		return game:GetService("CoreGui")
+	end)
+	if okCore and typeof(core) == "Instance" then
+		local testOk = pcall(function()
+			local f = Instance.new("Folder")
+			f.Parent = core
+			f:Destroy()
+		end)
+		if testOk then
+			return core
+		end
+	end
+
+	local players = game:GetService("Players")
+	local lp = players.LocalPlayer
+	return lp and lp:FindFirstChildOfClass("PlayerGui") or nil
 end
 
 local ViewportSize = workspace.CurrentCamera.ViewportSize
@@ -1115,17 +1336,19 @@ local GetFlag, SetFlag, CheckFlag do
 		end
 	end)
 end
-local randomGuiName = "" .. Base64.Random(12)
+local uiName = genId(14)
+local uiRoot = resolveUiRoot()
 
-local ScreenGui = Create("ScreenGui", CoreGui, {
-	Name = randomGuiName,
+local ScreenGui = Create("ScreenGui", uiRoot, {
+	Name = uiName,
+	ResetOnSpawn = false,
+	IgnoreGuiInset = true,
 }, {
 	Create("UIScale", {
 		Scale = UIScale,
-		Name = "Scale"
+		Name = genId(8),
 	})
 })
-
 local ScreenFind = CoreGui:FindFirstChild(ScreenGui.Name)
 if ScreenFind and ScreenFind ~= ScreenGui then
 	ScreenFind:Destroy()
@@ -1760,6 +1983,172 @@ function NutriexLibrary:MakeWindow(Configs)
             SubTitle.Text = Val2
         end
     end        
+    
+        local NotifHolder = Create("Frame", ScreenGui, {
+        Name = "NotificationsHolder",
+        AnchorPoint = Vector2.new(1, 1),
+        Position = UDim2.new(1, -16, 1, -16),
+        Size = UDim2.new(0, 290, 1, -32),
+        BackgroundTransparency = 1,
+        ZIndex = 50
+    }, {
+        Create("UIListLayout", {
+            Padding = UDim.new(0, 8),
+            FillDirection = Enum.FillDirection.Vertical,
+            HorizontalAlignment = Enum.HorizontalAlignment.Right,
+            VerticalAlignment = Enum.VerticalAlignment.Bottom,
+            SortOrder = Enum.SortOrder.LayoutOrder
+        })
+    })
+
+    local NotifTypeColors = {
+        Info = Theme["Color Theme"] or Color3.fromRGB(90, 180, 255),
+        Success = Color3.fromRGB(75, 225, 130),
+        Warn = Color3.fromRGB(255, 185, 55),
+        Error = Color3.fromRGB(255, 75, 90),
+    }
+
+    local notifCounter = 0
+
+    function Window:Notify(NotifConfigs)
+        NotifConfigs = NotifConfigs or {}
+        notifCounter += 1
+
+        local titleText = tostring(NotifConfigs.Title or NotifConfigs[1] or "Nutriex Hub")
+        local contentText = tostring(NotifConfigs.Content or NotifConfigs.Text or NotifConfigs[2] or "")
+        local duration = tonumber(NotifConfigs.Duration) or 3.5
+        local notifType = tostring(NotifConfigs.Type or "Info")
+        local accentColor = NotifConfigs.Color or NotifConfigs.AccentColor or NotifTypeColors[notifType] or NotifTypeColors.Info
+
+        local cardBg = typeof(Theme["Color Hub 2"]) == "Color3" and Theme["Color Hub 2"] or Color3.fromRGB(20, 20, 22)
+        local strokeCol = typeof(Theme["Color Stroke"]) == "Color3" and Theme["Color Stroke"] or Color3.fromRGB(45, 45, 45)
+        local textCol = typeof(Theme["Color Text"]) == "Color3" and Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+        local darkTextCol = typeof(Theme["Color Dark Text"]) == "Color3" and Theme["Color Dark Text"] or Color3.fromRGB(145, 145, 155)
+
+        local Card = Create("Frame", NotifHolder, {
+            Name = "Notification_" .. tostring(notifCounter),
+            LayoutOrder = notifCounter,
+            Size = UDim2.new(1, 0, 0, 62),
+            Position = UDim2.new(1, 320, 0, 0),
+            BackgroundColor3 = cardBg,
+            BackgroundTransparency = 0.08,
+            ClipsDescendants = true,
+            BorderSizePixel = 0,
+            ZIndex = 51
+        })
+
+        local corner = Make("Corner", Card)
+        if corner and corner:IsA("UICorner") then
+            corner.CornerRadius = UDim.new(0, 8)
+        end
+
+        Make("Stroke", Card, {
+            Color = strokeCol,
+            Transparency = 0.35
+        })
+
+        local AccentBar = Create("Frame", Card, {
+            Name = "AccentBar",
+            Size = UDim2.new(0, 4, 1, -12),
+            Position = UDim2.new(0, 6, 0, 6),
+            BackgroundColor3 = accentColor,
+            BorderSizePixel = 0,
+            ZIndex = 52
+        })
+
+        local barCorner = Make("Corner", AccentBar)
+        if barCorner and barCorner:IsA("UICorner") then
+            barCorner.CornerRadius = UDim.new(1, 0)
+        end
+
+        local TitleLbl = InsertTheme(Create("TextLabel", Card, {
+            Name = "Title",
+            Position = UDim2.new(0, 18, 0, 8),
+            Size = UDim2.new(1, -28, 0, 18),
+            BackgroundTransparency = 1,
+            Text = titleText,
+            TextColor3 = textCol,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            TextYAlignment = Enum.TextYAlignment.Center,
+            TextSize = 13,
+            TextTruncate = Enum.TextTruncate.AtEnd,
+            Font = Enum.Font.Ubuntu,
+            ZIndex = 52
+        }), "Text")
+
+        local ContentLbl = InsertTheme(Create("TextLabel", Card, {
+            Name = "Content",
+            Position = UDim2.new(0, 18, 0, 26),
+            Size = UDim2.new(1, -28, 0, 26),
+            BackgroundTransparency = 1,
+            Text = contentText,
+            TextColor3 = darkTextCol,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            TextYAlignment = Enum.TextYAlignment.Top,
+            TextSize = 11,
+            TextWrapped = true,
+            Font = Enum.Font.Ubuntu,
+            ZIndex = 52
+        }), "DarkText")
+
+        local TimerTrack = Create("Frame", Card, {
+            Name = "TimerTrack",
+            Size = UDim2.new(1, 0, 0, 2),
+            Position = UDim2.new(0, 0, 1, -2),
+            BackgroundColor3 = strokeCol,
+            BackgroundTransparency = 0.6,
+            BorderSizePixel = 0,
+            ZIndex = 52
+        })
+
+        local TimerFill = Create("Frame", TimerTrack, {
+            Name = "TimerFill",
+            Size = UDim2.new(1, 0, 1, 0),
+            BackgroundColor3 = accentColor,
+            BorderSizePixel = 0,
+            ZIndex = 53
+        })
+
+        local closing = false
+        local function dismiss()
+            if closing or not Card or not Card.Parent then
+                return
+            end
+            closing = true
+            pcall(function()
+                CreateTween({ Card, "BackgroundTransparency", 1, 0.2 })
+                CreateTween({ TitleLbl, "TextTransparency", 1, 0.2 })
+                CreateTween({ ContentLbl, "TextTransparency", 1, 0.2 })
+                CreateTween({ AccentBar, "BackgroundTransparency", 1, 0.2 })
+                CreateTween({ TimerFill, "BackgroundTransparency", 1, 0.2 })
+                CreateTween({ Card, "Size", UDim2.new(1, 0, 0, 0), 0.22, true })
+                Card:Destroy()
+            end)
+        end
+
+        task.spawn(function()
+            task.wait(0.03)
+            if not Card or not Card.Parent then return end
+            pcall(function()
+                CreateTween({ Card, "Position", UDim2.new(0, 0, 0, 0), 0.24 })
+                local fillTween = TweenService:Create(
+                    TimerFill,
+                    TweenInfo.new(duration, Enum.EasingStyle.Linear, Enum.EasingDirection.Out),
+                    { Size = UDim2.new(0, 0, 1, 0) }
+                )
+                fillTween:Play()
+            end)
+
+            task.wait(duration)
+            dismiss()
+        end)
+
+        return {
+            Frame = Card,
+            Dismiss = dismiss
+        }
+    end
+    
 function Window:Dialog(Configs)
     if MainFrame:FindFirstChild("Dialog") then return end
     if Minimized then
