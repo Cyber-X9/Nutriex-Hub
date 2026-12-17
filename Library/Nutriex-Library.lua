@@ -252,11 +252,10 @@ local NutriexLibrary = {
         ["Color Theme"] = Color3.fromRGB(255, 210, 75),
         ["Color Text"] = Color3.fromRGB(252, 249, 236),
         ["Color Dark Text"] = Color3.fromRGB(148, 136, 102)
- },
+  },
 	},
 	Info = {
 		Version = "3.1.5"
-		Security Version = "4.5"
 	},
 	Save = {
 		UISize = {487, 242},
