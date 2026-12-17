@@ -45,7 +45,8 @@ local NutriexLibrary = {
 },
 	},
 	Info = {
-		Version = "1.0"
+		Version = "3.1.5"
+		Security Version = "4.5"
 	},
 	Save = {
 		UISize = {487, 242},
