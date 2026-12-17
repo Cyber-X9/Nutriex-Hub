@@ -252,10 +252,11 @@ local NutriexLibrary = {
         ["Color Theme"] = Color3.fromRGB(255, 210, 75),
         ["Color Text"] = Color3.fromRGB(252, 249, 236),
         ["Color Dark Text"] = Color3.fromRGB(148, 136, 102)
-  },
+ },
 	},
 	Info = {
 		Version = "3.1.5"
+		Security Version = "4.5"
 	},
 	Save = {
 		UISize = {487, 242},
@@ -1340,8 +1341,6 @@ local uiRoot = resolveUiRoot()
 
 local ScreenGui = Create("ScreenGui", uiRoot, {
 	Name = uiName,
-	ResetOnSpawn = false,
-	IgnoreGuiInset = true,
 }, {
 	Create("UIScale", {
 		Scale = UIScale,
@@ -1982,7 +1981,6 @@ function NutriexLibrary:MakeWindow(Configs)
             SubTitle.Text = Val2
         end
     end        
-    
 function Window:Dialog(Configs)
     if MainFrame:FindFirstChild("Dialog") then return end
     if Minimized then
