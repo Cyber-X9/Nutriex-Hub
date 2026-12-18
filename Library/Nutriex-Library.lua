@@ -1825,6 +1825,25 @@ function NutriexLibrary:MakeWindow(Configs)
 	local IsVisible = true
 	local IsAnimating = false
 	local SaveSize = TargetSize
+	local SavedPos = TargetPos
+	local HasInitializedPos = false
+
+	local function captureCurrentPos()
+		if MainFrame.AbsoluteSize.X > 4 and MainFrame.AbsoluteSize.Y > 4 then
+			local parentGui = MainFrame.Parent
+			local parentAbs = (parentGui and parentGui:IsA("GuiObject") and parentGui.AbsolutePosition) or Vector2.zero
+			local relX = MainFrame.AbsolutePosition.X - parentAbs.X
+			local relY = MainFrame.AbsolutePosition.Y - parentAbs.Y
+			SavedPos = UDim2.fromOffset(relX, relY)
+			HasInitializedPos = true
+		end
+	end
+
+	MainFrame:GetPropertyChangedSignal("Position"):Connect(function()
+		if not IsAnimating and MainFrame.Visible and MainFrame.Size.X.Offset > 60 then
+			captureCurrentPos()
+		end
+	end)
 
 	local function setComponentsTransparency(alpha, instant)
 		for _, desc in ipairs(Components:GetDescendants()) do
@@ -1832,22 +1851,24 @@ function NutriexLibrary:MakeWindow(Configs)
 				if instant then
 					desc.TextTransparency = alpha
 				else
-					CreateTween({ desc, "TextTransparency", alpha, 0.18 })
+					desc.TextTransparency = alpha
 				end
 			elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
-				if instant then
+				if instant or not desc.Visible then
 					desc.ImageTransparency = alpha
 				else
-					CreateTween({ desc, "ImageTransparency", alpha, 0.18 })
-				end
-			elseif desc:IsA("UIStroke") then
-				if instant then
-					desc.Transparency = alpha
-				else
-					CreateTween({ desc, "Transparency", alpha, 0.18 })
+					desc.ImageTransparency = alpha
 				end
 			end
 		end
+	end
+
+	local function getSavedCenter()
+		local size = SaveSize
+		if not HasInitializedPos then
+			return TargetPos.X.Offset + (size.X.Offset * 0.5), TargetPos.Y.Offset + (size.Y.Offset * 0.5)
+		end
+		return SavedPos.X.Offset + (size.X.Offset * 0.5), SavedPos.Y.Offset + (size.Y.Offset * 0.5)
 	end
 
 	local function playHyperOpen(onDone)
@@ -1855,12 +1876,8 @@ function NutriexLibrary:MakeWindow(Configs)
 		IsAnimating = true
 
 		local currentSize = SaveSize
-		local centerX = MainFrame.AbsolutePosition.X + (MainFrame.AbsoluteSize.X * 0.5)
-		local centerY = MainFrame.AbsolutePosition.Y + (MainFrame.AbsoluteSize.Y * 0.5)
-		if MainFrame.AbsoluteSize.X <= 1 or MainFrame.AbsoluteSize.Y <= 1 then
-			centerX = TargetPos.X.Offset + (currentSize.X.Offset * 0.5)
-			centerY = TargetPos.Y.Offset + (currentSize.Y.Offset * 0.5)
-		end
+		local centerX, centerY = getSavedCenter()
+		local finalPos = UDim2.fromOffset(centerX - (currentSize.X.Offset * 0.5), centerY - (currentSize.Y.Offset * 0.5))
 
 		MainFrame.Visible = true
 		MainFrame.ClipsDescendants = true
@@ -1885,19 +1902,18 @@ function NutriexLibrary:MakeWindow(Configs)
 		if HasLogo then
 			CreateTween({ Logo, "ImageTransparency", 0, 0.22 })
 		end
-		task.wait(0.26)
+		task.wait(0.24)
 
-		-- 2) Expande para a janela completa e move a logo para o TopBar
-		local finalPos = UDim2.fromOffset(centerX - (currentSize.X.Offset * 0.5), centerY - (currentSize.Y.Offset * 0.5))
-		CreateTween({ MainFrame, "Size", currentSize, 0.36 })
-		CreateTween({ MainFrame, "Position", finalPos, 0.36 })
+		-- 2) Expande para a janela completa na posição salva
+		CreateTween({ MainFrame, "Size", currentSize, 0.32 })
+		CreateTween({ MainFrame, "Position", finalPos, 0.32 })
 		if MainCorner and MainCorner:IsA("UICorner") then
-			CreateTween({ MainCorner, "CornerRadius", UDim.new(0, 10), 0.36 })
+			CreateTween({ MainCorner, "CornerRadius", UDim.new(0, 10), 0.32 })
 		end
 		if HasLogo then
-			CreateTween({ Logo, "Position", UDim2.new(0, 12, 0, 4), 0.36 })
+			CreateTween({ Logo, "Position", UDim2.new(0, 12, 0, 4), 0.32 })
 		end
-		task.wait(0.24)
+		task.wait(0.26)
 
 		-- 3) Revela conteúdo e controles
 		setComponentsTransparency(0, false)
@@ -1906,6 +1922,8 @@ function NutriexLibrary:MakeWindow(Configs)
 			ControlSize2.Visible = true
 		end
 		MainFrame.ClipsDescendants = false
+		SavedPos = finalPos
+		HasInitializedPos = true
 		IsVisible = true
 		IsAnimating = false
 
@@ -1918,35 +1936,37 @@ function NutriexLibrary:MakeWindow(Configs)
 		if IsAnimating then return end
 		IsAnimating = true
 
+		if MainFrame.Size.X.Offset > 60 then
+			captureCurrentPos()
+		end
+
 		ControlSize1.Visible = false
 		ControlSize2.Visible = false
 		MainFrame.ClipsDescendants = true
-		setComponentsTransparency(1, false)
-		task.wait(0.16)
+		setComponentsTransparency(1, true)
 
-		local centerX = MainFrame.AbsolutePosition.X + (MainFrame.AbsoluteSize.X * 0.5)
-		local centerY = MainFrame.AbsolutePosition.Y + (MainFrame.AbsoluteSize.Y * 0.5)
+		local centerX, centerY = getSavedCenter()
 
 		-- 1) Encolhe de volta para o círculo com a logo centralizada
-		CreateTween({ MainFrame, "Size", UDim2.fromOffset(42, 42), 0.30 })
-		CreateTween({ MainFrame, "Position", UDim2.fromOffset(centerX - 21, centerY - 21), 0.30 })
+		CreateTween({ MainFrame, "Size", UDim2.fromOffset(42, 42), 0.28 })
+		CreateTween({ MainFrame, "Position", UDim2.fromOffset(centerX - 21, centerY - 21), 0.28 })
 		if MainCorner and MainCorner:IsA("UICorner") then
-			CreateTween({ MainCorner, "CornerRadius", UDim.new(1, 0), 0.30 })
+			CreateTween({ MainCorner, "CornerRadius", UDim.new(1, 0), 0.28 })
 		end
 		if HasLogo then
-			CreateTween({ Logo, "Position", UDim2.new(0.5, -11, 0.5, -11), 0.30 })
+			CreateTween({ Logo, "Position", UDim2.new(0.5, -11, 0.5, -11), 0.28 })
 		end
-		task.wait(0.30)
+		task.wait(0.28)
 
 		-- 2) Fade out final
-		CreateTween({ MainFrame, "BackgroundTransparency", 1, 0.22 })
+		CreateTween({ MainFrame, "BackgroundTransparency", 1, 0.20 })
 		if MainStroke then
-			CreateTween({ MainStroke, "Transparency", 1, 0.22 })
+			CreateTween({ MainStroke, "Transparency", 1, 0.20 })
 		end
 		if HasLogo then
-			CreateTween({ Logo, "ImageTransparency", 1, 0.22 })
+			CreateTween({ Logo, "ImageTransparency", 1, 0.20 })
 		end
-		task.wait(0.24)
+		task.wait(0.22)
 
 		IsVisible = false
 		IsAnimating = false
@@ -2073,6 +2093,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		else
 			MinimizeButton.Image = "rbxassetid://10734924532"
 			SaveSize = MainFrame.Size
+			captureCurrentPos()
 			ControlSize1.Visible = false
 			ControlSize2.Visible = false
 			CreateTween({ MainFrame, "Size", UDim2.fromOffset(MainFrame.Size.X.Offset, TopBar.Size.Y.Offset), 0.22, true })
@@ -2233,7 +2254,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		local ButtonsList, Dialog = {}, {}
 
 		function Dialog:Button(BtnConfigs)
-			local Name = BtnConfigs[1] or BtnConfigs.Name or BtnConfigs.Title or "Confirm"
+			local Name = BtnConfigs[1] or Configs.Name or BtnConfigs.Title or "Confirm"
 			local Callback = BtnConfigs[2] or BtnConfigs.Callback or function() end
 
 			local Button = Create("TextButton", ButtonsHolder, {
@@ -2289,7 +2310,10 @@ function NutriexLibrary:MakeWindow(Configs)
 	end
 
 	task.spawn(playHyperOpen)
-	
+
+	return Window
+end
+
 local ContainerList = {}
 
 function Window:MakeTab(paste, Configs)
@@ -2504,6 +2528,8 @@ function Window:MakeTab(paste, Configs)
 		TabSelect:Destroy()
 		Container:Destroy()
 	end
+local GuiService = game:GetService("GuiService")
+
 local function hyperStr(val)
 	if type(GetStr) == "function" then
 		return GetStr(val)
@@ -2595,14 +2621,6 @@ function Tab:AddParagraph(Configs)
 	local PDesc = Configs[2] or Configs.Text or ""
 
 	local Frame, LabelFunc = ButtonFrame(Container, PName, PDesc, UDim2.new(1, -16))
-	local FrameScale = ensureHyperScale(Frame, 1)
-
-	Frame.MouseEnter:Connect(function()
-		CreateTween({ FrameScale, "Scale", 1.01, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
-	Frame.MouseLeave:Connect(function()
-		CreateTween({ FrameScale, "Scale", 1, 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
 
 	local Paragraph = {}
 	function Paragraph:Visible(...) Funcs:ToggleVisible(Frame, ...) end
@@ -2631,7 +2649,6 @@ function Tab:AddButton(Configs)
 	local Callback = Funcs:GetCallback(Configs, 2)
 
 	local FButton, LabelFunc = ButtonFrame(Container, BName, BDescription, UDim2.new(1, -16))
-	local ButtonScale = ensureHyperScale(FButton, 1)
 
 	local ButtonIcon = Create("ImageLabel", FButton, {
 		Size = UDim2.new(0, 15, 0, 15),
@@ -2644,23 +2661,13 @@ function Tab:AddButton(Configs)
 	})
 
 	FButton.MouseEnter:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.012, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 		CreateTween({ ButtonIcon, "ImageTransparency", 0, 0.15 })
 		CreateTween({ ButtonIcon, "Position", UDim2.new(1, -9, 0.5, 0), 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 	end)
 
 	FButton.MouseLeave:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1, 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 		CreateTween({ ButtonIcon, "ImageTransparency", 0.25, 0.15 })
 		CreateTween({ ButtonIcon, "Position", UDim2.new(1, -12, 0.5, 0), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
-
-	FButton.MouseButton1Down:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 0.97, 0.09, false, Enum.EasingStyle.Quad, Enum.EasingDirection.Out })
-	end)
-
-	FButton.MouseButton1Up:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.01, 0.18, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
 	end)
 
 	FButton.Activated:Connect(function()
@@ -2694,7 +2701,6 @@ function Tab:AddToggle(Configs)
 	if CheckFlag(Flag) then Default = GetFlag(Flag) end
 
 	local Button, LabelFunc = ButtonFrame(Container, TName, TDesc, UDim2.new(1, -44))
-	local ButtonScale = ensureHyperScale(Button, 1)
 
 	local ToggleHolder = InsertTheme(Create("Frame", Button, {
 		Size = UDim2.new(0, 40, 0, 20),
@@ -2719,13 +2725,6 @@ function Tab:AddToggle(Configs)
 		BackgroundColor3 = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
 	}), "Theme")
 	Make("Corner", ToggleKnob, UDim.new(1, 0))
-
-	Button.MouseEnter:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.008, 0.15, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
-	Button.MouseLeave:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
 
 	local WaitClick = false
 	local function SetToggle(Val)
@@ -2809,35 +2808,49 @@ function Tab:AddDropdown(Configs)
 	local DMultiSelect = Configs.MultiSelect or false
 	local Callback = Funcs:GetCallback(Configs, 4)
 
-	local Button, LabelFunc = ButtonFrame(Container, DName, DDesc, UDim2.new(1, -180))
-	local ButtonScale = ensureHyperScale(Button, 1)
+	local Button, LabelFunc = ButtonFrame(Container, DName, DDesc, UDim2.new(1, -188))
+
+	local ThemeColor = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
+	local StrokeColor = Theme["Color Stroke"] or Color3.fromRGB(45, 48, 62)
+	local TextColor = Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+	local SurfaceColor = Theme["Color Hub 2"] or Color3.fromRGB(24, 24, 30)
 
 	local SelectedFrame = InsertTheme(Create("Frame", Button, {
-		Size = UDim2.new(0, 150, 0, 20),
+		Size = UDim2.new(0, 154, 0, 24),
 		Position = UDim2.new(1, -10, 0.5, 0),
 		AnchorPoint = Vector2.new(1, 0.5),
-		BackgroundColor3 = Theme["Color Stroke"] or Color3.fromRGB(35, 35, 35),
-		BackgroundTransparency = 0.2
+		BackgroundColor3 = Theme["Color Background"] or Color3.fromRGB(28, 28, 35),
+		BackgroundTransparency = 0.14,
+		BorderSizePixel = 0
+	}), "Background")
+	Make("Corner", SelectedFrame, UDim.new(1, 0))
+
+	local SelectedStroke = InsertTheme(Create("UIStroke", SelectedFrame, {
+		Color = StrokeColor,
+		Thickness = 1,
+		Transparency = 0.35,
+		ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 	}), "Stroke")
-	Make("Corner", SelectedFrame, UDim.new(0, 6))
 
 	local ActiveLabel = InsertTheme(Create("TextLabel", SelectedFrame, {
-		Size = UDim2.new(0.84, 0, 0.85, 0),
-		AnchorPoint = Vector2.new(0.5, 0.5),
-		Position = UDim2.new(0.5, 0, 0.5, 0),
+		Size = UDim2.new(1, -28, 1, 0),
+		Position = UDim2.new(0, 10, 0, 0),
 		BackgroundTransparency = 1,
 		Font = Enum.Font.Ubuntu,
-		TextScaled = true,
-		TextColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
+		TextSize = 11,
+		TextXAlignment = Enum.TextXAlignment.Left,
+		TextTruncate = Enum.TextTruncate.AtEnd,
+		TextColor3 = TextColor,
 		Text = "..."
 	}), "Text")
 
 	local Arrow = Create("ImageLabel", SelectedFrame, {
-		Size = UDim2.new(0, 15, 0, 15),
-		Position = UDim2.new(0, -6, 0.5, 0),
+		Size = UDim2.new(0, 14, 0, 14),
+		Position = UDim2.new(1, -9, 0.5, 0),
 		AnchorPoint = Vector2.new(1, 0.5),
 		Image = "rbxassetid://10709791523",
-		ImageColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
+		ImageColor3 = TextColor,
+		ImageTransparency = 0.35,
 		BackgroundTransparency = 1
 	})
 
@@ -2850,23 +2863,30 @@ function Tab:AddDropdown(Configs)
 		ZIndex = 60
 	})
 
-	local DropFrame = Create("Frame", NoClickFrame, {
-		Size = UDim2.new(0, 152, 0, 0),
+	local DropFrame = InsertTheme(Create("Frame", NoClickFrame, {
+		Size = UDim2.new(0, 158, 0, 0),
 		BackgroundTransparency = 1,
-		BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+		BackgroundColor3 = SurfaceColor,
 		AnchorPoint = Vector2.new(0, 1),
 		Name = "DropdownFrame",
 		ClipsDescendants = true,
 		Active = true,
 		ZIndex = 61
-	})
-	local DropCorner = Make("Corner", DropFrame, UDim.new(0, 10))
-	local DropStroke = Make("Stroke", DropFrame)
-	Make("Gradient", DropFrame, { Rotation = 60 })
-	local DropScale = ensureHyperScale(DropFrame, 0.9)
+	}), "Frame")
+	Make("Corner", DropFrame, UDim.new(0, 12))
+	Make("Gradient", DropFrame, { Rotation = 45 })
+
+	local DropStroke = InsertTheme(Create("UIStroke", DropFrame, {
+		Color = StrokeColor,
+		Thickness = 1,
+		Transparency = 1,
+		ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	}), "Stroke")
+
+	local DropScale = ensureHyperScale(DropFrame, 0.92)
 
 	local ScrollFrame = InsertTheme(Create("ScrollingFrame", DropFrame, {
-		ScrollBarImageColor3 = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242),
+		ScrollBarImageColor3 = ThemeColor,
 		Size = UDim2.new(1, 0, 1, 0),
 		ScrollBarThickness = 2,
 		BackgroundTransparency = 1,
@@ -2878,13 +2898,13 @@ function Tab:AddDropdown(Configs)
 		ZIndex = 62
 	}, {
 		Create("UIPadding", {
-			PaddingLeft = UDim.new(0, 8),
-			PaddingRight = UDim.new(0, 8),
+			PaddingLeft = UDim.new(0, 6),
+			PaddingRight = UDim.new(0, 6),
 			PaddingTop = UDim.new(0, 6),
 			PaddingBottom = UDim.new(0, 6)
 		}),
 		Create("UIListLayout", {
-			Padding = UDim.new(0, 4)
+			Padding = UDim.new(0, 3)
 		})
 	}), "ScrollBar")
 
@@ -2892,7 +2912,7 @@ function Tab:AddDropdown(Configs)
 	local uiScaleFactor = (type(UIScale) == "number" and UIScale > 0) and UIScale or 1
 
 	local function GetFrameSize()
-		return UDim2.fromOffset(152, ScrollSize)
+		return UDim2.fromOffset(158, ScrollSize)
 	end
 
 	local function CalculatePos()
@@ -2910,12 +2930,15 @@ function Tab:AddDropdown(Configs)
 	local function Disable()
 		if not NoClickFrame.Visible or WaitClick then return end
 		WaitClick = true
+		CreateTween({ SelectedStroke, "Color", StrokeColor, 0.18 })
+		CreateTween({ SelectedStroke, "Transparency", 0.35, 0.18 })
 		CreateTween({ Arrow, "Rotation", 0, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ Arrow, "ImageColor3", Theme["Color Text"] or Color3.fromRGB(255, 255, 255), 0.18 })
-		CreateTween({ DropScale, "Scale", 0.9, 0.18, false, Enum.EasingStyle.Quad, Enum.EasingDirection.In })
+		CreateTween({ Arrow, "ImageColor3", TextColor, 0.18 })
+		CreateTween({ Arrow, "ImageTransparency", 0.35, 0.18 })
+		CreateTween({ DropScale, "Scale", 0.92, 0.18, false, Enum.EasingStyle.Quad, Enum.EasingDirection.In })
 		CreateTween({ DropFrame, "BackgroundTransparency", 1, 0.18 })
 		if DropStroke then CreateTween({ DropStroke, "Transparency", 1, 0.18 }) end
-		CreateTween({ DropFrame, "Size", UDim2.new(0, 152, 0, 0), 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.In })
+		CreateTween({ DropFrame, "Size", UDim2.new(0, 158, 0, 0), 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.In })
 		task.delay(0.23, function()
 			NoClickFrame.Visible = false
 			WaitClick = false
@@ -2929,7 +2952,7 @@ function Tab:AddDropdown(Configs)
 				Count += 1
 			end
 		end
-		ScrollSize = (math.clamp(Count, 0, 10) * 25) + 10
+		ScrollSize = (math.clamp(Count, 0, 10) * 26) + 12
 		if NoClickFrame.Visible then
 			CreateTween({ DropFrame, "Size", GetFrameSize(), 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 		end
@@ -2946,14 +2969,17 @@ function Tab:AddDropdown(Configs)
 			CalculateSize()
 			NoClickFrame.Visible = true
 			DropFrame.BackgroundTransparency = 1
-			DropScale.Scale = 0.88
+			DropScale.Scale = 0.9
 			if DropStroke then DropStroke.Transparency = 1 end
 
+			CreateTween({ SelectedStroke, "Color", ThemeColor, 0.18 })
+			CreateTween({ SelectedStroke, "Transparency", 0.1, 0.18 })
 			Arrow.Image = "rbxassetid://10709790948"
 			CreateTween({ Arrow, "Rotation", 180, 0.22, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-			CreateTween({ Arrow, "ImageColor3", Theme["Color Theme"] or Color3.fromRGB(88, 101, 242), 0.18 })
-			CreateTween({ DropFrame, "BackgroundTransparency", 0.08, 0.2 })
-			if DropStroke then CreateTween({ DropStroke, "Transparency", 0.35, 0.2 }) end
+			CreateTween({ Arrow, "ImageColor3", ThemeColor, 0.18 })
+			CreateTween({ Arrow, "ImageTransparency", 0.05, 0.18 })
+			CreateTween({ DropFrame, "BackgroundTransparency", 0.06, 0.2 })
+			if DropStroke then CreateTween({ DropStroke, "Transparency", 0.3, 0.2 }) end
 			CreateTween({ DropScale, "Scale", 1, 0.24, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
 			CreateTween({ DropFrame, "Size", GetFrameSize(), 0.26, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 			task.delay(0.27, function()
@@ -3001,17 +3027,21 @@ function Tab:AddDropdown(Configs)
 			if MultiSelect then
 				for _, v in pairs(Options) do
 					local nodes, Stats = v.nodes, v.Stats
-					CreateTween({ nodes[2], "BackgroundTransparency", Stats and 0 or 0.8, 0.25 })
-					CreateTween({ nodes[2], "Size", Stats and UDim2.fromOffset(4, 14) or UDim2.fromOffset(4, 4), 0.25, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-					CreateTween({ nodes[3], "TextTransparency", Stats and 0 or 0.4, 0.25 })
+					CreateTween({ nodes[1], "BackgroundColor3", Stats and ThemeColor or SurfaceColor, 0.2 })
+					CreateTween({ nodes[1], "BackgroundTransparency", Stats and 0.84 or 1, 0.2 })
+					CreateTween({ nodes[2], "BackgroundTransparency", Stats and 0 or 1, 0.22 })
+					CreateTween({ nodes[2], "Size", Stats and UDim2.fromOffset(3, 14) or UDim2.fromOffset(3, 4), 0.24, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
+					CreateTween({ nodes[3], "TextTransparency", Stats and 0 or 0.42, 0.22 })
 				end
 			else
 				for _, v in pairs(Options) do
 					local Slt = v.Value == Selected
 					local nodes = v.nodes
-					CreateTween({ nodes[2], "BackgroundTransparency", Slt and 0 or 1, 0.25 })
-					CreateTween({ nodes[2], "Size", Slt and UDim2.fromOffset(4, 15) or UDim2.fromOffset(4, 4), 0.25, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-					CreateTween({ nodes[3], "TextTransparency", Slt and 0 or 0.4, 0.25 })
+					CreateTween({ nodes[1], "BackgroundColor3", Slt and ThemeColor or SurfaceColor, 0.2 })
+					CreateTween({ nodes[1], "BackgroundTransparency", Slt and 0.84 or 1, 0.2 })
+					CreateTween({ nodes[2], "BackgroundTransparency", Slt and 0 or 1, 0.22 })
+					CreateTween({ nodes[2], "Size", Slt and UDim2.fromOffset(3, 15) or UDim2.fromOffset(3, 4), 0.24, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
+					CreateTween({ nodes[3], "TextTransparency", Slt and 0 or 0.42, 0.22 })
 				end
 			end
 			UpdateLabel()
@@ -3054,18 +3084,19 @@ function Tab:AddDropdown(Configs)
 
 			local OptionButton = Make("Button", ScrollFrame, {
 				Name = "Option",
-				Size = UDim2.new(1, 0, 0, 21),
+				Size = UDim2.new(1, 0, 0, 23),
 				Position = UDim2.new(0, 0, 0.5, 0),
 				AnchorPoint = Vector2.new(0, 0.5),
+				BackgroundColor3 = SurfaceColor,
 				BackgroundTransparency = 1,
 				ZIndex = 63
 			})
-			Make("Corner", OptionButton, UDim.new(0, 5))
+			Make("Corner", OptionButton, UDim.new(0, 7))
 
 			local IsSelected = InsertTheme(Create("Frame", OptionButton, {
-				Position = UDim2.new(0, 2, 0.5, 0),
-				Size = UDim2.new(0, 4, 0, 4),
-				BackgroundColor3 = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242),
+				Position = UDim2.new(0, 4, 0.5, 0),
+				Size = UDim2.new(0, 3, 0, 4),
+				BackgroundColor3 = ThemeColor,
 				BackgroundTransparency = 1,
 				AnchorPoint = Vector2.new(0, 0.5),
 				ZIndex = 64
@@ -3073,23 +3104,28 @@ function Tab:AddDropdown(Configs)
 			Make("Corner", IsSelected, UDim.new(1, 0))
 
 			local OptionName = InsertTheme(Create("TextLabel", OptionButton, {
-				Size = UDim2.new(1, -14, 1, 0),
-				Position = UDim2.new(0, 11, 0, 0),
+				Size = UDim2.new(1, -18, 1, 0),
+				Position = UDim2.new(0, 13, 0, 0),
 				Text = Name,
-				TextColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
-				Font = Enum.Font.GothamBold,
+				TextColor3 = TextColor,
+				Font = Enum.Font.Ubuntu,
+				TextSize = 11,
 				TextXAlignment = Enum.TextXAlignment.Left,
 				BackgroundTransparency = 1,
-				TextTransparency = 0.4,
+				TextTransparency = 0.42,
 				TextTruncate = Enum.TextTruncate.AtEnd,
 				ZIndex = 64
 			}), "Text")
 
 			OptionButton.MouseEnter:Connect(function()
-				CreateTween({ OptionButton, "BackgroundTransparency", 0.9, 0.14 })
+				local isCurrent = MultiSelect and Options[Name].Stats or (Options[Name].Value == Selected)
+				if not isCurrent then
+					CreateTween({ OptionButton, "BackgroundColor3", TextColor, 0.14 })
+					CreateTween({ OptionButton, "BackgroundTransparency", 0.93, 0.14 })
+				end
 			end)
 			OptionButton.MouseLeave:Connect(function()
-				CreateTween({ OptionButton, "BackgroundTransparency", 1, 0.14 })
+				UpdateSelected()
 			end)
 
 			OptionButton.Activated:Connect(function()
@@ -3142,10 +3178,14 @@ function Tab:AddDropdown(Configs)
 	end
 
 	Button.MouseEnter:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.008, 0.15, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		if not NoClickFrame.Visible then
+			CreateTween({ SelectedStroke, "Transparency", 0.15, 0.16 })
+		end
 	end)
 	Button.MouseLeave:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		if not NoClickFrame.Visible then
+			CreateTween({ SelectedStroke, "Transparency", 0.35, 0.18 })
+		end
 	end)
 
 	Button.Activated:Connect(Minimize)
@@ -3225,7 +3265,7 @@ function Tab:AddDropdown(Configs)
 
 	return Dropdown
 end
- function Tab:AddSlider(Configs)
+function Tab:AddSlider(Configs)
 	Configs = Configs or {}
 	local SName = Configs[1] or Configs.Name or Configs.Title or "Slider!"
 	local SDesc = Configs.Desc or Configs.Description or ""
@@ -3248,10 +3288,8 @@ end
 	end
 
 	local MinVal, MaxVal = RawMin, RawMax
-	local Min, Max = MinVal / Increase, MaxVal / Increase
 
 	local Button, LabelFunc = ButtonFrame(Container, SName, SDesc, UDim2.new(1, -180))
-	local ButtonScale = ensureHyperScale(Button, 1)
 
 	local SliderHolder = Create("TextButton", Button, {
 		Size = UDim2.new(0.45, 0, 1, 0),
@@ -3306,13 +3344,9 @@ end
 		TextXAlignment = Enum.TextXAlignment.Right
 	}), "Text")
 
-	local ValueScale = Instance.new("UIScale")
-	ValueScale.Scale = 1
-	ValueScale.Parent = LabelVal
-
 	local CurrentValue = Default
 	local isDragging = false
-	local valuePopToken = 0
+	local activeInput = nil
 
 	local function roundStep(val)
 		local stepped = math.floor((val / Increase) + 0.5) * Increase
@@ -3327,12 +3361,12 @@ end
 		Funcs:FireCallback(Callback, CurrentValue)
 	end
 
-	local function ControlPos()
-		local dpi = (type(UIScale) == "number" and UIScale > 0) and UIScale or 1
-		local MousePos = UserInputService:GetMouseLocation()
-		local APos = (MousePos.X / dpi) - SliderBar.AbsolutePosition.X
-		local width = math.max(SliderBar.AbsoluteSize.X, 1)
-		local ScaledPos = math.clamp(APos / width, 0, 1)
+	local function ControlPos(inputPos)
+		local inset = GuiService:GetGuiInset()
+		local rawX = (inputPos and inputPos.X) or (UserInputService:GetMouseLocation().X - inset.X)
+		local barLeft = SliderBar.AbsolutePosition.X
+		local barWidth = math.max(SliderBar.AbsoluteSize.X, 1)
+		local ScaledPos = math.clamp((rawX - barLeft) / barWidth, 0, 1)
 		SliderIcon.Position = UDim2.new(ScaledPos, 0, 0.5, 0)
 	end
 
@@ -3344,7 +3378,6 @@ end
 	end
 
 	SliderHolder.MouseEnter:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.008, 0.15, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 		if not isDragging then
 			CreateTween({ SliderIcon, "Size", UDim2.new(0, 16, 0, 16), 0.16, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
 			CreateTween({ KnobStroke, "Transparency", 0.35, 0.16 })
@@ -3352,48 +3385,44 @@ end
 	end)
 
 	SliderHolder.MouseLeave:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 		if not isDragging then
 			CreateTween({ SliderIcon, "Size", UDim2.new(0, 14, 0, 14), 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 			CreateTween({ KnobStroke, "Transparency", 0.72, 0.16 })
 		end
 	end)
 
-	SliderHolder.MouseButton1Down:Connect(function()
-		isDragging = true
-		CreateTween({ SliderBar, "Size", UDim2.new(1, -45, 0, 8), 0.14, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ SliderIcon, "Size", UDim2.new(0, 18, 0, 18), 0.14, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-		CreateTween({ KnobStroke, "Transparency", 0.15, 0.14 })
-		Container.ScrollingEnabled = false
-
-		ControlPos()
-		while UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton1) do
-			task.wait()
-			ControlPos()
+	SliderHolder.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			isDragging = true
+			activeInput = input
+			CreateTween({ SliderBar, "Size", UDim2.new(1, -45, 0, 8), 0.14, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ SliderIcon, "Size", UDim2.new(0, 18, 0, 18), 0.14, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
+			CreateTween({ KnobStroke, "Transparency", 0.15, 0.14 })
+			Container.ScrollingEnabled = false
+			ControlPos(input.Position)
 		end
-
-		isDragging = false
-		CreateTween({ SliderBar, "Size", UDim2.new(1, -45, 0, 6), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ SliderIcon, "Size", UDim2.new(0, 14, 0, 14), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ KnobStroke, "Transparency", 0.72, 0.18 })
-		Container.ScrollingEnabled = true
-		SetFlag(Flag, CurrentValue)
 	end)
 
-	LabelVal:GetPropertyChangedSignal("Text"):Connect(function()
-		valuePopToken += 1
-		local token = valuePopToken
-		ValueScale.Scale = 0.84
-		CreateTween({ ValueScale, "Scale", 1.12, 0.09, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-		task.delay(0.09, function()
-			if token == valuePopToken and ValueScale and ValueScale.Parent then
-				CreateTween({ ValueScale, "Scale", 1, 0.12, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-			end
-		end)
+	UserInputService.InputChanged:Connect(function(input)
+		if isDragging and input == activeInput and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+			ControlPos(input.Position)
+		end
+	end)
+
+	UserInputService.InputEnded:Connect(function(input)
+		if isDragging and input == activeInput then
+			isDragging = false
+			activeInput = nil
+			CreateTween({ SliderBar, "Size", UDim2.new(1, -45, 0, 6), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ SliderIcon, "Size", UDim2.new(0, 14, 0, 14), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ KnobStroke, "Transparency", 0.72, 0.18 })
+			Container.ScrollingEnabled = true
+			SetFlag(Flag, CurrentValue)
+		end
 	end)
 
 	local function SetSlider(NewValue)
-		if type(NewValue) ~= "number" then return end
+		if type(NewValue) ~= "number" or isDragging then return end
 		local clamped = roundStep(NewValue)
 		local span = math.max(MaxVal - MinVal, 1e-6)
 		local SliderPos = math.clamp((clamped - MinVal) / span, 0, 1)
@@ -3448,83 +3477,148 @@ function Tab:AddTextBox(Configs)
 	end
 
 	local Button, LabelFunc = ButtonFrame(Container, TName, TDesc, UDim2.new(1, -184))
-	local ButtonScale = ensureHyperScale(Button, 1)
+
+	local ThemeColor = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
+	local TextColor = Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+	local StrokeColor = Theme["Color Stroke"] or Color3.fromRGB(55, 55, 65)
 
 	local SelectedFrame = InsertTheme(Create("Frame", Button, {
-		Size = UDim2.new(0, 150, 0, 20),
+		Size = UDim2.new(0, 156, 0, 24),
 		Position = UDim2.new(1, -10, 0.5, 0),
 		AnchorPoint = Vector2.new(1, 0.5),
-		BackgroundColor3 = Theme["Color Background"] or Color3.fromRGB(30, 30, 30),
-		BackgroundTransparency = 0.12,
+		BackgroundColor3 = Theme["Color Background"] or Color3.fromRGB(26, 26, 32),
+		BackgroundTransparency = 0.14,
 		BorderSizePixel = 0
 	}), "Background")
-	Make("Corner", SelectedFrame, UDim.new(0, 7))
+	Make("Corner", SelectedFrame, UDim.new(1, 0))
+
+	local FocusGlow = Create("Frame", SelectedFrame, {
+		Name = "FocusGlow",
+		Size = UDim2.new(1, 6, 1, 6),
+		Position = UDim2.new(0.5, 0, 0.5, 0),
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		BackgroundColor3 = ThemeColor,
+		BackgroundTransparency = 1,
+		ZIndex = 0
+	})
+	Make("Corner", FocusGlow, UDim.new(1, 0))
 
 	local BoxStroke = InsertTheme(Create("UIStroke", SelectedFrame, {
-		Color = Theme["Color Stroke"] or Color3.fromRGB(55, 55, 55),
-		Thickness = 1,
-		Transparency = 0.25,
+		Color = StrokeColor,
+		Thickness = 1.1,
+		Transparency = 0.35,
 		ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 	}), "Stroke")
 
 	local Pencil = Create("ImageLabel", SelectedFrame, {
 		Size = UDim2.new(0, 12, 0, 12),
-		Position = UDim2.new(0, 8, 0.5, 0),
+		Position = UDim2.new(0, 9, 0.5, 0),
 		AnchorPoint = Vector2.new(0, 0.5),
 		Image = "rbxassetid://15637081879",
 		BackgroundTransparency = 1,
-		ImageColor3 = Theme["Color Text"] or Color3.fromRGB(255, 255, 255),
-		ImageTransparency = 0.5
+		ImageColor3 = TextColor,
+		ImageTransparency = 0.45,
+		ZIndex = 2
 	})
 
 	local TextBoxInput = InsertTheme(Create("TextBox", SelectedFrame, {
-		Size = UDim2.new(1, -30, 1, 0),
+		Size = UDim2.new(1, -44, 1, 0),
 		AnchorPoint = Vector2.new(0, 0.5),
 		Position = UDim2.new(0, 26, 0.5, 0),
 		BackgroundTransparency = 1,
 		Font = Enum.Font.Ubuntu,
-		TextSize = 12,
+		TextSize = 11.5,
 		TextXAlignment = Enum.TextXAlignment.Left,
-		TextColor3 = Theme["Color Text"] or Color3.fromRGB(255, 255, 255),
+		TextColor3 = TextColor,
+		PlaceholderColor3 = Theme["Color Dark Text"] or Color3.fromRGB(135, 135, 150),
 		ClearTextOnFocus = TClearText,
 		PlaceholderText = TPlaceholderText,
 		Text = TDefault,
-		ClipsDescendants = true
+		ClipsDescendants = true,
+		ZIndex = 2
 	}), "Text")
 
+	local ClearBtn = Create("ImageButton", SelectedFrame, {
+		Size = UDim2.new(0, 13, 0, 13),
+		Position = UDim2.new(1, -8, 0.5, 0),
+		AnchorPoint = Vector2.new(1, 0.5),
+		BackgroundTransparency = 1,
+		Image = "rbxassetid://10747384394",
+		ImageColor3 = TextColor,
+		ImageTransparency = 0.55,
+		Visible = TDefault ~= "",
+		AutoButtonColor = false,
+		ZIndex = 3
+	})
+
 	local TextBox = { OnChanging = false }
+	local isFocused = false
+
+	local function SyncClearVisibility()
+		ClearBtn.Visible = TextBoxInput.Text ~= ""
+	end
 
 	local function FireInput()
 		local Text = TextBoxInput.Text
 		if TextBox.OnChanging then
 			Text = TextBox.OnChanging(Text) or Text
-			TextBoxInput.Text = Text
+			if TextBoxInput.Text ~= Text then
+				TextBoxInput.Text = Text
+			end
 		end
+		SyncClearVisibility()
 		Funcs:FireCallback(Callback, Text)
 	end
 
 	Button.MouseEnter:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1.008, 0.15, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-	end)
-	Button.MouseLeave:Connect(function()
-		CreateTween({ ButtonScale, "Scale", 1, 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		if not isFocused then
+			CreateTween({ BoxStroke, "Transparency", 0.12, 0.16 })
+		end
 	end)
 
-	-- Efeitos Visuais ao Focar/Desfocar (HyperOS Pill Expand + Glow)
+	Button.MouseLeave:Connect(function()
+		if not isFocused then
+			CreateTween({ BoxStroke, "Transparency", 0.35, 0.18 })
+		end
+	end)
+
+	ClearBtn.Activated:Connect(function()
+		TextBoxInput.Text = ""
+		SyncClearVisibility()
+		FireInput()
+	end)
+
+	TextBoxInput:GetPropertyChangedSignal("Text"):Connect(function()
+		SyncClearVisibility()
+		if TextBox.OnChanging then
+			local updated = TextBox.OnChanging(TextBoxInput.Text)
+			if type(updated) == "string" and updated ~= TextBoxInput.Text then
+				TextBoxInput.Text = updated
+			end
+		end
+	end)
+
+	-- HyperOS Focus Pill + Halo
 	TextBoxInput.Focused:Connect(function()
-		CreateTween({ SelectedFrame, "Size", UDim2.new(0, 164, 0, 22), 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ Pencil, "ImageTransparency", 0, 0.2 })
-		CreateTween({ Pencil, "ImageColor3", Theme["Color Theme"] or Color3.fromRGB(88, 101, 242), 0.2 })
-		CreateTween({ BoxStroke, "Color", Theme["Color Theme"] or Color3.fromRGB(88, 101, 242), 0.2 })
+		isFocused = true
+		CreateTween({ SelectedFrame, "BackgroundTransparency", 0.04, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		CreateTween({ FocusGlow, "BackgroundTransparency", 0.88, 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		CreateTween({ Pencil, "ImageTransparency", 0, 0.18 })
+		CreateTween({ Pencil, "ImageColor3", ThemeColor, 0.18 })
+		CreateTween({ BoxStroke, "Color", ThemeColor, 0.2 })
+		CreateTween({ BoxStroke, "Thickness", 1.4, 0.2 })
 		CreateTween({ BoxStroke, "Transparency", 0.05, 0.2 })
 	end)
 
 	TextBoxInput.FocusLost:Connect(function()
-		CreateTween({ SelectedFrame, "Size", UDim2.new(0, 150, 0, 20), 0.24, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-		CreateTween({ Pencil, "ImageTransparency", 0.5, 0.2 })
-		CreateTween({ Pencil, "ImageColor3", Theme["Color Text"] or Color3.fromRGB(255, 255, 255), 0.2 })
-		CreateTween({ BoxStroke, "Color", Theme["Color Stroke"] or Color3.fromRGB(55, 55, 55), 0.2 })
-		CreateTween({ BoxStroke, "Transparency", 0.25, 0.2 })
+		isFocused = false
+		CreateTween({ SelectedFrame, "BackgroundTransparency", 0.14, 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		CreateTween({ FocusGlow, "BackgroundTransparency", 1, 0.22, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		CreateTween({ Pencil, "ImageTransparency", 0.45, 0.2 })
+		CreateTween({ Pencil, "ImageColor3", TextColor, 0.2 })
+		CreateTween({ BoxStroke, "Color", StrokeColor, 0.2 })
+		CreateTween({ BoxStroke, "Thickness", 1.1, 0.2 })
+		CreateTween({ BoxStroke, "Transparency", 0.35, 0.2 })
 		FireInput()
 	end)
 
@@ -3542,6 +3636,7 @@ function Tab:AddTextBox(Configs)
 			LabelFunc:SetDesc(Val2)
 		elseif type(Val1) == "string" then
 			TextBoxInput.Text = Val1
+			SyncClearVisibility()
 			FireInput()
 		elseif type(Val1) == "function" then
 			Callback = Val1
@@ -3550,7 +3645,6 @@ function Tab:AddTextBox(Configs)
 
 	return TextBox
 end
-
 function Tab:AddDiscordInvite(Configs)
 	Configs = Configs or {}
 	local Title = Configs[1] or Configs.Name or Configs.Title or "Discord Server"
@@ -3559,8 +3653,13 @@ function Tab:AddDiscordInvite(Configs)
 	local Invite = Configs[3] or Configs.Invite or "https://discord.gg/"
 
 	local TweenService = game:GetService("TweenService")
-	local TweenFast = TweenInfo.new(0.22, Enum.EasingStyle.Quint, Enum.EasingDirection.Out)
-	local TweenSpring = TweenInfo.new(0.26, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+	local TweenFast = TweenInfo.new(0.20, Enum.EasingStyle.Quint, Enum.EasingDirection.Out)
+	local TweenSpring = TweenInfo.new(0.24, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+
+	local ThemeColor = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
+	local StrokeColor = Theme["Color Stroke"] or Color3.fromRGB(45, 48, 62)
+	local TextColor = Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+	local DarkTextColor = Theme["Color Dark Text"] or Color3.fromRGB(165, 165, 180)
 
 	local InviteHolder = Create("Frame", Container, {
 		Size = UDim2.new(1, 0, 0, 0),
@@ -3573,17 +3672,19 @@ function Tab:AddDiscordInvite(Configs)
 		Size = UDim2.new(1, 0, 0, 0),
 		AutomaticSize = Enum.AutomaticSize.Y,
 		BackgroundColor3 = Theme["Color Hub 2"] or Color3.fromRGB(24, 24, 30),
+		BackgroundTransparency = 0.08,
 		ClipsDescendants = false
 	}), "Frame")
 
-	local CardScale = ensureHyperScale(FrameHolder, 1)
-
 	Make("Corner", FrameHolder, UDim.new(0, 12))
-	local Stroke = Make("Stroke", FrameHolder)
-	Stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-	Stroke.Color = Color3.fromRGB(255, 255, 255)
-	Stroke.Transparency = 0.9
-	Stroke.Thickness = 1.2
+	Make("Gradient", FrameHolder, { Rotation = 35 })
+
+	local Stroke = InsertTheme(Create("UIStroke", FrameHolder, {
+		ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+		Color = StrokeColor,
+		Transparency = 0.35,
+		Thickness = 1
+	}), "Stroke")
 
 	Create("ImageLabel", FrameHolder, {
 		Name = "Shadow",
@@ -3593,7 +3694,7 @@ function Tab:AddDiscordInvite(Configs)
 		BackgroundTransparency = 1,
 		Image = "rbxassetid://6015897843",
 		ImageColor3 = Color3.fromRGB(0, 0, 0),
-		ImageTransparency = 0.6,
+		ImageTransparency = 0.68,
 		ScaleType = Enum.ScaleType.Slice,
 		SliceCenter = Rect.new(49, 49, 499, 499),
 		ZIndex = 0
@@ -3619,56 +3720,62 @@ function Tab:AddDiscordInvite(Configs)
 	})
 
 	local HeaderFrame = Create("Frame", ContentStack, {
-		Size = UDim2.new(1, 0, 0, 36),
+		Size = UDim2.new(1, 0, 0, 38),
 		BackgroundTransparency = 1,
 		LayoutOrder = 1,
 		ZIndex = 2
 	})
 
 	local ImageLabel = Create("ImageLabel", HeaderFrame, {
-		Size = UDim2.fromOffset(36, 36),
+		Size = UDim2.fromOffset(38, 38),
 		Position = UDim2.fromOffset(0, 0),
 		Image = Logo ~= "" and Logo or "rbxassetid://10723041280",
 		BackgroundTransparency = 1,
 		ZIndex = 2
 	})
-	Make("Corner", ImageLabel, UDim.new(0, 10))
-	local LogoStroke = Make("Stroke", ImageLabel)
-	LogoStroke.Transparency = 0.85
+	Make("Corner", ImageLabel, UDim.new(0, 11))
+	local LogoStroke = InsertTheme(Create("UIStroke", ImageLabel, {
+		Color = StrokeColor,
+		Transparency = 0.45,
+		Thickness = 1
+	}), "Stroke")
 
+	local ShortInvite = tostring(Invite):gsub("^https?://", "")
 	local InviteTag = Create("TextLabel", HeaderFrame, {
-		Size = UDim2.new(0, 0, 0, 16),
+		Size = UDim2.new(0, 0, 0, 18),
 		AutomaticSize = Enum.AutomaticSize.X,
 		AnchorPoint = Vector2.new(1, 0),
 		Position = UDim2.new(1, 0, 0, 0),
-		TextColor3 = Color3.fromRGB(88, 101, 242),
-		BackgroundColor3 = Color3.fromRGB(88, 101, 242),
-		BackgroundTransparency = 0.88,
+		TextColor3 = ThemeColor,
+		BackgroundColor3 = ThemeColor,
+		BackgroundTransparency = 0.86,
 		Font = Enum.Font.Ubuntu,
-		TextSize = 9,
-		Text = "  " .. Invite .. "  ",
+		TextSize = 9.5,
+		TextTruncate = Enum.TextTruncate.AtEnd,
+		Text = "  " .. ShortInvite .. "  ",
 		ZIndex = 2
 	})
-	Make("Corner", InviteTag, UDim.new(0, 6))
+	Make("Corner", InviteTag, UDim.new(1, 0))
+	Create("UISizeConstraint", InviteTag, { MaxSize = Vector2.new(150, 18) })
 
 	local LTitle = InsertTheme(Create("TextLabel", HeaderFrame, {
-		Size = UDim2.new(1, -120, 0, 16),
-		Position = UDim2.fromOffset(44, 0),
+		Size = UDim2.new(1, -198, 0, 18),
+		Position = UDim2.fromOffset(46, 0),
 		Font = Enum.Font.Ubuntu,
-		TextColor3 = Theme["Color Text"] or Color3.fromRGB(255, 255, 255),
+		TextColor3 = TextColor,
 		TextXAlignment = Enum.TextXAlignment.Left,
 		BackgroundTransparency = 1,
-		TextSize = 12,
+		TextSize = 12.5,
 		TextTruncate = Enum.TextTruncate.AtEnd,
 		Text = Title,
 		ZIndex = 2
 	}), "Text")
 
 	local LDesc = InsertTheme(Create("TextLabel", HeaderFrame, {
-		Size = UDim2.new(1, -44, 0, 16),
-		Position = UDim2.fromOffset(44, 18),
+		Size = UDim2.new(1, -46, 0, 16),
+		Position = UDim2.fromOffset(46, 20),
 		Font = Enum.Font.Ubuntu,
-		TextColor3 = Theme["Color Dark Text"] or Color3.fromRGB(165, 165, 180),
+		TextColor3 = DarkTextColor,
 		TextXAlignment = Enum.TextXAlignment.Left,
 		BackgroundTransparency = 1,
 		TextSize = 10,
@@ -3678,36 +3785,45 @@ function Tab:AddDiscordInvite(Configs)
 	}), "DarkText")
 
 	local JoinButton = Create("TextButton", ContentStack, {
-		Size = UDim2.new(1, 0, 0, 28),
+		Size = UDim2.new(1, 0, 0, 30),
 		Text = "Join Discord Server",
 		Font = Enum.Font.Ubuntu,
-		TextSize = 11,
+		TextSize = 11.5,
 		TextColor3 = Color3.fromRGB(255, 255, 255),
 		BackgroundColor3 = Color3.fromRGB(88, 101, 242),
 		AutoButtonColor = false,
 		LayoutOrder = 2,
 		ZIndex = 2
 	})
-	Make("Corner", JoinButton, UDim.new(0, 8))
+	Make("Corner", JoinButton, UDim.new(0, 9))
 	local JoinScale = ensureHyperScale(JoinButton, 1)
 
+	local ButtonStroke = Create("UIStroke", JoinButton, {
+		Color = Color3.fromRGB(255, 255, 255),
+		Transparency = 0.85,
+		Thickness = 1
+	})
+
 	FrameHolder.MouseEnter:Connect(function()
-		TweenService:Create(CardScale, TweenSpring, { Scale = 1.012 }):Play()
-		TweenService:Create(Stroke, TweenFast, { Transparency = 0.55 }):Play()
+		TweenService:Create(Stroke, TweenFast, { Transparency = 0.12, Color = ThemeColor }):Play()
+		TweenService:Create(LogoStroke, TweenFast, { Transparency = 0.2 }):Play()
 	end)
 
 	FrameHolder.MouseLeave:Connect(function()
-		TweenService:Create(CardScale, TweenFast, { Scale = 1 }):Play()
-		TweenService:Create(Stroke, TweenFast, { Transparency = 0.9 }):Play()
+		TweenService:Create(Stroke, TweenFast, { Transparency = 0.35, Color = StrokeColor }):Play()
+		TweenService:Create(LogoStroke, TweenFast, { Transparency = 0.45 }):Play()
 	end)
 
 	JoinButton.MouseEnter:Connect(function()
-		TweenService:Create(JoinButton, TweenFast, { BackgroundColor3 = Color3.fromRGB(71, 82, 196) }):Play()
-		TweenService:Create(JoinScale, TweenSpring, { Scale = 1.015 }):Play()
+		if not JoinButton:GetAttribute("Copied") then
+			TweenService:Create(JoinButton, TweenFast, { BackgroundColor3 = Color3.fromRGB(71, 82, 196) }):Play()
+		end
+		TweenService:Create(ButtonStroke, TweenFast, { Transparency = 0.65 }):Play()
 	end)
 
 	JoinButton.MouseLeave:Connect(function()
 		TweenService:Create(JoinScale, TweenFast, { Scale = 1 }):Play()
+		TweenService:Create(ButtonStroke, TweenFast, { Transparency = 0.85 }):Play()
 		if not JoinButton:GetAttribute("Copied") then
 			TweenService:Create(JoinButton, TweenFast, { BackgroundColor3 = Color3.fromRGB(88, 101, 242) }):Play()
 		end
