@@ -2311,9 +2311,6 @@ function NutriexLibrary:MakeWindow(Configs)
 
 	task.spawn(playHyperOpen)
 
-	return Window
-end
-
 local ContainerList = {}
 
 function Window:MakeTab(paste, Configs)
