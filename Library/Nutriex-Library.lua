@@ -1653,6 +1653,9 @@ function NutriexLibrary:MakeWindow(Configs)
 
 	Settings.ScriptFile = Configs[3] or Configs.SaveFolder or false
 
+	local GuiService = game:GetService("GuiService")
+	local UserInputService = game:GetService("UserInputService")
+
 	local function LoadFile()
 		local File = Settings.ScriptFile
 		if type(File) ~= "string" or not readfile or not isfile then return end
@@ -1681,12 +1684,51 @@ function NutriexLibrary:MakeWindow(Configs)
 	end
 
 	local TargetSize = UDim2.fromOffset(UISizeX, UISizeY)
-	local TargetPos = UDim2.new(0.5, -UISizeX / 2, 0.5, -UISizeY / 2)
 	local TargetBgTransparency = 0.05
+
+	local function getInsetOffset()
+		if ScreenGui and ScreenGui:IsA("ScreenGui") and ScreenGui.IgnoreGuiInset then
+			return Vector2.zero
+		end
+		local ok, inset = pcall(function()
+			return GuiService:GetGuiInset()
+		end)
+		return (ok and typeof(inset) == "Vector2") and inset or Vector2.zero
+	end
+
+	local function getViewportCenter()
+		local cam = workspace.CurrentCamera
+		if cam and cam.ViewportSize.X > 1 and cam.ViewportSize.Y > 1 then
+			return cam.ViewportSize.X * 0.5, cam.ViewportSize.Y * 0.5
+		end
+		local guiSize = (ScreenGui and ScreenGui.AbsoluteSize) or Vector2.zero
+		if guiSize.X > 1 and guiSize.Y > 1 then
+			return guiSize.X * 0.5, guiSize.Y * 0.5
+		end
+		return 500, 300
+	end
+
+	local function getEffectiveScale(guiObject)
+		local scale = 1
+		if type(UIScale) == "number" and UIScale > 0 then
+			scale *= UIScale
+		end
+		local current = guiObject
+		while current do
+			if current:IsA("GuiObject") then
+				local uiScale = current:FindFirstChildOfClass("UIScale")
+				if uiScale and uiScale.Scale > 0 then
+					scale *= uiScale.Scale
+				end
+			end
+			current = current.Parent
+		end
+		return math.max(scale, 0.01)
+	end
 
 	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
 		Size = UDim2.fromOffset(42, 42),
-		Position = UDim2.new(0.5, -21, 0.5, -21),
+		Position = UDim2.fromOffset(0, 0),
 		BackgroundTransparency = 1,
 		BackgroundColor3 = MainBgColor,
 		ClipsDescendants = true,
@@ -1713,14 +1755,13 @@ function NutriexLibrary:MakeWindow(Configs)
 		Transparency = 1
 	})
 
-	MakeDrag(MainFrame)
-
 	local Components = Create("Folder", MainFrame, { Name = "Components" })
 	local DropdownHolder = Create("Folder", ScreenGui, { Name = "Dropdown" })
 
 	local TopBar = Create("Frame", Components, {
 		Size = UDim2.new(1, 0, 0, 30),
 		BackgroundTransparency = 1,
+		Active = true,
 		Name = "Top Bar"
 	})
 
@@ -1801,7 +1842,89 @@ function NutriexLibrary:MakeWindow(Configs)
 		Name = "Containers"
 	})
 
-	local ControlSize1 = MakeDrag(Create("ImageButton", MainFrame, {
+	local Minimized = false
+	local IsVisible = true
+	local IsAnimating = false
+	local IsDraggingWindow = false
+	local SaveSize = TargetSize
+	local SavedPos = UDim2.fromOffset(0, 0)
+	local HasInitializedPos = false
+
+	local function MakeHyperDrag(target, handle, opts)
+		opts = opts or {}
+		handle = handle or target
+		local dragging = false
+		local activeInput = nil
+		local dragStartPos = Vector2.zero
+		local startTargetPos = UDim2.new()
+		local changedConn, endedConn
+
+		local function stopDrag()
+			if not dragging then return end
+			dragging = false
+			activeInput = nil
+			if changedConn then changedConn:Disconnect() changedConn = nil end
+			if endedConn then endedConn:Disconnect() endedConn = nil end
+			if type(opts.onEnd) == "function" then
+				opts.onEnd(target.Position)
+			end
+		end
+
+		handle.InputBegan:Connect(function(input)
+			if dragging then return end
+			if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
+				return
+			end
+			if type(opts.canStart) == "function" and not opts.canStart(input) then
+				return
+			end
+
+			dragging = true
+			activeInput = input
+			dragStartPos = Vector2.new(input.Position.X, input.Position.Y)
+			startTargetPos = target.Position
+			if type(opts.onStart) == "function" then
+				opts.onStart()
+			end
+
+			changedConn = UserInputService.InputChanged:Connect(function(moveInput)
+				if not dragging or moveInput ~= activeInput then return end
+				if moveInput.UserInputType ~= Enum.UserInputType.MouseMovement and moveInput.UserInputType ~= Enum.UserInputType.Touch then
+					return
+				end
+
+				local scale = getEffectiveScale(target)
+				local delta = (Vector2.new(moveInput.Position.X, moveInput.Position.Y) - dragStartPos) / scale
+				local nextPos = UDim2.new(
+					startTargetPos.X.Scale,
+					math.floor(startTargetPos.X.Offset + delta.X),
+					startTargetPos.Y.Scale,
+					math.floor(startTargetPos.Y.Offset + delta.Y)
+				)
+
+				if type(opts.transform) == "function" then
+					nextPos = opts.transform(nextPos)
+				end
+				target.Position = nextPos
+			end)
+
+			endedConn = UserInputService.InputEnded:Connect(function(endInput)
+				if endInput == activeInput then
+					stopDrag()
+				end
+			end)
+		end)
+
+		handle.AncestryChanged:Connect(function(_, parent)
+			if not parent then
+				stopDrag()
+			end
+		end)
+
+		return target
+	end
+
+	local ControlSize1 = MakeHyperDrag(Create("ImageButton", MainFrame, {
 		Size = UDim2.new(0, 35, 0, 35),
 		Position = UDim2.fromOffset(UISizeX, UISizeY),
 		Active = true,
@@ -1809,9 +1932,11 @@ function NutriexLibrary:MakeWindow(Configs)
 		BackgroundTransparency = 1,
 		Visible = false,
 		Name = "Control Hub Size"
-	}))
+	}), nil, {
+		canStart = function() return not Minimized and not IsAnimating end
+	})
 
-	local ControlSize2 = MakeDrag(Create("ImageButton", MainFrame, {
+	local ControlSize2 = MakeHyperDrag(Create("ImageButton", MainFrame, {
 		Size = UDim2.new(0, 20, 1, -30),
 		Position = UDim2.new(0, TabSizeX, 1, 0),
 		AnchorPoint = Vector2.new(0.5, 1),
@@ -1819,46 +1944,48 @@ function NutriexLibrary:MakeWindow(Configs)
 		BackgroundTransparency = 1,
 		Visible = false,
 		Name = "Control Tab Size"
-	}))
-
-	local Minimized = false
-	local IsVisible = true
-	local IsAnimating = false
-	local SaveSize = TargetSize
-	local SavedPos = TargetPos
-	local HasInitializedPos = false
+	}), nil, {
+		canStart = function() return not Minimized and not IsAnimating end
+	})
 
 	local function captureCurrentPos()
-		if MainFrame.AbsoluteSize.X > 4 and MainFrame.AbsoluteSize.Y > 4 then
-			local parentGui = MainFrame.Parent
-			local parentAbs = (parentGui and parentGui:IsA("GuiObject") and parentGui.AbsolutePosition) or Vector2.zero
-			local relX = MainFrame.AbsolutePosition.X - parentAbs.X
-			local relY = MainFrame.AbsolutePosition.Y - parentAbs.Y
-			SavedPos = UDim2.fromOffset(relX, relY)
-			HasInitializedPos = true
-		end
+		if IsAnimating or not MainFrame.Visible then return end
+		if MainFrame.AbsoluteSize.X <= 60 or MainFrame.AbsoluteSize.Y <= 60 then return end
+		local inset = getInsetOffset()
+		local scale = getEffectiveScale(MainFrame)
+		local relX = (MainFrame.AbsolutePosition.X - inset.X) / scale
+		local relY = (MainFrame.AbsolutePosition.Y - inset.Y) / scale
+		SavedPos = UDim2.fromOffset(math.floor(relX), math.floor(relY))
+		HasInitializedPos = true
 	end
 
-	MainFrame:GetPropertyChangedSignal("Position"):Connect(function()
-		if not IsAnimating and MainFrame.Visible and MainFrame.Size.X.Offset > 60 then
-			captureCurrentPos()
+	MakeHyperDrag(MainFrame, TopBar, {
+		canStart = function(input)
+			if IsAnimating then return false end
+			local tgt = input.Target
+			if tgt and tgt:IsA("GuiButton") and tgt ~= TopBar and tgt ~= MainFrame then
+				return false
+			end
+			return true
+		end,
+		onStart = function()
+			IsDraggingWindow = true
+		end,
+		onEnd = function(finalPos)
+			IsDraggingWindow = false
+			if MainFrame.Size.X.Offset > 60 then
+				SavedPos = finalPos
+				HasInitializedPos = true
+			end
 		end
-	end)
+	})
 
-	local function setComponentsTransparency(alpha, instant)
+	local function setComponentsTransparency(alpha)
 		for _, desc in ipairs(Components:GetDescendants()) do
 			if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
-				if instant then
-					desc.TextTransparency = alpha
-				else
-					desc.TextTransparency = alpha
-				end
+				desc.TextTransparency = alpha
 			elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
-				if instant or not desc.Visible then
-					desc.ImageTransparency = alpha
-				else
-					desc.ImageTransparency = alpha
-				end
+				desc.ImageTransparency = alpha
 			end
 		end
 	end
@@ -1866,7 +1993,9 @@ function NutriexLibrary:MakeWindow(Configs)
 	local function getSavedCenter()
 		local size = SaveSize
 		if not HasInitializedPos then
-			return TargetPos.X.Offset + (size.X.Offset * 0.5), TargetPos.Y.Offset + (size.Y.Offset * 0.5)
+			local inset = getInsetOffset()
+			local vx, vy = getViewportCenter()
+			return vx - inset.X, vy - inset.Y
 		end
 		return SavedPos.X.Offset + (size.X.Offset * 0.5), SavedPos.Y.Offset + (size.Y.Offset * 0.5)
 	end
@@ -1877,12 +2006,15 @@ function NutriexLibrary:MakeWindow(Configs)
 
 		local currentSize = SaveSize
 		local centerX, centerY = getSavedCenter()
-		local finalPos = UDim2.fromOffset(centerX - (currentSize.X.Offset * 0.5), centerY - (currentSize.Y.Offset * 0.5))
+		local finalPos = UDim2.fromOffset(
+			math.floor(centerX - (currentSize.X.Offset * 0.5)),
+			math.floor(centerY - (currentSize.Y.Offset * 0.5))
+		)
 
 		MainFrame.Visible = true
 		MainFrame.ClipsDescendants = true
 		MainFrame.Size = UDim2.fromOffset(42, 42)
-		MainFrame.Position = UDim2.fromOffset(centerX - 21, centerY - 21)
+		MainFrame.Position = UDim2.fromOffset(math.floor(centerX - 21), math.floor(centerY - 21))
 		MainFrame.BackgroundTransparency = 1
 		if MainCorner and MainCorner:IsA("UICorner") then
 			MainCorner.CornerRadius = UDim.new(1, 0)
@@ -1892,7 +2024,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 		Logo.Position = UDim2.new(0.5, -11, 0.5, -11)
 		Logo.ImageTransparency = 1
-		setComponentsTransparency(1, true)
+		setComponentsTransparency(1)
 
 		-- 1) Círculo com logo aparece
 		CreateTween({ MainFrame, "BackgroundTransparency", TargetBgTransparency, 0.22 })
@@ -1904,7 +2036,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 		task.wait(0.24)
 
-		-- 2) Expande para a janela completa na posição salva
+		-- 2) Expande para a janela completa no centro/posição salva
 		CreateTween({ MainFrame, "Size", currentSize, 0.32 })
 		CreateTween({ MainFrame, "Position", finalPos, 0.32 })
 		if MainCorner and MainCorner:IsA("UICorner") then
@@ -1916,14 +2048,16 @@ function NutriexLibrary:MakeWindow(Configs)
 		task.wait(0.26)
 
 		-- 3) Revela conteúdo e controles
-		setComponentsTransparency(0, false)
+		setComponentsTransparency(0)
 		if not Minimized then
 			ControlSize1.Visible = true
 			ControlSize2.Visible = true
 		end
 		MainFrame.ClipsDescendants = false
-		SavedPos = finalPos
-		HasInitializedPos = true
+		if not IsDraggingWindow then
+			SavedPos = finalPos
+			HasInitializedPos = true
+		end
 		IsVisible = true
 		IsAnimating = false
 
@@ -1943,13 +2077,13 @@ function NutriexLibrary:MakeWindow(Configs)
 		ControlSize1.Visible = false
 		ControlSize2.Visible = false
 		MainFrame.ClipsDescendants = true
-		setComponentsTransparency(1, true)
+		setComponentsTransparency(1)
 
 		local centerX, centerY = getSavedCenter()
 
 		-- 1) Encolhe de volta para o círculo com a logo centralizada
 		CreateTween({ MainFrame, "Size", UDim2.fromOffset(42, 42), 0.28 })
-		CreateTween({ MainFrame, "Position", UDim2.fromOffset(centerX - 21, centerY - 21), 0.28 })
+		CreateTween({ MainFrame, "Position", UDim2.fromOffset(math.floor(centerX - 21), math.floor(centerY - 21)), 0.28 })
 		if MainCorner and MainCorner:IsA("UICorner") then
 			CreateTween({ MainCorner, "CornerRadius", UDim.new(1, 0), 0.28 })
 		end
@@ -2124,14 +2258,15 @@ function NutriexLibrary:MakeWindow(Configs)
 
 	function Window:AddMinimizeButton(MinConfigs)
 		MinConfigs = MinConfigs or {}
-		local Button = MakeDrag(Create("ImageButton", ScreenGui, {
+		local Button = Create("ImageButton", ScreenGui, {
 			Size = UDim2.fromOffset(35, 35),
 			Position = UDim2.fromScale(0.15, 0.15),
 			BackgroundTransparency = 0.2,
 			BackgroundColor3 = typeof(Theme["Color Hub 2"]) == "Color3" and Theme["Color Hub 2"] or Color3.fromRGB(20, 20, 20),
 			AutoButtonColor = false,
 			Name = "FloatingMinimizeBtn"
-		}))
+		})
+		MakeHyperDrag(Button, Button)
 
 		local Stroke, Corner
 		if MinConfigs.Corner then
@@ -2167,6 +2302,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 	end
 
+	task.spawn(playHyperOpen)
 	function Window:Dialog(Configs)
 		if MainFrame:FindFirstChild("Dialog") then return end
 		if Minimized then
@@ -2327,43 +2463,54 @@ function Window:MakeTab(paste, Configs)
 		TIcon = false
 	end
 
+	local ThemeColor = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
+	local StrokeColor = Theme["Color Stroke"] or Color3.fromRGB(45, 48, 62)
+	local TextColor = Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+
 	local TabSelect = Make("Button", MainScroll, {
-		Size = UDim2.new(1, 0, 0, 28),
-		BackgroundColor3 = Theme["Color Stroke"] or Color3.fromRGB(255, 255, 255),
+		Size = UDim2.new(1, 0, 0, 30),
+		BackgroundColor3 = ThemeColor,
 		BackgroundTransparency = 1,
 		AutoButtonColor = false
 	})
-	Make("Corner", TabSelect, UDim.new(0, 8))
+	Make("Corner", TabSelect, UDim.new(0, 9))
+
+	local TabStroke = InsertTheme(Create("UIStroke", TabSelect, {
+		Color = ThemeColor,
+		Thickness = 1,
+		Transparency = 1,
+		ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	}), "Theme")
 
 	local LabelTitle = InsertTheme(Create("TextLabel", TabSelect, {
-		Size = UDim2.new(1, TIcon and -32 or -20, 1, 0),
-		Position = UDim2.fromOffset(TIcon and 28 or 16, 0),
+		Size = UDim2.new(1, TIcon and -34 or -22, 1, 0),
+		Position = UDim2.fromOffset(TIcon and 30 or 16, 0),
 		BackgroundTransparency = 1,
 		Font = Enum.Font.Ubuntu,
 		Text = TName,
-		TextColor3 = Theme["Color Text"] or Color3.fromRGB(255, 255, 255),
-		TextSize = 11,
+		TextColor3 = TextColor,
+		TextSize = 11.5,
 		TextXAlignment = Enum.TextXAlignment.Left,
 		TextTransparency = (FirstTab and 0.45) or 0,
 		TextTruncate = Enum.TextTruncate.AtEnd
 	}), "Text")
 
 	local LabelIcon = InsertTheme(Create("ImageLabel", TabSelect, {
-		Position = UDim2.new(0, 8, 0.5, 0),
+		Position = UDim2.new(0, 9, 0.5, 0),
 		Size = UDim2.new(0, 14, 0, 14),
 		AnchorPoint = Vector2.new(0, 0.5),
 		Image = TIcon or "",
 		BackgroundTransparency = 1,
 		ImageTransparency = (FirstTab and 0.45) or 0,
-		ImageColor3 = Theme["Color Text"] or Color3.fromRGB(255, 255, 255),
+		ImageColor3 = TextColor,
 		Visible = TIcon and true or false
 	}), "Text")
 
 	local Selected = InsertTheme(Create("Frame", TabSelect, {
-		Size = FirstTab and UDim2.new(0, 3, 0, 0) or UDim2.new(0, 3, 0, 18),
-		Position = UDim2.new(0, 2, 0.5, 0),
+		Size = FirstTab and UDim2.new(0, 3, 0, 0) or UDim2.new(0, 3, 0, 16),
+		Position = UDim2.new(0, 3, 0.5, 0),
 		AnchorPoint = Vector2.new(0, 0.5),
-		BackgroundColor3 = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242),
+		BackgroundColor3 = ThemeColor,
 		BackgroundTransparency = FirstTab and 1 or 0,
 		BorderSizePixel = 0
 	}), "Theme")
@@ -2375,8 +2522,8 @@ function Window:MakeTab(paste, Configs)
 		AnchorPoint = Vector2.new(0, 1),
 		ScrollBarThickness = 2,
 		BackgroundTransparency = 1,
-		ScrollBarImageTransparency = 0.2,
-		ScrollBarImageColor3 = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242),
+		ScrollBarImageTransparency = 0.25,
+		ScrollBarImageColor3 = ThemeColor,
 		AutomaticCanvasSize = Enum.AutomaticSize.Y,
 		ScrollingDirection = Enum.ScrollingDirection.Y,
 		BorderSizePixel = 0,
@@ -2404,23 +2551,43 @@ function Window:MakeTab(paste, Configs)
 	local Tab = { Enabled = (FirstTab == false), Name = TName, Cont = Container }
 	local SwitchToken = 0
 
-	TabSelect.MouseEnter:Connect(function()
-		if not Tab.Enabled then
-			CreateTween({ TabSelect, "BackgroundTransparency", 0.92, 0.16 })
+	local function applyTabVisual(active, hover)
+		if active then
+			CreateTween({ TabSelect, "BackgroundColor3", ThemeColor, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ TabSelect, "BackgroundTransparency", 0.84, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ TabStroke, "Color", ThemeColor, 0.2 })
+			CreateTween({ TabStroke, "Transparency", 0.55, 0.2 })
+			CreateTween({ LabelTitle, "TextTransparency", 0, 0.18 })
+			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0, 0.18 }) end
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 16), 0.24, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
+			CreateTween({ Selected, "BackgroundTransparency", 0, 0.18 })
+		elseif hover then
+			CreateTween({ TabSelect, "BackgroundColor3", StrokeColor, 0.16 })
+			CreateTween({ TabSelect, "BackgroundTransparency", 0.55, 0.16 })
+			CreateTween({ TabStroke, "Transparency", 1, 0.16 })
 			CreateTween({ LabelTitle, "TextTransparency", 0.18, 0.16 })
 			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.18, 0.16 }) end
-			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 8), 0.16 })
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 8), 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 			CreateTween({ Selected, "BackgroundTransparency", 0.55, 0.16 })
+		else
+			CreateTween({ TabSelect, "BackgroundTransparency", 1, 0.18 })
+			CreateTween({ TabStroke, "Transparency", 1, 0.18 })
+			CreateTween({ LabelTitle, "TextTransparency", 0.45, 0.18 })
+			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.45, 0.18 }) end
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 0), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+			CreateTween({ Selected, "BackgroundTransparency", 1, 0.18 })
+		end
+	end
+
+	TabSelect.MouseEnter:Connect(function()
+		if not Tab.Enabled then
+			applyTabVisual(false, true)
 		end
 	end)
 
 	TabSelect.MouseLeave:Connect(function()
 		if not Tab.Enabled then
-			CreateTween({ TabSelect, "BackgroundTransparency", 1, 0.16 })
-			CreateTween({ LabelTitle, "TextTransparency", 0.45, 0.16 })
-			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.45, 0.16 }) end
-			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 0), 0.16 })
-			CreateTween({ Selected, "BackgroundTransparency", 1, 0.16 })
+			applyTabVisual(false, false)
 		end
 	end)
 
@@ -2446,17 +2613,13 @@ function Window:MakeTab(paste, Configs)
 		Tab.Enabled = true
 		Container.Parent = Containers
 		Container.CanvasPosition = Vector2.new(0, 0)
-		Container.Position = UDim2.new(0, 0, 1, 14)
+		Container.Position = UDim2.new(0, 0, 1, 12)
 		Container.Size = UDim2.new(1, 0, 1, 0)
 
-		CreateTween({ TabSelect, "BackgroundTransparency", 0.86, 0.22 })
-		CreateTween({ Container, "Position", UDim2.new(0, 0, 1, 0), 0.28 })
-		CreateTween({ LabelTitle, "TextTransparency", 0, 0.2 })
-		if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0, 0.2 }) end
-		CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 18), 0.24 })
-		CreateTween({ Selected, "BackgroundTransparency", 0, 0.2 })
+		applyTabVisual(true, false)
+		CreateTween({ Container, "Position", UDim2.new(0, 0, 1, 0), 0.26, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 
-		task.delay(0.3, function()
+		task.delay(0.28, function()
 			if currentToken == SwitchToken and Tab.Enabled then
 				Container.Position = UDim2.new(0, 0, 1, 0)
 			end
@@ -2464,6 +2627,10 @@ function Window:MakeTab(paste, Configs)
 	end
 
 	TabSelect.Activated:Connect(Tabs)
+
+	if not FirstTab then
+		applyTabVisual(true, false)
+	end
 
 	FirstTab = true
 	if type(NutriexLibrary) == "table" and type(NutriexLibrary.Tabs) == "table" then
@@ -2475,11 +2642,7 @@ function Window:MakeTab(paste, Configs)
 		SwitchToken += 1
 		local currentToken = SwitchToken
 
-		CreateTween({ TabSelect, "BackgroundTransparency", 1, 0.18 })
-		CreateTween({ LabelTitle, "TextTransparency", 0.45, 0.18 })
-		if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.45, 0.18 }) end
-		CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 0), 0.18 })
-		CreateTween({ Selected, "BackgroundTransparency", 1, 0.18 })
+		applyTabVisual(false, false)
 
 		task.delay(0.19, function()
 			if currentToken == SwitchToken and not self.Enabled and Container.Parent ~= Containers then
@@ -2525,6 +2688,7 @@ function Window:MakeTab(paste, Configs)
 		TabSelect:Destroy()
 		Container:Destroy()
 	end
+
 local GuiService = game:GetService("GuiService")
 
 local function hyperStr(val)
