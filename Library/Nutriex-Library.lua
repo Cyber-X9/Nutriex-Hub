@@ -1888,56 +1888,79 @@ function NutriexLibrary:MakeWindow(Configs)
 		ControlSize2.Visible = not clipped and not Minimized
 	end
 
-	local function playHyperOpen()
-		if IsAnimating then return end
-		IsAnimating = true
+local OpenToken = 0
 
-		local openSize = SaveSize
-		local openPos = HasSavedPos and SavedPos or getCenterPos(openSize.X.Offset, openSize.Y.Offset)
-		local cx = openPos.X.Offset + (openSize.X.Offset * 0.5)
-		local cy = openPos.Y.Offset + (openSize.Y.Offset * 0.5)
+local function playHyperOpen()
+	if IsAnimating then return end
+	IsAnimating = true
+	OpenToken += 1
+	local currentToken = OpenToken
 
-		MainFrame.Visible = true
-		setHubClipped(true)
-		setComponentsTransparency(1)
-		MainFrame.Size = UDim2.fromOffset(42, 42)
-		MainFrame.Position = UDim2.fromOffset(math.floor(cx - 21), math.floor(cy - 21))
-		MainFrame.BackgroundTransparency = 1
-		if MainCorner and MainCorner:IsA("UICorner") then
-			MainCorner.CornerRadius = UDim.new(1, 0)
-		end
-		if MainStroke then
-			MainStroke.Transparency = 1
-		end
-		Logo.Position = UDim2.new(0.5, -11, 0.5, -11)
-		Logo.ImageTransparency = 1
+	local baseW = (SaveSize and SaveSize.X.Offset) or 500
+	local baseH = (SaveSize and SaveSize.Y.Offset) or 320
+	if baseW <= 60 then baseW = 500 end
+	if baseH <= TopBar.Size.Y.Offset + 20 then baseH = 320 end
 
-		CreateTween({ MainFrame, "BackgroundTransparency", TargetBgTransparency, 0.22 })
-		if MainStroke then
-			CreateTween({ MainStroke, "Transparency", 0.4, 0.22 })
-		end
-		if HasLogo then
-			CreateTween({ Logo, "ImageTransparency", 0, 0.22 })
-		end
-		task.wait(0.24)
+	local openSize = UDim2.fromOffset(
+		math.clamp(baseW, 430, 1000),
+		math.clamp(baseH, 200, 500)
+	)
+	local openPos = HasSavedPos and SavedPos or getCenterPos(openSize.X.Offset, openSize.Y.Offset)
+	local cx = openPos.X.Offset + (openSize.X.Offset * 0.5)
+	local cy = openPos.Y.Offset + (openSize.Y.Offset * 0.5)
 
-		CreateTween({ MainFrame, "Size", openSize, 0.32 })
-		CreateTween({ MainFrame, "Position", openPos, 0.32 })
-		if MainCorner and MainCorner:IsA("UICorner") then
-			CreateTween({ MainCorner, "CornerRadius", UDim.new(0, 10), 0.32 })
-		end
-		if HasLogo then
-			CreateTween({ Logo, "Position", UDim2.new(0, 12, 0, 4), 0.32 })
-		end
-		task.wait(0.26)
+	Minimized = false
+	MinimizeButton.Image = "rbxassetid://10734896206"
+	MainScroll.Visible = true
+	Containers.Visible = true
 
-		setHubClipped(false)
-		setComponentsTransparency(0)
-		MainFrame.Position = openPos
-		SavedPos = openPos
-		HasSavedPos = true
-		IsAnimating = false
+	MainFrame.Visible = true
+	setHubClipped(true)
+	setComponentsTransparency(1)
+	MainFrame.Size = UDim2.fromOffset(42, 42)
+	MainFrame.Position = UDim2.fromOffset(math.floor(cx - 21), math.floor(cy - 21))
+	MainFrame.BackgroundTransparency = 1
+	if MainCorner and MainCorner:IsA("UICorner") then
+		MainCorner.CornerRadius = UDim.new(1, 0)
 	end
+	if MainStroke then
+		MainStroke.Transparency = 1
+	end
+	Logo.Position = UDim2.new(0.5, -11, 0.5, -11)
+	Logo.ImageTransparency = 1
+
+	CreateTween({ MainFrame, "BackgroundTransparency", TargetBgTransparency, 0.22 })
+	if MainStroke then
+		CreateTween({ MainStroke, "Transparency", 0.4, 0.22 })
+	end
+	if HasLogo then
+		CreateTween({ Logo, "ImageTransparency", 0, 0.22 })
+	end
+	task.wait(0.24)
+	if currentToken ~= OpenToken then return end
+
+	CreateTween({ MainFrame, "Size", openSize, 0.32 })
+	CreateTween({ MainFrame, "Position", openPos, 0.32 })
+	if MainCorner and MainCorner:IsA("UICorner") then
+		CreateTween({ MainCorner, "CornerRadius", UDim.new(0, 10), 0.32 })
+	end
+	if HasLogo then
+		CreateTween({ Logo, "Position", UDim2.new(0, 12, 0, 4), 0.32 })
+	end
+	task.wait(0.32)
+	if currentToken ~= OpenToken then return end
+
+	MainFrame.Size = openSize
+	MainFrame.Position = openPos
+	MainFrame.BackgroundTransparency = TargetBgTransparency
+	SaveSize = openSize
+	SavedPos = openPos
+	HasSavedPos = true
+
+	setHubClipped(false)
+	setComponentsTransparency(0)
+	IsAnimating = false
+end
 
 	local function playHyperClose(onDone)
 		if IsAnimating then return end
@@ -2082,22 +2105,29 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 	end
 
-	function Window:MinimizeBtn()
+   function Window:MinimizeBtn()
 		if WaitClick then return end
 		WaitClick = true
 
 		if Minimized then
 			MinimizeButton.Image = "rbxassetid://10734896206"
+			Components.Visible = true
+			MainScroll.Visible = true
+			Containers.Visible = true
 			CreateTween({ MainFrame, "Size", SaveSize, 0.22, true })
 			ControlSize1.Visible = true
 			ControlSize2.Visible = true
 			Minimized = false
 		else
 			MinimizeButton.Image = "rbxassetid://10734924532"
-			SaveSize = MainFrame.Size
+			if MainFrame.Size.Y.Offset > TopBar.Size.Y.Offset + 10 then
+				SaveSize = MainFrame.Size
+			end
 			saveCurrentWindowPos()
 			ControlSize1.Visible = false
 			ControlSize2.Visible = false
+			MainScroll.Visible = false
+			Containers.Visible = false
 			CreateTween({ MainFrame, "Size", UDim2.fromOffset(MainFrame.Size.X.Offset, TopBar.Size.Y.Offset), 0.22, true })
 			Minimized = true
 		end
