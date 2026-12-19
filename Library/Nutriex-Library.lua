@@ -1705,7 +1705,6 @@ function NutriexLibrary:MakeWindow(Configs)
 	end
 
 	local TargetSize = UDim2.fromOffset(UISizeX, UISizeY)
-	local TargetPos = getCenterPos(UISizeX, UISizeY)
 	local TargetBgTransparency = 0.05
 
 	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
@@ -1849,6 +1848,19 @@ function NutriexLibrary:MakeWindow(Configs)
 	local Minimized = false
 	local IsAnimating = false
 	local SaveSize = TargetSize
+	local SavedPos = nil
+	local HasSavedPos = false
+
+	local function saveCurrentWindowPos()
+		if MainFrame.AbsoluteSize.X <= 60 or MainFrame.AbsoluteSize.Y <= 60 then return end
+		local parentGui = MainFrame.Parent
+		local parentAbs = (parentGui and parentGui:IsA("GuiObject") and parentGui.AbsolutePosition) or Vector2.zero
+		local inset = getInsetOffset()
+		local x = math.floor(MainFrame.AbsolutePosition.X - parentAbs.X - inset.X)
+		local y = math.floor(MainFrame.AbsolutePosition.Y - parentAbs.Y - inset.Y)
+		SavedPos = UDim2.fromOffset(x, y)
+		HasSavedPos = true
+	end
 
 	local function setComponentsTransparency(alpha)
 		for _, desc in ipairs(Components:GetDescendants()) do
@@ -1856,8 +1868,24 @@ function NutriexLibrary:MakeWindow(Configs)
 				desc.TextTransparency = alpha
 			elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
 				desc.ImageTransparency = alpha
+			elseif desc:IsA("UIStroke") then
+				if alpha >= 1 then
+					if desc:GetAttribute("HyperAlpha") == nil then
+						desc:SetAttribute("HyperAlpha", desc.Transparency)
+					end
+					desc.Transparency = 1
+				else
+					desc.Transparency = desc:GetAttribute("HyperAlpha") or 0.55
+				end
 			end
 		end
+	end
+
+	local function setHubClipped(clipped)
+		MainFrame.ClipsDescendants = clipped
+		Components.Visible = not clipped
+		ControlSize1.Visible = not clipped and not Minimized
+		ControlSize2.Visible = not clipped and not Minimized
 	end
 
 	local function playHyperOpen()
@@ -1865,12 +1893,15 @@ function NutriexLibrary:MakeWindow(Configs)
 		IsAnimating = true
 
 		local openSize = SaveSize
-		local openPos = getCenterPos(openSize.X.Offset, openSize.Y.Offset)
+		local openPos = HasSavedPos and SavedPos or getCenterPos(openSize.X.Offset, openSize.Y.Offset)
+		local cx = openPos.X.Offset + (openSize.X.Offset * 0.5)
+		local cy = openPos.Y.Offset + (openSize.Y.Offset * 0.5)
 
 		MainFrame.Visible = true
-		MainFrame.ClipsDescendants = true
+		setHubClipped(true)
+		setComponentsTransparency(1)
 		MainFrame.Size = UDim2.fromOffset(42, 42)
-		MainFrame.Position = getCenterPos(42, 42)
+		MainFrame.Position = UDim2.fromOffset(math.floor(cx - 21), math.floor(cy - 21))
 		MainFrame.BackgroundTransparency = 1
 		if MainCorner and MainCorner:IsA("UICorner") then
 			MainCorner.CornerRadius = UDim.new(1, 0)
@@ -1880,7 +1911,6 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 		Logo.Position = UDim2.new(0.5, -11, 0.5, -11)
 		Logo.ImageTransparency = 1
-		setComponentsTransparency(1)
 
 		CreateTween({ MainFrame, "BackgroundTransparency", TargetBgTransparency, 0.22 })
 		if MainStroke then
@@ -1901,12 +1931,11 @@ function NutriexLibrary:MakeWindow(Configs)
 		end
 		task.wait(0.26)
 
+		setHubClipped(false)
 		setComponentsTransparency(0)
-		if not Minimized then
-			ControlSize1.Visible = true
-			ControlSize2.Visible = true
-		end
-		MainFrame.ClipsDescendants = false
+		MainFrame.Position = openPos
+		SavedPos = openPos
+		HasSavedPos = true
 		IsAnimating = false
 	end
 
@@ -1914,15 +1943,14 @@ function NutriexLibrary:MakeWindow(Configs)
 		if IsAnimating then return end
 		IsAnimating = true
 
-		local curPos = MainFrame.Position
-		local curSize = MainFrame.Size
+		saveCurrentWindowPos()
+		local curPos = HasSavedPos and SavedPos or MainFrame.Position
+		local curSize = SaveSize
 		local cx = curPos.X.Offset + (curSize.X.Offset * 0.5)
 		local cy = curPos.Y.Offset + (curSize.Y.Offset * 0.5)
 
-		ControlSize1.Visible = false
-		ControlSize2.Visible = false
-		MainFrame.ClipsDescendants = true
 		setComponentsTransparency(1)
+		setHubClipped(true)
 
 		CreateTween({ MainFrame, "Size", UDim2.fromOffset(42, 42), 0.26 })
 		CreateTween({ MainFrame, "Position", UDim2.fromOffset(math.floor(cx - 21), math.floor(cy - 21)), 0.26 })
@@ -2067,6 +2095,7 @@ function NutriexLibrary:MakeWindow(Configs)
 		else
 			MinimizeButton.Image = "rbxassetid://10734924532"
 			SaveSize = MainFrame.Size
+			saveCurrentWindowPos()
 			ControlSize1.Visible = false
 			ControlSize2.Visible = false
 			CreateTween({ MainFrame, "Size", UDim2.fromOffset(MainFrame.Size.X.Offset, TopBar.Size.Y.Offset), 0.22, true })
@@ -2079,6 +2108,7 @@ function NutriexLibrary:MakeWindow(Configs)
 	function Window:Minimize()
 		if IsAnimating then return end
 		if MainFrame.Visible then
+			saveCurrentWindowPos()
 			playHyperClose(function()
 				MainFrame.Visible = false
 			end)
