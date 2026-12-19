@@ -1646,340 +1646,501 @@ function NutriexLibrary:SetScale(NewScale)
 end
 --// Code Logic \\--
 function NutriexLibrary:MakeWindow(Configs)
-    Configs = Configs or {}
-    local WTitle = Configs[1] or Configs.Name or Configs.Title or "Nutriex Hub"
-    local WMiniText = Configs[2] or Configs.SubTitle or ""
-    
-    Settings.ScriptFile = Configs[3] or Configs.SaveFolder or false
-    
-    local function LoadFile()
-        local File = Settings.ScriptFile
-        if type(File) ~= "string" or not readfile or not isfile then return end
-        
-        local success, exists = pcall(isfile, File)
-        if success and exists then
-            local readSuccess, content = pcall(readfile, File)
-            if readSuccess and type(content) == "string" then
-                local jsonSuccess, decoded = pcall(function() return HttpService:JSONDecode(content) end)
-                if jsonSuccess and type(decoded) == "table" then
-                    Flags = decoded
-                end
-            end
-        end
-    end
-    LoadFile()
-    
-    local SaveData = NutriexLibrary.Save or {}
-    local UISizeX = math.clamp((SaveData.UISize and SaveData.UISize[1]) or 500, 430, 1000)
-    local UISizeY = math.clamp((SaveData.UISize and SaveData.UISize[2]) or 320, 200, 500)
-    local TabSizeX = math.clamp(SaveData.TabSize or 150, 135, 250)
+	Configs = Configs or {}
+	local WTitle = Configs[1] or Configs.Name or Configs.Title or "Nutriex Hub"
+	local WMiniText = Configs[2] or Configs.SubTitle or ""
+	local WIcon = Configs.Icon or Configs.Logo or "rbxassetid://100074156413277"
 
-    local MainBgColor = Color3.fromRGB(255, 255, 255)
-    if typeof(Theme["Color Hub 1"]) == "Color3" then
-        MainBgColor = Theme["Color Hub 1"]
-    end
+	Settings.ScriptFile = Configs[3] or Configs.SaveFolder or false
 
-    local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
-        Size = UDim2.fromOffset(UISizeX, UISizeY),
-        Position = UDim2.new(0.5, -UISizeX / 2, 0.5, -UISizeY / 2),
-        BackgroundTransparency = 0.05,
-        BackgroundColor3 = MainBgColor,
-        Name = "Hub",
-        AutoButtonColor = false
-    }), "Main")
-    
-    if typeof(Theme["Color Hub 1"]) == "ColorSequence" then
-        Create("UIGradient", MainFrame, {
-            Color = Theme["Color Hub 1"],
-            Rotation = 45
-        })
-    else
-        Make("Gradient", MainFrame, { Rotation = 45 })
-    end
+	local GuiService = game:GetService("GuiService")
 
-    local MainCorner = Make("Corner", MainFrame)
-    if MainCorner:IsA("UICorner") then
-        MainCorner.CornerRadius = UDim.new(0, 10)
-    end
+	local function LoadFile()
+		local File = Settings.ScriptFile
+		if type(File) ~= "string" or not readfile or not isfile then return end
 
-    Make("Stroke", MainFrame, {
-        Color = Theme["Color Stroke"] or Color3.fromRGB(35, 35, 35),
-        Transparency = 0.4
-    })
+		local success, exists = pcall(isfile, File)
+		if success and exists then
+			local readSuccess, content = pcall(readfile, File)
+			if readSuccess and type(content) == "string" then
+				local jsonSuccess, decoded = pcall(function() return HttpService:JSONDecode(content) end)
+				if jsonSuccess and type(decoded) == "table" then
+					Flags = decoded
+				end
+			end
+		end
+	end
+	LoadFile()
 
-    MakeDrag(MainFrame)
-    
-    local Components = Create("Folder", MainFrame, { Name = "Components" })
-    local DropdownHolder = Create("Folder", ScreenGui, { Name = "Dropdown" })
-    
-    local TopBar = Create("Frame", Components, {
-        Size = UDim2.new(1, 0, 0, 30),
-        BackgroundTransparency = 1,
-        Name = "Top Bar"
-    })
-    
-    local Title = InsertTheme(Create("TextLabel", TopBar, {
-        Position = UDim2.new(0, 15, 0.5, 0),
-        AnchorPoint = Vector2.new(0, 0.5),
-        AutomaticSize = Enum.AutomaticSize.XY,
-        Text = WTitle,
-        TextXAlignment = Enum.TextXAlignment.Left,
-        TextSize = 13,
-        TextColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
-        BackgroundTransparency = 1,
-        Font = Enum.Font.Ubuntu,
-        Name = "Title"
-    }), "Text")
-    
-    local SubTitle = InsertTheme(Create("TextLabel", Title, {
-        Size = UDim2.fromScale(0, 1),
-        AutomaticSize = Enum.AutomaticSize.X,
-        AnchorPoint = Vector2.new(0, 1),
-        Position = UDim2.new(1, 6, 0.85, 0),
-        Text = WMiniText,
-        TextColor3 = Theme["Color Dark Text"] or Color3.fromRGB(130, 130, 130),
-        BackgroundTransparency = 1,
-        TextXAlignment = Enum.TextXAlignment.Left,
-        TextYAlignment = Enum.TextYAlignment.Bottom,
-        TextSize = 9,
-        Font = Enum.Font.Ubuntu,
-        Name = "SubTitle"
-    }), "DarkText")
-    
-    local MainScroll = InsertTheme(Create("ScrollingFrame", Components, {
-        Size = UDim2.new(0, TabSizeX, 1, -TopBar.Size.Y.Offset),
-        Position = UDim2.new(0, 0, 1, 0),
-        AnchorPoint = Vector2.new(0, 1),
-        ScrollBarThickness = 2,
-        BackgroundTransparency = 1,
-        ScrollBarImageTransparency = 0.3,
-        ScrollBarImageColor3 = Theme["Color Theme"] or Color3.fromRGB(255, 255, 255),
-        CanvasSize = UDim2.new(0, 0, 0, 0),
-        AutomaticCanvasSize = Enum.AutomaticSize.Y,
-        ScrollingDirection = Enum.ScrollingDirection.Y,
-        BorderSizePixel = 0,
-        Name = "Tab Scroll"
-    }, {
-        Create("UIPadding", {
-            PaddingLeft = UDim.new(0, 10),
-            PaddingRight = UDim.new(0, 10),
-            PaddingTop = UDim.new(0, 8),
-            PaddingBottom = UDim.new(0, 8)
-        }),
-        Create("UIListLayout", {
-            Padding = UDim.new(0, 5),
-            SortOrder = Enum.SortOrder.LayoutOrder
-        })
-    }), "ScrollBar")
-    
-    local Containers = Create("Frame", Components, {
-        Size = UDim2.new(1, -MainScroll.Size.X.Offset, 1, -TopBar.Size.Y.Offset),
-        AnchorPoint = Vector2.new(1, 1),
-        Position = UDim2.new(1, 0, 1, 0),
-        BackgroundTransparency = 1,
-        ClipsDescendants = true,
-        Name = "Containers"
-    })
+	local SaveData = NutriexLibrary.Save or {}
+	local UISizeX = math.clamp((SaveData.UISize and SaveData.UISize[1]) or 500, 430, 1000)
+	local UISizeY = math.clamp((SaveData.UISize and SaveData.UISize[2]) or 320, 200, 500)
+	local TabSizeX = math.clamp(SaveData.TabSize or 150, 135, 250)
 
-    local ControlSize1 = MakeDrag(Create("ImageButton", MainFrame, {
-        Size = UDim2.new(0, 35, 0, 35),
-        Position = UDim2.fromOffset(UISizeX, UISizeY),
-        Active = true,
-        AnchorPoint = Vector2.new(0.8, 0.8),
-        BackgroundTransparency = 1,
-        Name = "Control Hub Size"
-    }))
-    
-    local ControlSize2 = MakeDrag(Create("ImageButton", MainFrame, {
-        Size = UDim2.new(0, 20, 1, -30),
-        Position = UDim2.new(0, TabSizeX, 1, 0),
-        AnchorPoint = Vector2.new(0.5, 1),
-        Active = true,
-        BackgroundTransparency = 1,
-        Name = "Control Tab Size"
-    }))
-    
-    local Minimized = false
-    local SaveSize = MainFrame.Size
-    
-    local function UpdateLayout()
-        if Minimized then return end
-        
-        local Pos1, Pos2 = ControlSize1.Position, ControlSize2.Position
-        local NewWidth = math.clamp(Pos1.X.Offset, 430, 1000)
-        local NewHeight = math.clamp(Pos1.Y.Offset, 200, 500)
-        local NewTabWidth = math.clamp(Pos2.X.Offset, 135, 250)
-        
-        ControlSize1.Position = UDim2.fromOffset(NewWidth, NewHeight)
-        ControlSize2.Position = UDim2.new(0, NewTabWidth, 1, 0)
-        
-        MainScroll.Size = UDim2.new(0, NewTabWidth, 1, -TopBar.Size.Y.Offset)
-        Containers.Size = UDim2.new(1, -NewTabWidth, 1, -TopBar.Size.Y.Offset)
-        MainFrame.Size = ControlSize1.Position
-    end
-    
-    ControlSize1:GetPropertyChangedSignal("Position"):Connect(UpdateLayout)
-    ControlSize2:GetPropertyChangedSignal("Position"):Connect(UpdateLayout)
-    
-    if type(ConnectSave) == "function" then
-        ConnectSave(ControlSize1, function()
-            if not Minimized and type(SaveJson) == "function" then
-                NutriexLibrary.Save.UISize = {MainFrame.Size.X.Offset, MainFrame.Size.Y.Offset}
-                SaveJson("Nutriex_Config.json", NutriexLibrary.Save)
-            end
-        end)
-        
-        ConnectSave(ControlSize2, function()
-            if type(SaveJson) == "function" then
-                NutriexLibrary.Save.TabSize = MainScroll.Size.X.Offset
-                SaveJson("Nutriex_Config.json", NutriexLibrary.Save)
-            end
-        end)
-    end
-   
-    local ButtonsFolder = Create("Folder", TopBar, { Name = "Buttons" })
-    
-    local CloseButton = Create("ImageButton", {
-        Size = UDim2.new(0, 15, 0, 15),
-        Position = UDim2.new(1, -12, 0.5, 0),
-        AnchorPoint = Vector2.new(1, 0.5),
-        BackgroundTransparency = 1,
-        Image = "rbxassetid://10747384394",
-        ImageTransparency = 0.3,
-        ImageColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
-        AutoButtonColor = false,
-        Name = "Close"
-    })
-    
-    local MinimizeButton = Create("ImageButton", {
-        Size = UDim2.new(0, 15, 0, 15),
-        Position = UDim2.new(1, -34, 0.5, 0),
-        AnchorPoint = Vector2.new(1, 0.5),
-        BackgroundTransparency = 1,
-        Image = "rbxassetid://10734896206",
-        ImageTransparency = 0.3,
-        ImageColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
-        AutoButtonColor = false,
-        Name = "Minimize"
-    })
-    
-    CloseButton.Parent = ButtonsFolder
-    MinimizeButton.Parent = ButtonsFolder
-    
-    CloseButton.MouseEnter:Connect(function()
-        CreateTween({CloseButton, "ImageTransparency", 0, 0.15})
-        CreateTween({CloseButton, "ImageColor3", Color3.fromRGB(255, 75, 75), 0.15})
-    end)
-    CloseButton.MouseLeave:Connect(function()
-        CreateTween({CloseButton, "ImageTransparency", 0.3, 0.15})
-        CreateTween({CloseButton, "ImageColor3", Theme["Color Text"] or Color3.fromRGB(245, 245, 245), 0.15})
-    end)
+	local MainBgColor = Color3.fromRGB(255, 255, 255)
+	if typeof(Theme["Color Hub 1"]) == "Color3" then
+		MainBgColor = Theme["Color Hub 1"]
+	end
 
-    MinimizeButton.MouseEnter:Connect(function()
-        CreateTween({MinimizeButton, "ImageTransparency", 0, 0.15})
-    end)
-    MinimizeButton.MouseLeave:Connect(function()
-        CreateTween({MinimizeButton, "ImageTransparency", 0.3, 0.15})
-    end)
-    
-    local Window = {}
-    local WaitClick = false
-    
-    function Window:CloseBtn()
-        if typeof(Window.Dialog) == "function" then
-           Window:Dialog({
-			Title = "Close",
-			Text = "You Want Close Nutriex Hub?",
-			Options = {
-				{"Confirm", function()
-					ScreenGui:Destroy()
-				end},
-				{"Cancel"}
-			  }
-          })
-        else
-            ScreenGui:Destroy()
-        end
-    end
-    
-    function Window:MinimizeBtn()
-        if WaitClick then return end
-        WaitClick = true
-        
-        if Minimized then
-            MinimizeButton.Image = "rbxassetid://10734896206"
-            CreateTween({MainFrame, "Size", SaveSize, 0.22, true})
-            ControlSize1.Visible = true
-            ControlSize2.Visible = true
-            Minimized = false
-        else
-            MinimizeButton.Image = "rbxassetid://10734924532"
-            SaveSize = MainFrame.Size
-            ControlSize1.Visible = false
-            ControlSize2.Visible = false
-            CreateTween({MainFrame, "Size", UDim2.fromOffset(MainFrame.Size.X.Offset, TopBar.Size.Y.Offset), 0.22, true})
-            Minimized = true
-        end
-        
-        WaitClick = false
-    end
-    
-    function Window:Minimize()
-        MainFrame.Visible = not MainFrame.Visible
-    end
-    
-    CloseButton.Activated:Connect(function()
-        Window:CloseBtn()
-    end)
-    
-    MinimizeButton.Activated:Connect(function()
-        Window:MinimizeBtn()
-    end)
-    
-    function Window:AddMinimizeButton(MinConfigs)
-        MinConfigs = MinConfigs or {}
-        local Button = MakeDrag(Create("ImageButton", ScreenGui, {
-            Size = UDim2.fromOffset(35, 35),
-            Position = UDim2.fromScale(0.15, 0.15),
-            BackgroundTransparency = 0.2,
-            BackgroundColor3 = typeof(Theme["Color Hub 2"]) == "Color3" and Theme["Color Hub 2"] or Color3.fromRGB(20, 20, 20),
-            AutoButtonColor = false,
-            Name = "FloatingMinimizeBtn"
-        }))
-        
-        local Stroke, Corner
-        if MinConfigs.Corner then
-            Corner = Make("Corner", Button)
-            SetProps(Corner, MinConfigs.Corner)
-        end
-        if MinConfigs.Stroke then
-            Stroke = Make("Stroke", Button)
-            SetProps(Stroke, MinConfigs.Stroke)
-        end
-        
-        if MinConfigs.Button then
-            SetProps(Button, MinConfigs.Button)
-        end
-        
-        Button.Activated:Connect(function()
-            Window:Minimize()
-        end)
-        
-        return {
-            Stroke = Stroke,
-            Corner = Corner,
-            Button = Button
-        }
-    end
+	local function getInsetOffset()
+		if ScreenGui and ScreenGui:IsA("ScreenGui") and ScreenGui.IgnoreGuiInset then
+			return Vector2.zero
+		end
+		local ok, inset = pcall(function()
+			return GuiService:GetGuiInset()
+		end)
+		return (ok and typeof(inset) == "Vector2") and inset or Vector2.zero
+	end
 
-    function Window:Set(Val1, Val2)
-        if type(Val1) == "string" then
-            Title.Text = Val1
-        end
-        if type(Val2) == "string" then
-            SubTitle.Text = Val2
-        end
-    end        
+	local function getCenterPos(width, height)
+		local cam = workspace.CurrentCamera
+		local vp = (cam and cam.ViewportSize) or Vector2.zero
+		if vp.X <= 1 or vp.Y <= 1 then
+			vp = (ScreenGui and ScreenGui.AbsoluteSize) or Vector2.new(1000, 600)
+		end
+		local inset = getInsetOffset()
+		local cx = (vp.X * 0.5) - inset.X
+		local cy = (vp.Y * 0.5) - inset.Y
+		return UDim2.fromOffset(math.floor(cx - (width * 0.5)), math.floor(cy - (height * 0.5)))
+	end
+
+	local TargetSize = UDim2.fromOffset(UISizeX, UISizeY)
+	local TargetPos = getCenterPos(UISizeX, UISizeY)
+	local TargetBgTransparency = 0.05
+
+	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
+		Size = UDim2.fromOffset(42, 42),
+		Position = getCenterPos(42, 42),
+		BackgroundTransparency = 1,
+		BackgroundColor3 = MainBgColor,
+		ClipsDescendants = true,
+		Name = "Hub",
+		AutoButtonColor = false
+	}), "Main")
+
+	if typeof(Theme["Color Hub 1"]) == "ColorSequence" then
+		Create("UIGradient", MainFrame, {
+			Color = Theme["Color Hub 1"],
+			Rotation = 45
+		})
+	else
+		Make("Gradient", MainFrame, { Rotation = 45 })
+	end
+
+	local MainCorner = Make("Corner", MainFrame)
+	if MainCorner:IsA("UICorner") then
+		MainCorner.CornerRadius = UDim.new(1, 0)
+	end
+
+	local MainStroke = Make("Stroke", MainFrame, {
+		Color = Theme["Color Stroke"] or Color3.fromRGB(35, 35, 35),
+		Transparency = 1
+	})
+
+	-- Drag original intacto
+	MakeDrag(MainFrame)
+
+	local Components = Create("Folder", MainFrame, { Name = "Components" })
+	local DropdownHolder = Create("Folder", ScreenGui, { Name = "Dropdown" })
+
+	local TopBar = Create("Frame", Components, {
+		Size = UDim2.new(1, 0, 0, 30),
+		BackgroundTransparency = 1,
+		Name = "Top Bar"
+	})
+
+	local HasLogo = type(WIcon) == "string" and WIcon ~= ""
+	local Logo = Create("ImageLabel", MainFrame, {
+		Name = "HyperLogo",
+		Size = UDim2.fromOffset(22, 22),
+		Position = UDim2.new(0.5, -11, 0.5, -11),
+		BackgroundTransparency = 1,
+		Image = HasLogo and WIcon or "",
+		ImageTransparency = 1,
+		ScaleType = Enum.ScaleType.Fit,
+		ZIndex = 20
+	})
+
+	local Title = InsertTheme(Create("TextLabel", TopBar, {
+		Position = UDim2.new(0, HasLogo and 40 or 15, 0.5, 0),
+		AnchorPoint = Vector2.new(0, 0.5),
+		AutomaticSize = Enum.AutomaticSize.XY,
+		Text = WTitle,
+		TextXAlignment = Enum.TextXAlignment.Left,
+		TextSize = 13,
+		TextColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
+		TextTransparency = 1,
+		BackgroundTransparency = 1,
+		Font = Enum.Font.Ubuntu,
+		Name = "Title"
+	}), "Text")
+
+	local SubTitle = InsertTheme(Create("TextLabel", Title, {
+		Size = UDim2.fromScale(0, 1),
+		AutomaticSize = Enum.AutomaticSize.X,
+		AnchorPoint = Vector2.new(0, 1),
+		Position = UDim2.new(1, 6, 0.85, 0),
+		Text = WMiniText,
+		TextColor3 = Theme["Color Dark Text"] or Color3.fromRGB(130, 130, 130),
+		TextTransparency = 1,
+		BackgroundTransparency = 1,
+		TextXAlignment = Enum.TextXAlignment.Left,
+		TextYAlignment = Enum.TextYAlignment.Bottom,
+		TextSize = 9,
+		Font = Enum.Font.Ubuntu,
+		Name = "SubTitle"
+	}), "DarkText")
+
+	local MainScroll = InsertTheme(Create("ScrollingFrame", Components, {
+		Size = UDim2.new(0, TabSizeX, 1, -TopBar.Size.Y.Offset),
+		Position = UDim2.new(0, 0, 1, 0),
+		AnchorPoint = Vector2.new(0, 1),
+		ScrollBarThickness = 2,
+		BackgroundTransparency = 1,
+		ScrollBarImageTransparency = 0.3,
+		ScrollBarImageColor3 = Theme["Color Theme"] or Color3.fromRGB(255, 255, 255),
+		CanvasSize = UDim2.new(0, 0, 0, 0),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
+		ScrollingDirection = Enum.ScrollingDirection.Y,
+		BorderSizePixel = 0,
+		Name = "Tab Scroll"
+	}, {
+		Create("UIPadding", {
+			PaddingLeft = UDim.new(0, 10),
+			PaddingRight = UDim.new(0, 10),
+			PaddingTop = UDim.new(0, 8),
+			PaddingBottom = UDim.new(0, 8)
+		}),
+		Create("UIListLayout", {
+			Padding = UDim.new(0, 5),
+			SortOrder = Enum.SortOrder.LayoutOrder
+		})
+	}), "ScrollBar")
+
+	local Containers = Create("Frame", Components, {
+		Size = UDim2.new(1, -MainScroll.Size.X.Offset, 1, -TopBar.Size.Y.Offset),
+		AnchorPoint = Vector2.new(1, 1),
+		Position = UDim2.new(1, 0, 1, 0),
+		BackgroundTransparency = 1,
+		ClipsDescendants = true,
+		Name = "Containers"
+	})
+
+	local ControlSize1 = MakeDrag(Create("ImageButton", MainFrame, {
+		Size = UDim2.new(0, 35, 0, 35),
+		Position = UDim2.fromOffset(UISizeX, UISizeY),
+		Active = true,
+		AnchorPoint = Vector2.new(0.8, 0.8),
+		BackgroundTransparency = 1,
+		Visible = false,
+		Name = "Control Hub Size"
+	}))
+
+	local ControlSize2 = MakeDrag(Create("ImageButton", MainFrame, {
+		Size = UDim2.new(0, 20, 1, -30),
+		Position = UDim2.new(0, TabSizeX, 1, 0),
+		AnchorPoint = Vector2.new(0.5, 1),
+		Active = true,
+		BackgroundTransparency = 1,
+		Visible = false,
+		Name = "Control Tab Size"
+	}))
+
+	local Minimized = false
+	local IsAnimating = false
+	local SaveSize = TargetSize
+
+	local function setComponentsTransparency(alpha)
+		for _, desc in ipairs(Components:GetDescendants()) do
+			if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+				desc.TextTransparency = alpha
+			elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
+				desc.ImageTransparency = alpha
+			end
+		end
+	end
+
+	local function playHyperOpen()
+		if IsAnimating then return end
+		IsAnimating = true
+
+		local openSize = SaveSize
+		local openPos = getCenterPos(openSize.X.Offset, openSize.Y.Offset)
+
+		MainFrame.Visible = true
+		MainFrame.ClipsDescendants = true
+		MainFrame.Size = UDim2.fromOffset(42, 42)
+		MainFrame.Position = getCenterPos(42, 42)
+		MainFrame.BackgroundTransparency = 1
+		if MainCorner and MainCorner:IsA("UICorner") then
+			MainCorner.CornerRadius = UDim.new(1, 0)
+		end
+		if MainStroke then
+			MainStroke.Transparency = 1
+		end
+		Logo.Position = UDim2.new(0.5, -11, 0.5, -11)
+		Logo.ImageTransparency = 1
+		setComponentsTransparency(1)
+
+		CreateTween({ MainFrame, "BackgroundTransparency", TargetBgTransparency, 0.22 })
+		if MainStroke then
+			CreateTween({ MainStroke, "Transparency", 0.4, 0.22 })
+		end
+		if HasLogo then
+			CreateTween({ Logo, "ImageTransparency", 0, 0.22 })
+		end
+		task.wait(0.24)
+
+		CreateTween({ MainFrame, "Size", openSize, 0.32 })
+		CreateTween({ MainFrame, "Position", openPos, 0.32 })
+		if MainCorner and MainCorner:IsA("UICorner") then
+			CreateTween({ MainCorner, "CornerRadius", UDim.new(0, 10), 0.32 })
+		end
+		if HasLogo then
+			CreateTween({ Logo, "Position", UDim2.new(0, 12, 0, 4), 0.32 })
+		end
+		task.wait(0.26)
+
+		setComponentsTransparency(0)
+		if not Minimized then
+			ControlSize1.Visible = true
+			ControlSize2.Visible = true
+		end
+		MainFrame.ClipsDescendants = false
+		IsAnimating = false
+	end
+
+	local function playHyperClose(onDone)
+		if IsAnimating then return end
+		IsAnimating = true
+
+		local curPos = MainFrame.Position
+		local curSize = MainFrame.Size
+		local cx = curPos.X.Offset + (curSize.X.Offset * 0.5)
+		local cy = curPos.Y.Offset + (curSize.Y.Offset * 0.5)
+
+		ControlSize1.Visible = false
+		ControlSize2.Visible = false
+		MainFrame.ClipsDescendants = true
+		setComponentsTransparency(1)
+
+		CreateTween({ MainFrame, "Size", UDim2.fromOffset(42, 42), 0.26 })
+		CreateTween({ MainFrame, "Position", UDim2.fromOffset(math.floor(cx - 21), math.floor(cy - 21)), 0.26 })
+		if MainCorner and MainCorner:IsA("UICorner") then
+			CreateTween({ MainCorner, "CornerRadius", UDim.new(1, 0), 0.26 })
+		end
+		if HasLogo then
+			CreateTween({ Logo, "Position", UDim2.new(0.5, -11, 0.5, -11), 0.26 })
+		end
+		task.wait(0.26)
+
+		CreateTween({ MainFrame, "BackgroundTransparency", 1, 0.18 })
+		if MainStroke then
+			CreateTween({ MainStroke, "Transparency", 1, 0.18 })
+		end
+		if HasLogo then
+			CreateTween({ Logo, "ImageTransparency", 1, 0.18 })
+		end
+		task.wait(0.2)
+
+		IsAnimating = false
+		if type(onDone) == "function" then
+			onDone()
+		end
+	end
+
+	local function UpdateLayout()
+		if Minimized then return end
+
+		local Pos1, Pos2 = ControlSize1.Position, ControlSize2.Position
+		local NewWidth = math.clamp(Pos1.X.Offset, 430, 1000)
+		local NewHeight = math.clamp(Pos1.Y.Offset, 200, 500)
+		local NewTabWidth = math.clamp(Pos2.X.Offset, 135, 250)
+
+		ControlSize1.Position = UDim2.fromOffset(NewWidth, NewHeight)
+		ControlSize2.Position = UDim2.new(0, NewTabWidth, 1, 0)
+
+		MainScroll.Size = UDim2.new(0, NewTabWidth, 1, -TopBar.Size.Y.Offset)
+		Containers.Size = UDim2.new(1, -NewTabWidth, 1, -TopBar.Size.Y.Offset)
+		MainFrame.Size = ControlSize1.Position
+		SaveSize = MainFrame.Size
+	end
+
+	ControlSize1:GetPropertyChangedSignal("Position"):Connect(UpdateLayout)
+	ControlSize2:GetPropertyChangedSignal("Position"):Connect(UpdateLayout)
+
+	if type(ConnectSave) == "function" then
+		ConnectSave(ControlSize1, function()
+			if not Minimized and type(SaveJson) == "function" then
+				NutriexLibrary.Save.UISize = { MainFrame.Size.X.Offset, MainFrame.Size.Y.Offset }
+				SaveJson("Nutriex_Config.json", NutriexLibrary.Save)
+			end
+		end)
+
+		ConnectSave(ControlSize2, function()
+			if type(SaveJson) == "function" then
+				NutriexLibrary.Save.TabSize = MainScroll.Size.X.Offset
+				SaveJson("Nutriex_Config.json", NutriexLibrary.Save)
+			end
+		end)
+	end
+
+	local ButtonsFolder = Create("Folder", TopBar, { Name = "Buttons" })
+
+	local CloseButton = Create("ImageButton", {
+		Size = UDim2.new(0, 15, 0, 15),
+		Position = UDim2.new(1, -12, 0.5, 0),
+		AnchorPoint = Vector2.new(1, 0.5),
+		BackgroundTransparency = 1,
+		Image = "rbxassetid://10747384394",
+		ImageTransparency = 0.3,
+		ImageColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
+		AutoButtonColor = false,
+		Name = "Close"
+	})
+
+	local MinimizeButton = Create("ImageButton", {
+		Size = UDim2.new(0, 15, 0, 15),
+		Position = UDim2.new(1, -34, 0.5, 0),
+		AnchorPoint = Vector2.new(1, 0.5),
+		BackgroundTransparency = 1,
+		Image = "rbxassetid://10734896206",
+		ImageTransparency = 0.3,
+		ImageColor3 = Theme["Color Text"] or Color3.fromRGB(245, 245, 245),
+		AutoButtonColor = false,
+		Name = "Minimize"
+	})
+
+	CloseButton.Parent = ButtonsFolder
+	MinimizeButton.Parent = ButtonsFolder
+
+	CloseButton.MouseEnter:Connect(function()
+		CreateTween({ CloseButton, "ImageTransparency", 0, 0.15 })
+		CreateTween({ CloseButton, "ImageColor3", Color3.fromRGB(255, 75, 75), 0.15 })
+	end)
+	CloseButton.MouseLeave:Connect(function()
+		CreateTween({ CloseButton, "ImageTransparency", 0.3, 0.15 })
+		CreateTween({ CloseButton, "ImageColor3", Theme["Color Text"] or Color3.fromRGB(245, 245, 245), 0.15 })
+	end)
+
+	MinimizeButton.MouseEnter:Connect(function()
+		CreateTween({ MinimizeButton, "ImageTransparency", 0, 0.15 })
+	end)
+	MinimizeButton.MouseLeave:Connect(function()
+		CreateTween({ MinimizeButton, "ImageTransparency", 0.3, 0.15 })
+	end)
+
+	local Window = {}
+	local WaitClick = false
+
+	function Window:CloseBtn()
+		local function destroyHub()
+			playHyperClose(function()
+				ScreenGui:Destroy()
+			end)
+		end
+
+		if typeof(Window.Dialog) == "function" then
+			Window:Dialog({
+				Title = "Close",
+				Text = "You Want Close Nutriex Hub?",
+				Options = {
+					{ "Confirm", destroyHub },
+					{ "Cancel" }
+				}
+			})
+		else
+			destroyHub()
+		end
+	end
+
+	function Window:MinimizeBtn()
+		if WaitClick then return end
+		WaitClick = true
+
+		if Minimized then
+			MinimizeButton.Image = "rbxassetid://10734896206"
+			CreateTween({ MainFrame, "Size", SaveSize, 0.22, true })
+			ControlSize1.Visible = true
+			ControlSize2.Visible = true
+			Minimized = false
+		else
+			MinimizeButton.Image = "rbxassetid://10734924532"
+			SaveSize = MainFrame.Size
+			ControlSize1.Visible = false
+			ControlSize2.Visible = false
+			CreateTween({ MainFrame, "Size", UDim2.fromOffset(MainFrame.Size.X.Offset, TopBar.Size.Y.Offset), 0.22, true })
+			Minimized = true
+		end
+
+		WaitClick = false
+	end
+
+	function Window:Minimize()
+		if IsAnimating then return end
+		if MainFrame.Visible then
+			playHyperClose(function()
+				MainFrame.Visible = false
+			end)
+		else
+			playHyperOpen()
+		end
+	end
+
+	CloseButton.Activated:Connect(function()
+		Window:CloseBtn()
+	end)
+
+	MinimizeButton.Activated:Connect(function()
+		Window:MinimizeBtn()
+	end)
+
+	function Window:AddMinimizeButton(MinConfigs)
+		MinConfigs = MinConfigs or {}
+		local Button = MakeDrag(Create("ImageButton", ScreenGui, {
+			Size = UDim2.fromOffset(35, 35),
+			Position = UDim2.fromScale(0.15, 0.15),
+			BackgroundTransparency = 0.2,
+			BackgroundColor3 = typeof(Theme["Color Hub 2"]) == "Color3" and Theme["Color Hub 2"] or Color3.fromRGB(20, 20, 20),
+			AutoButtonColor = false,
+			Name = "FloatingMinimizeBtn"
+		}))
+
+		local Stroke, Corner
+		if MinConfigs.Corner then
+			Corner = Make("Corner", Button)
+			SetProps(Corner, MinConfigs.Corner)
+		end
+		if MinConfigs.Stroke then
+			Stroke = Make("Stroke", Button)
+			SetProps(Stroke, MinConfigs.Stroke)
+		end
+
+		if MinConfigs.Button then
+			SetProps(Button, MinConfigs.Button)
+		end
+
+		Button.Activated:Connect(function()
+			Window:Minimize()
+		end)
+
+		return {
+			Stroke = Stroke,
+			Corner = Corner,
+			Button = Button
+		}
+	end
+
+	function Window:Set(Val1, Val2)
+		if type(Val1) == "string" then
+			Title.Text = Val1
+		end
+		if type(Val2) == "string" then
+			SubTitle.Text = Val2
+		end
+	end
+
+	task.spawn(playHyperOpen)
 function Window:Dialog(Configs)
     if MainFrame:FindFirstChild("Dialog") then return end
     if Minimized then
@@ -2139,21 +2300,22 @@ function Window:MakeTab(paste, Configs)
 	local ThemeColor = Theme["Color Theme"] or Color3.fromRGB(88, 101, 242)
 	local StrokeColor = Theme["Color Stroke"] or Color3.fromRGB(45, 48, 62)
 	local TextColor = Theme["Color Text"] or Color3.fromRGB(245, 245, 245)
+	local TabSurface = (typeof(Theme["Color Hub 2"]) == "Color3" and Theme["Color Hub 2"]) or Color3.fromRGB(28, 28, 34)
 
 	local TabSelect = Make("Button", MainScroll, {
 		Size = UDim2.new(1, 0, 0, 30),
-		BackgroundColor3 = ThemeColor,
+		BackgroundColor3 = TabSurface,
 		BackgroundTransparency = 1,
 		AutoButtonColor = false
 	})
 	Make("Corner", TabSelect, UDim.new(0, 9))
 
-	local TabStroke = InsertTheme(Create("UIStroke", TabSelect, {
+	local TabStroke = Create("UIStroke", TabSelect, {
 		Color = ThemeColor,
 		Thickness = 1,
 		Transparency = 1,
 		ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-	}), "Theme")
+	})
 
 	local LabelTitle = InsertTheme(Create("TextLabel", TabSelect, {
 		Size = UDim2.new(1, TIcon and -34 or -22, 1, 0),
@@ -2223,32 +2385,45 @@ function Window:MakeTab(paste, Configs)
 
 	local Tab = { Enabled = (FirstTab == false), Name = TName, Cont = Container }
 	local SwitchToken = 0
+	local LastSwitch = 0
 
 	local function applyTabVisual(active, hover)
 		if active then
-			CreateTween({ TabSelect, "BackgroundColor3", ThemeColor, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-			CreateTween({ TabSelect, "BackgroundTransparency", 0.84, 0.2, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-			CreateTween({ TabStroke, "Color", ThemeColor, 0.2 })
-			CreateTween({ TabStroke, "Transparency", 0.55, 0.2 })
-			CreateTween({ LabelTitle, "TextTransparency", 0, 0.18 })
-			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0, 0.18 }) end
-			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 16), 0.24, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
-			CreateTween({ Selected, "BackgroundTransparency", 0, 0.18 })
+			CreateTween({ TabSelect, "BackgroundColor3", TabSurface, 0.16 })
+			CreateTween({ TabSelect, "BackgroundTransparency", 0.15, 0.16 })
+			CreateTween({ TabStroke, "Color", ThemeColor, 0.16 })
+			CreateTween({ TabStroke, "Transparency", 0.45, 0.16 })
+			CreateTween({ LabelTitle, "TextColor3", TextColor, 0.14 })
+			CreateTween({ LabelTitle, "TextTransparency", 0, 0.14 })
+			if TIcon then
+				CreateTween({ LabelIcon, "ImageColor3", TextColor, 0.14 })
+				CreateTween({ LabelIcon, "ImageTransparency", 0, 0.14 })
+			end
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 16), 0.2, false, Enum.EasingStyle.Back, Enum.EasingDirection.Out })
+			CreateTween({ Selected, "BackgroundTransparency", 0, 0.14 })
 		elseif hover then
-			CreateTween({ TabSelect, "BackgroundColor3", StrokeColor, 0.16 })
-			CreateTween({ TabSelect, "BackgroundTransparency", 0.55, 0.16 })
-			CreateTween({ TabStroke, "Transparency", 1, 0.16 })
-			CreateTween({ LabelTitle, "TextTransparency", 0.18, 0.16 })
-			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.18, 0.16 }) end
-			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 8), 0.16, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-			CreateTween({ Selected, "BackgroundTransparency", 0.55, 0.16 })
+			CreateTween({ TabSelect, "BackgroundColor3", StrokeColor, 0.14 })
+			CreateTween({ TabSelect, "BackgroundTransparency", 0.55, 0.14 })
+			CreateTween({ TabStroke, "Transparency", 1, 0.14 })
+			CreateTween({ LabelTitle, "TextColor3", TextColor, 0.14 })
+			CreateTween({ LabelTitle, "TextTransparency", 0.18, 0.14 })
+			if TIcon then
+				CreateTween({ LabelIcon, "ImageColor3", TextColor, 0.14 })
+				CreateTween({ LabelIcon, "ImageTransparency", 0.18, 0.14 })
+			end
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 8), 0.14 })
+			CreateTween({ Selected, "BackgroundTransparency", 0.55, 0.14 })
 		else
-			CreateTween({ TabSelect, "BackgroundTransparency", 1, 0.18 })
-			CreateTween({ TabStroke, "Transparency", 1, 0.18 })
-			CreateTween({ LabelTitle, "TextTransparency", 0.45, 0.18 })
-			if TIcon then CreateTween({ LabelIcon, "ImageTransparency", 0.45, 0.18 }) end
-			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 0), 0.18, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
-			CreateTween({ Selected, "BackgroundTransparency", 1, 0.18 })
+			CreateTween({ TabSelect, "BackgroundTransparency", 1, 0.14 })
+			CreateTween({ TabStroke, "Transparency", 1, 0.14 })
+			CreateTween({ LabelTitle, "TextColor3", TextColor, 0.14 })
+			CreateTween({ LabelTitle, "TextTransparency", 0.45, 0.14 })
+			if TIcon then
+				CreateTween({ LabelIcon, "ImageColor3", TextColor, 0.14 })
+				CreateTween({ LabelIcon, "ImageTransparency", 0.45, 0.14 })
+			end
+			CreateTween({ Selected, "Size", UDim2.new(0, 3, 0, 0), 0.14 })
+			CreateTween({ Selected, "BackgroundTransparency", 1, 0.14 })
 		end
 	end
 
@@ -2265,7 +2440,11 @@ function Window:MakeTab(paste, Configs)
 	end)
 
 	local function Tabs()
+		local now = os.clock()
+		if now - LastSwitch < 0.08 then return end
 		if Container.Parent == Containers and Tab.Enabled then return end
+		LastSwitch = now
+
 		SwitchToken += 1
 		local currentToken = SwitchToken
 
@@ -2290,9 +2469,9 @@ function Window:MakeTab(paste, Configs)
 		Container.Size = UDim2.new(1, 0, 1, 0)
 
 		applyTabVisual(true, false)
-		CreateTween({ Container, "Position", UDim2.new(0, 0, 1, 0), 0.26, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
+		CreateTween({ Container, "Position", UDim2.new(0, 0, 1, 0), 0.24, false, Enum.EasingStyle.Quint, Enum.EasingDirection.Out })
 
-		task.delay(0.28, function()
+		task.delay(0.26, function()
 			if currentToken == SwitchToken and Tab.Enabled then
 				Container.Position = UDim2.new(0, 0, 1, 0)
 			end
@@ -2317,7 +2496,7 @@ function Window:MakeTab(paste, Configs)
 
 		applyTabVisual(false, false)
 
-		task.delay(0.19, function()
+		task.delay(0.16, function()
 			if currentToken == SwitchToken and not self.Enabled and Container.Parent ~= Containers then
 				Container.Parent = nil
 			end
@@ -2362,6 +2541,8 @@ function Window:MakeTab(paste, Configs)
 		Container:Destroy()
 	end
 
+	return Tab
+end
 local GuiService = game:GetService("GuiService")
 
 local function hyperStr(val)
