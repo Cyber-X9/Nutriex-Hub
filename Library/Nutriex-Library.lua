@@ -2541,8 +2541,6 @@ function Window:MakeTab(paste, Configs)
 		Container:Destroy()
 	end
 
-	return Tab
-end
 local GuiService = game:GetService("GuiService")
 
 local function hyperStr(val)
