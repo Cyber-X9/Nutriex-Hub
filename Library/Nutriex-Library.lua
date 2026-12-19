@@ -1851,78 +1851,92 @@ function NutriexLibrary:MakeWindow(Configs)
 	local HasInitializedPos = false
 
 	local function MakeHyperDrag(target, handle, opts)
-		opts = opts or {}
-		handle = handle or target
-		local dragging = false
-		local activeInput = nil
-		local dragStartPos = Vector2.zero
-		local startTargetPos = UDim2.new()
-		local changedConn, endedConn
+	opts = opts or {}
+	handle = handle or target
+	local dragging = false
+	local activeInput = nil
+	local dragStartPos = Vector2.zero
+	local startTargetPos = UDim2.new()
+	local changedConn, endedConn
+	local tweenTime = tonumber(opts.tweenTime) or 0.25
 
-		local function stopDrag()
-			if not dragging then return end
-			dragging = false
-			activeInput = nil
-			if changedConn then changedConn:Disconnect() changedConn = nil end
-			if endedConn then endedConn:Disconnect() endedConn = nil end
-			if type(opts.onEnd) == "function" then
-				opts.onEnd(target.Position)
-			end
+	handle.Active = true
+	if handle:IsA("GuiButton") then
+		handle.AutoButtonColor = false
+	end
+
+	local function stopDrag()
+		if not dragging then return end
+		dragging = false
+		activeInput = nil
+		if changedConn then changedConn:Disconnect() changedConn = nil end
+		if endedConn then endedConn:Disconnect() endedConn = nil end
+		if type(opts.onEnd) == "function" then
+			opts.onEnd(target.Position)
+		end
+	end
+
+	handle.InputBegan:Connect(function(input)
+		if dragging then return end
+		if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
+			return
+		end
+		if type(opts.canStart) == "function" and not opts.canStart(input) then
+			return
 		end
 
-		handle.InputBegan:Connect(function(input)
-			if dragging then return end
-			if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
+		dragging = true
+		activeInput = input
+		dragStartPos = Vector2.new(input.Position.X, input.Position.Y)
+		startTargetPos = target.Position
+
+		if type(opts.onStart) == "function" then
+			opts.onStart()
+		end
+
+		changedConn = UserInputService.InputChanged:Connect(function(moveInput)
+			if not dragging then return end
+			local sameType = (activeInput.UserInputType == Enum.UserInputType.Touch and moveInput.UserInputType == Enum.UserInputType.Touch)
+				or (activeInput.UserInputType == Enum.UserInputType.MouseButton1 and moveInput.UserInputType == Enum.UserInputType.MouseMovement)
+			if moveInput ~= activeInput and not sameType then
 				return
 			end
-			if type(opts.canStart) == "function" and not opts.canStart(input) then
-				return
+
+			local scale = getEffectiveScale(target)
+			local delta = (Vector2.new(moveInput.Position.X, moveInput.Position.Y) - dragStartPos) / scale
+			local nextPos = UDim2.new(
+				startTargetPos.X.Scale,
+				math.floor(startTargetPos.X.Offset + delta.X),
+				startTargetPos.Y.Scale,
+				math.floor(startTargetPos.Y.Offset + delta.Y)
+			)
+
+			if type(opts.transform) == "function" then
+				nextPos = opts.transform(nextPos)
 			end
 
-			dragging = true
-			activeInput = input
-			dragStartPos = Vector2.new(input.Position.X, input.Position.Y)
-			startTargetPos = target.Position
-			if type(opts.onStart) == "function" then
-				opts.onStart()
-			end
-
-			changedConn = UserInputService.InputChanged:Connect(function(moveInput)
-				if not dragging or moveInput ~= activeInput then return end
-				if moveInput.UserInputType ~= Enum.UserInputType.MouseMovement and moveInput.UserInputType ~= Enum.UserInputType.Touch then
-					return
-				end
-
-				local scale = getEffectiveScale(target)
-				local delta = (Vector2.new(moveInput.Position.X, moveInput.Position.Y) - dragStartPos) / scale
-				local nextPos = UDim2.new(
-					startTargetPos.X.Scale,
-					math.floor(startTargetPos.X.Offset + delta.X),
-					startTargetPos.Y.Scale,
-					math.floor(startTargetPos.Y.Offset + delta.Y)
-				)
-
-				if type(opts.transform) == "function" then
-					nextPos = opts.transform(nextPos)
-				end
+			if tweenTime > 0 then
+				CreateTween({ target, "Position", nextPos, tweenTime })
+			else
 				target.Position = nextPos
-			end)
-
-			endedConn = UserInputService.InputEnded:Connect(function(endInput)
-				if endInput == activeInput then
-					stopDrag()
-				end
-			end)
+			end
 		end)
 
-		handle.AncestryChanged:Connect(function(_, parent)
-			if not parent then
+		endedConn = UserInputService.InputEnded:Connect(function(endInput)
+			if endInput == activeInput or (activeInput and endInput.UserInputType == activeInput.UserInputType) then
 				stopDrag()
 			end
 		end)
+	end)
 
-		return target
-	end
+	handle.AncestryChanged:Connect(function(_, parent)
+		if not parent then
+			stopDrag()
+		end
+	end)
+
+	return target
+end
 
 	local ControlSize1 = MakeHyperDrag(Create("ImageButton", MainFrame, {
 		Size = UDim2.new(0, 35, 0, 35),
